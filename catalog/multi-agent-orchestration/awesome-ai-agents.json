@@ -1,40 +1,35 @@
 {
   "slug": "awesome-ai-agents",
-  "name": "awesome_ai_agents",
-  "tagline": "🤖 A comprehensive list of 1,500+ resources and tools related to AI agents.",
+  "name": "Awesome-AI-Agents",
+  "tagline": "A collection of autonomous agents 🤖️ powered by LLM.",
   "category": "multi-agent-orchestration",
   "tags": [
-    "agent-based-modeling",
-    "agentic",
-    "agentic-ai",
-    "agentic-workflow",
+    "agent",
     "agents",
-    "ai",
-    "ai-agent",
-    "ai-agent-framework",
-    "ai-agent-tools",
-    "ai-agents-cli"
+    "llm",
+    "llm-powered-agents",
+    "multi-agent"
   ],
   "author": {
     "type": "user",
-    "handle": "jim-schwoebel",
-    "url": "https://github.com/jim-schwoebel"
+    "handle": "Jenqyang",
+    "url": "https://github.com/Jenqyang"
   },
   "source": {
     "primary": "github",
-    "github": "jim-schwoebel/awesome_ai_agents",
+    "github": "Jenqyang/Awesome-AI-Agents",
     "huggingface": null,
-    "homepage": "https://agents.blog/"
+    "homepage": "https://jenqyang.github.io/Awesome-AI-Agents/"
   },
-  "license": "Apache-2.0",
+  "license": "Unknown",
   "metrics": {
-    "stars": 2034,
+    "stars": 1279,
     "downloads_30d": null,
-    "last_commit_at": "2026-03-28T08:28:51Z",
-    "first_commit_at": "2025-01-03T22:37:37Z",
-    "forks": 752,
-    "watchers": 31,
-    "open_issues": 305,
+    "last_commit_at": "2026-11-27T05:27:52Z",
+    "first_commit_at": "2023-12-22T07:10:28Z",
+    "forks": 729,
+    "watchers": 20,
+    "open_issues": 114,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -52,9 +47,9 @@
   "runnable": false,
   "adapter_ref": null,
   "composite_score": 0.0,
-  "rank_in_category": 210,
+  "rank_in_category": 212,
   "discovered_via": "auto",
-  "first_seen_at": "2026-11-01T18:25:45.848977Z",
-  "last_refreshed_at": "2026-11-27T22:00:23.624878Z",
+  "first_seen_at": "2026-11-28T20:55:11.319401Z",
+  "last_refreshed_at": "2026-11-28T20:55:11.319406Z",
   "consecutive_refresh_failures": 0
 }

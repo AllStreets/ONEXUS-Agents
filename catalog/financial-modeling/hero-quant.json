@@ -1,9 +1,18 @@
 {
   "slug": "hero-quant",
   "name": "hero_quant",
-  "tagline": "hero_quant",
+  "tagline": "自然语言驱动的量化投研 Agent：行情 → PIT 校验 → 回测 → 报告。FastAPI + React 19，SSE 流式问答、工具调用审计与显式降级标记，单机可部署。",
   "category": "financial-modeling",
-  "tags": [],
+  "tags": [
+    "agent",
+    "backtesting",
+    "fastapi",
+    "llm",
+    "python",
+    "quant",
+    "react",
+    "trading"
+  ],
   "author": {
     "type": "user",
     "handle": "Romzhou",
@@ -15,11 +24,11 @@
     "huggingface": null,
     "homepage": null
   },
-  "license": "Unknown",
+  "license": "MIT",
   "metrics": {
     "stars": 20,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-04T12:21:31Z",
+    "last_commit_at": "2026-11-28T06:27:57Z",
     "first_commit_at": "2026-08-20T05:42:03Z",
     "forks": 1,
     "watchers": 0,
@@ -40,10 +49,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.345,
-  "rank_in_category": 128,
+  "composite_score": 0.3771,
+  "rank_in_category": 99,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-21T14:09:32.784079Z",
-  "last_refreshed_at": "2026-11-27T22:14:59.383175Z",
+  "last_refreshed_at": "2026-11-28T21:07:19.604862Z",
   "consecutive_refresh_failures": 0
 }
