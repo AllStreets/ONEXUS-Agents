@@ -34,21 +34,24 @@
     "is_template": false,
     "library_name": null,
     "pipeline_tag": null,
-    "contributors_count": null,
-    "releases_total": null,
-    "latest_release_at": null,
-    "commits_90d": null,
-    "has_ci": null,
-    "readme_length": null,
-    "frameworks": []
+    "contributors_count": 72,
+    "releases_total": 48,
+    "latest_release_at": "2026-11-27T18:28:11Z",
+    "commits_90d": 230,
+    "has_ci": true,
+    "readme_length": 25063,
+    "frameworks": [
+      "langchain",
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
   "composite_score": 0.64,
   "rank_in_category": 13,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T21:14:16.065615Z",
-  "last_refreshed_at": "2026-11-11T21:14:16.065619Z",
+  "last_refreshed_at": "2026-11-29T23:17:36.669685Z",
   "consecutive_refresh_failures": 18
 }

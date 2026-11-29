@@ -40,13 +40,15 @@
     "is_template": false,
     "library_name": null,
     "pipeline_tag": null,
-    "contributors_count": null,
-    "releases_total": null,
-    "latest_release_at": null,
-    "commits_90d": null,
-    "has_ci": null,
-    "readme_length": null,
-    "frameworks": []
+    "contributors_count": 90,
+    "releases_total": 61,
+    "latest_release_at": "2026-11-24T02:41:06Z",
+    "commits_90d": 73,
+    "has_ci": false,
+    "readme_length": 101995,
+    "frameworks": [
+      "transformers"
+    ]
   },
   "benchmarks": [],
   "runnable": false,
@@ -55,6 +57,6 @@
   "rank_in_category": 15,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T21:13:47.844582Z",
-  "last_refreshed_at": "2026-11-11T21:13:47.844585Z",
+  "last_refreshed_at": "2026-11-29T23:17:22.459776Z",
   "consecutive_refresh_failures": 18
 }
