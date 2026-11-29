@@ -1,7 +1,7 @@
 {
   "slug": "lawgent",
   "name": "lawgent",
-  "tagline": "Lawgent — an open-source legal AI agent. 37 official legal databases in 22 jurisdictions, citation-verified; runs on its own loop or inside Claude Code (Agent SDK) as a legal plugin.",
+  "tagline": "Lawgent — an open-source legal AI agent. 40 official legal databases in 23 jurisdictions, citation-verified; runs on its own loop or inside Claude Code (Agent SDK) as a legal plugin.",
   "category": "legal-research",
   "tags": [
     "ai-agents",
@@ -30,7 +30,7 @@
   "metrics": {
     "stars": 19,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-11T20:30:40Z",
+    "last_commit_at": "2026-11-29T18:40:44Z",
     "first_commit_at": "2026-08-05T05:03:43Z",
     "forks": 4,
     "watchers": 0,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3334,
-  "rank_in_category": 30,
+  "composite_score": 0.3493,
+  "rank_in_category": 24,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-05T15:38:30.110329Z",
-  "last_refreshed_at": "2026-11-28T21:07:58.855102Z",
+  "last_refreshed_at": "2026-11-29T21:33:57.524390Z",
   "consecutive_refresh_failures": 0
 }

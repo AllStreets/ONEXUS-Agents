@@ -1,0 +1,63 @@
+{
+  "slug": "codefather",
+  "name": "codefather",
+  "tagline": "程序员鱼皮的编程宝典 ⭐️ 2026年最全编程学习路线图！包含Java学习路线、前端学习路线、Python学习路线、C++学习路线、算法学习路线、计算机基础学习路线、AI应用开发学习路线、AI Agent开发学习路线等。提供编程入门教程、AI大模型应用开发教程、RAG开发实战、MCP开发教程、Prompt工程指南、LLM应用开发、技术知识分享、学习资源推荐、项目实战教程、热门面试题、求职经验、简历",
+  "category": "education-tutoring",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "algorithm",
+    "backend",
+    "cpp",
+    "frontend",
+    "fullstack",
+    "golang",
+    "interview",
+    "java"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "liyupi",
+    "url": "https://github.com/liyupi"
+  },
+  "source": {
+    "primary": "github",
+    "github": "liyupi/codefather",
+    "huggingface": null,
+    "homepage": "https://codefather.cn/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 9122,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-29T15:25:48Z",
+    "first_commit_at": "2023-11-11T12:17:47Z",
+    "forks": 1362,
+    "watchers": 56,
+    "open_issues": 23,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6899,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-11-29T21:21:13.436843Z",
+  "last_refreshed_at": "2026-11-29T21:21:13.436848Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "mirothinker",
+  "name": "MiroThinker",
+  "tagline": "MiroThinker is a general-purpose agentic model optimized for complex, long-horizon tasks. Our latest model, MiroThinker-2.0 preview, achieves 66.3 on Terminal-Bench 2.1 and 72.8 on BrowseComp.",
+  "category": "coding",
+  "tags": [
+    "agent",
+    "agent-framework",
+    "browsecomp",
+    "deep-research",
+    "futurex",
+    "gaia",
+    "hle",
+    "research-agent",
+    "search-agent",
+    "xbench"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "MiroMindAI",
+    "url": "https://github.com/MiroMindAI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "MiroMindAI/MiroThinker",
+    "huggingface": null,
+    "homepage": "https://miromind.ai/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 8463,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-29T16:23:02Z",
+    "first_commit_at": "2025-08-08T03:56:53Z",
+    "forks": 650,
+    "watchers": 88,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4017,
+  "rank_in_category": 125,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-11-29T21:13:47.115802Z",
+  "last_refreshed_at": "2026-11-29T21:13:47.115806Z",
+  "consecutive_refresh_failures": 0
+}

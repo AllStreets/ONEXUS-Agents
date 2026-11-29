@@ -1,27 +1,27 @@
 {
-  "slug": "devlens-agent",
-  "name": "devlens-agent",
-  "tagline": "🕵️ DevLens Agent — autonomous code intelligence. Spots fragile code, dead logic, and refactoring targets by correlating static analysis with git history.",
+  "slug": "nonhuman",
+  "name": "nonhuman",
+  "tagline": "Agent-first coding skill for any coding agent: -18% billed tokens on 16 held-out SWE-Bench Pro tasks (Claude Opus 5.5 list prices), same resolve rate, pre-registered.",
   "category": "coding",
   "tags": [],
   "author": {
     "type": "user",
-    "handle": "pxmpsdev",
-    "url": "https://github.com/pxmpsdev"
+    "handle": "nagisanzenin",
+    "url": "https://github.com/nagisanzenin"
   },
   "source": {
     "primary": "github",
-    "github": "pxmpsdev/devlens-agent",
+    "github": "nagisanzenin/nonhuman",
     "huggingface": null,
     "homepage": null
   },
   "license": "MIT",
   "metrics": {
-    "stars": 44,
+    "stars": 87,
     "downloads_30d": null,
-    "last_commit_at": "2026-08-09T19:46:18Z",
-    "first_commit_at": "2026-08-09T18:17:23Z",
-    "forks": 1,
+    "last_commit_at": "2026-11-27T16:18:38Z",
+    "first_commit_at": "2026-11-24T06:19:58Z",
+    "forks": 2,
     "watchers": 0,
     "open_issues": 1,
     "archived": false,
@@ -40,10 +40,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.1959,
-  "rank_in_category": 500,
+  "composite_score": 0.2731,
+  "rank_in_category": 373,
   "discovered_via": "auto",
-  "first_seen_at": "2026-11-28T20:51:51.369446Z",
-  "last_refreshed_at": "2026-11-28T20:51:51.369451Z",
+  "first_seen_at": "2026-11-29T21:12:43.179251Z",
+  "last_refreshed_at": "2026-11-29T21:12:43.179255Z",
   "consecutive_refresh_failures": 0
 }
