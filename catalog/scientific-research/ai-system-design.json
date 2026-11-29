@@ -40,13 +40,16 @@
     "is_template": false,
     "library_name": null,
     "pipeline_tag": null,
-    "contributors_count": null,
-    "releases_total": null,
+    "contributors_count": 1,
+    "releases_total": 0,
     "latest_release_at": null,
-    "commits_90d": null,
-    "has_ci": null,
-    "readme_length": null,
-    "frameworks": []
+    "commits_90d": 91,
+    "has_ci": false,
+    "readme_length": 298350,
+    "frameworks": [
+      "anthropic-sdk",
+      "dspy"
+    ]
   },
   "benchmarks": [],
   "runnable": false,
@@ -55,6 +58,6 @@
   "rank_in_category": 31,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T21:14:46.515165Z",
-  "last_refreshed_at": "2026-11-11T21:14:46.515169Z",
+  "last_refreshed_at": "2026-11-29T23:17:52.458465Z",
   "consecutive_refresh_failures": 18
 }
