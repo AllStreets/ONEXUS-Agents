@@ -9,7 +9,9 @@ more — when given API tokens.
 |----------------------|----------------------------------|-----------|-------|
 | `GITHUB_TOKEN`       | `pipeline.crawlers.github`       | no        | GitHub provides this automatically in Actions; locally use a fine-grained PAT with `public_repo: read`. |
 | `HF_TOKEN`           | `pipeline.crawlers.huggingface`  | no        | Optional — increases rate limits on the public model API. |
-| `ANTHROPIC_API_KEY`  | `pipeline.classifier`            | no        | Enables the Claude Haiku fallback when keyword classification can't decide a category. |
+| `GH_PAT`             | `pipeline.crawlers.github`, `pipeline.budget` | no | Personal access token used by the nightly, weekly, recipes and submission workflows. Raises the GitHub call budget (about 30k vs 12k). If GitHub rejects it with a 401, the run falls back to `GITHUB_TOKEN`; renew the secret. |
+| `OPENAI_API_KEY`     | `pipeline.classifier`            | no        | Enables the default fallback (`classify_openai`, model `gpt-5.4-mini`) when keyword classification can't decide a category. |
+| `ANTHROPIC_API_KEY`  | `pipeline.classifier`            | no        | Opt-in only. Read by `classify_anthropic` (Claude Haiku), which is not in the default `classify()` chain. Setting this key alone does not change classification. |
 
 ## Site (Vercel)
 
