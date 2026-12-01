@@ -1,7 +1,7 @@
 """Nightly ingestion entrypoint.
 
 Refresh every seeded agent. Auto-discover new candidates per category.
-Classify, score, truncate to top 250, and write JSON. Drops are recorded
+Classify, score, truncate to top 500, and write JSON. Drops are recorded
 in catalog/_dropped/<date>.json for auditability.
 """
 
