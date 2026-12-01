@@ -1,9 +1,17 @@
 {
   "slug": "nonhuman",
   "name": "nonhuman",
-  "tagline": "Agent-first coding skill for any coding agent: -18% billed tokens on 16 held-out SWE-Bench Pro tasks (Claude Opus 5.5 list prices), same resolve rate, pre-registered.",
+  "tagline": "Agent-first coding mode for any coding agent: -18% billed tokens on Claude Opus 5.5 and -23% on Gemini 4 Neon XHigh (16/16 SWE-Bench Pro, zero security loss, pre-registered).",
   "category": "coding",
-  "tags": [],
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "coding-agent",
+    "llm",
+    "swe-bench",
+    "token-optimization"
+  ],
   "author": {
     "type": "user",
     "handle": "nagisanzenin",
@@ -17,11 +25,11 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 87,
+    "stars": 111,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-27T16:18:38Z",
+    "last_commit_at": "2026-11-30T09:22:39Z",
     "first_commit_at": "2026-11-24T06:19:58Z",
-    "forks": 2,
+    "forks": 4,
     "watchers": 0,
     "open_issues": 1,
     "archived": false,
@@ -40,10 +48,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2731,
-  "rank_in_category": 373,
+  "composite_score": 0.2821,
+  "rank_in_category": 356,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-29T21:12:43.179251Z",
-  "last_refreshed_at": "2026-11-29T21:12:43.179255Z",
+  "last_refreshed_at": "2026-12-01T03:37:17.314210Z",
   "consecutive_refresh_failures": 0
 }

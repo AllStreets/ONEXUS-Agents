@@ -1,9 +1,15 @@
 {
   "slug": "gstack",
   "name": "gstack",
-  "tagline": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+  "tagline": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
   "category": "coding",
-  "tags": [],
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "code-review",
+    "codex"
+  ],
   "author": {
     "type": "user",
     "handle": "garrytan",
@@ -17,13 +23,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 143018,
+    "stars": 143119,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-29T20:42:04Z",
+    "last_commit_at": "2026-12-01T03:36:27Z",
     "first_commit_at": "2026-03-12T08:32:16Z",
-    "forks": 21097,
-    "watchers": 764,
-    "open_issues": 37,
+    "forks": 21107,
+    "watchers": 765,
+    "open_issues": 44,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -40,10 +46,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.49,
-  "rank_in_category": 14,
+  "composite_score": 0.4916,
+  "rank_in_category": 13,
   "discovered_via": "auto",
   "first_seen_at": "2026-06-06T09:46:49.106719Z",
-  "last_refreshed_at": "2026-11-29T21:13:19.801346Z",
+  "last_refreshed_at": "2026-12-01T03:36:44.733819Z",
   "consecutive_refresh_failures": 0
 }
