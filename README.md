@@ -348,6 +348,17 @@ Combines: `archived` flag, `is_fork` / `is_template` flags, semantic identity (H
 
 ## Local development
 
+### Build and test
+
+Prerequisites: Python 3.12+ and `make`. Network access is needed the first time, to install dependencies.
+
+```sh
+make build   # creates .venv, installs the package, builds the wheel into dist/, validates the full catalog
+make test    # runs `pytest -q tests`; exits non-zero if any test fails
+```
+
+Use `make PYTHON=python3.13 build` to pick a different interpreter. The site (`site/`) is built separately with pnpm, below.
+
 ```sh
 # Pipeline
 uv venv && source .venv/bin/activate
