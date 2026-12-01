@@ -28,7 +28,7 @@
   },
   "license": "AGPL-3.0",
   "metrics": {
-    "stars": 2282,
+    "stars": 2285,
     "downloads_30d": null,
     "last_commit_at": "2026-10-09T18:02:32Z",
     "first_commit_at": "2026-04-25T22:30:09Z",
@@ -49,12 +49,12 @@
     "frameworks": []
   },
   "benchmarks": [],
-  "runnable": true,
-  "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3312,
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3304,
   "rank_in_category": 60,
   "discovered_via": "auto",
-  "first_seen_at": "2026-11-29T21:15:51.019417Z",
-  "last_refreshed_at": "2026-11-29T23:12:37.691933Z",
+  "first_seen_at": "2026-12-01T03:41:20.304813Z",
+  "last_refreshed_at": "2026-12-01T03:41:20.304817Z",
   "consecutive_refresh_failures": 0
 }
