@@ -1,0 +1,56 @@
+{
+  "slug": "blogging-agent",
+  "name": "blogging-agent",
+  "tagline": "Multi-agent AI blogging pipeline: research → write → edit → approve → publish",
+  "category": "content-writing",
+  "tags": [
+    "ai-agents",
+    "automation",
+    "blog",
+    "blog-automation",
+    "blogging",
+    "multi-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "vipulawl",
+    "url": "https://github.com/vipulawl"
+  },
+  "source": {
+    "primary": "github",
+    "github": "vipulawl/blogging-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-06-16T16:42:22Z",
+    "first_commit_at": "2026-05-21T12:51:07Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2423,
+  "rank_in_category": 124,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-02T12:18:14.682824Z",
+  "last_refreshed_at": "2026-12-02T12:18:14.682828Z",
+  "consecutive_refresh_failures": 0
+}

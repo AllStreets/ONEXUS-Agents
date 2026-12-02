@@ -1,0 +1,62 @@
+{
+  "slug": "fernhill-support-agent",
+  "name": "fernhill-support-agent",
+  "tagline": "Open-source AI customer support agent for chat and voice: LangGraph tool chains, RAG with guardrails, a grounding check on every answer, and a service desk for human hand-off. FastAPI, Next.js, pgvect",
+  "category": "customer-support",
+  "tags": [
+    "ai-agent",
+    "ai-customer-support",
+    "chatbot",
+    "customer-support",
+    "deepgram",
+    "fastapi",
+    "guardrails",
+    "helpdesk",
+    "langgraph",
+    "llm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "raghav-rathi",
+    "url": "https://github.com/raghav-rathi"
+  },
+  "source": {
+    "primary": "github",
+    "github": "raghav-rathi/fernhill-support-agent",
+    "huggingface": null,
+    "homepage": "https://fernhill-support.vercel.app/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-29T06:28:37Z",
+    "first_commit_at": "2026-11-25T09:26:14Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4085,
+  "rank_in_category": 101,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-02T12:09:36.688540Z",
+  "last_refreshed_at": "2026-12-02T12:09:36.688543Z",
+  "consecutive_refresh_failures": 0
+}

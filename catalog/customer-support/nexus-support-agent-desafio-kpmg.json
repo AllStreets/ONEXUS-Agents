@@ -1,0 +1,59 @@
+{
+  "slug": "nexus-support-agent-desafio-kpmg",
+  "name": "nexus-support-agent-desafio-kpmg",
+  "tagline": "Agente de suporte HTTP (Fastify + LangGraph): pedidos, políticas e cancelamento com confirmação determinística, LLM decide, código autoriza.",
+  "category": "customer-support",
+  "tags": [
+    "fastify",
+    "kpmg",
+    "langgraph",
+    "openai",
+    "rag",
+    "support-agent",
+    "typescript"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Gustavo-Vinicius",
+    "url": "https://github.com/Gustavo-Vinicius"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Gustavo-Vinicius/nexus-support-agent-desafio-kpmg",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-30T19:01:55Z",
+    "first_commit_at": "2026-11-25T12:51:15Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4108,
+  "rank_in_category": 99,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-02T12:09:32.298092Z",
+  "last_refreshed_at": "2026-12-02T12:09:32.298095Z",
+  "consecutive_refresh_failures": 0
+}

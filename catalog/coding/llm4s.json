@@ -1,7 +1,7 @@
 {
   "slug": "llm4s",
   "name": "llm4s",
-  "tagline": "Agentic  and LLM Programming in Scala",
+  "tagline": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
   "category": "coding",
   "tags": [
     "agents",
@@ -24,17 +24,17 @@
     "primary": "github",
     "github": "llm4s/llm4s",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://llm4s.org/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 279,
+    "stars": 281,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-21T20:14:44Z",
+    "last_commit_at": "2026-12-02T12:14:37Z",
     "first_commit_at": "2025-01-29T19:01:56Z",
-    "forks": 143,
+    "forks": 148,
     "watchers": 1,
-    "open_issues": 163,
+    "open_issues": 76,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -54,10 +54,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4163,
-  "rank_in_category": 97,
+  "composite_score": 0.425,
+  "rank_in_category": 86,
   "discovered_via": "auto",
-  "first_seen_at": "2026-11-21T20:32:13.500830Z",
-  "last_refreshed_at": "2026-11-21T20:32:13.500835Z",
-  "consecutive_refresh_failures": 9
+  "first_seen_at": "2026-12-02T12:18:33.278828Z",
+  "last_refreshed_at": "2026-12-02T12:18:33.278832Z",
+  "consecutive_refresh_failures": 0
 }

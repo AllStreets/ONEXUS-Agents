@@ -1,0 +1,62 @@
+{
+  "slug": "quackback",
+  "name": "quackback",
+  "tagline": "Open-source customer support and feedback. An alternative to Intercom, Zendesk, Canny and UserVoice.",
+  "category": "customer-support",
+  "tags": [
+    "ai-agent",
+    "changelog",
+    "customer-feedback",
+    "customer-support",
+    "feature-requests",
+    "feedback",
+    "feedback-collection",
+    "helpdesk",
+    "knowledge-base",
+    "live-chat"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "QuackbackIO",
+    "url": "https://github.com/QuackbackIO"
+  },
+  "source": {
+    "primary": "github",
+    "github": "QuackbackIO/quackback",
+    "huggingface": null,
+    "homepage": "https://quackback.io/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 377,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-02T12:06:44Z",
+    "first_commit_at": "2025-12-02T00:38:10Z",
+    "forks": 124,
+    "watchers": 1,
+    "open_issues": 159,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6545,
+  "rank_in_category": 20,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-02T12:10:13.335517Z",
+  "last_refreshed_at": "2026-12-02T12:10:13.335520Z",
+  "consecutive_refresh_failures": 0
+}

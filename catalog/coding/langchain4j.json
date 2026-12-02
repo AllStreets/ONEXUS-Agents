@@ -4,16 +4,16 @@
   "tagline": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing too",
   "category": "coding",
   "tags": [
+    "agentic-ai",
+    "agents",
+    "ai-agents",
     "anthropic",
-    "chatgpt",
-    "chroma",
     "embeddings",
+    "function-calling",
     "gemini",
-    "gpt",
-    "huggingface",
+    "generative-ai",
     "java",
-    "langchain",
-    "llama"
+    "jvm"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 13460,
+    "stars": 13470,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-30T18:12:45Z",
+    "last_commit_at": "2026-12-02T11:21:18Z",
     "first_commit_at": "2023-06-20T15:30:29Z",
-    "forks": 2721,
-    "watchers": 119,
-    "open_issues": 1235,
+    "forks": 2727,
+    "watchers": 120,
+    "open_issues": 1252,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -48,16 +48,17 @@
     "readme_length": null,
     "frameworks": [
       "anthropic-sdk",
-      "langchain"
+      "langchain",
+      "mcp"
     ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.4487,
-  "rank_in_category": 51,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4978,
+  "rank_in_category": 8,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-01T03:53:07.424003Z",
-  "last_refreshed_at": "2026-12-01T03:53:07.424007Z",
+  "first_seen_at": "2026-12-02T11:54:11.020311Z",
+  "last_refreshed_at": "2026-12-02T11:54:11.020316Z",
   "consecutive_refresh_failures": 0
 }

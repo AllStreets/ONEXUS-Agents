@@ -1,0 +1,57 @@
+{
+  "slug": "parlant",
+  "name": "parlant",
+  "tagline": "Parlant lets you build and operate reliable CX and support agents from your own AI coding agents.",
+  "category": "customer-support",
+  "tags": [
+    "ai-agent",
+    "customer-experience",
+    "customer-service",
+    "customer-success",
+    "lead-generation",
+    "llm",
+    "python"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "emcie-co",
+    "url": "https://github.com/emcie-co"
+  },
+  "source": {
+    "primary": "github",
+    "github": "emcie-co/parlant",
+    "huggingface": null,
+    "homepage": "https://www.parlant.io/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 18366,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-24T13:51:27Z",
+    "first_commit_at": "2024-02-15T21:09:48Z",
+    "forks": 1559,
+    "watchers": 99,
+    "open_issues": 20,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6943,
+  "rank_in_category": 13,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-02T12:11:16.605036Z",
+  "last_refreshed_at": "2026-12-02T12:11:16.605040Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,19 +1,19 @@
 {
   "slug": "ai-creation",
   "name": "ai-creation",
-  "tagline": "墨屿｜面向中文长篇小说的本地优先 AI 创作工作台。常驻写作总管串联规划、续写、改稿、章后记忆与审稿，关联知识库让人物、设定与伏笔可追溯。",
+  "tagline": "墨屿 (Moyu)｜开源免费的中文长篇小说 AI 创作桌面软件（Mac / Windows）。集齐只填书名一键开书、4 智能体编辑部接力、个人文风去 AI 味、七类防吃书一致性体检、节奏热力图与本地优先知识库。",
   "category": "content-writing",
   "tags": [
     "ai-writing",
     "chinese-novel",
+    "claude",
     "creative-writing",
+    "deepseek",
     "desktop-app",
     "electron",
+    "epub",
     "knowledge-base",
-    "langgraph",
-    "local-first",
-    "novel-writing",
-    "writing-agent"
+    "langgraph"
   ],
   "author": {
     "type": "user",
@@ -24,13 +24,13 @@
     "primary": "github",
     "github": "z19910928-afk/ai-creation",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://github.com/z19910928-afk/ai-creation/releases/latest"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 1,
+    "stars": 2,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-05T10:39:20Z",
+    "last_commit_at": "2026-12-02T12:08:32Z",
     "first_commit_at": "2026-10-10T03:44:35Z",
     "forks": 0,
     "watchers": 1,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3056,
-  "rank_in_category": 80,
+  "composite_score": 0.3532,
+  "rank_in_category": 58,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T20:47:04.723364Z",
-  "last_refreshed_at": "2026-11-21T20:29:20.045980Z",
-  "consecutive_refresh_failures": 9
+  "last_refreshed_at": "2026-12-02T12:15:00.116062Z",
+  "consecutive_refresh_failures": 0
 }

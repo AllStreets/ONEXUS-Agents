@@ -1,0 +1,60 @@
+{
+  "slug": "orca",
+  "name": "orca",
+  "tagline": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex",
+    "ghostty",
+    "grok-bot",
+    "hermes-agent",
+    "mobile-app"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "stablyai",
+    "url": "https://github.com/stablyai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "stablyai/orca",
+    "huggingface": null,
+    "homepage": "https://orca.dev/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 150718,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-02T12:10:27Z",
+    "first_commit_at": "2026-03-17T03:29:24Z",
+    "forks": 9687,
+    "watchers": 182,
+    "open_issues": 10392,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4954,
+  "rank_in_category": 17,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-02T12:11:46.957885Z",
+  "last_refreshed_at": "2026-12-02T12:11:46.957890Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,19 +1,19 @@
 {
   "slug": "kairo",
   "name": "kairo",
-  "tagline": "Turn your support inbox into a calm, prioritized queue. Kairo is an open-source AI support platform that classifies incoming messages, detects urgency, and helps your team focus on what matters next. ",
+  "tagline": "Not a chatbot. Kairo puts your support email in order, learns your business and helps your team answer well. The AI proposes, a person decides. Open source, starts with Gmail.",
   "category": "customer-support",
   "tags": [
     "agentic-ai",
+    "ai-agents",
+    "customer-service",
+    "customer-service-ai",
     "customer-support",
     "customer-support-ai",
+    "email",
+    "gmail",
     "help-desk",
-    "llm",
-    "llm-agents",
-    "llm-evals",
-    "monorepo",
-    "nextjs",
-    "postgresql"
+    "helpdesk"
   ],
   "author": {
     "type": "user",
@@ -30,11 +30,11 @@
   "metrics": {
     "stars": 4,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-19T21:35:12Z",
+    "last_commit_at": "2026-12-01T21:14:53Z",
     "first_commit_at": "2026-02-14T00:11:59Z",
     "forks": 0,
     "watchers": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4165,
-  "rank_in_category": 89,
+  "composite_score": 0.4552,
+  "rank_in_category": 79,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T20:41:50.910899Z",
-  "last_refreshed_at": "2026-11-21T20:25:46.791369Z",
-  "consecutive_refresh_failures": 9
+  "last_refreshed_at": "2026-12-02T12:09:46.714914Z",
+  "consecutive_refresh_failures": 0
 }
