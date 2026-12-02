@@ -1,29 +1,29 @@
 {
   "slug": "seo-agent",
   "name": "seo-agent",
-  "tagline": "An automated, Cloudflare based, SEO agent for large scale content sites.",
+  "tagline": "seo-agent",
   "category": "content-writing",
   "tags": [],
   "author": {
-    "type": "org",
-    "handle": "citeworthyio",
-    "url": "https://github.com/citeworthyio"
+    "type": "user",
+    "handle": "mikefutia",
+    "url": "https://github.com/mikefutia"
   },
   "source": {
     "primary": "github",
-    "github": "citeworthyio/seo-agent",
+    "github": "mikefutia/seo-agent",
     "huggingface": null,
     "homepage": null
   },
-  "license": "MIT",
+  "license": "Unknown",
   "metrics": {
-    "stars": 56,
+    "stars": 81,
     "downloads_30d": null,
-    "last_commit_at": "2026-08-13T00:30:09Z",
-    "first_commit_at": "2026-07-17T19:20:57Z",
-    "forks": 8,
-    "watchers": 0,
-    "open_issues": 0,
+    "last_commit_at": "2026-03-06T16:54:57Z",
+    "first_commit_at": "2026-03-06T16:54:54Z",
+    "forks": 38,
+    "watchers": 4,
+    "open_issues": 2,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -40,10 +40,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2968,
-  "rank_in_category": 86,
+  "composite_score": 0.2892,
+  "rank_in_category": 93,
   "discovered_via": "auto",
-  "first_seen_at": "2026-11-20T21:39:09.251718Z",
-  "last_refreshed_at": "2026-11-21T20:32:42.984413Z",
-  "consecutive_refresh_failures": 9
+  "first_seen_at": "2026-12-02T12:19:06.662823Z",
+  "last_refreshed_at": "2026-12-02T12:19:06.662827Z",
+  "consecutive_refresh_failures": 0
 }

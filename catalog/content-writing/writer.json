@@ -1,0 +1,62 @@
+{
+  "slug": "writer",
+  "name": "Writer",
+  "tagline": "专为网文作家与长篇创作者打造的本地优先 AI 写作 Agent 工作台 —— 直连九大 AI 订阅账号、五大创作空间、百万字长篇记忆防剧透、6 角色编剧室与 Diff 可审阅改稿",
+  "category": "content-writing",
+  "tags": [
+    "ai-agent",
+    "ai-writing",
+    "creative-writing",
+    "deepseek",
+    "electron",
+    "llm",
+    "local-first",
+    "mcp",
+    "multi-agent",
+    "novel-writing"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Minglink",
+    "url": "https://github.com/Minglink"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Minglink/Writer",
+    "huggingface": null,
+    "homepage": "https://github.com/Minglink/Writer/releases/latest"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-29T16:31:25Z",
+    "first_commit_at": "2026-11-24T19:54:21Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4141,
+  "rank_in_category": 35,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-02T12:14:58.494576Z",
+  "last_refreshed_at": "2026-12-02T12:14:58.494580Z",
+  "consecutive_refresh_failures": 0
+}

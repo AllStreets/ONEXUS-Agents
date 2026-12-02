@@ -1,28 +1,28 @@
 {
-  "slug": "neon-sovereign-ai-ide",
-  "name": "Neon-Sovereign-AI-IDE",
-  "tagline": "The Neon Sovereign AI IDE Agent Swarm Software House - Written in C++20 and C++17 plus Rust. Built from the ground up.",
-  "category": "coding",
+  "slug": "design-agent-plugin",
+  "name": "design-agent-plugin",
+  "tagline": "Agent 02 Ảnh (image-agent) — thiết kế ấn phẩm tĩnh theo Brand Kit, nối Agent Content & Agent Video",
+  "category": "image-generation",
   "tags": [],
   "author": {
     "type": "user",
-    "handle": "chronic8000",
-    "url": "https://github.com/chronic8000"
+    "handle": "runbylinh",
+    "url": "https://github.com/runbylinh"
   },
   "source": {
     "primary": "github",
-    "github": "chronic8000/Neon-Sovereign-AI-IDE",
+    "github": "runbylinh/design-agent-plugin",
     "huggingface": null,
     "homepage": null
   },
   "license": "Unknown",
   "metrics": {
-    "stars": 8,
+    "stars": 13,
     "downloads_30d": null,
-    "last_commit_at": "2026-10-05T20:46:32Z",
-    "first_commit_at": "2026-04-27T16:01:12Z",
-    "forks": 0,
-    "watchers": 1,
+    "last_commit_at": "2026-11-24T03:12:14Z",
+    "first_commit_at": "2026-10-23T06:39:22Z",
+    "forks": 6,
+    "watchers": 0,
     "open_issues": 0,
     "archived": false,
     "is_fork": false,
@@ -40,10 +40,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.198,
-  "rank_in_category": 499,
+  "composite_score": 0.2438,
+  "rank_in_category": 105,
   "discovered_via": "auto",
-  "first_seen_at": "2026-10-20T04:18:48.210653Z",
-  "last_refreshed_at": "2026-12-01T03:40:59.714082Z",
+  "first_seen_at": "2026-12-02T12:17:04.649514Z",
+  "last_refreshed_at": "2026-12-02T12:17:04.649518Z",
   "consecutive_refresh_failures": 0
 }

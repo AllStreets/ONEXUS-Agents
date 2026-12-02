@@ -1,0 +1,49 @@
+{
+  "slug": "llm-agents-nix",
+  "name": "llm-agents.nix",
+  "tagline": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
+  "category": "coding",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "numtide",
+    "url": "https://github.com/numtide"
+  },
+  "source": {
+    "primary": "github",
+    "github": "numtide/llm-agents.nix",
+    "huggingface": null,
+    "homepage": "https://numtide.github.io/llm-agents.nix/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2355,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-01T10:43:30Z",
+    "first_commit_at": "2025-07-18T15:06:59Z",
+    "forks": 345,
+    "watchers": 6,
+    "open_issues": 48,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3765,
+  "rank_in_category": 172,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-02T11:45:15.007439Z",
+  "last_refreshed_at": "2026-12-02T11:45:15.007443Z",
+  "consecutive_refresh_failures": 0
+}

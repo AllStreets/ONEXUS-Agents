@@ -1,7 +1,7 @@
 {
   "slug": "freescout",
   "name": "freescout",
-  "tagline": "FreeScout — Free self-hosted omnichannel AI-powered helpdesk & shared mailbox",
+  "tagline": "FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative)",
   "category": "customer-support",
   "tags": [
     "customer-support",
@@ -28,13 +28,13 @@
   },
   "license": "AGPL-3.0",
   "metrics": {
-    "stars": 4677,
+    "stars": 4687,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-21T11:32:27Z",
+    "last_commit_at": "2026-12-01T11:14:00Z",
     "first_commit_at": "2018-07-23T10:08:12Z",
-    "forks": 749,
+    "forks": 754,
     "watchers": 43,
-    "open_issues": 9,
+    "open_issues": 16,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.6623,
-  "rank_in_category": 14,
+  "composite_score": 0.6751,
+  "rank_in_category": 17,
   "discovered_via": "auto",
   "first_seen_at": "2026-05-01T14:27:27.338672Z",
-  "last_refreshed_at": "2026-11-21T20:25:15.696681Z",
-  "consecutive_refresh_failures": 9
+  "last_refreshed_at": "2026-12-02T12:09:58.452778Z",
+  "consecutive_refresh_failures": 0
 }

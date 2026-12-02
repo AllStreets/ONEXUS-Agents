@@ -1,0 +1,60 @@
+{
+  "slug": "guardrailed-support-agent",
+  "name": "guardrailed-support-agent",
+  "tagline": "Production-safe AI Support Agent with hard loop guards, prompt-injection defense, PII redaction & Human-in-the-Loop (HITL) checkpoints.",
+  "category": "customer-support",
+  "tags": [
+    "ai",
+    "audit-trail",
+    "fastapi",
+    "guardrails",
+    "hitl",
+    "huggingface",
+    "human-in-the-loop",
+    "llm",
+    "open-source",
+    "pii-redaction"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "kushagragupta-23",
+    "url": "https://github.com/kushagragupta-23"
+  },
+  "source": {
+    "primary": "github",
+    "github": "kushagragupta-23/guardrailed-support-agent",
+    "huggingface": null,
+    "homepage": "https://huggingface.co/spaces/kushagragupta1998/guardrailed-support-agent"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-30T17:33:26Z",
+    "first_commit_at": "2026-11-29T19:01:18Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4105,
+  "rank_in_category": 100,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-02T12:09:29.036392Z",
+  "last_refreshed_at": "2026-12-02T12:09:29.036395Z",
+  "consecutive_refresh_failures": 0
+}

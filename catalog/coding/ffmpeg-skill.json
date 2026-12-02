@@ -1,7 +1,7 @@
 {
   "slug": "ffmpeg-skill",
   "name": "ffmpeg-skill",
-  "tagline": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clou",
+  "tagline": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clou",
   "category": "coding",
   "tags": [
     "agent-skills",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 13082,
+    "stars": 13545,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-01T01:19:15Z",
+    "last_commit_at": "2026-12-02T11:09:13Z",
     "first_commit_at": "2026-09-03T14:33:39Z",
-    "forks": 1041,
-    "watchers": 21,
-    "open_issues": 18,
+    "forks": 1079,
+    "watchers": 20,
+    "open_issues": 28,
     "archived": false,
     "is_fork": false,
     "is_template": true,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3412,
-  "rank_in_category": 244,
+  "composite_score": 0.3408,
+  "rank_in_category": 247,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-28T18:41:17.107319Z",
-  "last_refreshed_at": "2026-12-01T03:34:11.874816Z",
+  "last_refreshed_at": "2026-12-02T11:35:45.381100Z",
   "consecutive_refresh_failures": 0
 }

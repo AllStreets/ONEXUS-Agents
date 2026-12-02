@@ -1,9 +1,20 @@
 {
   "slug": "enterprise-support-agent-v2",
   "name": "enterprise-support-agent-v2",
-  "tagline": "面向企业售后场景的 Python Agent 全栈演示：FastAPI、SQLite、LangChain RAG、LangGraph、Vue 与 Docker，含租户边界、评估和故障验证。",
+  "tagline": "面向电商售后场景的 Python Agent 全栈演示：FastAPI、SQLite、LangChain/LangGraph、PostgreSQL、pgvector、Chroma、RAG、Vue 与 Langfuse。涵盖租户权限、人工审批、MockShop/物流集成与评估。",
   "category": "customer-support",
-  "tags": [],
+  "tags": [
+    "ai-agent",
+    "chroma",
+    "customer-support",
+    "docker",
+    "ecommerce",
+    "fastapi",
+    "github-actions",
+    "langchain",
+    "langfuse",
+    "langgraph"
+  ],
   "author": {
     "type": "user",
     "handle": "KaelLee335",
@@ -17,12 +28,12 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 142,
+    "stars": 145,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-18T08:23:03Z",
+    "last_commit_at": "2026-12-01T14:41:32Z",
     "first_commit_at": "2026-11-16T02:35:23Z",
-    "forks": 15,
-    "watchers": 0,
+    "forks": 18,
+    "watchers": 1,
     "open_issues": 0,
     "archived": false,
     "is_fork": false,
@@ -42,10 +53,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5031,
-  "rank_in_category": 54,
+  "composite_score": 0.5225,
+  "rank_in_category": 52,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-20T21:32:06.174358Z",
-  "last_refreshed_at": "2026-11-21T20:26:26.402764Z",
-  "consecutive_refresh_failures": 9
+  "last_refreshed_at": "2026-12-02T12:11:27.810197Z",
+  "consecutive_refresh_failures": 0
 }

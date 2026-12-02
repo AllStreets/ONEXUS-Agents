@@ -1,19 +1,19 @@
 {
   "slug": "claude-code-skills-zh",
   "name": "claude-code-skills-zh",
-  "tagline": "面向中文开发者的 Claude Code Skills / Agents / Plugins 精选与原创技能库｜按场景分类｜复制即装｜持续更新",
+  "tagline": "中文开发者首选 Claude Code / Codex / Cursor / Gemini CLI Skills 精选集：452+ 核验资源（含公众号/小红书/飞书/企微）+ 22 个一键安装原创中文技能",
   "category": "coding",
   "tags": [
     "agent-skills",
+    "agents-md",
     "ai-agent",
     "ai-coding",
+    "awesome-claude-code",
     "awesome-list",
     "chinese",
     "claude-code",
-    "claude-skills",
-    "codex",
-    "developer-tools",
-    "mcp"
+    "claude-code-plugins",
+    "claude-code-skills"
   ],
   "author": {
     "type": "user",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 927,
+    "stars": 930,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-16T08:47:13Z",
+    "last_commit_at": "2026-12-01T15:09:54Z",
     "first_commit_at": "2026-04-14T09:07:56Z",
     "forks": 117,
     "watchers": 3,
-    "open_issues": 3,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3938,
-  "rank_in_category": 142,
+  "composite_score": 0.3912,
+  "rank_in_category": 145,
   "discovered_via": "auto",
-  "first_seen_at": "2026-11-21T20:31:22.320412Z",
-  "last_refreshed_at": "2026-11-21T20:31:22.320416Z",
-  "consecutive_refresh_failures": 9
+  "first_seen_at": "2026-12-02T12:17:30.264956Z",
+  "last_refreshed_at": "2026-12-02T12:17:30.264960Z",
+  "consecutive_refresh_failures": 0
 }

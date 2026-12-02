@@ -1,7 +1,7 @@
 {
   "slug": "claude-command-center",
   "name": "claude-command-center",
-  "tagline": "CCC puts coding agents on call for your product. Bugs from customers and monitoring go to agents that fix them. Real decisions reach you by message. Preview.",
+  "tagline": "CCC puts coding agents on call for your product. Bugs and the tickets you hand off go into a queue that worker agents fix. Real decisions reach you by message. Preview.",
   "category": "customer-support",
   "tags": [
     "agent-orchestration",
@@ -28,13 +28,13 @@
   },
   "license": "NOASSERTION",
   "metrics": {
-    "stars": 221,
+    "stars": 224,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-21T20:13:14Z",
+    "last_commit_at": "2026-12-02T07:59:33Z",
     "first_commit_at": "2026-04-13T15:45:37Z",
     "forks": 35,
     "watchers": 2,
-    "open_issues": 4,
+    "open_issues": 5,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.538,
-  "rank_in_category": 42,
+  "composite_score": 0.5518,
+  "rank_in_category": 46,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T20:41:28.039783Z",
-  "last_refreshed_at": "2026-11-21T20:25:30.680437Z",
-  "consecutive_refresh_failures": 9
+  "last_refreshed_at": "2026-12-02T12:10:18.221887Z",
+  "consecutive_refresh_failures": 0
 }

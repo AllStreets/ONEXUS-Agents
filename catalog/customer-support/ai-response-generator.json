@@ -1,16 +1,19 @@
 {
   "slug": "ai-response-generator",
   "name": "ai-response-generator",
-  "tagline": "An AI-powered response generator plugin for osTicket, integrating with OpenAI to assist agents in crafting efficient and accurate ticket replies.",
+  "tagline": "AI assistant plugin for osTicket 1.17/1.18+ — draft, summarize, and rewrite ticket replies with OpenAI, Anthropic, Ollama, and Azure OpenAI, live SSE streaming, KB RAG, and PII redaction.",
   "category": "customer-support",
   "tags": [
     "ai",
+    "anthropic",
+    "azure-openai",
+    "claude",
     "customer-support",
     "customer-support-ai",
-    "osticket",
-    "osticket-plugin",
-    "plugin",
-    "response-generator"
+    "helpdesk",
+    "llm",
+    "ollama",
+    "openai"
   ],
   "author": {
     "type": "user",
@@ -25,12 +28,12 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 12,
+    "stars": 13,
     "downloads_30d": null,
-    "last_commit_at": "2025-10-14T10:27:26Z",
+    "last_commit_at": "2026-11-25T18:05:00Z",
     "first_commit_at": "2025-08-10T16:28:03Z",
     "forks": 6,
-    "watchers": 4,
+    "watchers": 3,
     "open_issues": 0,
     "archived": false,
     "is_fork": false,
@@ -43,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "anthropic-sdk"
+    ]
   },
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2891,
-  "rank_in_category": 162,
+  "composite_score": 0.495,
+  "rank_in_category": 63,
   "discovered_via": "auto",
   "first_seen_at": "2026-05-01T14:27:55.598106Z",
-  "last_refreshed_at": "2026-11-21T20:25:42.403369Z",
-  "consecutive_refresh_failures": 9
+  "last_refreshed_at": "2026-12-02T12:10:32.422916Z",
+  "consecutive_refresh_failures": 0
 }

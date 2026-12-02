@@ -1,0 +1,62 @@
+{
+  "slug": "aeo-toolkit",
+  "name": "aeo-toolkit",
+  "tagline": "Open-source suite of ten AEO / technical-SEO / AI-visibility tools — a TypeScript monorepo (crawl→parse→score engine + MCP servers + content agents).",
+  "category": "content-writing",
+  "tags": [
+    "aeo",
+    "agent-skills",
+    "ai-search",
+    "answer-engine-optimization",
+    "chrome-extension",
+    "claude",
+    "generative-engine-optimization",
+    "llm",
+    "llms-txt",
+    "mcp"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Advance-Labs",
+    "url": "https://github.com/Advance-Labs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Advance-Labs/aeo-toolkit",
+    "huggingface": null,
+    "homepage": "https://advancelabs.dev/tools"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 7,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-01T23:50:32Z",
+    "first_commit_at": "2026-06-03T03:54:04Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 16,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4683,
+  "rank_in_category": 23,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-02T12:17:10.832068Z",
+  "last_refreshed_at": "2026-12-02T12:17:10.832071Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,7 +1,7 @@
 {
-  "slug": "next-1b-q5-0-gguf",
-  "name": "next-1b-Q5_0-GGUF",
-  "tagline": "Lamapi/next-1b-Q5_0-GGUF — text-generation",
+  "slug": "next-270m-q3-k-m-gguf",
+  "name": "next-270m-Q3_K_M-GGUF",
+  "tagline": "Lamapi/next-270m-Q3_K_M-GGUF — text-generation",
   "category": "data-science-ml",
   "tags": [
     "transformers",
@@ -23,15 +23,15 @@
   "source": {
     "primary": "huggingface",
     "github": null,
-    "huggingface": "Lamapi/next-1b-Q5_0-GGUF",
+    "huggingface": "Lamapi/next-270m-Q3_K_M-GGUF",
     "homepage": null
   },
   "license": "mit",
   "metrics": {
     "stars": 2,
-    "downloads_30d": 23,
-    "last_commit_at": "2025-10-28T10:51:32Z",
-    "first_commit_at": "2025-10-28T10:51:25Z",
+    "downloads_30d": 26,
+    "last_commit_at": "2025-10-28T10:46:05Z",
+    "first_commit_at": "2025-10-28T10:46:01Z",
     "forks": null,
     "watchers": null,
     "open_issues": null,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.1936,
-  "rank_in_category": 127,
+  "composite_score": 0.1953,
+  "rank_in_category": 125,
   "discovered_via": "auto",
-  "first_seen_at": "2026-11-02T22:31:09.063027Z",
-  "last_refreshed_at": "2026-11-15T21:56:26.818425Z",
-  "consecutive_refresh_failures": 27
+  "first_seen_at": "2026-12-02T11:59:19.987965Z",
+  "last_refreshed_at": "2026-12-02T11:59:19.987967Z",
+  "consecutive_refresh_failures": 0
 }
