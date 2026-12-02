@@ -54,6 +54,26 @@ def _agent_dict(agent) -> dict:
     }
 
 
+def handle_tool(client: OnexusAgentsClient, name: str, args: dict) -> str:
+    """Run one tool call and return the response text. No MCP dependency."""
+    if name == "nexus_agents_browse":
+        agents = client.list_agents(
+            category=args.get("category"),
+            runnable=args.get("runnable"),
+            framework=args.get("framework"),
+        )[: args.get("limit", 50)]
+        payload = [_agent_dict(a) for a in agents]
+    elif name == "nexus_agents_search":
+        agents = client.search(args["query"], limit=args.get("limit", 20))
+        payload = [_agent_dict(a) for a in agents]
+    elif name == "nexus_agents_info":
+        agent = client.get_agent(args["category"], args["slug"])
+        payload = _agent_dict(agent) if agent else None
+    else:
+        return f"unknown tool: {name}"
+    return json.dumps(payload, indent=2)
+
+
 async def serve(client: OnexusAgentsClient) -> None:
     """Wire the client into a stdio MCP server and run forever.
 
@@ -116,22 +136,7 @@ async def serve(client: OnexusAgentsClient) -> None:
 
     @server.call_tool()
     async def _call_tool(name: str, args: dict) -> list[TextContent]:
-        if name == "nexus_agents_browse":
-            agents = client.list_agents(
-                category=args.get("category"),
-                runnable=args.get("runnable"),
-                framework=args.get("framework"),
-            )[: args.get("limit", 50)]
-            payload = [_agent_dict(a) for a in agents]
-        elif name == "nexus_agents_search":
-            agents = client.search(args["query"], limit=args.get("limit", 20))
-            payload = [_agent_dict(a) for a in agents]
-        elif name == "nexus_agents_info":
-            agent = client.get_agent(args["category"], args["slug"])
-            payload = _agent_dict(agent) if agent else None
-        else:
-            return [TextContent(type="text", text=f"unknown tool: {name}")]
-        return [TextContent(type="text", text=json.dumps(payload, indent=2))]
+        return [TextContent(type="text", text=handle_tool(client, name, args))]
 
     async with stdio_server() as (read, write):
         await server.run(read, write, server.create_initialization_options())
