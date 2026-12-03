@@ -27,8 +27,7 @@ git diff catalog/profiles/_unverified/         # eyeball one or two
 cd ~/Downloads/Integration/NEXUS
 source .venv/bin/activate
 python -c "from pipeline.client import OnexusAgentsClient; c = OnexusAgentsClient.from_url(); print(len(c.runnable_only()))"
-# should print the number of runnable entries in the catalog
-# (compare with entries_read in recipes/_summary.json; currently 561)
+# should print a number > 700
 ```
 
 ## If something goes wrong
