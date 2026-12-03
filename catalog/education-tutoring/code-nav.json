@@ -1,0 +1,63 @@
+{
+  "slug": "code-nav",
+  "name": "code-nav",
+  "tagline": "💎 编程导航（codefather.cn）- 程序员鱼皮创建的程序员一站式编程学习交流社区！涵盖 100+ 免费编程学习路线（Java、Python、前端、Go、C++、AI 大模型应用开发、AI 编程 Vibe Coding、AI Agent、RAG、MCP、Harness）、30+ 企业级全栈与 AI 项目实战（Spring AI、LangChain、LangGraph，含源码/简历写法/面试",
+  "category": "education-tutoring",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "backend",
+    "cloudbase",
+    "frontend",
+    "fullstack",
+    "interview",
+    "java",
+    "langchain",
+    "llm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "liyupi",
+    "url": "https://github.com/liyupi"
+  },
+  "source": {
+    "primary": "github",
+    "github": "liyupi/code-nav",
+    "huggingface": null,
+    "homepage": "https://www.codefather.cn/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2733,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-29T15:26:01Z",
+    "first_commit_at": "2021-01-10T04:39:00Z",
+    "forks": 548,
+    "watchers": 36,
+    "open_issues": 30,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6557,
+  "rank_in_category": 5,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-11-29T21:21:32.572942Z",
+  "last_refreshed_at": "2026-12-03T15:55:53.252786Z",
+  "consecutive_refresh_failures": 0
+}
