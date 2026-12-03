@@ -67,7 +67,7 @@ this into the first message so Claude has context:
 **Project shape:**
 - Daily nightly crawl (`pipeline/nightly.py`, runs 13:00 UTC via GitHub
   Actions in `.github/workflows/nightly.yml`) crawls GitHub + Hugging Face,
-  ranks per-category by a composite score, keeps top 500.
+  ranks per-category by a composite score, keeps top 250.
 - Catalog data: `catalog/<category>/<slug>.json`, validated by
   `validator/validate_submission.py` (schema in `pipeline/schema.py`).
 - Site: Astro 4 + Tailwind v4 in `site/`, deployed to Vercel.

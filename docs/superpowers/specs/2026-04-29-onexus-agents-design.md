@@ -1,14 +1,8 @@
 # ONEXUS-Agents — Design Spec
 
 **Date:** 2026-04-29
-**Status:** Historical. This is the original design; the implementation has since diverged. See the README for current behaviour.
+**Status:** Approved by user, ready for implementation
 **Owner:** AllStreets
-
-> **Differences from the implementation (as of 2026-12-01):**
-> - Nightly cron runs at 13:00 UTC (`.github/workflows/nightly.yml`), not 00:00 UTC.
-> - The cap is 500 featured agents per category (`FEATURED_CAP` in `pipeline/nightly.py`), not the top 100.
-> - Adapters are `mcp.json` descriptors in per-agent directories (e.g. `adapters/aider/mcp.json`), not `adapters/aider.py` wrappers.
-> - The classifier provider fallback and the location of `seeds/` also differ from this spec; check the code and README.
 
 ---
 
