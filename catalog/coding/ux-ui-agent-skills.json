@@ -1,0 +1,60 @@
+{
+  "slug": "ux-ui-agent-skills",
+  "name": "ux-ui-agent-skills",
+  "tagline": "Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework code, and 52 gates that fail the build inst",
+  "category": "coding",
+  "tags": [
+    "accessibility",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "component-library",
+    "design-system",
+    "design-to-code",
+    "design-tokens",
+    "dtcg"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "plugin87",
+    "url": "https://github.com/plugin87"
+  },
+  "source": {
+    "primary": "github",
+    "github": "plugin87/ux-ui-agent-skills",
+    "huggingface": null,
+    "homepage": "https://plugin87.github.io/ux-ui-agent-skills/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 3272,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-18T07:37:51Z",
+    "first_commit_at": "2026-03-16T13:28:14Z",
+    "forks": 319,
+    "watchers": 13,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4074,
+  "rank_in_category": 119,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-06-06T09:51:40.084038Z",
+  "last_refreshed_at": "2026-12-03T15:57:12.606350Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "omniroute",
+  "name": "OmniRoute",
+  "tagline": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works wi",
+  "category": "devops-sre",
+  "tags": [
+    "a2a",
+    "ai-agents",
+    "ai-gateway",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "cline",
+    "codex",
+    "copilot",
+    "cursor"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "cheaper-inference",
+    "url": "https://github.com/cheaper-inference"
+  },
+  "source": {
+    "primary": "github",
+    "github": "cheaper-inference/OmniRoute",
+    "huggingface": null,
+    "homepage": "https://omniroute.online/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 91989,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-03T15:45:24Z",
+    "first_commit_at": "2026-02-18T03:02:15Z",
+    "forks": 14438,
+    "watchers": 517,
+    "open_issues": 1081,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.753,
+  "rank_in_category": 1,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-10-22T17:58:40.066688Z",
+  "last_refreshed_at": "2026-12-03T15:45:33.461750Z",
+  "consecutive_refresh_failures": 0
+}
