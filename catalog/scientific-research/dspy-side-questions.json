@@ -1,0 +1,51 @@
+{
+  "slug": "dspy-side-questions",
+  "name": "dspy-side-questions",
+  "tagline": "A DSPy optimizer for decision models that adds informative side questions to the core question.",
+  "category": "scientific-research",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "cmpnd-ai",
+    "url": "https://github.com/cmpnd-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "cmpnd-ai/dspy-side-questions",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 69,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-01T16:41:56Z",
+    "first_commit_at": "2026-11-23T16:17:59Z",
+    "forks": 3,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "dspy"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4795,
+  "rank_in_category": 50,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-03T16:18:37.321103Z",
+  "last_refreshed_at": "2026-12-03T16:18:37.321107Z",
+  "consecutive_refresh_failures": 0
+}
