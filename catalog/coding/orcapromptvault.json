@@ -1,0 +1,62 @@
+{
+  "slug": "orcapromptvault",
+  "name": "OrcaPromptVault",
+  "tagline": "The open archive of how AI agents actually work.  A versioned, verifiable archive of system prompts, developer instructions, tool schemas and agent harnesses powering today's AI products. Captured wit",
+  "category": "coding",
+  "tags": [
+    "agent-harness",
+    "ai-agents",
+    "ai-transparency",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "cursor"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Continuum-AI-Corp",
+    "url": "https://github.com/Continuum-AI-Corp"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Continuum-AI-Corp/OrcaPromptVault",
+    "huggingface": null,
+    "homepage": "https://www.orcarouter.ai/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 814,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-01T09:19:34Z",
+    "first_commit_at": "2025-03-04T20:03:16Z",
+    "forks": 90,
+    "watchers": 72,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3235,
+  "rank_in_category": 284,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-04T21:29:31.576318Z",
+  "last_refreshed_at": "2026-12-04T21:29:31.576322Z",
+  "consecutive_refresh_failures": 0
+}

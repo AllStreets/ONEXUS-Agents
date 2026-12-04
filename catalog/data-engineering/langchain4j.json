@@ -1,0 +1,64 @@
+{
+  "slug": "langchain4j",
+  "name": "langchain4j",
+  "tagline": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing too",
+  "category": "data-engineering",
+  "tags": [
+    "agentic-ai",
+    "agents",
+    "ai-agents",
+    "anthropic",
+    "embeddings",
+    "function-calling",
+    "gemini",
+    "generative-ai",
+    "java",
+    "jvm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "langchain4j",
+    "url": "https://github.com/langchain4j"
+  },
+  "source": {
+    "primary": "github",
+    "github": "langchain4j/langchain4j",
+    "huggingface": null,
+    "homepage": "https://docs.langchain4j.dev/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 13480,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-04T17:05:50Z",
+    "first_commit_at": "2023-06-20T15:30:29Z",
+    "forks": 2730,
+    "watchers": 120,
+    "open_issues": 1261,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "langchain",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.8138,
+  "rank_in_category": 2,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-04T21:38:49.912961Z",
+  "last_refreshed_at": "2026-12-04T21:38:49.912965Z",
+  "consecutive_refresh_failures": 0
+}

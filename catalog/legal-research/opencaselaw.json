@@ -1,7 +1,7 @@
 {
   "slug": "opencaselaw",
   "name": "opencaselaw",
-  "tagline": "Open Swiss legal corpus + MCP server: 1M+ court decisions (1875–today), 21k laws, 10M-edge citation graph, 42 MCP tools. CC0 data, MIT code. Live at mcp.opencaselaw.ch",
+  "tagline": "Open Swiss legal corpus + MCP server: 1M+ court decisions (1875–today), 24k laws, 10M-edge citation graph, 45 MCP tools. CC0 data, MIT code. Live at mcp.opencaselaw.ch",
   "category": "legal-research",
   "tags": [
     "ai-agents",
@@ -30,7 +30,7 @@
   "metrics": {
     "stars": 83,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-03T13:54:48Z",
+    "last_commit_at": "2026-12-04T15:13:19Z",
     "first_commit_at": "2026-02-09T08:19:50Z",
     "forks": 17,
     "watchers": 1,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3968,
-  "rank_in_category": 9,
+  "composite_score": 0.3967,
+  "rank_in_category": 10,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-10T14:54:09.744513Z",
-  "last_refreshed_at": "2026-12-03T16:15:53.768007Z",
+  "last_refreshed_at": "2026-12-04T21:48:27.657821Z",
   "consecutive_refresh_failures": 0
 }
