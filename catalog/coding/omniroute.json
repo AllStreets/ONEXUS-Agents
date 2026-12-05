@@ -1,7 +1,7 @@
 {
   "slug": "omniroute",
   "name": "OmniRoute",
-  "tagline": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline",
+  "tagline": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works wi",
   "category": "coding",
   "tags": [
     "a2a",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 91747,
+    "stars": 92408,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-02T11:39:49Z",
+    "last_commit_at": "2026-12-05T21:05:53Z",
     "first_commit_at": "2026-02-18T03:02:15Z",
-    "forks": 14382,
-    "watchers": 520,
-    "open_issues": 1096,
+    "forks": 14540,
+    "watchers": 521,
+    "open_issues": 1123,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -54,10 +54,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4971,
-  "rank_in_category": 8,
+  "composite_score": 0.4996,
+  "rank_in_category": 6,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-22T17:58:40.066688Z",
-  "last_refreshed_at": "2026-12-02T11:41:08.892138Z",
-  "consecutive_refresh_failures": 2
+  "last_refreshed_at": "2026-12-05T21:13:54.727436Z",
+  "consecutive_refresh_failures": 0
 }

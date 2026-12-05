@@ -1,0 +1,62 @@
+{
+  "slug": "agy-fast",
+  "name": "agy-fast",
+  "tagline": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+  "category": "coding",
+  "tags": [
+    "ai-agent",
+    "ai-coding",
+    "antigravity",
+    "antigravity-cli",
+    "antigravity-ide",
+    "antigravity-plugins",
+    "coding-agent",
+    "context-optimization",
+    "developer-productivity",
+    "developer-tools"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "INK-Q",
+    "url": "https://github.com/INK-Q"
+  },
+  "source": {
+    "primary": "github",
+    "github": "INK-Q/agy-fast",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 4177,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-05T17:16:32Z",
+    "first_commit_at": "2026-11-19T04:58:30Z",
+    "forks": 213,
+    "watchers": 5,
+    "open_issues": 19,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4127,
+  "rank_in_category": 105,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-05T21:09:36.727844Z",
+  "last_refreshed_at": "2026-12-05T21:09:36.727849Z",
+  "consecutive_refresh_failures": 0
+}

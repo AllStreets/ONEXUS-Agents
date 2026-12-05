@@ -1,0 +1,51 @@
+{
+  "slug": "etl-agent",
+  "name": "ETL-Agent",
+  "tagline": "AI 驱动的异构数据集成与受管发布平台：基于 FastAPI、LangGraph、Vue 3 与 Apache SeaTunnel，支持自然语言生成 ETL 方案、确定性门禁校验、Maker-Checker-Operator 三权分立审批、Vault 凭据隔离与 Doris 影子表原子发布。",
+  "category": "data-engineering",
+  "tags": [],
+  "author": {
+    "type": "user",
+    "handle": "kelokelo1",
+    "url": "https://github.com/kelokelo1"
+  },
+  "source": {
+    "primary": "github",
+    "github": "kelokelo1/ETL-Agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 10,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-04T12:44:30Z",
+    "first_commit_at": "2026-05-13T11:15:24Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4701,
+  "rank_in_category": 55,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-05T21:23:44.093732Z",
+  "last_refreshed_at": "2026-12-05T21:23:44.093737Z",
+  "consecutive_refresh_failures": 0
+}

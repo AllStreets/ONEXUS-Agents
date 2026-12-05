@@ -1,7 +1,7 @@
 {
   "slug": "fontes",
   "name": "fontes",
-  "tagline": "MCP server for legal research: searches court decisions and legislation live on court and government websites in 125 jurisdictions. Past versions of laws and 91 more countries come from Lexifina's rec",
+  "tagline": "MCP server for legal research: searches court decisions and legislation live on court and government websites in 130 jurisdictions. Free, open source. Beta.",
   "category": "legal-research",
   "tags": [
     "case-law",
@@ -30,7 +30,7 @@
   "metrics": {
     "stars": 39,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-04T14:09:02Z",
+    "last_commit_at": "2026-12-05T14:27:41Z",
     "first_commit_at": "2026-11-13T00:35:02Z",
     "forks": 7,
     "watchers": 0,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3434,
+  "composite_score": 0.3435,
   "rank_in_category": 26,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-27T22:16:34.911842Z",
-  "last_refreshed_at": "2026-12-04T21:48:32.412884Z",
+  "last_refreshed_at": "2026-12-05T21:34:03.797754Z",
   "consecutive_refresh_failures": 0
 }

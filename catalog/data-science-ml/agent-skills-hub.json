@@ -1,0 +1,61 @@
+{
+  "slug": "agent-skills-hub",
+  "name": "agent-skills-hub",
+  "tagline": "AgentSkillsHub (agentskillshub.top) — security-graded directory of open-source Claude skills, MCP servers & AI agent tools, refreshed every 8 hours",
+  "category": "data-science-ml",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "ai-security",
+    "claude",
+    "claude-code",
+    "directory",
+    "mcp",
+    "mcp-servers",
+    "security"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "zhuyansen",
+    "url": "https://github.com/zhuyansen"
+  },
+  "source": {
+    "primary": "github",
+    "github": "zhuyansen/agent-skills-hub",
+    "huggingface": null,
+    "homepage": "https://agentskillshub.top/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 527,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-05T20:05:17Z",
+    "first_commit_at": "2026-03-06T16:52:22Z",
+    "forks": 60,
+    "watchers": 5,
+    "open_issues": 54,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4078,
+  "rank_in_category": 11,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-05T21:28:15.466530Z",
+  "last_refreshed_at": "2026-12-05T21:28:15.466535Z",
+  "consecutive_refresh_failures": 0
+}

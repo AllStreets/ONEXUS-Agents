@@ -1,0 +1,62 @@
+{
+  "slug": "rootformer-code-v25-khalilswe-27b",
+  "name": "rootformer-code-v25-khalilswe-27b",
+  "tagline": "enver/rootformer-code-v25-khalilswe-27b — text-generation",
+  "category": "coding",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "qwen3_5",
+    "image-text-to-text",
+    "code",
+    "swe-bench",
+    "software-engineering",
+    "agent",
+    "arabic",
+    "qwen3.8"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "enver",
+    "url": "https://huggingface.co/enver"
+  },
+  "source": {
+    "primary": "huggingface",
+    "github": null,
+    "huggingface": "enver/rootformer-code-v25-khalilswe-27b",
+    "homepage": null
+  },
+  "license": "apache-2.0",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": 529,
+    "last_commit_at": "2026-12-05T17:25:38Z",
+    "first_commit_at": "2026-12-04T22:32:34Z",
+    "forks": null,
+    "watchers": null,
+    "open_issues": null,
+    "archived": null,
+    "is_fork": null,
+    "is_template": null,
+    "library_name": "transformers",
+    "pipeline_tag": "text-generation",
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "transformers"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2941,
+  "rank_in_category": 334,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-05T21:17:19.448668Z",
+  "last_refreshed_at": "2026-12-05T21:17:19.448671Z",
+  "consecutive_refresh_failures": 0
+}
