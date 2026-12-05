@@ -1,7 +1,7 @@
 {
   "slug": "tw-legal-rag",
   "name": "tw-legal-rag",
-  "tagline": "法律偵探 Dr.Legal 的台灣法律 MCP 伺服器與 CLI：檢索 2,285 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatGPT、Gemini CLI、Codex 等 AI 工具；免費使用，需登入帳號。Taiwan legal MCP server & CLI: judgments, statutes, agency ruling",
+  "tagline": "法律偵探 Dr.Legal 的台灣法律 MCP 伺服器與 CLI：檢索 2,289 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatGPT、Gemini CLI、Codex 等 AI 工具；免費使用，需登入帳號。Taiwan legal MCP server & CLI: judgments, statutes, agency ruling",
   "category": "legal-research",
   "tags": [
     "case-law",
@@ -30,7 +30,7 @@
   "metrics": {
     "stars": 387,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-02T05:29:34Z",
+    "last_commit_at": "2026-12-05T15:08:24Z",
     "first_commit_at": "2026-05-23T04:12:21Z",
     "forks": 50,
     "watchers": 2,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4201,
-  "rank_in_category": 5,
+  "composite_score": 0.4225,
+  "rank_in_category": 4,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-05T15:38:59.852090Z",
-  "last_refreshed_at": "2026-12-04T21:48:23.911995Z",
+  "last_refreshed_at": "2026-12-05T21:33:55.048981Z",
   "consecutive_refresh_failures": 0
 }
