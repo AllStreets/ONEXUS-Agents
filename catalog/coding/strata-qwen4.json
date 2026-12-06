@@ -1,0 +1,49 @@
+{
+  "slug": "strata-qwen4",
+  "name": "strata-qwen4",
+  "tagline": "Run Qwen4-35B-A3B fast on AMD Radeon with a patched Strata engine: 110-176 tok/s on RX 9070 XT / 7900 XT, MTP drafting, configs and install guide",
+  "category": "coding",
+  "tags": [],
+  "author": {
+    "type": "user",
+    "handle": "jordan01236",
+    "url": "https://github.com/jordan01236"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jordan01236/strata-qwen4",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 13,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-06T03:34:26Z",
+    "first_commit_at": "2026-12-06T01:47:39Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2334,
+  "rank_in_category": 452,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-06T21:11:27.940499Z",
+  "last_refreshed_at": "2026-12-06T21:11:27.940504Z",
+  "consecutive_refresh_failures": 0
+}
