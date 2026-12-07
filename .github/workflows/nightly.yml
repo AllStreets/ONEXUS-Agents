@@ -50,13 +50,25 @@ jobs:
           python -m pip install --upgrade pip
           pip install -e .
 
+      # The ONEXUS GitHub App's token has its own 5,000/hr rate window, so these
+      # crawls stop using up the owner's personal limit. Until the app is set
+      # up (variable ONEXUS_APP_ID, secret ONEXUS_APP_PRIVATE_KEY) this step is
+      # skipped and GH_PAT below falls back to the personal token as before.
+      - name: mint the ONEXUS app token
+        id: app
+        if: ${{ vars.ONEXUS_APP_ID != '' }}
+        uses: actions/create-github-app-token@v3
+        with:
+          app-id: ${{ vars.ONEXUS_APP_ID }}
+          private-key: ${{ secrets.ONEXUS_APP_PRIVATE_KEY }}
+
       - name: run nightly refresh
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # Optional: a fine-grained PAT with public_repo:read raises GH's
           # rate window from 1000/hr → 5000/hr. Falls back to GITHUB_TOKEN
           # if the secret isn't set.
-          GH_PAT: ${{ secrets.GH_PAT }}
+          GH_PAT: ${{ steps.app.outputs.token || secrets.GH_PAT }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           # Fallback if Anthropic fails or is rate-limited. Both providers

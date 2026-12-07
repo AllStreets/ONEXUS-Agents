@@ -38,10 +38,22 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -e .
+      # The ONEXUS GitHub App's token has its own 5,000/hr rate window, so these
+      # crawls stop using up the owner's personal limit. Until the app is set
+      # up (variable ONEXUS_APP_ID, secret ONEXUS_APP_PRIVATE_KEY) this step is
+      # skipped and GH_PAT below falls back to the personal token as before.
+      - name: mint the ONEXUS app token
+        id: app
+        if: ${{ vars.ONEXUS_APP_ID != '' }}
+        uses: actions/create-github-app-token@v3
+        with:
+          app-id: ${{ vars.ONEXUS_APP_ID }}
+          private-key: ${{ secrets.ONEXUS_APP_PRIVATE_KEY }}
+
       - name: resolve
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_PAT: ${{ secrets.GH_PAT }}
+          GH_PAT: ${{ steps.app.outputs.token || secrets.GH_PAT }}
         run: onexus-agents-recipes resolve
       - name: verify new and changed recipes
         run: onexus-agents-recipes verify --jobs 3 --limit "${{ github.event.inputs.limit || '150' }}"
