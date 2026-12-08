@@ -3,7 +3,13 @@
   "name": "agent-operated-company",
   "tagline": "agent-operated-company",
   "category": "legal-research",
-  "tags": [],
+  "tags": [
+    "agentic-ai",
+    "incorporation",
+    "legal",
+    "legal-template",
+    "legal-templates"
+  ],
   "author": {
     "type": "org",
     "handle": "General-Legal",
@@ -13,17 +19,17 @@
     "primary": "github",
     "github": "General-Legal/agent-operated-company",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://general.legal/blog/how-to-form-a-company-your-ai-agent-can-run"
   },
   "license": "NOASSERTION",
   "metrics": {
     "stars": 47,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-27T21:15:13Z",
+    "last_commit_at": "2026-12-07T23:19:14Z",
     "first_commit_at": "2026-07-16T21:49:19Z",
     "forks": 16,
     "watchers": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -40,10 +46,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2886,
-  "rank_in_category": 55,
+  "composite_score": 0.3123,
+  "rank_in_category": 37,
   "discovered_via": "auto",
   "first_seen_at": "2026-07-22T15:33:08.357563Z",
-  "last_refreshed_at": "2026-12-06T21:31:41.773956Z",
+  "last_refreshed_at": "2026-12-08T03:14:57.359294Z",
   "consecutive_refresh_failures": 0
 }

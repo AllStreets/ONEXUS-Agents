@@ -1,7 +1,7 @@
 {
   "slug": "ml-quant-trading",
   "name": "ml-quant-trading",
-  "tagline": "PyTorch ML quant research: 213 factors, bias correction, portfolio optimization, backtesting, and System-One/Jev-style decisions.",
+  "tagline": "Reproducible PyTorch multi-factor research: 213 mask-aware factors, public-data validation, portfolio optimization, and cost-aware backtests.",
   "category": "financial-modeling",
   "tags": [
     "a-shares",
@@ -30,11 +30,11 @@
   "metrics": {
     "stars": 118,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-05T23:52:55Z",
+    "last_commit_at": "2026-12-07T23:18:06Z",
     "first_commit_at": "2025-06-05T12:56:51Z",
     "forks": 42,
     "watchers": 4,
-    "open_issues": 4,
+    "open_issues": 2,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5007,
-  "rank_in_category": 41,
+  "composite_score": 0.5019,
+  "rank_in_category": 42,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-20T04:38:10.018868Z",
-  "last_refreshed_at": "2026-12-06T21:29:45.924329Z",
+  "last_refreshed_at": "2026-12-08T03:12:58.641210Z",
   "consecutive_refresh_failures": 0
 }

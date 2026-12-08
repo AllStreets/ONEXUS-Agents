@@ -1,0 +1,57 @@
+{
+  "slug": "freehand",
+  "name": "FreeHand",
+  "tagline": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker mod",
+  "category": "coding",
+  "tags": [
+    "agent-harness",
+    "agentopt",
+    "ai-agents",
+    "cli",
+    "coding-agent",
+    "llm-agents",
+    "terminal-agent"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "microsoft",
+    "url": "https://github.com/microsoft"
+  },
+  "source": {
+    "primary": "github",
+    "github": "microsoft/FreeHand",
+    "huggingface": null,
+    "homepage": "https://microsoft.github.io/FreeHand/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 6093,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T20:13:06Z",
+    "first_commit_at": "2026-11-17T09:07:43Z",
+    "forks": 425,
+    "watchers": 18,
+    "open_issues": 175,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3646,
+  "rank_in_category": 200,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-08T02:48:08.952231Z",
+  "last_refreshed_at": "2026-12-08T02:48:08.952234Z",
+  "consecutive_refresh_failures": 0
+}
