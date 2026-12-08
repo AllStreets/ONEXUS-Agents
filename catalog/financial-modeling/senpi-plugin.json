@@ -1,7 +1,7 @@
 {
   "slug": "senpi-plugin",
   "name": "senpi-plugin",
-  "tagline": "Senpi — AI Quant. One plugin for Claude Code, Claude, ChatGPT, Codex, Cursor, Grok Bot and Grok Build: connect your AI assistant to your own Senpi agent for Hyperliquid.",
+  "tagline": "Senpi — AI Quant. One plugin for Claude Code, Claude, ChatGPT, Codex, Cursor, Grok, Hermes and Muse: research Hyperliquid, code strategies and simulate them in HyperSim on your own Senpi agent.",
   "category": "financial-modeling",
   "tags": [
     "agent-skills",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 9,
+    "stars": 10,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-06T19:08:23Z",
+    "last_commit_at": "2026-12-07T12:16:11Z",
     "first_commit_at": "2026-10-02T16:50:08Z",
     "forks": 1,
     "watchers": 0,
-    "open_issues": 7,
+    "open_issues": 5,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4565,
-  "rank_in_category": 66,
+  "composite_score": 0.4577,
+  "rank_in_category": 63,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-24T00:56:51.524299Z",
-  "last_refreshed_at": "2026-12-06T21:26:40.667458Z",
+  "last_refreshed_at": "2026-12-08T03:09:37.760202Z",
   "consecutive_refresh_failures": 0
 }

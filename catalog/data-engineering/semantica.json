@@ -4,7 +4,6 @@
   "tagline": "Graph-Native Semantic Layer for Trustworthy Enterprise AI ",
   "category": "data-engineering",
   "tags": [
-    "agent-memory",
     "ai",
     "ai-governance",
     "ai-infrastructure",
@@ -12,8 +11,9 @@
     "context-engineering",
     "context-graphs",
     "data-engineering",
-    "decision-intelligence",
-    "developer-tools"
+    "developer-tools",
+    "enterprise-ai",
+    "explainable-ai"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 14964,
+    "stars": 14978,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-06T20:24:34Z",
+    "last_commit_at": "2026-12-07T09:11:23Z",
     "first_commit_at": "2025-06-25T10:41:00Z",
-    "forks": 1793,
+    "forks": 1795,
     "watchers": 66,
-    "open_issues": 162,
+    "open_issues": 166,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.7751,
+  "composite_score": 0.7741,
   "rank_in_category": 6,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-11T14:37:19.404851Z",
-  "last_refreshed_at": "2026-12-06T21:20:37.828102Z",
+  "last_refreshed_at": "2026-12-08T03:02:33.202806Z",
   "consecutive_refresh_failures": 0
 }

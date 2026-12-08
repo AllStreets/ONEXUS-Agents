@@ -1,0 +1,55 @@
+{
+  "slug": "autofit",
+  "name": "autofit",
+  "tagline": "Autofit by Prior Labs: a Claude Code plugin that builds strong tabular prediction models on top of TabPFN-4",
+  "category": "data-science-ml",
+  "tags": [
+    "automl",
+    "claude-code",
+    "feature-engineering",
+    "tabpfn",
+    "tabular"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "PriorLabs",
+    "url": "https://github.com/PriorLabs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "PriorLabs/autofit",
+    "huggingface": null,
+    "homepage": "https://priorlabs.ai/autofit"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 234,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T17:49:35Z",
+    "first_commit_at": "2026-12-03T12:16:52Z",
+    "forks": 21,
+    "watchers": 1,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3071,
+  "rank_in_category": 43,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-08T03:07:07.430836Z",
+  "last_refreshed_at": "2026-12-08T03:07:07.430840Z",
+  "consecutive_refresh_failures": 0
+}
