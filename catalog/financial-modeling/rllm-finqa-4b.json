@@ -1,7 +1,7 @@
 {
   "slug": "rllm-finqa-4b",
   "name": "rLLM-FinQA-4B",
-  "tagline": "rLLM/rLLM-FinQA-4B — text-generation",
+  "tagline": "Nishant2414/rLLM-FinQA-4B — text-generation",
   "category": "financial-modeling",
   "tags": [
     "transformers",
@@ -17,21 +17,21 @@
   ],
   "author": {
     "type": "org",
-    "handle": "rLLM",
-    "url": "https://huggingface.co/rLLM"
+    "handle": "Nishant2414",
+    "url": "https://huggingface.co/Nishant2414"
   },
   "source": {
     "primary": "huggingface",
     "github": null,
-    "huggingface": "rLLM/rLLM-FinQA-4B",
+    "huggingface": "Nishant2414/rLLM-FinQA-4B",
     "homepage": null
   },
   "license": "apache-2.0",
   "metrics": {
-    "stars": 14,
-    "downloads_30d": 64,
-    "last_commit_at": "2026-02-11T00:10:59Z",
-    "first_commit_at": "2026-01-29T07:04:35Z",
+    "stars": 1,
+    "downloads_30d": 65,
+    "last_commit_at": "2026-06-18T08:26:51Z",
+    "first_commit_at": "2026-06-18T08:26:50Z",
     "forks": null,
     "watchers": null,
     "open_issues": null,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.334,
-  "rank_in_category": 138,
+  "composite_score": 0.308,
+  "rank_in_category": 156,
   "discovered_via": "auto",
-  "first_seen_at": "2026-04-30T16:56:02.868828Z",
-  "last_refreshed_at": "2026-12-08T03:13:58.265804Z",
+  "first_seen_at": "2026-12-09T00:22:17.707663Z",
+  "last_refreshed_at": "2026-12-09T00:22:17.707665Z",
   "consecutive_refresh_failures": 0
 }

@@ -1,7 +1,7 @@
 {
   "slug": "omniroute",
   "name": "OmniRoute",
-  "tagline": "~11.7B free tokens a month. 412 providers, 59 with free access. 278 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free a",
+  "tagline": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free a",
   "category": "multi-agent-orchestration",
   "tags": [
     "a2a",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 92610,
+    "stars": 93013,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-06T21:06:25Z",
+    "last_commit_at": "2026-12-08T23:53:47Z",
     "first_commit_at": "2026-02-18T03:02:15Z",
-    "forks": 14600,
+    "forks": 14705,
     "watchers": 524,
-    "open_issues": 1159,
+    "open_issues": 1147,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -54,10 +54,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5527,
+  "composite_score": 0.5541,
   "rank_in_category": 2,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-22T17:58:40.066688Z",
-  "last_refreshed_at": "2026-12-06T21:10:46.163927Z",
-  "consecutive_refresh_failures": 1
+  "last_refreshed_at": "2026-12-09T00:00:43.300542Z",
+  "consecutive_refresh_failures": 0
 }

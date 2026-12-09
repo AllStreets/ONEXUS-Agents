@@ -7,13 +7,13 @@
     "ai-agent",
     "browser-agent",
     "browser-automation",
+    "browser-infrastructure",
     "browser-use",
     "browser-use-box",
     "browser-use-cloud",
     "cdp",
     "chrome",
-    "chrome-devtools-protocol",
-    "claude-code"
+    "chrome-devtools-protocol"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 19413,
+    "stars": 19425,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-07T04:50:31Z",
+    "last_commit_at": "2026-12-08T23:15:08Z",
     "first_commit_at": "2026-04-17T00:51:31Z",
     "forks": 1931,
     "watchers": 49,
-    "open_issues": 473,
+    "open_issues": 475,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5241,
+  "composite_score": 0.525,
   "rank_in_category": 5,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-08T02:58:13.386186Z",
-  "last_refreshed_at": "2026-12-08T02:58:13.386190Z",
+  "first_seen_at": "2026-12-09T00:07:42.822864Z",
+  "last_refreshed_at": "2026-12-09T00:07:42.822868Z",
   "consecutive_refresh_failures": 0
 }

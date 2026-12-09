@@ -8,12 +8,12 @@
     "ai-tools",
     "browser-agent",
     "browser-automation",
+    "browser-infrastructure",
     "browser-use",
     "cdp",
     "cloud-browser",
     "computer-use",
-    "headless-browser",
-    "llm"
+    "headless-browser"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 122992,
+    "stars": 123070,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-07T17:30:46Z",
+    "last_commit_at": "2026-12-08T22:55:59Z",
     "first_commit_at": "2024-10-31T16:00:29Z",
-    "forks": 13782,
-    "watchers": 473,
-    "open_issues": 575,
+    "forks": 13795,
+    "watchers": 474,
+    "open_issues": 581,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -60,10 +60,10 @@
   ],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.7157,
+  "composite_score": 0.716,
   "rank_in_category": 1,
   "discovered_via": "seed",
   "first_seen_at": "2026-01-12T00:00:00Z",
-  "last_refreshed_at": "2026-12-08T02:47:21.124705Z",
+  "last_refreshed_at": "2026-12-08T23:55:26.078451Z",
   "consecutive_refresh_failures": 0
 }
