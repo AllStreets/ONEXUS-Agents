@@ -1,7 +1,7 @@
 {
   "slug": "fullstack-starter",
   "name": "fullstack-starter",
-  "tagline": "Production-ready fullstack monorepo template with Next.js, FastAPI, Flutter, Terraform, and mise",
+  "tagline": "Production-ready fullstack monorepo template with Next.js, Litestar, Flutter, Terraform, and mise",
   "category": "web-dev",
   "tags": [
     "antigravity",
@@ -28,7 +28,7 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 228,
+    "stars": 234,
     "downloads_30d": null,
     "last_commit_at": "2026-12-07T06:16:22Z",
     "first_commit_at": "2026-01-07T08:42:25Z",
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3688,
-  "rank_in_category": 151,
+  "composite_score": 0.3681,
+  "rank_in_category": 150,
   "discovered_via": "auto",
   "first_seen_at": "2026-06-06T09:50:50.789749Z",
-  "last_refreshed_at": "2026-12-08T02:59:05.664562Z",
+  "last_refreshed_at": "2026-12-09T00:08:31.066623Z",
   "consecutive_refresh_failures": 0
 }

@@ -1,60 +1,62 @@
 {
   "slug": "lamofast-1-0-gguf",
   "name": "LamoFast-1.0-GGUF",
-  "tagline": "Raziel1234/LamoFast-1.0-GGUF — text-generation",
+  "tagline": "mradermacher/LamoFast-1.0-GGUF — None",
   "category": "financial-modeling",
   "tags": [
-    "safetensors",
+    "transformers",
     "gguf",
-    "qwen2",
     "chemistry",
     "biology",
     "finance",
     "legal",
     "music",
     "art",
-    "code"
+    "code",
+    "medical"
   ],
   "author": {
     "type": "org",
-    "handle": "Raziel1234",
-    "url": "https://huggingface.co/Raziel1234"
+    "handle": "mradermacher",
+    "url": "https://huggingface.co/mradermacher"
   },
   "source": {
     "primary": "huggingface",
     "github": null,
-    "huggingface": "Raziel1234/LamoFast-1.0-GGUF",
+    "huggingface": "mradermacher/LamoFast-1.0-GGUF",
     "homepage": null
   },
   "license": "apache-2.0",
   "metrics": {
     "stars": 0,
-    "downloads_30d": 73,
-    "last_commit_at": "2026-01-24T08:50:53Z",
-    "first_commit_at": "2026-01-23T18:01:52Z",
+    "downloads_30d": 69,
+    "last_commit_at": "2026-01-24T12:04:59Z",
+    "first_commit_at": "2026-01-24T11:59:26Z",
     "forks": null,
     "watchers": null,
     "open_issues": null,
     "archived": null,
     "is_fork": null,
     "is_template": null,
-    "library_name": null,
-    "pipeline_tag": "text-generation",
+    "library_name": "transformers",
+    "pipeline_tag": null,
     "contributors_count": null,
     "releases_total": null,
     "latest_release_at": null,
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "transformers"
+    ]
   },
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2616,
-  "rank_in_category": 204,
+  "composite_score": 0.2836,
+  "rank_in_category": 178,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-05T21:33:17.815071Z",
-  "last_refreshed_at": "2026-12-08T03:13:58.076686Z",
+  "first_seen_at": "2026-12-09T00:22:17.685585Z",
+  "last_refreshed_at": "2026-12-09T00:22:17.685587Z",
   "consecutive_refresh_failures": 0
 }
