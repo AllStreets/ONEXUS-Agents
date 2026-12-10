@@ -1,7 +1,7 @@
 {
   "slug": "freehand",
   "name": "FreeHand",
-  "tagline": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker mod",
+  "tagline": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel",
   "category": "coding",
   "tags": [
     "agent-harness",
@@ -25,13 +25,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 8163,
+    "stars": 9370,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-08T23:32:35Z",
+    "last_commit_at": "2026-12-09T21:30:23Z",
     "first_commit_at": "2026-11-17T09:07:43Z",
-    "forks": 560,
-    "watchers": 26,
-    "open_issues": 212,
+    "forks": 676,
+    "watchers": 27,
+    "open_issues": 272,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -48,10 +48,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3691,
-  "rank_in_category": 189,
+  "composite_score": 0.3716,
+  "rank_in_category": 183,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-08T02:48:08.952231Z",
-  "last_refreshed_at": "2026-12-08T23:56:09.829136Z",
+  "last_refreshed_at": "2026-12-10T03:57:25.777717Z",
   "consecutive_refresh_failures": 0
 }

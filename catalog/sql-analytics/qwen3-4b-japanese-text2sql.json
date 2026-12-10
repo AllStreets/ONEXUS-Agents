@@ -1,0 +1,60 @@
+{
+  "slug": "qwen3-4b-japanese-text2sql",
+  "name": "Qwen3-4B-Japanese-Text2SQL",
+  "tagline": "ronantakizawa/Qwen3-4B-Japanese-Text2SQL — text-generation",
+  "category": "sql-analytics",
+  "tags": [
+    "peft",
+    "safetensors",
+    "text-to-sql",
+    "japanese",
+    "sql",
+    "sqlite",
+    "tool-calling",
+    "agent",
+    "lora",
+    "text-generation"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "ronantakizawa",
+    "url": "https://huggingface.co/ronantakizawa"
+  },
+  "source": {
+    "primary": "huggingface",
+    "github": null,
+    "huggingface": "ronantakizawa/Qwen3-4B-Japanese-Text2SQL",
+    "homepage": null
+  },
+  "license": "cc-by-nc-sa-4.0",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": 0,
+    "last_commit_at": "2026-12-10T00:36:08Z",
+    "first_commit_at": "2026-12-09T14:48:49Z",
+    "forks": null,
+    "watchers": null,
+    "open_issues": null,
+    "archived": null,
+    "is_fork": null,
+    "is_template": null,
+    "library_name": "peft",
+    "pipeline_tag": "text-generation",
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2274,
+  "rank_in_category": 18,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-10T04:28:37.260360Z",
+  "last_refreshed_at": "2026-12-10T04:28:37.260363Z",
+  "consecutive_refresh_failures": 0
+}
