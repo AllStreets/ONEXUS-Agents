@@ -1,14 +1,14 @@
 {
   "slug": "mercury-acad-1-7b-gguf",
   "name": "Mercury-Acad-1.7B-GGUF",
-  "tagline": "mradermacher/Mercury-Acad-1.7B-GGUF — None",
+  "tagline": "rrchat/Mercury-Acad-1.7B-GGUF — image-text-to-text",
   "category": "reasoning-math",
   "tags": [
-    "transformers",
     "gguf",
     "lfm3",
     "lfm",
     "liquid-ai",
+    "llama.cpp",
     "reasoning",
     "math",
     "code",
@@ -17,46 +17,44 @@
   ],
   "author": {
     "type": "org",
-    "handle": "mradermacher",
-    "url": "https://huggingface.co/mradermacher"
+    "handle": "rrchat",
+    "url": "https://huggingface.co/rrchat"
   },
   "source": {
     "primary": "huggingface",
     "github": null,
-    "huggingface": "mradermacher/Mercury-Acad-1.7B-GGUF",
+    "huggingface": "rrchat/Mercury-Acad-1.7B-GGUF",
     "homepage": null
   },
   "license": "apache-2.0",
   "metrics": {
-    "stars": 0,
-    "downloads_30d": 767,
-    "last_commit_at": "2026-11-09T07:39:49Z",
-    "first_commit_at": "2026-11-08T18:10:55Z",
+    "stars": 1,
+    "downloads_30d": 691,
+    "last_commit_at": "2026-10-29T23:01:32Z",
+    "first_commit_at": "2026-10-29T22:44:17Z",
     "forks": null,
     "watchers": null,
     "open_issues": null,
     "archived": null,
     "is_fork": null,
     "is_template": null,
-    "library_name": "transformers",
-    "pipeline_tag": null,
+    "library_name": null,
+    "pipeline_tag": "image-text-to-text",
     "contributors_count": null,
     "releases_total": null,
     "latest_release_at": null,
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": [
-      "transformers"
-    ]
+    "frameworks": []
   },
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2929,
-  "rank_in_category": 18,
+  "composite_score": 0.2678,
+  "rank_in_category": 25,
   "discovered_via": "auto",
-  "first_seen_at": "2026-11-10T20:50:52.654100Z",
-  "last_refreshed_at": "2026-12-09T00:26:31.332977Z",
+  "first_seen_at": "2026-12-10T04:28:19.346757Z",
+  "last_refreshed_at": "2026-12-10T04:28:19.346761Z",
   "consecutive_refresh_failures": 0
 }

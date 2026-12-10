@@ -8,12 +8,12 @@
     "claude",
     "contract-automation",
     "docx",
-    "gemini-cli-extension",
     "legal-content",
     "legal-research",
     "legal-tech",
     "legal-templates",
-    "mcp"
+    "mcp",
+    "mcp-server"
   ],
   "author": {
     "type": "org",
@@ -30,9 +30,9 @@
   "metrics": {
     "stars": 68,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-08T22:22:52Z",
+    "last_commit_at": "2026-12-10T02:35:28Z",
     "first_commit_at": "2026-02-07T16:32:59Z",
-    "forks": 13,
+    "forks": 12,
     "watchers": 3,
     "open_issues": 25,
     "archived": false,
@@ -54,10 +54,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3919,
+  "composite_score": 0.3913,
   "rank_in_category": 11,
   "discovered_via": "auto",
   "first_seen_at": "2026-07-02T15:40:52.403501Z",
-  "last_refreshed_at": "2026-12-09T00:23:01.569059Z",
+  "last_refreshed_at": "2026-12-10T04:24:13.297605Z",
   "consecutive_refresh_failures": 0
 }

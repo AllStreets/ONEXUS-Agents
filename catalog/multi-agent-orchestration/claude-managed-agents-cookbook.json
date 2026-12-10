@@ -1,0 +1,61 @@
+{
+  "slug": "claude-managed-agents-cookbook",
+  "name": "claude-managed-agents-cookbook",
+  "tagline": "Runnable recipes for Claude Managed Agents with the Python SDK, the ant CLI, Terraform and OpenTofu: from a hello-world agent to subagents and dynamic workflows.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-managed-agents",
+    "cookbook",
+    "jupyter-notebook",
+    "opentofu",
+    "python",
+    "terraform"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "davila7",
+    "url": "https://github.com/davila7"
+  },
+  "source": {
+    "primary": "github",
+    "github": "davila7/claude-managed-agents-cookbook",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 59,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T00:13:56Z",
+    "first_commit_at": "2026-05-24T02:08:57Z",
+    "forks": 5,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3249,
+  "rank_in_category": 114,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-10T04:18:48.559564Z",
+  "last_refreshed_at": "2026-12-10T04:18:48.559569Z",
+  "consecutive_refresh_failures": 0
+}
