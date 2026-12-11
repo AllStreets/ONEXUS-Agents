@@ -11,9 +11,9 @@
     "ai-video-generation",
     "drama-generator",
     "fastapi",
-    "generative-ai",
     "image-to-video",
-    "kling-ai"
+    "kling-ai",
+    "micro-drama"
   ],
   "author": {
     "type": "user",
@@ -28,11 +28,11 @@
   },
   "license": "Unknown",
   "metrics": {
-    "stars": 575,
+    "stars": 612,
     "downloads_30d": null,
-    "last_commit_at": "2026-08-02T09:36:28Z",
+    "last_commit_at": "2026-11-30T05:57:27Z",
     "first_commit_at": "2026-05-21T02:55:30Z",
-    "forks": 114,
+    "forks": 127,
     "watchers": 6,
     "open_issues": 2,
     "archived": false,
@@ -40,21 +40,21 @@
     "is_template": false,
     "library_name": null,
     "pipeline_tag": null,
-    "contributors_count": 3,
-    "releases_total": 0,
+    "contributors_count": null,
+    "releases_total": null,
     "latest_release_at": null,
-    "commits_90d": 0,
-    "has_ci": false,
-    "readme_length": 16480,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
     "frameworks": []
   },
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3149,
-  "rank_in_category": 69,
+  "composite_score": 0.3878,
+  "rank_in_category": 44,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-25T14:29:37.086752Z",
-  "last_refreshed_at": "2026-11-22T22:37:43.732971Z",
-  "consecutive_refresh_failures": 27
+  "last_refreshed_at": "2026-12-11T07:07:18.787655Z",
+  "consecutive_refresh_failures": 0
 }

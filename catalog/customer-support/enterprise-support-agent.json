@@ -1,7 +1,7 @@
 {
   "slug": "enterprise-support-agent",
   "name": "enterprise-support-agent",
-  "tagline": "基于 Dify 搭建的企业级售后支持Agent演示，内置合成政策文档、订单数据与效果评估。",
+  "tagline": "An AI after-sales support agent demo built on Dify: policy retrieval, read-only order lookup and explicit safety boundaries, with a Python evaluation harness and a Streamlit UI.",
   "category": "customer-support",
   "tags": [],
   "author": {
@@ -17,9 +17,9 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 55,
+    "stars": 54,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-12T06:39:24Z",
+    "last_commit_at": "2026-12-06T04:11:43Z",
     "first_commit_at": "2026-11-01T04:00:00Z",
     "forks": 1,
     "watchers": 0,
@@ -40,10 +40,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4211,
-  "rank_in_category": 91,
+  "composite_score": 0.4518,
+  "rank_in_category": 79,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T20:43:06.465246Z",
-  "last_refreshed_at": "2026-12-02T12:11:36.825645Z",
-  "consecutive_refresh_failures": 7
+  "last_refreshed_at": "2026-12-11T06:54:09.594529Z",
+  "consecutive_refresh_failures": 0
 }

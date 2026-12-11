@@ -1,0 +1,60 @@
+{
+  "slug": "comfyui-omnichar",
+  "name": "ComfyUI-Omnichar",
+  "tagline": "ComfyUI custom node for consistent characters: load one .char into FLUX.2, Krea 2, MiniMax H3 and more. Reference images, trained LoRA and voice in one file.",
+  "category": "image-generation",
+  "tags": [
+    "char-format",
+    "character-consistency",
+    "character-lora",
+    "comfyui",
+    "comfyui-custom-node",
+    "comfyui-nodes",
+    "comfyui-workflow",
+    "consistent-character",
+    "flux2",
+    "generative-ai"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "omnichar",
+    "url": "https://github.com/omnichar"
+  },
+  "source": {
+    "primary": "github",
+    "github": "omnichar/ComfyUI-Omnichar",
+    "huggingface": null,
+    "homepage": "https://www.omnichar.org/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 145,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T09:05:30Z",
+    "first_commit_at": "2026-10-02T07:22:49Z",
+    "forks": 23,
+    "watchers": 3,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2912,
+  "rank_in_category": 76,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:02:51.309497Z",
+  "last_refreshed_at": "2026-12-11T07:02:51.309500Z",
+  "consecutive_refresh_failures": 0
+}

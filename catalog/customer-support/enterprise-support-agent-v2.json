@@ -1,7 +1,7 @@
 {
   "slug": "enterprise-support-agent-v2",
   "name": "enterprise-support-agent-v2",
-  "tagline": "面向电商售后场景的 Python Agent 全栈演示：FastAPI、SQLite、LangChain/LangGraph、PostgreSQL、pgvector、Chroma、RAG、Vue 与 Langfuse。涵盖租户权限、人工审批、MockShop/物流集成与评估。",
+  "tagline": "Full-stack Python agent for e-commerce after-sales: FastAPI, PostgreSQL + pgvector, LangChain/LangGraph, RAG, human approval, Vue workbench and evaluation.",
   "category": "customer-support",
   "tags": [
     "ai-agent",
@@ -28,9 +28,9 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 145,
+    "stars": 146,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-01T14:41:32Z",
+    "last_commit_at": "2026-12-07T17:06:58Z",
     "first_commit_at": "2026-11-16T02:35:23Z",
     "forks": 18,
     "watchers": 1,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5117,
-  "rank_in_category": 53,
+  "composite_score": 0.5192,
+  "rank_in_category": 54,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-20T21:32:06.174358Z",
-  "last_refreshed_at": "2026-12-02T12:11:27.810197Z",
-  "consecutive_refresh_failures": 7
+  "last_refreshed_at": "2026-12-11T06:54:00.929021Z",
+  "consecutive_refresh_failures": 0
 }

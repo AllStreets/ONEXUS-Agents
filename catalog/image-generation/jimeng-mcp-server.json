@@ -1,0 +1,49 @@
+{
+  "slug": "jimeng-mcp-server",
+  "name": "jimeng-mcp-server",
+  "tagline": "一个为即梦AI打造的MCP服务器，让Claude、Cherry Studio等AI应用直接调用即梦的AI生成能力。基于jimeng-free-api-all开源项目，提供OpenAI兼容接口。    核心功能：文本生成图像（即梦4.0/3.1）、图像合成（多图融合）、文本生成视频（480p-1080p）、图像生成视频（静态转动态）。    支持三种模式：stdio（Claude Desktop）、",
+  "category": "image-generation",
+  "tags": [],
+  "author": {
+    "type": "user",
+    "handle": "wwwzhouhui",
+    "url": "https://github.com/wwwzhouhui"
+  },
+  "source": {
+    "primary": "github",
+    "github": "wwwzhouhui/jimeng-mcp-server",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 89,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T07:29:00Z",
+    "first_commit_at": "2025-11-14T15:47:24Z",
+    "forks": 21,
+    "watchers": 0,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3225,
+  "rank_in_category": 57,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:05:54.211514Z",
+  "last_refreshed_at": "2026-12-11T07:05:54.211518Z",
+  "consecutive_refresh_failures": 0
+}

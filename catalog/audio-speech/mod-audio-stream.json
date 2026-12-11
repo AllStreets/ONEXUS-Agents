@@ -1,0 +1,60 @@
+{
+  "slug": "mod-audio-stream",
+  "name": "mod_audio_stream",
+  "tagline": "FreeSWITCH module for low-latency, bidirectional audio streaming over WebSocket. Designed for realtime voice AI and telephony integrations.",
+  "category": "audio-speech",
+  "tags": [
+    "ai-voice-agent",
+    "audio-processing",
+    "audio-streaming",
+    "bidirectional-streaming",
+    "call-center",
+    "conversational-ai",
+    "cpp",
+    "freeswitch",
+    "freeswitch-module",
+    "low-latency"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "amigniter",
+    "url": "https://github.com/amigniter"
+  },
+  "source": {
+    "primary": "github",
+    "github": "amigniter/mod_audio_stream",
+    "huggingface": null,
+    "homepage": "https://modrealtime.ai/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 244,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-21T08:49:52Z",
+    "first_commit_at": "2023-05-03T11:05:44Z",
+    "forks": 165,
+    "watchers": 20,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.491,
+  "rank_in_category": 40,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:10:13.276199Z",
+  "last_refreshed_at": "2026-12-11T07:10:13.276202Z",
+  "consecutive_refresh_failures": 0
+}

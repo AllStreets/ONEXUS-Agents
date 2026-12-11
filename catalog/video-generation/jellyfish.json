@@ -1,0 +1,55 @@
+{
+  "slug": "jellyfish",
+  "name": "Jellyfish",
+  "tagline": "开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI short drama studio for storyboarding and video generation.",
+  "category": "video-generation",
+  "tags": [
+    "ai",
+    "ai-short-drama",
+    "short-drama",
+    "storyboarding",
+    "video-generation"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Forget-C",
+    "url": "https://github.com/Forget-C"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Forget-C/Jellyfish",
+    "huggingface": null,
+    "homepage": "https://www.jellyfishai.cc/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 7637,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T13:03:05Z",
+    "first_commit_at": "2026-03-06T09:20:09Z",
+    "forks": 1300,
+    "watchers": 30,
+    "open_issues": 12,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4583,
+  "rank_in_category": 19,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:07:02.569462Z",
+  "last_refreshed_at": "2026-12-11T07:07:02.569465Z",
+  "consecutive_refresh_failures": 0
+}

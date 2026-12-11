@@ -1,0 +1,60 @@
+{
+  "slug": "paperanchor",
+  "name": "paperanchor",
+  "tagline": "Trust the writing agent, recompute its numbers. A Claude Code plugin that reruns a recipe for every number an AI agent types into a paper, at the edit. CLI and git hook included.",
+  "category": "content-writing",
+  "tags": [
+    "ai-agents",
+    "ai-scientist",
+    "claude-code",
+    "claude-code-plugin",
+    "fact-checking",
+    "latex",
+    "llm",
+    "llm-agents",
+    "paperanchor",
+    "reproducibility"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "ScientistCrew",
+    "url": "https://github.com/ScientistCrew"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ScientistCrew/paperanchor",
+    "huggingface": null,
+    "homepage": "https://scientistcrew.github.io/paperanchor/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 14,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-04T10:08:41Z",
+    "first_commit_at": "2026-11-20T00:55:45Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3731,
+  "rank_in_category": 57,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T06:58:34.702657Z",
+  "last_refreshed_at": "2026-12-11T06:58:34.702660Z",
+  "consecutive_refresh_failures": 0
+}

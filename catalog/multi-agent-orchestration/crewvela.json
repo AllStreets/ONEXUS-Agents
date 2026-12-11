@@ -1,0 +1,60 @@
+{
+  "slug": "crewvela",
+  "name": "CrewVela",
+  "tagline": "桌面多 Agent 工作台，支持 Claude Code、Codex 等。可在同一聊天中组织多个 Agent，用 Bots 保存常用角色，在飞书群里提问并接收流式回复。另有 CLI 连接器、独立终端和项目交接。",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-collaboration",
+    "ai",
+    "ai-agents",
+    "antigravity",
+    "automation",
+    "bots",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "desktop-app"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "token-hunter",
+    "url": "https://github.com/token-hunter"
+  },
+  "source": {
+    "primary": "github",
+    "github": "token-hunter/CrewVela",
+    "huggingface": null,
+    "homepage": "https://github.com/token-hunter/CrewVela/blob/main/docs/downloads.md"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 28,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-06T22:15:37Z",
+    "first_commit_at": "2026-11-09T13:44:15Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2784,
+  "rank_in_category": 128,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:06:04.806117Z",
+  "last_refreshed_at": "2026-12-11T07:06:04.806120Z",
+  "consecutive_refresh_failures": 0
+}

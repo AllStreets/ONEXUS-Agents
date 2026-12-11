@@ -1,7 +1,7 @@
 {
   "slug": "deepseek-harness-desktop",
   "name": "deepseek-harness-desktop",
-  "tagline": "Open-source Windows desktop client and GUI for DeepSeek Harness — zero-setup installer with Codex, plugins, skills, SSH, mobile remote access, and 11 skins.",
+  "tagline": "Open-source AI desktop workspace built on DeepSeek Harness, with local memory, Pilot workflows, and project automation. Windows, macOS, and Linux.",
   "category": "coding",
   "tags": [
     "ai-agent",
@@ -24,13 +24,13 @@
     "primary": "github",
     "github": "ningbainb/deepseek-harness-desktop",
     "huggingface": null,
-    "homepage": "https://ningbainb.github.io/deepseek-harness-desktop/"
+    "homepage": "https://1521003.xyz/"
   },
   "license": "BSD-3-Clause",
   "metrics": {
-    "stars": 988,
+    "stars": 990,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-05T03:50:37Z",
+    "last_commit_at": "2026-12-10T19:21:18Z",
     "first_commit_at": "2026-08-04T15:39:43Z",
     "forks": 33,
     "watchers": 2,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.323,
-  "rank_in_category": 280,
+  "composite_score": 0.3275,
+  "rank_in_category": 270,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-20T04:13:35.980488Z",
-  "last_refreshed_at": "2026-12-10T03:58:14.865997Z",
+  "last_refreshed_at": "2026-12-11T06:25:31.124808Z",
   "consecutive_refresh_failures": 0
 }

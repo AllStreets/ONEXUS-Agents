@@ -1,9 +1,20 @@
 {
   "slug": "video-agent-skills",
   "name": "video-agent-skills",
-  "tagline": "Free Claude Code skills to script, research and edit short-form videos. Markdown only.",
+  "tagline": "Free Claude Code skills to script, edit and publish your videos: Shorts, Reels, TikTok and YouTube. Own render engine, runs on your computer.",
   "category": "video-generation",
-  "tags": [],
+  "tags": [
+    "agent-skills",
+    "ai-video",
+    "ai-video-editing",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "content-creation",
+    "ffmpeg",
+    "instagram-reels"
+  ],
   "author": {
     "type": "user",
     "handle": "Melvynx",
@@ -13,37 +24,39 @@
     "primary": "github",
     "github": "Melvynx/video-agent-skills",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://codelynx.dev/editing/skills"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 149,
+    "stars": 285,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-06T04:20:56Z",
+    "last_commit_at": "2026-12-10T03:55:13Z",
     "first_commit_at": "2026-10-09T07:11:59Z",
-    "forks": 37,
-    "watchers": 0,
-    "open_issues": 1,
+    "forks": 61,
+    "watchers": 1,
+    "open_issues": 6,
     "archived": false,
     "is_fork": false,
     "is_template": false,
     "library_name": null,
     "pipeline_tag": null,
-    "contributors_count": 1,
-    "releases_total": 0,
+    "contributors_count": null,
+    "releases_total": null,
     "latest_release_at": null,
-    "commits_90d": 26,
-    "has_ci": false,
-    "readme_length": 14212,
-    "frameworks": []
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
   },
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3326,
-  "rank_in_category": 62,
+  "composite_score": 0.3879,
+  "rank_in_category": 43,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T21:00:04.734476Z",
-  "last_refreshed_at": "2026-11-22T22:38:13.769968Z",
-  "consecutive_refresh_failures": 27
+  "last_refreshed_at": "2026-12-11T07:07:39.225215Z",
+  "consecutive_refresh_failures": 0
 }

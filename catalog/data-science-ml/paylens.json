@@ -1,24 +1,24 @@
 {
   "slug": "paylens",
   "name": "paylens",
-  "tagline": "Explore salary estimates and uncertainty. Validated data, baseline, train/test split, prediction interval, feature controls.",
+  "tagline": "[Data Science & Machine Learning] Explore salary estimates and uncertainty. Synthetic salary regression with a median baseline; Separate training, calibration and test splits.",
   "category": "data-science-ml",
   "tags": [
+    "ai-assisted",
+    "data-science",
     "data-science-ml",
-    "documented-demo",
-    "flask",
-    "portfolio-project",
-    "python",
-    "scikit-learn"
+    "documented-project",
+    "machine-learning",
+    "portfolio"
   ],
   "author": {
     "type": "user",
-    "handle": "madhurag123",
-    "url": "https://github.com/madhurag123"
+    "handle": "abhijith-abhii",
+    "url": "https://github.com/abhijith-abhii"
   },
   "source": {
     "primary": "github",
-    "github": "madhurag123/paylens",
+    "github": "abhijith-abhii/paylens",
     "huggingface": null,
     "homepage": null
   },
@@ -26,7 +26,7 @@
   "metrics": {
     "stars": 0,
     "downloads_30d": null,
-    "last_commit_at": "2026-10-09T16:13:45Z",
+    "last_commit_at": "2026-10-18T11:26:49Z",
     "first_commit_at": "2026-09-28T11:35:42Z",
     "forks": 0,
     "watchers": 0,
@@ -47,10 +47,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.1609,
-  "rank_in_category": 154,
+  "composite_score": 0.1659,
+  "rank_in_category": 155,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-09T00:14:31.518099Z",
-  "last_refreshed_at": "2026-12-10T04:15:47.567847Z",
+  "first_seen_at": "2026-12-11T06:41:04.147181Z",
+  "last_refreshed_at": "2026-12-11T06:41:04.147185Z",
   "consecutive_refresh_failures": 0
 }

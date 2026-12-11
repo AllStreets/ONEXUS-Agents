@@ -1,7 +1,7 @@
 {
   "slug": "agentrun",
   "name": "agentrun",
-  "tagline": "AgentRun is an open-source platform that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your favorite agent harness. Your agents become smarter, mo",
+  "tagline": "AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and mod",
   "category": "multi-agent-orchestration",
   "tags": [],
   "author": {
@@ -17,13 +17,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 1246,
+    "stars": 1389,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-21T20:18:03Z",
+    "last_commit_at": "2026-12-11T06:56:20Z",
     "first_commit_at": "2026-09-23T00:25:06Z",
-    "forks": 102,
-    "watchers": 1,
-    "open_issues": 57,
+    "forks": 119,
+    "watchers": 0,
+    "open_issues": 179,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -40,10 +40,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.36,
-  "rank_in_category": 95,
+  "composite_score": 0.3796,
+  "rank_in_category": 72,
   "discovered_via": "auto",
-  "first_seen_at": "2026-11-21T20:35:44.397872Z",
-  "last_refreshed_at": "2026-12-06T23:32:12.075460Z",
-  "consecutive_refresh_failures": 17
+  "first_seen_at": "2026-12-11T07:04:36.328649Z",
+  "last_refreshed_at": "2026-12-11T07:04:36.328652Z",
+  "consecutive_refresh_failures": 0
 }

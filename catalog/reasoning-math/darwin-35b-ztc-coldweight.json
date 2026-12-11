@@ -1,0 +1,62 @@
+{
+  "slug": "darwin-35b-ztc-coldweight",
+  "name": "Darwin-35B-ZTC-ColdWeight",
+  "tagline": "FINAL-Bench/Darwin-35B-ZTC-ColdWeight — text-generation",
+  "category": "reasoning-math",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "qwen4_moe",
+    "image-text-to-text",
+    "darwin",
+    "darwin-family",
+    "ztc",
+    "zero-token-confidence",
+    "coldweight",
+    "final-bench"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "FINAL-Bench",
+    "url": "https://huggingface.co/FINAL-Bench"
+  },
+  "source": {
+    "primary": "huggingface",
+    "github": null,
+    "huggingface": "FINAL-Bench/Darwin-35B-ZTC-ColdWeight",
+    "homepage": null
+  },
+  "license": "apache-2.0",
+  "metrics": {
+    "stars": 22,
+    "downloads_30d": 237,
+    "last_commit_at": "2026-12-10T04:19:30Z",
+    "first_commit_at": "2026-12-09T06:18:35Z",
+    "forks": null,
+    "watchers": null,
+    "open_issues": null,
+    "archived": null,
+    "is_fork": null,
+    "is_template": null,
+    "library_name": "transformers",
+    "pipeline_tag": "text-generation",
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "transformers"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3529,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:14:00.206093Z",
+  "last_refreshed_at": "2026-12-11T07:14:00.206095Z",
+  "consecutive_refresh_failures": 0
+}

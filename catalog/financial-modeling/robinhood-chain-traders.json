@@ -1,17 +1,19 @@
 {
   "slug": "robinhood-chain-traders",
   "name": "robinhood-chain-traders",
-  "tagline": "Autonomous agents that trade Robinhood Chain memecoins and watch Stock Token premiums, with risk caps and a dashboard.",
+  "tagline": "Autonomous trading agents for Robinhood Chain (chain ID 4663): a TypeScript fleet that trades NOXA and Odyssey memecoins and watches Stock Token premiums, with risk caps, kill switch, paper mode by de",
   "category": "financial-modeling",
   "tags": [
-    "autonomous-agents",
+    "ai-agents",
+    "chainlink",
     "claude-code-plugin",
+    "evm",
+    "hoodchain",
     "memecoin",
+    "noxa",
+    "paper-trading",
     "robinhood-chain",
-    "stock-tokens",
-    "trading-agent",
-    "typescript",
-    "viem"
+    "stock-tokens"
   ],
   "author": {
     "type": "user",
@@ -28,7 +30,7 @@
   "metrics": {
     "stars": 8,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-09T18:27:02Z",
+    "last_commit_at": "2026-12-10T10:45:00Z",
     "first_commit_at": "2026-07-12T11:36:04Z",
     "forks": 0,
     "watchers": 0,
@@ -49,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3636,
+  "composite_score": 0.363,
   "rank_in_category": 114,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T20:28:44.471245Z",
-  "last_refreshed_at": "2026-12-10T04:19:23.522983Z",
+  "last_refreshed_at": "2026-12-11T06:44:26.985000Z",
   "consecutive_refresh_failures": 0
 }

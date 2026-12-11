@@ -1,0 +1,59 @@
+{
+  "slug": "porter",
+  "name": "porter",
+  "tagline": "Porter · 司门 — Self-hosted AI customer support backend with FastAPI, OpenAI, ChromaDB RAG, Redis session cache, and Strapi knowledge sync.",
+  "category": "customer-support",
+  "tags": [
+    "ai-customer-support",
+    "chromadb",
+    "fastapi",
+    "llm",
+    "openai",
+    "python",
+    "rag",
+    "redis",
+    "strapi"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "GavinWu326",
+    "url": "https://github.com/GavinWu326"
+  },
+  "source": {
+    "primary": "github",
+    "github": "GavinWu326/porter",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T07:27:33Z",
+    "first_commit_at": "2025-07-09T03:41:53Z",
+    "forks": 1,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4226,
+  "rank_in_category": 92,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T06:53:44.980188Z",
+  "last_refreshed_at": "2026-12-11T06:53:44.980191Z",
+  "consecutive_refresh_failures": 0
+}

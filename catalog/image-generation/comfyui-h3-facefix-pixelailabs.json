@@ -1,0 +1,56 @@
+{
+  "slug": "comfyui-h3-facefix-pixelailabs",
+  "name": "ComfyUI-H3-FaceFix-PixelAILabs",
+  "tagline": "Fix melted, blurry far faces in MiniMax H3 videos in ComfyUI. No re-render, original audio kept. Workflow + H3 Face Size Fade node by PixelAI Labs.",
+  "category": "image-generation",
+  "tags": [
+    "ai-video",
+    "comfyui",
+    "comfyui-nodes",
+    "comfyui-workflow",
+    "face-restoration",
+    "minimax-h3"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Pixelailabs",
+    "url": "https://github.com/Pixelailabs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Pixelailabs/ComfyUI-H3-FaceFix-PixelAILabs",
+    "huggingface": null,
+    "homepage": "https://pixelailabs.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 140,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-19T17:12:56Z",
+    "first_commit_at": "2026-11-19T17:10:41Z",
+    "forks": 11,
+    "watchers": 1,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2795,
+  "rank_in_category": 80,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:02:51.975761Z",
+  "last_refreshed_at": "2026-12-11T07:02:51.975764Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "benbalter-github-com",
+  "name": "benbalter.github.com",
+  "tagline": "Source for ben.balter.com, Ben Balter's blog on open source, remote work, and GitHub. Built with Astro on Cloudflare",
+  "category": "web-dev",
+  "tags": [
+    "astro",
+    "blog",
+    "personal-website",
+    "tailwindcss"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "benbalter",
+    "url": "https://github.com/benbalter"
+  },
+  "source": {
+    "primary": "github",
+    "github": "benbalter/benbalter.github.com",
+    "huggingface": null,
+    "homepage": "https://ben.balter.com/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 160,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T23:50:09Z",
+    "first_commit_at": "2012-08-18T19:28:30Z",
+    "forks": 261,
+    "watchers": 20,
+    "open_issues": 22,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5492,
+  "rank_in_category": 53,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:02:07.529424Z",
+  "last_refreshed_at": "2026-12-11T07:02:07.529427Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "fish-audio-hermes",
+  "name": "fish-audio-hermes",
+  "tagline": "Your Hermes agent speaks and listens with Fish Audio: expressive voices in 80+ languages, voice design, live dictation.",
+  "category": "audio-speech",
+  "tags": [
+    "ai-agent",
+    "fish-audio",
+    "hermes",
+    "hermes-agent",
+    "hermes-plugin",
+    "speech-to-text",
+    "stt",
+    "text-to-speech",
+    "tts",
+    "voice-cloning"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "fishaudio",
+    "url": "https://github.com/fishaudio"
+  },
+  "source": {
+    "primary": "github",
+    "github": "fishaudio/fish-audio-hermes",
+    "huggingface": null,
+    "homepage": "https://fish.audio/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 361,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-05T17:00:53Z",
+    "first_commit_at": "2026-10-05T05:15:50Z",
+    "forks": 6,
+    "watchers": 1,
+    "open_issues": 16,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4632,
+  "rank_in_category": 53,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:10:48.645702Z",
+  "last_refreshed_at": "2026-12-11T07:10:48.645706Z",
+  "consecutive_refresh_failures": 0
+}

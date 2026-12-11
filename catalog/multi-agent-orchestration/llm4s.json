@@ -1,0 +1,63 @@
+{
+  "slug": "llm4s",
+  "name": "llm4s",
+  "tagline": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agents",
+    "ai-agents",
+    "anthropic",
+    "gemini",
+    "generative-ai",
+    "java",
+    "jvm",
+    "kotlin",
+    "large-language-models",
+    "llm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "llm4s",
+    "url": "https://github.com/llm4s"
+  },
+  "source": {
+    "primary": "github",
+    "github": "llm4s/llm4s",
+    "huggingface": null,
+    "homepage": "https://llm4s.org/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 290,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T18:30:32Z",
+    "first_commit_at": "2025-01-29T19:01:56Z",
+    "forks": 168,
+    "watchers": 1,
+    "open_issues": 169,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4657,
+  "rank_in_category": 31,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:00:46.454352Z",
+  "last_refreshed_at": "2026-12-11T07:00:46.454356Z",
+  "consecutive_refresh_failures": 0
+}

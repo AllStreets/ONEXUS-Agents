@@ -1,0 +1,60 @@
+{
+  "slug": "dsh-plugin-xiaomi-mimo-tts",
+  "name": "dsh-plugin-xiaomi-mimo-tts",
+  "tagline": "音色工坊 · 给 DSH 换副百变好嗓子！支持小米 MiMo / 豆包 / Breeze / DeepSeek / 本地 MOSS 10+ 语音引擎，流式朗读、实时字幕响应球、多角色录音棚 (/director 有声剧) 及桌宠/听书/QQ Bot/AI Passport 联动",
+  "category": "audio-speech",
+  "tags": [
+    "asr",
+    "audiobook",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "doubao",
+    "dsh",
+    "dsh-plugin",
+    "text-to-speech",
+    "tts",
+    "voice-studio"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ppy-web",
+    "url": "https://github.com/ppy-web"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ppy-web/dsh-plugin-xiaomi-mimo-tts",
+    "huggingface": null,
+    "homepage": "https://ppy-web.github.io/dsh-plugin-xiaomi-mimo-tts/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 78,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T06:27:13Z",
+    "first_commit_at": "2026-08-20T09:03:34Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4418,
+  "rank_in_category": 59,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:11:31.426231Z",
+  "last_refreshed_at": "2026-12-11T07:11:31.426235Z",
+  "consecutive_refresh_failures": 0
+}

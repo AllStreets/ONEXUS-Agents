@@ -1,0 +1,60 @@
+{
+  "slug": "duplexjev",
+  "name": "duplexjev",
+  "tagline": "DuplexJev v2.0 (27B, Apache-2.0): speech decision models for full-duplex voice agents. Typed single-token readout from raw speech, served with vLLM.",
+  "category": "audio-speech",
+  "tags": [
+    "full-duplex",
+    "icassp2027",
+    "paralinguistics",
+    "qwen3",
+    "qwen3-vl",
+    "speech",
+    "speech-llm",
+    "spoken-dialogue",
+    "turn-taking",
+    "ultravox"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "adventists-ai",
+    "url": "https://github.com/adventists-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "adventists-ai/duplexjev",
+    "huggingface": null,
+    "homepage": "https://huggingface.co/adventists-ai/DuplexJev-27B"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 185,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T05:15:16Z",
+    "first_commit_at": "2026-09-23T10:48:44Z",
+    "forks": 7,
+    "watchers": 2,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4599,
+  "rank_in_category": 54,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:13:09.052389Z",
+  "last_refreshed_at": "2026-12-11T07:13:09.052392Z",
+  "consecutive_refresh_failures": 0
+}

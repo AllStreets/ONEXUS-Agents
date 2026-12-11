@@ -1,19 +1,19 @@
 {
   "slug": "seedance-2-5-api",
   "name": "Seedance-2.5-API",
-  "tagline": "Python wrapper for ByteDance's Seedance 2.5 API — Text-to-Video, Image-to-Video, realistic human faces, native 4K, consistent character generation.",
+  "tagline": "Seedance 3.0 API & Seedance 3 API updates. Uncensored Seedance 2.5 API: Python SDK for ByteDance Seedance 2.5 and Flash, with Spicy relaxed-moderation routes for text/image-to-video, references, edit,",
   "category": "video-generation",
   "tags": [
-    "ai-video",
     "ai-video-generation",
     "bytedance",
     "bytedance-seedance",
-    "generative-ai",
     "image-to-video-api",
+    "mcp-server",
     "muapi",
-    "python-api-wrapper",
-    "python-sdk",
-    "seedance-2-5"
+    "seedance",
+    "seedance-2-5",
+    "seedance-2-5-api",
+    "seedance-2-5-flash"
   ],
   "author": {
     "type": "org",
@@ -28,24 +28,24 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 510,
+    "stars": 523,
     "downloads_30d": null,
-    "last_commit_at": "2026-10-06T21:47:20Z",
+    "last_commit_at": "2026-11-30T07:33:42Z",
     "first_commit_at": "2023-06-07T14:26:34Z",
-    "forks": 68,
+    "forks": 74,
     "watchers": 10,
-    "open_issues": 0,
+    "open_issues": 1,
     "archived": false,
     "is_fork": false,
     "is_template": false,
     "library_name": null,
     "pipeline_tag": null,
-    "contributors_count": 1,
-    "releases_total": 0,
+    "contributors_count": null,
+    "releases_total": null,
     "latest_release_at": null,
-    "commits_90d": 8,
-    "has_ci": false,
-    "readme_length": 27041,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
     "frameworks": [
       "mcp"
     ]
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4348,
-  "rank_in_category": 18,
+  "composite_score": 0.4907,
+  "rank_in_category": 12,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-25T14:29:37.893420Z",
-  "last_refreshed_at": "2026-11-22T22:37:45.684166Z",
-  "consecutive_refresh_failures": 27
+  "last_refreshed_at": "2026-12-11T07:07:20.224314Z",
+  "consecutive_refresh_failures": 0
 }

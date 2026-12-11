@@ -1,0 +1,60 @@
+{
+  "slug": "rvoip",
+  "name": "rvoip",
+  "tagline": "Open-source Rust SIP/VoIP stack: SIP, WebRTC, SRTP and AI voice agents behind one API. RFC 7502-benchmarked.",
+  "category": "audio-speech",
+  "tags": [
+    "ai-agents",
+    "real-time-communication",
+    "rfc7502",
+    "rtp",
+    "rust",
+    "sbc",
+    "sip",
+    "srtp",
+    "telephony",
+    "voice-ai"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "eisenzopf",
+    "url": "https://github.com/eisenzopf"
+  },
+  "source": {
+    "primary": "github",
+    "github": "eisenzopf/rvoip",
+    "huggingface": null,
+    "homepage": "https://crates.io/crates/rvoip"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 646,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T07:06:08Z",
+    "first_commit_at": "2025-04-01T01:10:55Z",
+    "forks": 59,
+    "watchers": 10,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5558,
+  "rank_in_category": 20,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:12:59.616770Z",
+  "last_refreshed_at": "2026-12-11T07:12:59.616773Z",
+  "consecutive_refresh_failures": 0
+}
