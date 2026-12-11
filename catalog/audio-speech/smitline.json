@@ -1,0 +1,62 @@
+{
+  "slug": "smitline",
+  "name": "smitline",
+  "tagline": "Make phone calls and join Zoom, Microsoft Teams and Google Meet meetings from any AI agent. Open source and self-hosted, or use the hosted version (beta) at www.smitline.com",
+  "category": "audio-speech",
+  "tags": [
+    "ai-agents",
+    "google-meet",
+    "mcp",
+    "mcp-server",
+    "meeting-bot",
+    "microsoft-teams",
+    "model-context-protocol",
+    "openai",
+    "phone-calls",
+    "self-hosted"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "kaelorlabs",
+    "url": "https://github.com/kaelorlabs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "kaelorlabs/smitline",
+    "huggingface": null,
+    "homepage": "https://smitline.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 173,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T19:54:22Z",
+    "first_commit_at": "2026-09-12T17:06:06Z",
+    "forks": 21,
+    "watchers": 2,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5418,
+  "rank_in_category": 25,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:10:18.986784Z",
+  "last_refreshed_at": "2026-12-11T07:10:18.986787Z",
+  "consecutive_refresh_failures": 0
+}

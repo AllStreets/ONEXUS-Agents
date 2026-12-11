@@ -1,55 +1,54 @@
 {
   "slug": "comfyui-workflow",
-  "name": "comfyui-workflow",
-  "tagline": "comfyui工作流分享，提供deepseek、AI绘画、AI换脸、老照片修复、AI写真、AI设计、AI动漫、flux等comfyui workflow，更多工作流可以关注我的小程序《AI图工厂》。",
+  "name": "comfyUI-workflow",
+  "tagline": "精选 ComfyUI 工作流，覆盖 AI 生图、换脸、动画、修复、电商、室内设计等主流场景。",
   "category": "image-generation",
   "tags": [
-    "ai",
     "comfyui",
     "comfyui-workflow",
-    "deepseek",
-    "flux"
+    "generative-art",
+    "image-generation"
   ],
   "author": {
     "type": "user",
-    "handle": "ai-rich",
-    "url": "https://github.com/ai-rich"
+    "handle": "Leo0426",
+    "url": "https://github.com/Leo0426"
   },
   "source": {
     "primary": "github",
-    "github": "ai-rich/comfyui-workflow",
+    "github": "Leo0426/comfyUI-workflow",
     "huggingface": null,
-    "homepage": "https://comfyui.aitgc.cn/"
+    "homepage": null
   },
-  "license": "Unknown",
+  "license": "MIT",
   "metrics": {
-    "stars": 186,
+    "stars": 232,
     "downloads_30d": null,
-    "last_commit_at": "2025-07-08T12:31:27Z",
-    "first_commit_at": "2024-12-28T12:20:55Z",
-    "forks": 51,
-    "watchers": 1,
-    "open_issues": 1,
+    "last_commit_at": "2026-06-22T14:50:59Z",
+    "first_commit_at": "2026-06-22T14:48:49Z",
+    "forks": 36,
+    "watchers": 11,
+    "open_issues": 2,
     "archived": false,
     "is_fork": false,
     "is_template": false,
     "library_name": null,
     "pipeline_tag": null,
-    "contributors_count": 2,
-    "releases_total": 0,
+    "contributors_count": null,
+    "releases_total": null,
     "latest_release_at": null,
-    "commits_90d": 0,
-    "has_ci": false,
-    "readme_length": 175,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
     "frameworks": []
   },
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.233,
-  "rank_in_category": 113,
+  "composite_score": 0.2362,
+  "rank_in_category": 117,
   "discovered_via": "auto",
-  "first_seen_at": "2026-08-25T14:25:38.884929Z",
-  "last_refreshed_at": "2026-12-06T23:30:01.901709Z",
-  "consecutive_refresh_failures": 17
+  "first_seen_at": "2026-12-11T07:02:39.501905Z",
+  "last_refreshed_at": "2026-12-11T07:02:39.501908Z",
+  "consecutive_refresh_failures": 0
 }

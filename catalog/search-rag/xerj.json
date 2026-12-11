@@ -1,0 +1,62 @@
+{
+  "slug": "xerj",
+  "name": "xerj",
+  "tagline": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory a",
+  "category": "search-rag",
+  "tags": [
+    "agent-memory",
+    "ai-agents",
+    "bm25",
+    "claude-code",
+    "cli",
+    "code-search",
+    "cursor",
+    "database",
+    "elasticsearch",
+    "full-text-search"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "xerj-org",
+    "url": "https://github.com/xerj-org"
+  },
+  "source": {
+    "primary": "github",
+    "github": "xerj-org/xerj",
+    "huggingface": null,
+    "homepage": "https://xerj.org/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 26891,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T06:54:12Z",
+    "first_commit_at": "2026-06-30T04:45:57Z",
+    "forks": 1400,
+    "watchers": 201,
+    "open_issues": 145,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4828,
+  "rank_in_category": 9,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T06:54:44.281902Z",
+  "last_refreshed_at": "2026-12-11T06:54:44.281906Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "telegramhelper",
+  "name": "TelegramHelper",
+  "tagline": "Персональный AI-ассистент для Telegram: userbot + control bot с агентом, понимающим голос и свободный текст. SQLite FTS5, Qdrant, Whisper, OpenAI/Gemini.",
+  "category": "audio-speech",
+  "tags": [],
+  "author": {
+    "type": "user",
+    "handle": "Magerko",
+    "url": "https://github.com/Magerko"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Magerko/TelegramHelper",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 79,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-28T18:36:51Z",
+    "first_commit_at": "2026-05-09T16:53:17Z",
+    "forks": 11,
+    "watchers": 2,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4183,
+  "rank_in_category": 66,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:11:51.641637Z",
+  "last_refreshed_at": "2026-12-11T07:11:51.641641Z",
+  "consecutive_refresh_failures": 0
+}

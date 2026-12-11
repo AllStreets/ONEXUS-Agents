@@ -1,0 +1,60 @@
+{
+  "slug": "final-bench-darwin-35b-ztc-coldweight-gguf",
+  "name": "FINAL-Bench_Darwin-35B-ZTC-ColdWeight-GGUF",
+  "tagline": "bartowski/FINAL-Bench_Darwin-35B-ZTC-ColdWeight-GGUF — image-text-to-text",
+  "category": "reasoning-math",
+  "tags": [
+    "gguf",
+    "darwin",
+    "darwin-family",
+    "ztc",
+    "zero-token-confidence",
+    "coldweight",
+    "final-bench",
+    "vidraft",
+    "qwen4",
+    "qwen"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "bartowski",
+    "url": "https://huggingface.co/bartowski"
+  },
+  "source": {
+    "primary": "huggingface",
+    "github": null,
+    "huggingface": "bartowski/FINAL-Bench_Darwin-35B-ZTC-ColdWeight-GGUF",
+    "homepage": null
+  },
+  "license": "apache-2.0",
+  "metrics": {
+    "stars": 2,
+    "downloads_30d": 45439,
+    "last_commit_at": "2026-12-09T20:22:36Z",
+    "first_commit_at": "2026-12-09T19:19:33Z",
+    "forks": null,
+    "watchers": null,
+    "open_issues": null,
+    "archived": null,
+    "is_fork": null,
+    "is_template": null,
+    "library_name": null,
+    "pipeline_tag": "image-text-to-text",
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3397,
+  "rank_in_category": 6,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:13:59.597700Z",
+  "last_refreshed_at": "2026-12-11T07:13:59.597704Z",
+  "consecutive_refresh_failures": 0
+}

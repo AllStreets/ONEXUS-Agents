@@ -1,0 +1,62 @@
+{
+  "slug": "openshorts",
+  "name": "openshorts",
+  "tagline": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU spee",
+  "category": "video-generation",
+  "tags": [
+    "agent-skills",
+    "ai-clip-generator",
+    "ai-clipping",
+    "ai-video-editor",
+    "auto-reframe",
+    "clip-generator",
+    "mcp-server",
+    "open-source",
+    "opus-clip-alternative",
+    "podcast-clips"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "mutonby",
+    "url": "https://github.com/mutonby"
+  },
+  "source": {
+    "primary": "github",
+    "github": "mutonby/openshorts",
+    "huggingface": null,
+    "homepage": "https://www.openshorts.app/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 10445,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T21:55:51Z",
+    "first_commit_at": "2025-08-19T09:47:53Z",
+    "forks": 2228,
+    "watchers": 69,
+    "open_issues": 45,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.545,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:07:01.298109Z",
+  "last_refreshed_at": "2026-12-11T07:07:01.298112Z",
+  "consecutive_refresh_failures": 0
+}

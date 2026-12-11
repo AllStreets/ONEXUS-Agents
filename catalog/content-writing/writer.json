@@ -1,19 +1,19 @@
 {
   "slug": "writer",
   "name": "Writer",
-  "tagline": "专为网文作家与长篇创作者打造的本地优先 AI 写作 Agent 工作台 —— 直连九大 AI 订阅账号、五大创作空间、百万字长篇记忆防剧透、6 角色编剧室与 Diff 可审阅改稿",
+  "tagline": "专为网文作家与长篇创作者打造的本地优先 AI 写作 Agent 工作台（Windows + Android 双端 WebDAV 同步）—— 九大订阅直连、76+ 免费专家技能、八百章记忆防剧透、四大工坊与 Diff 审阅改稿｜QQ 交流群：1138597895",
   "category": "content-writing",
   "tags": [
     "ai-agent",
     "ai-writing",
+    "android",
     "creative-writing",
     "deepseek",
     "electron",
     "llm",
     "local-first",
     "mcp",
-    "multi-agent",
-    "novel-writing"
+    "multi-agent"
   ],
   "author": {
     "type": "user",
@@ -28,11 +28,11 @@
   },
   "license": "NOASSERTION",
   "metrics": {
-    "stars": 6,
+    "stars": 19,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-29T16:31:25Z",
+    "last_commit_at": "2026-12-07T17:58:30Z",
     "first_commit_at": "2026-11-24T19:54:21Z",
-    "forks": 0,
+    "forks": 2,
     "watchers": 0,
     "open_issues": 0,
     "archived": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4033,
-  "rank_in_category": 40,
+  "composite_score": 0.4393,
+  "rank_in_category": 30,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-02T12:14:58.494576Z",
-  "last_refreshed_at": "2026-12-02T12:14:58.494580Z",
-  "consecutive_refresh_failures": 7
+  "last_refreshed_at": "2026-12-11T06:57:18.964783Z",
+  "consecutive_refresh_failures": 0
 }

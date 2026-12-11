@@ -1,0 +1,55 @@
+{
+  "slug": "dojo-video-agent",
+  "name": "dojo-video-agent",
+  "tagline": "Open-source video editor where you and an AI agent work on the same timeline. Run locally, bring your own model keys. Powered by Dojo Video Engine.",
+  "category": "video-generation",
+  "tags": [
+    "ai-agent",
+    "local-first",
+    "mit-license",
+    "typescript",
+    "video-editor"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "PansaLegrand",
+    "url": "https://github.com/PansaLegrand"
+  },
+  "source": {
+    "primary": "github",
+    "github": "PansaLegrand/dojo-video-agent",
+    "huggingface": null,
+    "homepage": "https://github.com/PansaLegrand/dojo-video-engine"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 177,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-03T23:07:08Z",
+    "first_commit_at": "2026-10-30T15:54:39Z",
+    "forks": 1,
+    "watchers": 1,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3309,
+  "rank_in_category": 62,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:07:41.102785Z",
+  "last_refreshed_at": "2026-12-11T07:07:41.102788Z",
+  "consecutive_refresh_failures": 0
+}

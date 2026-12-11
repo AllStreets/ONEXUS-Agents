@@ -1,7 +1,7 @@
 {
   "slug": "claude-command-center",
   "name": "claude-command-center",
-  "tagline": "CCC puts coding agents on call for your product. Bugs and the tickets you hand off go into a queue that worker agents fix. Real decisions reach you by message. Preview.",
+  "tagline": "Run Claude Code, Codex and every coding agent from one local IDE, then put them on call: bugs go into a queue that worker agents fix, and only real decisions reach you by message.",
   "category": "customer-support",
   "tags": [
     "agent-orchestration",
@@ -24,17 +24,17 @@
     "primary": "github",
     "github": "amirfish1/claude-command-center",
     "huggingface": null,
-    "homepage": "https://ccc.amirfish.ai/"
+    "homepage": "https://getccc.dev/"
   },
   "license": "NOASSERTION",
   "metrics": {
-    "stars": 224,
+    "stars": 229,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-02T07:59:33Z",
+    "last_commit_at": "2026-12-11T02:34:46Z",
     "first_commit_at": "2026-04-13T15:45:37Z",
     "forks": 35,
     "watchers": 2,
-    "open_issues": 5,
+    "open_issues": 3,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5409,
-  "rank_in_category": 46,
+  "composite_score": 0.5528,
+  "rank_in_category": 44,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T20:41:28.039783Z",
-  "last_refreshed_at": "2026-12-02T12:10:18.221887Z",
-  "consecutive_refresh_failures": 7
+  "last_refreshed_at": "2026-12-11T06:53:03.323973Z",
+  "consecutive_refresh_failures": 0
 }

@@ -1,7 +1,7 @@
 {
   "slug": "sana",
   "name": "Sana",
-  "tagline": "SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, and World Modeling",
+  "tagline": "SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics ",
   "category": "video-generation",
   "tags": [
     "diffusion",
@@ -10,10 +10,10 @@
     "nvfp4",
     "pytorch",
     "reinforcement-learning",
+    "robotics",
     "sana",
     "streaming-video",
-    "system-algorithm-deisgn",
-    "text-to-image-generation"
+    "system-algorithm-deisgn"
   ],
   "author": {
     "type": "org",
@@ -28,24 +28,24 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 9814,
+    "stars": 10021,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-10T07:19:02Z",
+    "last_commit_at": "2026-12-11T03:05:46Z",
     "first_commit_at": "2024-10-21T09:35:40Z",
-    "forks": 803,
-    "watchers": 96,
+    "forks": 828,
+    "watchers": 95,
     "open_issues": 145,
     "archived": false,
     "is_fork": false,
     "is_template": false,
     "library_name": null,
     "pipeline_tag": null,
-    "contributors_count": 27,
-    "releases_total": 4,
-    "latest_release_at": "2026-10-11T10:14:51Z",
-    "commits_90d": 25,
-    "has_ci": true,
-    "readme_length": 34556,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
     "frameworks": [
       "transformers"
     ]
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4783,
+  "composite_score": 0.505,
   "rank_in_category": 9,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-25T14:29:23.310476Z",
-  "last_refreshed_at": "2026-11-22T22:37:24.189246Z",
-  "consecutive_refresh_failures": 27
+  "last_refreshed_at": "2026-12-11T07:07:01.958143Z",
+  "consecutive_refresh_failures": 0
 }

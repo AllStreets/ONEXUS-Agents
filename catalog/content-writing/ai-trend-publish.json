@@ -1,0 +1,52 @@
+{
+  "slug": "ai-trend-publish",
+  "name": "ai-trend-publish",
+  "tagline": "Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing.",
+  "category": "content-writing",
+  "tags": [
+    "ai",
+    "weixin"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "liyown",
+    "url": "https://github.com/liyown"
+  },
+  "source": {
+    "primary": "github",
+    "github": "liyown/ai-trend-publish",
+    "huggingface": null,
+    "homepage": "https://liyown.github.io/ai-trend-publish/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 3282,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-06T05:58:09Z",
+    "first_commit_at": "2025-01-13T12:39:24Z",
+    "forks": 461,
+    "watchers": 22,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5824,
+  "rank_in_category": 8,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T06:36:02.262453Z",
+  "last_refreshed_at": "2026-12-11T06:36:02.262456Z",
+  "consecutive_refresh_failures": 0
+}

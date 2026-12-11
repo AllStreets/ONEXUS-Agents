@@ -1,0 +1,60 @@
+{
+  "slug": "rexone-core",
+  "name": "rexone-core",
+  "tagline": "Battle-hardened Rails 8 API foundation with Devise JWT, IAM/RBAC, Stripe subscriptions, Solid Queue workers, Action Cable WebSockets, DeepSeek AI, Monitoring Dashboards and client telemetry.",
+  "category": "web-dev",
+  "tags": [
+    "clean-architecture",
+    "deepseek-ai",
+    "devise-jwt",
+    "docker",
+    "full-stack",
+    "garage-s3",
+    "internationalization",
+    "monitoring",
+    "onesignal",
+    "postgresql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "rex-9",
+    "url": "https://github.com/rex-9"
+  },
+  "source": {
+    "primary": "github",
+    "github": "rex-9/rexone-core",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 15,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T04:51:23Z",
+    "first_commit_at": "2024-09-28T08:17:08Z",
+    "forks": 5,
+    "watchers": 1,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4525,
+  "rank_in_category": 106,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T06:50:40.426356Z",
+  "last_refreshed_at": "2026-12-11T06:50:40.426360Z",
+  "consecutive_refresh_failures": 0
+}

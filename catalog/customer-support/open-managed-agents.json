@@ -1,0 +1,55 @@
+{
+  "slug": "open-managed-agents",
+  "name": "open-managed-agents",
+  "tagline": "Open Source version of Claude Managed Agents. Anthropic SDK compatible.  Supports agents, sessions, environments, files, memory stores, skills, deployments, message batches, vaults, and webhooks.",
+  "category": "customer-support",
+  "tags": [
+    "ai-agents",
+    "claude",
+    "managed-agents"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "superduck-ai",
+    "url": "https://github.com/superduck-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "superduck-ai/open-managed-agents",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 48,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T01:29:40Z",
+    "first_commit_at": "2026-07-06T06:12:53Z",
+    "forks": 15,
+    "watchers": 0,
+    "open_issues": 105,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.536,
+  "rank_in_category": 49,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T06:54:12.872854Z",
+  "last_refreshed_at": "2026-12-11T06:54:12.872857Z",
+  "consecutive_refresh_failures": 0
+}

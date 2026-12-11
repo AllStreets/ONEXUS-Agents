@@ -1,0 +1,62 @@
+{
+  "slug": "reelflow",
+  "name": "ReelFlow",
+  "tagline": "Official douyin-open-cli GUI & Local AI Short-Video Factory + 11 MCP Tools | 抖音官方 CLI 可视化工作台：抖音/小红书/B站/快手/TikTok/视频号多平台发布、官方提逐字稿、AI 爆款拆解、直播 9:16 高光切片与 Claude/Cursor MCP",
+  "category": "video-generation",
+  "tags": [
+    "ai-agent",
+    "ai-video",
+    "bilibili",
+    "douyin",
+    "douyin-cli",
+    "douyin-open-cli",
+    "douyin-publish",
+    "fastapi",
+    "ffmpeg",
+    "local-first"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "pddamq",
+    "url": "https://github.com/pddamq"
+  },
+  "source": {
+    "primary": "github",
+    "github": "pddamq/ReelFlow",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 128,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-06T11:37:00Z",
+    "first_commit_at": "2026-12-04T02:52:30Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3817,
+  "rank_in_category": 46,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:08:58.840269Z",
+  "last_refreshed_at": "2026-12-11T07:08:58.840272Z",
+  "consecutive_refresh_failures": 0
+}

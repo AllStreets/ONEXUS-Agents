@@ -1,7 +1,7 @@
 {
   "slug": "open-generative-ai",
   "name": "Open-Generative-AI",
-  "tagline": "Uncensored Open-source alternative to AI video platforms — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+  "tagline": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
   "category": "image-generation",
   "tags": [
     "ai-image-generation",
@@ -12,8 +12,8 @@
     "invideo-alternative",
     "kling-ai",
     "lipsync",
-    "litellm-alternative",
-    "midjourney-alternative"
+    "midjourney-alternative",
+    "open-source"
   ],
   "author": {
     "type": "user",
@@ -28,33 +28,33 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 35638,
+    "stars": 38542,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-21T12:26:02Z",
+    "last_commit_at": "2026-12-10T11:52:33Z",
     "first_commit_at": "2026-02-09T20:36:16Z",
-    "forks": 6844,
-    "watchers": 282,
-    "open_issues": 25,
+    "forks": 7383,
+    "watchers": 305,
+    "open_issues": 33,
     "archived": false,
     "is_fork": false,
     "is_template": false,
     "library_name": null,
     "pipeline_tag": null,
-    "contributors_count": 26,
-    "releases_total": 14,
-    "latest_release_at": "2026-12-01T06:45:20Z",
-    "commits_90d": 127,
-    "has_ci": false,
-    "readme_length": 39023,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
     "frameworks": []
   },
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4215,
-  "rank_in_category": 7,
+  "composite_score": 0.4397,
+  "rank_in_category": 8,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-25T14:26:32.284602Z",
-  "last_refreshed_at": "2026-12-06T23:31:22.141077Z",
-  "consecutive_refresh_failures": 17
+  "last_refreshed_at": "2026-12-11T07:03:41.418181Z",
+  "consecutive_refresh_failures": 0
 }

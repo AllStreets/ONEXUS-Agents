@@ -24,7 +24,7 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 22,
+    "stars": 24,
     "downloads_30d": null,
     "last_commit_at": "2026-11-12T16:44:40Z",
     "first_commit_at": "2026-08-19T16:37:15Z",
@@ -36,12 +36,12 @@
     "is_template": false,
     "library_name": null,
     "pipeline_tag": null,
-    "contributors_count": 1,
-    "releases_total": 2,
-    "latest_release_at": "2026-08-20T11:23:08Z",
-    "commits_90d": 0,
-    "has_ci": true,
-    "readme_length": 17007,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
     "frameworks": [
       "mcp"
     ]
@@ -49,10 +49,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4451,
-  "rank_in_category": 30,
+  "composite_score": 0.4453,
+  "rank_in_category": 29,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-25T14:24:41.292685Z",
-  "last_refreshed_at": "2026-12-06T23:29:12.479896Z",
-  "consecutive_refresh_failures": 17
+  "last_refreshed_at": "2026-12-11T07:01:29.885915Z",
+  "consecutive_refresh_failures": 0
 }

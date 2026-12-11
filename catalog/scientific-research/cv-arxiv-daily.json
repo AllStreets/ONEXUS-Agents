@@ -1,28 +1,39 @@
 {
   "slug": "cv-arxiv-daily",
   "name": "cv-arxiv-daily",
-  "tagline": "Automatically update arXiv papers about SOT & VLT,  Multi-modal Learning, LLM and Video Understanding using Github Actions.",
+  "tagline": "🎓Automatically Update CV Papers Daily using Github Actions",
   "category": "scientific-research",
-  "tags": [],
+  "tags": [
+    "3d-reconstruction",
+    "arxiv",
+    "cv",
+    "deep-learning",
+    "image-matching",
+    "lidar",
+    "localization",
+    "mapping",
+    "nerf",
+    "paper"
+  ],
   "author": {
     "type": "user",
-    "handle": "Xuchen-Li",
-    "url": "https://github.com/Xuchen-Li"
+    "handle": "Vincentqyw",
+    "url": "https://github.com/Vincentqyw"
   },
   "source": {
     "primary": "github",
-    "github": "Xuchen-Li/cv-arxiv-daily",
+    "github": "Vincentqyw/cv-arxiv-daily",
     "huggingface": null,
-    "homepage": "https://xuchen-li.github.io/cv-arxiv-daily/"
+    "homepage": "https://papers.vincentqin.tech/"
   },
-  "license": "Unknown",
+  "license": "Apache-2.0",
   "metrics": {
-    "stars": 48,
+    "stars": 1525,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-07T21:49:23Z",
-    "first_commit_at": "2024-02-07T09:26:14Z",
-    "forks": 6,
-    "watchers": 3,
+    "last_commit_at": "2026-12-07T22:14:06Z",
+    "first_commit_at": "2021-10-08T14:52:11Z",
+    "forks": 569,
+    "watchers": 46,
     "open_issues": 1,
     "archived": false,
     "is_fork": false,
@@ -40,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5275,
-  "rank_in_category": 35,
+  "composite_score": 0.6677,
+  "rank_in_category": 9,
   "discovered_via": "auto",
-  "first_seen_at": "2026-10-22T18:25:58.599946Z",
-  "last_refreshed_at": "2026-12-10T04:25:32.375724Z",
+  "first_seen_at": "2026-12-11T07:08:24.694800Z",
+  "last_refreshed_at": "2026-12-11T07:08:24.694804Z",
   "consecutive_refresh_failures": 0
 }

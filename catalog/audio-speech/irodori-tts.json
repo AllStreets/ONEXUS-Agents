@@ -1,0 +1,57 @@
+{
+  "slug": "irodori-tts",
+  "name": "Irodori-TTS",
+  "tagline": "A Flow Matching-based Text-to-Speech Model with Emoji-driven Style Control",
+  "category": "audio-speech",
+  "tags": [
+    "diffusion-models",
+    "flow-matching",
+    "python",
+    "speech-synthesis",
+    "text-to-speech",
+    "tts",
+    "voice-cloning"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Aratako",
+    "url": "https://github.com/Aratako"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Aratako/Irodori-TTS",
+    "huggingface": null,
+    "homepage": "https://huggingface.co/collections/Aratako/irodori-tts"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1806,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T12:26:54Z",
+    "first_commit_at": "2026-02-25T14:19:05Z",
+    "forks": 203,
+    "watchers": 17,
+    "open_issues": 21,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5642,
+  "rank_in_category": 19,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:12:25.221856Z",
+  "last_refreshed_at": "2026-12-11T07:12:25.221860Z",
+  "consecutive_refresh_failures": 0
+}

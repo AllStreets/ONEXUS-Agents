@@ -1,0 +1,54 @@
+{
+  "slug": "freevideo",
+  "name": "FreeVideo",
+  "tagline": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
+  "category": "video-generation",
+  "tags": [
+    "diffusion-models",
+    "inference",
+    "minimax-h3",
+    "video-generation"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "FlashML-org",
+    "url": "https://github.com/FlashML-org"
+  },
+  "source": {
+    "primary": "github",
+    "github": "FlashML-org/FreeVideo",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 6198,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T23:39:17Z",
+    "first_commit_at": "2026-10-02T22:20:57Z",
+    "forks": 882,
+    "watchers": 33,
+    "open_issues": 1124,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.439,
+  "rank_in_category": 28,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T07:07:04.624881Z",
+  "last_refreshed_at": "2026-12-11T07:07:04.624885Z",
+  "consecutive_refresh_failures": 0
+}
