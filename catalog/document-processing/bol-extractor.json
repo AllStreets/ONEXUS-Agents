@@ -1,0 +1,56 @@
+{
+  "slug": "bol-extractor",
+  "name": "bol-extractor",
+  "tagline": "Bill of Lading PDF → structured shipment data (JSON + Excel) via LLM document understanding. Privacy-by-design: public repo ships code only, every BOL & output git-ignored. SDD-specced. (Trucking-doma",
+  "category": "document-processing",
+  "tags": [
+    "data-pipeline",
+    "document-understanding",
+    "llm",
+    "logistics",
+    "pdf-extraction",
+    "python"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ArtJack",
+    "url": "https://github.com/ArtJack"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ArtJack/bol-extractor",
+    "huggingface": null,
+    "homepage": "https://artjeck.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 79,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-05T04:59:54Z",
+    "first_commit_at": "2026-05-01T16:16:17Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3832,
+  "rank_in_category": 121,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:41.916005Z",
+  "last_refreshed_at": "2026-12-12T07:17:41.916010Z",
+  "consecutive_refresh_failures": 0
+}

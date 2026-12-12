@@ -1,0 +1,49 @@
+{
+  "slug": "gilfoyle",
+  "name": "gilfoyle",
+  "tagline": "An SRE agent that does what you can't. Queries your observability stack. Finds root causes. Doesn't panic. Doesn't guess. Doesn't care about your feelings. You're welcome.",
+  "category": "devops-sre",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "axiomhq",
+    "url": "https://github.com/axiomhq"
+  },
+  "source": {
+    "primary": "github",
+    "github": "axiomhq/gilfoyle",
+    "huggingface": null,
+    "homepage": "https://gilfoyle.sh/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 218,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-03T14:21:17Z",
+    "first_commit_at": "2026-01-25T13:54:00Z",
+    "forks": 13,
+    "watchers": 2,
+    "open_issues": 17,
+    "archived": true,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1483,
+  "rank_in_category": 255,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:30.625560Z",
+  "last_refreshed_at": "2026-12-12T07:22:30.625565Z",
+  "consecutive_refresh_failures": 0
+}

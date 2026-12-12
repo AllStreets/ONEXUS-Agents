@@ -1,0 +1,57 @@
+{
+  "slug": "dotnet-skills",
+  "name": "dotnet-skills",
+  "tagline": "One of the largest .NET-focused skill collections for AI coding assistants, with a catalog, CLI, and orchestration agents for Codex, Claude Code, GitHub Copilot, Gemini, and Junie.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "claude-code",
+    "codex",
+    "copilot",
+    "dotnet",
+    "dotnet-skills",
+    "gemini",
+    "skills"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "managedcode",
+    "url": "https://github.com/managedcode"
+  },
+  "source": {
+    "primary": "github",
+    "github": "managedcode/dotnet-skills",
+    "huggingface": null,
+    "homepage": "https://skills.managed-code.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 533,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T15:11:35Z",
+    "first_commit_at": "2026-03-15T10:43:01Z",
+    "forks": 40,
+    "watchers": 3,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3723,
+  "rank_in_category": 225,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:35:45.174730Z",
+  "last_refreshed_at": "2026-12-12T07:35:45.174733Z",
+  "consecutive_refresh_failures": 0
+}

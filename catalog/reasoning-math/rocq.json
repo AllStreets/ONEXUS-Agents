@@ -1,0 +1,54 @@
+{
+  "slug": "rocq",
+  "name": "rocq",
+  "tagline": "The Rocq Prover is an interactive theorem prover, or proof assistant. It provides a formal language to write mathematical definitions, executable algorithms and theorems together with an environment f",
+  "category": "reasoning-math",
+  "tags": [
+    "coq",
+    "dependent-types",
+    "proof-assistant",
+    "theorem-proving"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "rocq-prover",
+    "url": "https://github.com/rocq-prover"
+  },
+  "source": {
+    "primary": "github",
+    "github": "rocq-prover/rocq",
+    "huggingface": null,
+    "homepage": "https://rocq-prover.org/"
+  },
+  "license": "LGPL-2.1",
+  "metrics": {
+    "stars": 5709,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T21:24:22Z",
+    "first_commit_at": "1999-08-16T13:17:30Z",
+    "forks": 784,
+    "watchers": 100,
+    "open_issues": 1954,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4444,
+  "rank_in_category": 12,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:33:14.478679Z",
+  "last_refreshed_at": "2026-12-12T07:33:14.478683Z",
+  "consecutive_refresh_failures": 0
+}

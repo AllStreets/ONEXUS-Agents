@@ -1,0 +1,56 @@
+{
+  "slug": "rerun",
+  "name": "rerun",
+  "tagline": "The interface to robotics data.   Rerun SDK is an open-source toolkit for robotics data, from collection to training and deployment. It includes the Rerun Viewer and Rerun DB local to inspect and quer",
+  "category": "robotics",
+  "tags": [
+    "database",
+    "multimodal-ai",
+    "physical-ai",
+    "robotics",
+    "rust-community",
+    "visualization-tools"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "rerun-io",
+    "url": "https://github.com/rerun-io"
+  },
+  "source": {
+    "primary": "github",
+    "github": "rerun-io/rerun",
+    "huggingface": null,
+    "homepage": "https://rerun.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 11984,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T22:12:46Z",
+    "first_commit_at": "2022-04-08T07:30:05Z",
+    "forks": 938,
+    "watchers": 74,
+    "open_issues": 1215,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.7289,
+  "rank_in_category": 11,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:55:28.367813Z",
+  "last_refreshed_at": "2026-12-12T07:55:28.367817Z",
+  "consecutive_refresh_failures": 0
+}

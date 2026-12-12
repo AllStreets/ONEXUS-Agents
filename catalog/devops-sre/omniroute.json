@@ -1,7 +1,7 @@
 {
   "slug": "omniroute",
   "name": "OmniRoute",
-  "tagline": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works wi",
+  "tagline": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free a",
   "category": "devops-sre",
   "tags": [
     "a2a",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 92230,
+    "stars": 93578,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-04T21:21:57Z",
+    "last_commit_at": "2026-12-12T06:26:14Z",
     "first_commit_at": "2026-02-18T03:02:15Z",
-    "forks": 14498,
-    "watchers": 519,
-    "open_issues": 1059,
+    "forks": 14804,
+    "watchers": 517,
+    "open_issues": 1172,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -54,10 +54,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.7439,
+  "composite_score": 0.7539,
   "rank_in_category": 1,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-22T17:58:40.066688Z",
-  "last_refreshed_at": "2026-12-04T21:27:56.372853Z",
-  "consecutive_refresh_failures": 6
+  "last_refreshed_at": "2026-12-12T06:26:41.315313Z",
+  "consecutive_refresh_failures": 0
 }

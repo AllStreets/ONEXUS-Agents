@@ -1,0 +1,60 @@
+{
+  "slug": "smg-rl",
+  "name": "smg-rl",
+  "tagline": "Visual reinforcement learning on Super Mario Galaxy 1/2 in a patched Dolphin: IQN with an IMPALA encoder sees stacked 84x84 grayscale frames; RAM telemetry drives only reward, curriculum and evaluatio",
+  "category": "game-playing",
+  "tags": [
+    "computer-vision",
+    "curiosity",
+    "deep-reinforcement-learning",
+    "dolphin-emulator",
+    "exploration-strategies",
+    "game-playing-ai",
+    "gymnasium",
+    "intrinsic-motivation",
+    "never-give-up",
+    "nintendo-wii"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "PedroM2626",
+    "url": "https://github.com/PedroM2626"
+  },
+  "source": {
+    "primary": "github",
+    "github": "PedroM2626/smg-rl",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T13:10:56Z",
+    "first_commit_at": "2026-10-21T19:55:52Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3878,
+  "rank_in_category": 102,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:54.641154Z",
+  "last_refreshed_at": "2026-12-12T07:53:54.641158Z",
+  "consecutive_refresh_failures": 0
+}

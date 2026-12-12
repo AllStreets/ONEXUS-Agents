@@ -1,0 +1,53 @@
+{
+  "slug": "benchmark-as-teacher",
+  "name": "Benchmark-as-Teacher",
+  "tagline": "Benchmark-as-Teacher: self-evolving post-training for medical agents",
+  "category": "healthcare",
+  "tags": [
+    "agentic-rl",
+    "long-horizon-agents",
+    "medical-agents"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "AutoMedBench",
+    "url": "https://github.com/AutoMedBench"
+  },
+  "source": {
+    "primary": "github",
+    "github": "AutoMedBench/Benchmark-as-Teacher",
+    "huggingface": null,
+    "homepage": "https://kumakuma2002.github.io/bat/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 13,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-20T03:17:56Z",
+    "first_commit_at": "2026-08-18T02:44:55Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.282,
+  "rank_in_category": 136,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:39:05.281810Z",
+  "last_refreshed_at": "2026-12-12T07:39:05.281815Z",
+  "consecutive_refresh_failures": 0
+}

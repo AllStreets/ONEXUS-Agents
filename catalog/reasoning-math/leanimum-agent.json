@@ -1,0 +1,56 @@
+{
+  "slug": "leanimum-agent",
+  "name": "Leanimum-agent",
+  "tagline": "The 100 line AI agent for proving theorems and writing programs in Lean. Radically simple, no huge configs, no giant monorepo. Forked from mini-SWE-agent.",
+  "category": "reasoning-math",
+  "tags": [
+    "agent",
+    "agentic-ai",
+    "agentic-ai-cli",
+    "ai",
+    "ai-agent",
+    "textual"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "cmu-l3",
+    "url": "https://github.com/cmu-l3"
+  },
+  "source": {
+    "primary": "github",
+    "github": "cmu-l3/Leanimum-agent",
+    "huggingface": null,
+    "homepage": "https://cmu-l3.github.io/Leanimum-agent/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 13,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-25T06:04:43Z",
+    "first_commit_at": "2025-06-28T20:18:36Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2355,
+  "rank_in_category": 146,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:33:52.871142Z",
+  "last_refreshed_at": "2026-12-12T07:33:52.871145Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "skills",
+  "name": "skills",
+  "tagline": "Skills for agents",
+  "category": "desktop-os-automation",
+  "tags": [
+    "skills"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "BuilderIO",
+    "url": "https://github.com/BuilderIO"
+  },
+  "source": {
+    "primary": "github",
+    "github": "BuilderIO/skills",
+    "huggingface": null,
+    "homepage": "https://www.agent-native.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 4706,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T20:37:39Z",
+    "first_commit_at": "2026-06-10T16:04:20Z",
+    "forks": 239,
+    "watchers": 12,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4244,
+  "rank_in_category": 42,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:28.298882Z",
+  "last_refreshed_at": "2026-12-12T07:14:28.298887Z",
+  "consecutive_refresh_failures": 0
+}

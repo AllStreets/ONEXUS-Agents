@@ -1,0 +1,54 @@
+{
+  "slug": "sql-o1",
+  "name": "SQL-o1",
+  "tagline": "[ACM TOSEM] Official resources for \"SQL-o1: Automatic Text-to-SQL Program Synthesis via Self-Reward Heuristic Search\".",
+  "category": "sql-analytics",
+  "tags": [
+    "heuristic-dynamic-search",
+    "mcts-algorithm",
+    "self-rewarding",
+    "text-to-sql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ShuaiLyu0110",
+    "url": "https://github.com/ShuaiLyu0110"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ShuaiLyu0110/SQL-o1",
+    "huggingface": null,
+    "homepage": "https://arxiv.org/abs/2502.11741"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 196,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-27T14:29:41Z",
+    "first_commit_at": "2025-02-17T03:16:10Z",
+    "forks": 21,
+    "watchers": 14,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3005,
+  "rank_in_category": 63,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:05.238951Z",
+  "last_refreshed_at": "2026-12-12T08:00:05.238955Z",
+  "consecutive_refresh_failures": 0
+}

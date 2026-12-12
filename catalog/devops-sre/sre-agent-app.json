@@ -1,0 +1,58 @@
+{
+  "slug": "sre-agent-app",
+  "name": "SRE-Agent-App",
+  "tagline": "An Autonomous AI SRE Agent for Kubernetes, built with Java Spring Boot & LangChain4j. Implements OODA loop for self-healing.",
+  "category": "devops-sre",
+  "tags": [
+    "ai-agents",
+    "devops",
+    "java",
+    "kubernetes",
+    "langchain4j",
+    "openai",
+    "spring-boot",
+    "sre"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "qicesun",
+    "url": "https://github.com/qicesun"
+  },
+  "source": {
+    "primary": "github",
+    "github": "qicesun/SRE-Agent-App",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 59,
+    "downloads_30d": null,
+    "last_commit_at": "2026-03-07T22:13:45Z",
+    "first_commit_at": "2025-12-28T07:11:37Z",
+    "forks": 3,
+    "watchers": 0,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.272,
+  "rank_in_category": 211,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:36.415660Z",
+  "last_refreshed_at": "2026-12-12T07:22:36.415664Z",
+  "consecutive_refresh_failures": 0
+}

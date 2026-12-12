@@ -1,0 +1,62 @@
+{
+  "slug": "gridpath",
+  "name": "gridpath",
+  "tagline": "Real Excel files in your web app and your AI agent: an embeddable spreadsheet with a Rust/WebAssembly formula engine, in-place .xlsx saves, and an MCP server.",
+  "category": "spreadsheet-excel",
+  "tags": [
+    "ai-agent",
+    "claude-code",
+    "embeddable",
+    "excel",
+    "excel-editor",
+    "financial-modeling",
+    "formula-engine",
+    "llm",
+    "mcp",
+    "mcp-server"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "pixelsmasher13",
+    "url": "https://github.com/pixelsmasher13"
+  },
+  "source": {
+    "primary": "github",
+    "github": "pixelsmasher13/gridpath",
+    "huggingface": null,
+    "homepage": "https://gridpath.dev/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 11,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-03T18:34:54Z",
+    "first_commit_at": "2026-10-01T15:53:38Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3173,
+  "rank_in_category": 16,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:59.283121Z",
+  "last_refreshed_at": "2026-12-12T07:58:59.283126Z",
+  "consecutive_refresh_failures": 0
+}

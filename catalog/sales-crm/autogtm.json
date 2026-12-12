@@ -1,0 +1,54 @@
+{
+  "slug": "autogtm",
+  "name": "autogtm",
+  "tagline": "Karpathy's autoresearch loop, applied to outbound. Agent-operated GTM that scores replies AND silent self-serve across email, LinkedIn, and DMs.",
+  "category": "sales-crm",
+  "tags": [
+    "agents",
+    "gtm",
+    "outbound",
+    "sales"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "bcharleson",
+    "url": "https://github.com/bcharleson"
+  },
+  "source": {
+    "primary": "github",
+    "github": "bcharleson/autogtm",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 31,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-04T22:51:57Z",
+    "first_commit_at": "2026-06-04T15:59:41Z",
+    "forks": 7,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4036,
+  "rank_in_category": 83,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:43:53.710977Z",
+  "last_refreshed_at": "2026-12-12T07:43:53.710981Z",
+  "consecutive_refresh_failures": 0
+}

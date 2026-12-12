@@ -1,0 +1,54 @@
+{
+  "slug": "sqlite-agent",
+  "name": "sqlite-agent",
+  "tagline": "A SQLite extension that enables SQLite databases to run autonomous AI agents, using other SQLite AI extensions.",
+  "category": "sql-analytics",
+  "tags": [
+    "agent",
+    "ai",
+    "sqlite",
+    "sqlite-agent"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "sqliteai",
+    "url": "https://github.com/sqliteai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sqliteai/sqlite-agent",
+    "huggingface": null,
+    "homepage": "https://sqlite.ai/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 44,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-01T14:03:11Z",
+    "first_commit_at": "2025-11-20T14:28:13Z",
+    "forks": 7,
+    "watchers": 4,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2665,
+  "rank_in_category": 93,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:55.219386Z",
+  "last_refreshed_at": "2026-12-12T07:59:55.219390Z",
+  "consecutive_refresh_failures": 0
+}

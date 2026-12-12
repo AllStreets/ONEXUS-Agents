@@ -1,0 +1,49 @@
+{
+  "slug": "instructdoc",
+  "name": "InstructDoc",
+  "tagline": "InstructDoc: A Dataset for Zero-Shot Generalization of Visual Document Understanding with Instructions (AAAI2024)",
+  "category": "document-processing",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "nttmdlab-nlp",
+    "url": "https://github.com/nttmdlab-nlp"
+  },
+  "source": {
+    "primary": "github",
+    "github": "nttmdlab-nlp/InstructDoc",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 160,
+    "downloads_30d": null,
+    "last_commit_at": "2024-05-31T00:54:23Z",
+    "first_commit_at": "2023-12-19T04:35:30Z",
+    "forks": 6,
+    "watchers": 3,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3798,
+  "rank_in_category": 124,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:38.098972Z",
+  "last_refreshed_at": "2026-12-12T07:17:38.098976Z",
+  "consecutive_refresh_failures": 0
+}

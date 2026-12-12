@@ -1,0 +1,63 @@
+{
+  "slug": "scallopbot",
+  "name": "scallopbot",
+  "tagline": "Self-hosted personal AI assistant with sleep-style memory consolidation and MCP-native memory. In maintenance mode.",
+  "category": "knowledge-management",
+  "tags": [
+    "affect-computing",
+    "agent-memory",
+    "ai",
+    "ai-agent",
+    "anthropic",
+    "bio-inspired",
+    "cognitive-architecture",
+    "dream-consolidation",
+    "llm",
+    "mcp"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "tashfeenahmed",
+    "url": "https://github.com/tashfeenahmed"
+  },
+  "source": {
+    "primary": "github",
+    "github": "tashfeenahmed/scallopbot",
+    "huggingface": null,
+    "homepage": "https://scallopbot.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 63,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-17T22:36:25Z",
+    "first_commit_at": "2026-02-01T19:58:04Z",
+    "forks": 11,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5456,
+  "rank_in_category": 102,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:12:01.727326Z",
+  "last_refreshed_at": "2026-12-12T07:12:01.727332Z",
+  "consecutive_refresh_failures": 0
+}

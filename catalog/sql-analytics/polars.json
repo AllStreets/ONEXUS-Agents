@@ -1,0 +1,58 @@
+{
+  "slug": "polars",
+  "name": "polars",
+  "tagline": "Extremely fast Query Engine for DataFrames, written in Rust",
+  "category": "sql-analytics",
+  "tags": [
+    "arrow",
+    "dataframe",
+    "dataframe-library",
+    "dataframes",
+    "out-of-core",
+    "polars",
+    "python",
+    "rust"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "pola-rs",
+    "url": "https://github.com/pola-rs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "pola-rs/polars",
+    "huggingface": null,
+    "homepage": "https://docs.pola.rs/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 40818,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T15:46:42Z",
+    "first_commit_at": "2020-05-13T19:45:33Z",
+    "forks": 3318,
+    "watchers": 216,
+    "open_issues": 2995,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4957,
+  "rank_in_category": 5,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:10.633943Z",
+  "last_refreshed_at": "2026-12-12T08:00:10.633948Z",
+  "consecutive_refresh_failures": 0
+}

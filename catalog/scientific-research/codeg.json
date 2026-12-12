@@ -1,0 +1,60 @@
+{
+  "slug": "codeg",
+  "name": "codeg",
+  "tagline": "Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok, Antigravity, etc. Desktop app, self-hosted server, or Docker.",
+  "category": "scientific-research",
+  "tags": [
+    "acp",
+    "ade",
+    "agent",
+    "agy",
+    "antigravity-cli",
+    "claude-code",
+    "codex",
+    "deepseek-harness",
+    "grok-build",
+    "gui"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "spacering-net",
+    "url": "https://github.com/spacering-net"
+  },
+  "source": {
+    "primary": "github",
+    "github": "spacering-net/codeg",
+    "huggingface": null,
+    "homepage": "https://docs.codeg.app/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 4973,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T03:23:30Z",
+    "first_commit_at": "2026-03-06T14:56:13Z",
+    "forks": 616,
+    "watchers": 12,
+    "open_issues": 498,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6683,
+  "rank_in_category": 31,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:29:19.341859Z",
+  "last_refreshed_at": "2026-12-12T07:29:19.341862Z",
+  "consecutive_refresh_failures": 0
+}

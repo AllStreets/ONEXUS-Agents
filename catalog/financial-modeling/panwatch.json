@@ -1,0 +1,63 @@
+{
+  "slug": "panwatch",
+  "name": "PanWatch",
+  "tagline": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港股/美股的 AI 盯盘、持仓分析、实时提醒与自动报告。",
+  "category": "financial-modeling",
+  "tags": [
+    "a-share",
+    "agent",
+    "ai",
+    "ai-agent",
+    "akshare",
+    "deepseek",
+    "fastapi",
+    "fintech",
+    "langgraph",
+    "llm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "TNT-Likely",
+    "url": "https://github.com/TNT-Likely"
+  },
+  "source": {
+    "primary": "github",
+    "github": "TNT-Likely/PanWatch",
+    "huggingface": null,
+    "homepage": "https://github.com/TNT-Likely/PanWatch#quick-start"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2680,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T00:14:52Z",
+    "first_commit_at": "2026-01-23T13:34:00Z",
+    "forks": 477,
+    "watchers": 22,
+    "open_issues": 76,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.647,
+  "rank_in_category": 10,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:20:33.909718Z",
+  "last_refreshed_at": "2026-12-12T07:20:33.909722Z",
+  "consecutive_refresh_failures": 0
+}

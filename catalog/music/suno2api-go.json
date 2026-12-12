@@ -1,0 +1,62 @@
+{
+  "slug": "suno2api-go",
+  "name": "suno2api-go",
+  "tagline": "Self-hosted multi-account Suno AI API gateway & MCP server in Go & React — session refresh, proxy pool, failover, S3 storage, voice cloning, and New API plugin.",
+  "category": "music",
+  "tags": [
+    "ai-music",
+    "api-gateway",
+    "docker",
+    "go",
+    "golang",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "music",
+    "music-generation"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "flymuxdotdev",
+    "url": "https://github.com/flymuxdotdev"
+  },
+  "source": {
+    "primary": "github",
+    "github": "flymuxdotdev/suno2api-go",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 150,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T11:25:02Z",
+    "first_commit_at": "2026-11-17T03:19:46Z",
+    "forks": 2,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4982,
+  "rank_in_category": 41,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:12.977806Z",
+  "last_refreshed_at": "2026-12-12T07:53:12.977810Z",
+  "consecutive_refresh_failures": 0
+}

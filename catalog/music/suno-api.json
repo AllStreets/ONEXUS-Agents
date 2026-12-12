@@ -1,0 +1,56 @@
+{
+  "slug": "suno-api",
+  "name": "suno-api",
+  "tagline": "Use API to call the music generation AI of suno.ai, and easily integrate it into agents like GPTs.",
+  "category": "music",
+  "tags": [
+    "ai",
+    "music",
+    "suno",
+    "suno-ai",
+    "suno-ai-api",
+    "typescript"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "gcui-art",
+    "url": "https://github.com/gcui-art"
+  },
+  "source": {
+    "primary": "github",
+    "github": "gcui-art/suno-api",
+    "huggingface": null,
+    "homepage": "https://suno.gcui.ai/"
+  },
+  "license": "LGPL-3.0",
+  "metrics": {
+    "stars": 3331,
+    "downloads_30d": null,
+    "last_commit_at": "2026-03-06T17:24:20Z",
+    "first_commit_at": "2024-03-27T09:50:37Z",
+    "forks": 933,
+    "watchers": 52,
+    "open_issues": 109,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.468,
+  "rank_in_category": 49,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:35.690972Z",
+  "last_refreshed_at": "2026-12-12T07:53:35.690977Z",
+  "consecutive_refresh_failures": 0
+}

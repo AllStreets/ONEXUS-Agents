@@ -1,0 +1,62 @@
+{
+  "slug": "zulivio",
+  "name": "zulivio",
+  "tagline": "Self-hosted sales CRM and workforce operations: leads, call logs, follow-ups, scoring, employee records, attendance and assignments.",
+  "category": "sales-crm",
+  "tags": [
+    "attendance",
+    "attendance-management",
+    "crm",
+    "crm-platform",
+    "crm-system",
+    "docker",
+    "hrms",
+    "lead-management",
+    "mcp",
+    "nestjs"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Raktim94",
+    "url": "https://github.com/Raktim94"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Raktim94/zulivio",
+    "huggingface": null,
+    "homepage": "https://zulivio.nodedr.com/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 5,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-21T10:27:40Z",
+    "first_commit_at": "2026-08-12T17:44:29Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 10,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5209,
+  "rank_in_category": 43,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:42:29.412635Z",
+  "last_refreshed_at": "2026-12-12T07:42:29.412639Z",
+  "consecutive_refresh_failures": 0
+}

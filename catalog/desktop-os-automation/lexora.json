@@ -1,0 +1,62 @@
+{
+  "slug": "lexora",
+  "name": "Lexora",
+  "tagline": "A self-evolved, sovereign desktop AI agent built for real-world action — beyond model wrappers and coding copilots. / 真实实践中自我演化的独立桌面 AI Agent。",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agent-loop",
+    "ai-agent",
+    "archlinux",
+    "autonomous-agents",
+    "desktop-agent",
+    "linux-desktop",
+    "llama",
+    "local-ai",
+    "mcp",
+    "multi-agent"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "useLexora",
+    "url": "https://github.com/useLexora"
+  },
+  "source": {
+    "primary": "github",
+    "github": "useLexora/Lexora",
+    "huggingface": null,
+    "homepage": "https://uselexora.app/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 824,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T12:32:06Z",
+    "first_commit_at": "2026-03-30T16:50:22Z",
+    "forks": 35,
+    "watchers": 0,
+    "open_issues": 27,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4486,
+  "rank_in_category": 34,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:54.342133Z",
+  "last_refreshed_at": "2026-12-12T07:13:54.342138Z",
+  "consecutive_refresh_failures": 0
+}

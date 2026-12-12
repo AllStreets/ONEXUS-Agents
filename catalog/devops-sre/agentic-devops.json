@@ -1,0 +1,52 @@
+{
+  "slug": "agentic-devops",
+  "name": "Agentic-DevOps",
+  "tagline": "A comprehensive demonstration of Agentic DevOps using DSPy and Model Context Protocol (MCP)",
+  "category": "devops-sre",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "SuperagenticAI",
+    "url": "https://github.com/SuperagenticAI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "SuperagenticAI/Agentic-DevOps",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 17,
+    "downloads_30d": null,
+    "last_commit_at": "2025-05-31T20:30:46Z",
+    "first_commit_at": "2025-05-31T20:30:17Z",
+    "forks": 6,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "dspy",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3,
+  "rank_in_category": 192,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:23:39.051663Z",
+  "last_refreshed_at": "2026-12-12T07:23:39.051668Z",
+  "consecutive_refresh_failures": 0
+}

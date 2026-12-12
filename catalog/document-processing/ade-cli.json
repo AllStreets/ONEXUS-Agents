@@ -1,0 +1,56 @@
+{
+  "slug": "ade-cli",
+  "name": "ade-cli",
+  "tagline": "The official CLI for Agentic Document Extraction (ADE) by LandingAI — parse documents and extract schema-shaped data from your terminal",
+  "category": "document-processing",
+  "tags": [
+    "agentic-document-extraction",
+    "cli",
+    "document-extraction",
+    "document-parsing",
+    "ocr",
+    "pdf"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "landing-ai",
+    "url": "https://github.com/landing-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "landing-ai/ade-cli",
+    "huggingface": null,
+    "homepage": "https://docs.landing.ai/ade/ade-overview"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 2433,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-30T20:47:49Z",
+    "first_commit_at": "2025-03-12T23:10:57Z",
+    "forks": 256,
+    "watchers": 28,
+    "open_issues": 14,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6214,
+  "rank_in_category": 32,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:06.294451Z",
+  "last_refreshed_at": "2026-12-12T07:16:06.294454Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "navidrome",
+  "name": "navidrome",
+  "tagline": "🎧 Your Personal Streaming Service ",
+  "category": "music",
+  "tags": [
+    "airsonic",
+    "madsonic",
+    "media-server",
+    "music",
+    "music-server",
+    "navidrome",
+    "opensubsonic",
+    "raspberry-pi",
+    "self-hosted",
+    "streamer"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "navidrome",
+    "url": "https://github.com/navidrome"
+  },
+  "source": {
+    "primary": "github",
+    "github": "navidrome/navidrome",
+    "huggingface": null,
+    "homepage": "https://www.navidrome.org/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 25308,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T00:54:26Z",
+    "first_commit_at": "2016-02-24T23:25:12Z",
+    "forks": 1897,
+    "watchers": 93,
+    "open_issues": 228,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.694,
+  "rank_in_category": 6,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:48.661359Z",
+  "last_refreshed_at": "2026-12-12T07:52:48.661363Z",
+  "consecutive_refresh_failures": 0
+}

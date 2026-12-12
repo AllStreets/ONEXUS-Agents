@@ -1,0 +1,59 @@
+{
+  "slug": "tripbites-backend",
+  "name": "tripbites-backend",
+  "tagline": "This is a FastAPI LangGraph+ReAct Agent with chat-based news+weather inquiries",
+  "category": "travel-planning",
+  "tags": [
+    "agentic-ai",
+    "ap",
+    "backend-api",
+    "newsapi",
+    "travel-app",
+    "travel-planning",
+    "weather-api"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "rnx2024",
+    "url": "https://github.com/rnx2024"
+  },
+  "source": {
+    "primary": "github",
+    "github": "rnx2024/tripbites-backend",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 4,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-13T18:35:00Z",
+    "first_commit_at": "2025-08-17T05:00:23Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3807,
+  "rank_in_category": 83,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:41:04.464526Z",
+  "last_refreshed_at": "2026-12-12T07:41:04.464533Z",
+  "consecutive_refresh_failures": 0
+}

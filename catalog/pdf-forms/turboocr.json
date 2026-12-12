@@ -1,0 +1,60 @@
+{
+  "slug": "turboocr",
+  "name": "TurboOCR",
+  "tagline": "TurboOCR, >200 img/s OmnidocBench. TensorRT FP16, PP-OCRv6, HTTP + gRPC",
+  "category": "pdf-forms",
+  "tags": [
+    "document-ai",
+    "document-parsing",
+    "easyocr",
+    "fastapi",
+    "fp16",
+    "gpu-ocr",
+    "grpc",
+    "inference-server",
+    "nvidia",
+    "ocr"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "aiptimizer",
+    "url": "https://github.com/aiptimizer"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aiptimizer/TurboOCR",
+    "huggingface": null,
+    "homepage": "https://turboocr.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1174,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-27T19:33:04Z",
+    "first_commit_at": "2026-03-20T10:42:34Z",
+    "forks": 122,
+    "watchers": 13,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5655,
+  "rank_in_category": 38,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:04.748647Z",
+  "last_refreshed_at": "2026-12-12T07:58:04.748651Z",
+  "consecutive_refresh_failures": 0
+}

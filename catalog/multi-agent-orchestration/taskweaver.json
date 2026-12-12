@@ -1,0 +1,57 @@
+{
+  "slug": "taskweaver",
+  "name": "TaskWeaver",
+  "tagline": "The first \"code-first\" agent framework for seamlessly planning and executing data analytics tasks. ",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent",
+    "ai-agents",
+    "code-interpreter",
+    "copilot",
+    "data-analysis",
+    "llm",
+    "openai"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "microsoft",
+    "url": "https://github.com/microsoft"
+  },
+  "source": {
+    "primary": "github",
+    "github": "microsoft/TaskWeaver",
+    "huggingface": null,
+    "homepage": "https://microsoft.github.io/TaskWeaver/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 6152,
+    "downloads_30d": null,
+    "last_commit_at": "2026-03-23T06:17:21Z",
+    "first_commit_at": "2023-09-11T03:17:38Z",
+    "forks": 777,
+    "watchers": 3,
+    "open_issues": 53,
+    "archived": true,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1266,
+  "rank_in_category": 480,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:35:21.536236Z",
+  "last_refreshed_at": "2026-12-12T07:35:21.536241Z",
+  "consecutive_refresh_failures": 0
+}

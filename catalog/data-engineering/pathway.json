@@ -1,0 +1,60 @@
+{
+  "slug": "pathway",
+  "name": "pathway",
+  "tagline": "Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.",
+  "category": "data-engineering",
+  "tags": [
+    "batch-processing",
+    "data-analytics",
+    "data-pipelines",
+    "data-processing",
+    "dataflow",
+    "etl",
+    "etl-framework",
+    "iot-analytics",
+    "kafka",
+    "machine-learning-algorithms"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "pathwaycom",
+    "url": "https://github.com/pathwaycom"
+  },
+  "source": {
+    "primary": "github",
+    "github": "pathwaycom/pathway",
+    "huggingface": null,
+    "homepage": "https://pathway.com/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 61899,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T06:27:24Z",
+    "first_commit_at": "2022-11-27T13:01:14Z",
+    "forks": 1690,
+    "watchers": 115,
+    "open_issues": 32,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.766,
+  "rank_in_category": 8,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:47.548320Z",
+  "last_refreshed_at": "2026-12-12T07:17:47.548325Z",
+  "consecutive_refresh_failures": 0
+}

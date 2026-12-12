@@ -1,19 +1,19 @@
 {
   "slug": "conductor",
   "name": "conductor",
-  "tagline": "Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for applications and AI Agents",
+  "tagline": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
   "category": "multi-agent-orchestration",
   "tags": [
+    "agent-framework",
+    "agent-orchestration",
+    "agentic-workflow",
     "distributed-systems",
     "durable-execution",
-    "grpc",
     "java",
     "javascript",
     "microservice-orchestration",
     "orchestration-engine",
-    "orchestrator",
-    "reactjs",
-    "spring-boot"
+    "orchestrator"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 32534,
+    "stars": 32579,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-02T09:13:38Z",
+    "last_commit_at": "2026-12-12T07:22:01Z",
     "first_commit_at": "2016-12-07T22:49:52Z",
-    "forks": 1091,
-    "watchers": 46,
-    "open_issues": 303,
+    "forks": 1111,
+    "watchers": 48,
+    "open_issues": 305,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4801,
-  "rank_in_category": 23,
+  "composite_score": 0.4888,
+  "rank_in_category": 52,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-02T12:12:07.251116Z",
-  "last_refreshed_at": "2026-12-02T12:12:07.251120Z",
-  "consecutive_refresh_failures": 8
+  "last_refreshed_at": "2026-12-12T07:34:30.230230Z",
+  "consecutive_refresh_failures": 0
 }

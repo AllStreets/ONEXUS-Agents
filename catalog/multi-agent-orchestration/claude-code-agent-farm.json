@@ -1,0 +1,55 @@
+{
+  "slug": "claude-code-agent-farm",
+  "name": "claude_code_agent_farm",
+  "tagline": "Orchestration framework for running 20+ Claude Code agents in parallel: automated bug fixing, best-practices sweeps, lock-based coordination, and real-time tmux monitoring",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "ai-agents",
+    "automation",
+    "developer-tools",
+    "python",
+    "tmux"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Dicklesworthstone",
+    "url": "https://github.com/Dicklesworthstone"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Dicklesworthstone/claude_code_agent_farm",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 925,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-21T14:05:38Z",
+    "first_commit_at": "2025-06-28T01:46:46Z",
+    "forks": 107,
+    "watchers": 17,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3362,
+  "rank_in_category": 279,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:02.039969Z",
+  "last_refreshed_at": "2026-12-12T07:17:02.039973Z",
+  "consecutive_refresh_failures": 0
+}

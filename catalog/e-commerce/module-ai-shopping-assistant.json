@@ -1,0 +1,62 @@
+{
+  "slug": "module-ai-shopping-assistant",
+  "name": "module-ai-shopping-assistant",
+  "tagline": "A shopping assistant for Hyvä storefronts on Magento 2 and Mage-OS. Ports Anthropic's open-source shopping agent to a Magento module: it searches the catalog, explains products, adds them to the cart,",
+  "category": "e-commerce",
+  "tags": [
+    "adobecommerce",
+    "ai",
+    "anthropic",
+    "chatbot",
+    "claude",
+    "ecommerce",
+    "extension",
+    "hyva",
+    "mage-os",
+    "mage-os-lab"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "mage-os-lab",
+    "url": "https://github.com/mage-os-lab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "mage-os-lab/module-ai-shopping-assistant",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "OSL-3.0",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-06T18:37:03Z",
+    "first_commit_at": "2026-09-09T20:16:10Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3416,
+  "rank_in_category": 95,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:49:32.528723Z",
+  "last_refreshed_at": "2026-12-12T07:49:32.528729Z",
+  "consecutive_refresh_failures": 0
+}

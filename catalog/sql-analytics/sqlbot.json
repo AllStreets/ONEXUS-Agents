@@ -1,0 +1,58 @@
+{
+  "slug": "sqlbot",
+  "name": "SQLBot",
+  "tagline": "🔥 基于大模型和 RAG 的智能问数系统，对话式数据分析神器。Text-to-SQL Generation via LLMs using RAG.",
+  "category": "sql-analytics",
+  "tags": [
+    "chatbi",
+    "deepseek",
+    "llm",
+    "nl2sql",
+    "rag",
+    "sqlbot",
+    "text-to-sql",
+    "text2sql"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "dataease",
+    "url": "https://github.com/dataease"
+  },
+  "source": {
+    "primary": "github",
+    "github": "dataease/SQLBot",
+    "huggingface": null,
+    "homepage": "https://sqlbot.org/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 7329,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T09:13:54Z",
+    "first_commit_at": "2025-04-21T05:33:53Z",
+    "forks": 977,
+    "watchers": 50,
+    "open_issues": 10,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.45,
+  "rank_in_category": 14,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:16.012546Z",
+  "last_refreshed_at": "2026-12-12T07:59:16.012551Z",
+  "consecutive_refresh_failures": 0
+}

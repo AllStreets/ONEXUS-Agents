@@ -1,0 +1,58 @@
+{
+  "slug": "openlore",
+  "name": "OpenLore",
+  "tagline": "A minimal, extensible, agent-native knowledge repository that keeps shared context current and inspectable",
+  "category": "knowledge-management",
+  "tags": [
+    "agent",
+    "agent-memory",
+    "agents",
+    "knowledge",
+    "knowledge-base",
+    "knowledge-management",
+    "knowledgebase",
+    "memory"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "aakarim",
+    "url": "https://github.com/aakarim"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aakarim/OpenLore",
+    "huggingface": null,
+    "homepage": "https://openlore.sh/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 2027,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-01T20:54:02Z",
+    "first_commit_at": "2026-06-25T12:57:08Z",
+    "forks": 13,
+    "watchers": 7,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5661,
+  "rank_in_category": 93,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:09:14.289270Z",
+  "last_refreshed_at": "2026-12-12T07:09:14.289275Z",
+  "consecutive_refresh_failures": 0
+}

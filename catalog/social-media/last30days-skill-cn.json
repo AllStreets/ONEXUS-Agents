@@ -1,0 +1,60 @@
+{
+  "slug": "last30days-skill-cn",
+  "name": "last30days-skill-cn",
+  "tagline": "给 AI Agent 的中文互联网研究 Skill：检索 8 大平台最近 30 天的讨论，追踪跨平台热点，生成附原始来源的报告，并提供每日全网热榜。支持 Claude Code、Codex、OpenClaw。",
+  "category": "social-media",
+  "tags": [
+    "agent-skills",
+    "ai-agent",
+    "bilibili",
+    "chinese",
+    "claude-code",
+    "codex",
+    "deep-research",
+    "dsh-plugin",
+    "openclaw",
+    "openclaw-skills"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Jesseovo",
+    "url": "https://github.com/Jesseovo"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Jesseovo/last30days-skill-cn",
+    "huggingface": null,
+    "homepage": "https://jesseovo.github.io/last30days-skill-cn/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 2381,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-01T10:45:24Z",
+    "first_commit_at": "2026-01-23T20:37:31Z",
+    "forks": 238,
+    "watchers": 10,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6546,
+  "rank_in_category": 21,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:46:40.941112Z",
+  "last_refreshed_at": "2026-12-12T07:46:40.941116Z",
+  "consecutive_refresh_failures": 0
+}

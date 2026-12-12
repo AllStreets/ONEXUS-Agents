@@ -1,0 +1,62 @@
+{
+  "slug": "document-ai",
+  "name": "document.ai",
+  "tagline": "可溯源、带时效判断的企业知识库问答：每条结论标明出自哪份文档的哪个版本、哪一处，以及在目标时间是否有效（Traceable, version- and time-aware enterprise RAG）",
+  "category": "search-rag",
+  "tags": [
+    "chinese",
+    "deepseek",
+    "enterprise-search",
+    "fastapi",
+    "knowledge-base",
+    "langgraph",
+    "llm",
+    "nextjs",
+    "opensearch",
+    "postgresql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "GanymedeNil",
+    "url": "https://github.com/GanymedeNil"
+  },
+  "source": {
+    "primary": "github",
+    "github": "GanymedeNil/document.ai",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 3664,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-16T05:08:06Z",
+    "first_commit_at": "2023-03-10T02:30:13Z",
+    "forks": 324,
+    "watchers": 42,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3976,
+  "rank_in_category": 34,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:18:17.909245Z",
+  "last_refreshed_at": "2026-12-12T07:18:17.909250Z",
+  "consecutive_refresh_failures": 0
+}

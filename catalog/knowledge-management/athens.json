@@ -1,0 +1,57 @@
+{
+  "slug": "athens",
+  "name": "athens",
+  "tagline": "Athens is no longer maintainted. Athens was an open-source, collaborative knowledge graph, backed by YC W21",
+  "category": "knowledge-management",
+  "tags": [
+    "hacktoberfest",
+    "knowledge-base",
+    "knowledge-graph",
+    "knowledge-management",
+    "memex",
+    "notetaking",
+    "tools-for-thought"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "athensresearch",
+    "url": "https://github.com/athensresearch"
+  },
+  "source": {
+    "primary": "github",
+    "github": "athensresearch/athens",
+    "huggingface": null,
+    "homepage": "https://athensresearch.github.io/athens"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 6298,
+    "downloads_30d": null,
+    "last_commit_at": "2023-02-03T12:32:15Z",
+    "first_commit_at": "2020-03-31T01:29:41Z",
+    "forks": 395,
+    "watchers": 98,
+    "open_issues": 318,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.485,
+  "rank_in_category": 139,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:56:51.666113Z",
+  "last_refreshed_at": "2026-12-12T07:56:51.666117Z",
+  "consecutive_refresh_failures": 0
+}

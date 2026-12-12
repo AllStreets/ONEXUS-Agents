@@ -1,0 +1,55 @@
+{
+  "slug": "google-qr-sms-helper",
+  "name": "google-qr-sms-helper",
+  "tagline": "Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.",
+  "category": "browser-automation",
+  "tags": [
+    "browser-automation",
+    "chrome-extension",
+    "google-auth",
+    "manifest-v3",
+    "sms-verification"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "havenicec",
+    "url": "https://github.com/havenicec"
+  },
+  "source": {
+    "primary": "github",
+    "github": "havenicec/google-qr-sms-helper",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 11368,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-28T15:43:15Z",
+    "first_commit_at": "2026-10-26T10:44:47Z",
+    "forks": 1574,
+    "watchers": 12,
+    "open_issues": 103,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.405,
+  "rank_in_category": 79,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:16.945090Z",
+  "last_refreshed_at": "2026-12-12T07:11:16.945095Z",
+  "consecutive_refresh_failures": 0
+}

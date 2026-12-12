@@ -1,0 +1,49 @@
+{
+  "slug": "ursa",
+  "name": "ursa",
+  "tagline": "Universal Research and Scientific Agent",
+  "category": "scientific-research",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "lanl",
+    "url": "https://github.com/lanl"
+  },
+  "source": {
+    "primary": "github",
+    "github": "lanl/ursa",
+    "huggingface": null,
+    "homepage": "https://lanl.github.io/ursa"
+  },
+  "license": "BSD-3-Clause",
+  "metrics": {
+    "stars": 100,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T23:35:21Z",
+    "first_commit_at": "2025-02-28T20:14:07Z",
+    "forks": 51,
+    "watchers": 6,
+    "open_issues": 32,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5647,
+  "rank_in_category": 78,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:28:58.478189Z",
+  "last_refreshed_at": "2026-12-12T07:28:58.478208Z",
+  "consecutive_refresh_failures": 0
+}

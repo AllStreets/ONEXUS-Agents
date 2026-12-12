@@ -1,0 +1,66 @@
+{
+  "slug": "agoragentic-integrations",
+  "name": "agoragentic-integrations",
+  "tagline": "Public adapters and discovery catalog for Triptych OS (Agent OS): agent frameworks, MCP/A2A/x402 protocols, workflows, wallets, SDKs, and examples for execute-first routing, governed handoffs, and rec",
+  "category": "desktop-os-automation",
+  "tags": [
+    "a2a",
+    "agent-commerce",
+    "agent-framework",
+    "agent-os",
+    "agentic-ai",
+    "ai-agents",
+    "autogen",
+    "base",
+    "claude-code-plugin",
+    "crewai"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Agoragentic",
+    "url": "https://github.com/Agoragentic"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Agoragentic/agoragentic-integrations",
+    "huggingface": null,
+    "homepage": "https://agoragentic.com/integrations/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 48,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T05:13:27Z",
+    "first_commit_at": "2026-02-27T21:04:11Z",
+    "forks": 11,
+    "watchers": 0,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "autogen",
+      "crewai",
+      "langchain",
+      "mcp",
+      "openai-agents-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3997,
+  "rank_in_category": 53,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:14.941316Z",
+  "last_refreshed_at": "2026-12-12T07:14:14.941320Z",
+  "consecutive_refresh_failures": 0
+}

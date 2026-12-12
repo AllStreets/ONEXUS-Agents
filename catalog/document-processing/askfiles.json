@@ -1,0 +1,60 @@
+{
+  "slug": "askfiles",
+  "name": "askfiles",
+  "tagline": "Fully local, privacy-first LLM + RAG document AI agent for macOS and Windows. Document Q&A, search, and relationship visualisation, with source-grounded answers and sentence-level citation verificatio",
+  "category": "document-processing",
+  "tags": [
+    "citations",
+    "documentation-qa",
+    "hybrid-search",
+    "llm",
+    "llm-evaluation",
+    "local-first-ai",
+    "ollama",
+    "privacy",
+    "qwen",
+    "rag"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "yuan-phd",
+    "url": "https://github.com/yuan-phd"
+  },
+  "source": {
+    "primary": "github",
+    "github": "yuan-phd/askfiles",
+    "huggingface": null,
+    "homepage": "https://github.com/yuan-phd/askfiles/releases/latest"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 67,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T06:29:26Z",
+    "first_commit_at": "2026-10-29T05:29:06Z",
+    "forks": 5,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4893,
+  "rank_in_category": 66,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:18:30.874453Z",
+  "last_refreshed_at": "2026-12-12T07:18:30.874459Z",
+  "consecutive_refresh_failures": 0
+}

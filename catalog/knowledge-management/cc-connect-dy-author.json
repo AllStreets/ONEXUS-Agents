@@ -1,0 +1,55 @@
+{
+  "slug": "cc-connect-dy-author",
+  "name": "cc-connect-dy-author",
+  "tagline": "抖音作者作品批量入库：识别作者并分页获取公开作品，按主题生成 Obsidian 笔记，维护作者目录、索引与日志；由 Agent 驱动，CC Connect 为可选接入。",
+  "category": "knowledge-management",
+  "tags": [
+    "agent-skills",
+    "batch-processing",
+    "douyin",
+    "knowledge-management",
+    "obsidian"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "llm-xiaoye",
+    "url": "https://github.com/llm-xiaoye"
+  },
+  "source": {
+    "primary": "github",
+    "github": "llm-xiaoye/cc-connect-dy-author",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 147,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-05T10:59:20Z",
+    "first_commit_at": "2026-10-20T14:10:57Z",
+    "forks": 10,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4532,
+  "rank_in_category": 165,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:16.510132Z",
+  "last_refreshed_at": "2026-12-12T07:17:16.510139Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "sybil",
+  "name": "sybil",
+  "tagline": "Kerberos ticket delegation and impersonation for Batch/CI/CD environments",
+  "category": "devops-sre",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "NVIDIA",
+    "url": "https://github.com/NVIDIA"
+  },
+  "source": {
+    "primary": "github",
+    "github": "NVIDIA/sybil",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 22,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-28T02:01:00Z",
+    "first_commit_at": "2023-11-08T08:45:06Z",
+    "forks": 7,
+    "watchers": 5,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3348,
+  "rank_in_category": 166,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:24:04.765082Z",
+  "last_refreshed_at": "2026-12-12T07:24:04.765087Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "lingro-rag-service",
+  "name": "lingro-rag-service",
+  "tagline": "Multi-strategy RAG question answering service built with FastAPI, LangChain and LangGraph (sanitized public snapshot)",
+  "category": "search-rag",
+  "tags": [
+    "fastapi",
+    "hipporag",
+    "knowledge-graph",
+    "langchain",
+    "langgraph",
+    "mcp",
+    "rag",
+    "rag-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "crixue",
+    "url": "https://github.com/crixue"
+  },
+  "source": {
+    "primary": "github",
+    "github": "crixue/lingro-rag-service",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-24T12:22:32Z",
+    "first_commit_at": "2026-11-24T12:11:57Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.2546,
+  "rank_in_category": 131,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:08:24.062357Z",
+  "last_refreshed_at": "2026-12-12T07:08:24.062362Z",
+  "consecutive_refresh_failures": 0
+}

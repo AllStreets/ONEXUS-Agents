@@ -1,0 +1,59 @@
+{
+  "slug": "langgraph-text-to-sql-agent",
+  "name": "langgraph-text-to-sql-agent",
+  "tagline": "Offline Text-to-SQL Agent – Convert natural language questions into SQL queries with explanations. Fully open-source, runs locally, and features a Streamlit UI, multi-table support, and configurable S",
+  "category": "sql-analytics",
+  "tags": [
+    "langchain",
+    "langgraph",
+    "llm",
+    "ollama",
+    "sql",
+    "sql-agent",
+    "text-sql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "IshaanLabs",
+    "url": "https://github.com/IshaanLabs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "IshaanLabs/langgraph-text-to-sql-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 15,
+    "downloads_30d": null,
+    "last_commit_at": "2025-10-24T18:16:43Z",
+    "first_commit_at": "2025-09-29T15:08:07Z",
+    "forks": 12,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1998,
+  "rank_in_category": 150,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:27.802992Z",
+  "last_refreshed_at": "2026-12-12T07:59:27.802997Z",
+  "consecutive_refresh_failures": 0
+}

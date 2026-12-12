@@ -1,0 +1,60 @@
+{
+  "slug": "video-wizard",
+  "name": "video-wizard",
+  "tagline": "Open-source, self-hosted AI toolkit for short-form video: find viral clips with GPT-4o, generate Whisper subtitles and render vertical videos with Remotion. Next.js, FastAPI, PostgreSQL. Docker-ready.",
+  "category": "music",
+  "tags": [
+    "ai",
+    "ai-assistant",
+    "auto-captions",
+    "fastapi",
+    "nextjs",
+    "openai",
+    "remotion",
+    "self-hosted",
+    "short-form-video",
+    "shorts-maker"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "elfrontend-org",
+    "url": "https://github.com/elfrontend-org"
+  },
+  "source": {
+    "primary": "github",
+    "github": "elfrontend-org/video-wizard",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 18,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T16:14:00Z",
+    "first_commit_at": "2026-01-11T18:47:55Z",
+    "forks": 14,
+    "watchers": 0,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4498,
+  "rank_in_category": 55,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:25.710783Z",
+  "last_refreshed_at": "2026-12-12T07:53:25.710787Z",
+  "consecutive_refresh_failures": 0
+}

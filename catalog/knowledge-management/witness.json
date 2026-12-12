@@ -1,0 +1,62 @@
+{
+  "slug": "witness",
+  "name": "witness",
+  "tagline": "Turns any text stream into a dated history of how its subject changed. Point it at your Claude Code, OpenCode or Codex sessions to track how you think and work, or at market news, research, or any cor",
+  "category": "knowledge-management",
+  "tags": [
+    "agent-memory",
+    "ai-memory",
+    "bitemporal",
+    "change-tracking",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "corpus-analysis",
+    "golang",
+    "knowledge-distillation"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "IngTian",
+    "url": "https://github.com/IngTian"
+  },
+  "source": {
+    "primary": "github",
+    "github": "IngTian/witness",
+    "huggingface": null,
+    "homepage": "https://github.com/IngTian/witness#readme"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 13,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T10:04:29Z",
+    "first_commit_at": "2026-07-02T04:26:00Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5224,
+  "rank_in_category": 115,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:57:46.584549Z",
+  "last_refreshed_at": "2026-12-12T07:57:46.584553Z",
+  "consecutive_refresh_failures": 0
+}

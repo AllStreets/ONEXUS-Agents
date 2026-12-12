@@ -1,0 +1,62 @@
+{
+  "slug": "anthropic-cybersecurity-skills",
+  "name": "Anthropic-Cybersecurity-Skills",
+  "tagline": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "cloud-security",
+    "cybersecurity",
+    "devsecops",
+    "ethical-hacking",
+    "incident-response",
+    "infosec",
+    "llm",
+    "malware-analysis"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "mukul975",
+    "url": "https://github.com/mukul975"
+  },
+  "source": {
+    "primary": "github",
+    "github": "mukul975/Anthropic-Cybersecurity-Skills",
+    "huggingface": null,
+    "homepage": "https://mahipal.engineer/Anthropic-Cybersecurity-Skills/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 37440,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T04:50:04Z",
+    "first_commit_at": "2026-02-25T09:47:44Z",
+    "forks": 4593,
+    "watchers": 279,
+    "open_issues": 85,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5321,
+  "rank_in_category": 15,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:35:40.819475Z",
+  "last_refreshed_at": "2026-12-12T07:35:40.819478Z",
+  "consecutive_refresh_failures": 0
+}

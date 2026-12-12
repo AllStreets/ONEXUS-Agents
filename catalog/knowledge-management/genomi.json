@@ -1,0 +1,53 @@
+{
+  "slug": "genomi",
+  "name": "genomi",
+  "tagline": "Local-first, open-source Claude Science alternative, before Claude Science is a thing. Turn your AI agent into personal DNA expert.",
+  "category": "knowledge-management",
+  "tags": [
+    "agent-harness",
+    "genome-analysis",
+    "whole-genome-sequencing"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "exon-research",
+    "url": "https://github.com/exon-research"
+  },
+  "source": {
+    "primary": "github",
+    "github": "exon-research/genomi",
+    "huggingface": null,
+    "homepage": "https://www.genomiagent.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 494,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T19:03:19Z",
+    "first_commit_at": "2026-05-28T22:12:06Z",
+    "forks": 61,
+    "watchers": 25,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5606,
+  "rank_in_category": 97,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:57:13.474145Z",
+  "last_refreshed_at": "2026-12-12T07:57:13.474150Z",
+  "consecutive_refresh_failures": 0
+}

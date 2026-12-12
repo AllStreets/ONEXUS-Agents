@@ -1,0 +1,60 @@
+{
+  "slug": "ripwire",
+  "name": "ripwire",
+  "tagline": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off the complexity wall",
+  "category": "knowledge-management",
+  "tags": [
+    "agent-tools",
+    "agentic-coding",
+    "call-graph",
+    "code-intelligence",
+    "code-navigation",
+    "code-review",
+    "code-search",
+    "context-management",
+    "context-window",
+    "cost-optimization"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "redhat-et",
+    "url": "https://github.com/redhat-et"
+  },
+  "source": {
+    "primary": "github",
+    "github": "redhat-et/ripwire",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 2607,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T22:34:46Z",
+    "first_commit_at": "2026-07-29T15:58:33Z",
+    "forks": 195,
+    "watchers": 6,
+    "open_issues": 198,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6099,
+  "rank_in_category": 71,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:57:20.764267Z",
+  "last_refreshed_at": "2026-12-12T07:57:20.764272Z",
+  "consecutive_refresh_failures": 0
+}

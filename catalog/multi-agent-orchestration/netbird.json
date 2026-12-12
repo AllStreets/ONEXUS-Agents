@@ -1,0 +1,60 @@
+{
+  "slug": "netbird",
+  "name": "netbird",
+  "tagline": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "golang",
+    "mesh",
+    "mesh-networks",
+    "nat-traversal",
+    "netbird",
+    "vpn",
+    "wireguard",
+    "wireguard-vpn",
+    "wiretrustee",
+    "zero-trust-network-access"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "netbirdio",
+    "url": "https://github.com/netbirdio"
+  },
+  "source": {
+    "primary": "github",
+    "github": "netbirdio/netbird",
+    "huggingface": null,
+    "homepage": "https://netbird.io/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 31722,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T00:13:54Z",
+    "first_commit_at": "2021-05-01T10:45:37Z",
+    "forks": 1925,
+    "watchers": 137,
+    "open_issues": 810,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4915,
+  "rank_in_category": 46,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:36:59.366932Z",
+  "last_refreshed_at": "2026-12-12T07:36:59.366937Z",
+  "consecutive_refresh_failures": 0
+}

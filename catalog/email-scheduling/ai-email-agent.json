@@ -1,0 +1,59 @@
+{
+  "slug": "ai-email-agent",
+  "name": "ai-email-agent",
+  "tagline": "Autonomous email management agent that reads inbox, categorizes emails, drafts intelligent replies, schedules follow-ups and unsubscribes from spam — fully autonomous",
+  "category": "email-scheduling",
+  "tags": [
+    "autonomous",
+    "email-agent",
+    "gmail-api",
+    "langchain",
+    "openai",
+    "productivity",
+    "python"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "gsavla6-hue",
+    "url": "https://github.com/gsavla6-hue"
+  },
+  "source": {
+    "primary": "github",
+    "github": "gsavla6-hue/ai-email-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-03-21T13:42:22Z",
+    "first_commit_at": "2026-03-21T13:42:19Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.257,
+  "rank_in_category": 133,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:19:00.699859Z",
+  "last_refreshed_at": "2026-12-12T07:19:00.699864Z",
+  "consecutive_refresh_failures": 0
+}

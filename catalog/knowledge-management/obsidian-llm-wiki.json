@@ -1,0 +1,59 @@
+{
+  "slug": "obsidian-llm-wiki",
+  "name": "obsidian-llm-wiki",
+  "tagline": "Karpathy's LLM Wiki implementation plugin for Obsidian - turns notes and PDFs into a linked, LLM-powered knowledge base with entity pages, concept pages, graph-powered Q&A, and local-first privacy.",
+  "category": "knowledge-management",
+  "tags": [
+    "karpathy",
+    "knowledge-graph",
+    "knowledge-management",
+    "llm-wiki",
+    "note-taking",
+    "obsidian",
+    "obsidian-plugins",
+    "pdf",
+    "privacy-first"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "GD4AI",
+    "url": "https://github.com/GD4AI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "GD4AI/obsidian-llm-wiki",
+    "huggingface": null,
+    "homepage": "https://llmwiki.greenerai.top/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 893,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T02:54:12Z",
+    "first_commit_at": "2026-04-26T14:57:39Z",
+    "forks": 107,
+    "watchers": 6,
+    "open_issues": 44,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5922,
+  "rank_in_category": 77,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:57:55.897870Z",
+  "last_refreshed_at": "2026-12-12T07:57:55.897874Z",
+  "consecutive_refresh_failures": 0
+}

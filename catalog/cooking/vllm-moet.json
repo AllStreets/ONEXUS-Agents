@@ -1,0 +1,60 @@
+{
+  "slug": "vllm-moet",
+  "name": "vLLM-Moet",
+  "tagline": "Bare-metal Blackwell (sm_120 / sm_103a) inference stacks & custom SASS kernels for frontier MoE models: DeepSeek-V4.1, GLM-5.3 EXL3, Kimi-K3.1 Hybrid, Qwen4 1M, Ripple, Inkling-2",
+  "category": "cooking",
+  "tags": [
+    "blackwell",
+    "cubit",
+    "cuda",
+    "deepseek",
+    "exl3",
+    "llm-inference",
+    "moe",
+    "rtx-5090",
+    "rtx-pro-6000",
+    "sass"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "kacper-daftcode",
+    "url": "https://github.com/kacper-daftcode"
+  },
+  "source": {
+    "primary": "github",
+    "github": "kacper-daftcode/vLLM-Moet",
+    "huggingface": null,
+    "homepage": "https://thepiratelab.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 582,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T15:10:09Z",
+    "first_commit_at": "2026-06-15T21:12:12Z",
+    "forks": 49,
+    "watchers": 9,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5826,
+  "rank_in_category": 16,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:32.758459Z",
+  "last_refreshed_at": "2026-12-12T07:52:32.758463Z",
+  "consecutive_refresh_failures": 0
+}

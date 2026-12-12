@@ -1,0 +1,60 @@
+{
+  "slug": "openconsult",
+  "name": "OpenConsult",
+  "tagline": "OpenConsult — an open-source, locally run AI assistant for the GP consultation: transcription, structured notes, clinical decision support and an experimental spoken history-taking mode. Preprint: htt",
+  "category": "healthcare",
+  "tags": [
+    "ai-scribe",
+    "ambient-ai",
+    "clinical-ai",
+    "general-practice",
+    "healthcare",
+    "local-llm",
+    "medgemma",
+    "ollama",
+    "privacy",
+    "self-hosted"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "IndyWH",
+    "url": "https://github.com/IndyWH"
+  },
+  "source": {
+    "primary": "github",
+    "github": "IndyWH/OpenConsult",
+    "huggingface": null,
+    "homepage": "https://github.com/IndyWH/OpenConsult/blob/main/help/00-introduction.md"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 8,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T19:31:46Z",
+    "first_commit_at": "2026-07-05T18:28:45Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3635,
+  "rank_in_category": 91,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:37:24.945249Z",
+  "last_refreshed_at": "2026-12-12T07:37:24.945253Z",
+  "consecutive_refresh_failures": 0
+}

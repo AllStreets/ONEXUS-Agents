@@ -1,0 +1,49 @@
+{
+  "slug": "actor-web-automation-agent",
+  "name": "actor-web-automation-agent",
+  "tagline": "This is the experimental version of Web Automation Agent. The agent uses natural language instructions to browse the web and extract data.",
+  "category": "browser-automation",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "apify",
+    "url": "https://github.com/apify"
+  },
+  "source": {
+    "primary": "github",
+    "github": "apify/actor-web-automation-agent",
+    "huggingface": null,
+    "homepage": "https://apify.com/apify/ai-web-agent"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 38,
+    "downloads_30d": null,
+    "last_commit_at": "2025-03-06T12:17:14Z",
+    "first_commit_at": "2023-09-18T15:06:24Z",
+    "forks": 26,
+    "watchers": 9,
+    "open_issues": 9,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2566,
+  "rank_in_category": 171,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:39.381819Z",
+  "last_refreshed_at": "2026-12-12T07:11:39.381823Z",
+  "consecutive_refresh_failures": 0
+}

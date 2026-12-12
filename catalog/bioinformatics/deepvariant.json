@@ -1,0 +1,60 @@
+{
+  "slug": "deepvariant",
+  "name": "deepvariant",
+  "tagline": "DeepVariant is an analysis pipeline that uses a deep neural network to call genetic variants from next-generation DNA sequencing data.",
+  "category": "bioinformatics",
+  "tags": [
+    "bioinformatics",
+    "deep-learning",
+    "deep-neural-network",
+    "deepvariant",
+    "dna",
+    "genome",
+    "genomics",
+    "machine-learning",
+    "ngs",
+    "science"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "google",
+    "url": "https://github.com/google"
+  },
+  "source": {
+    "primary": "github",
+    "github": "google/deepvariant",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "BSD-3-Clause",
+  "metrics": {
+    "stars": 3853,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-02T23:05:30Z",
+    "first_commit_at": "2017-12-01T21:30:18Z",
+    "forks": 814,
+    "watchers": 155,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6132,
+  "rank_in_category": 9,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:09.444879Z",
+  "last_refreshed_at": "2026-12-12T07:27:09.444883Z",
+  "consecutive_refresh_failures": 0
+}

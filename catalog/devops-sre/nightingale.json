@@ -1,0 +1,62 @@
+{
+  "slug": "nightingale",
+  "name": "nightingale",
+  "tagline": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
+  "category": "devops-sre",
+  "tags": [
+    "aiops",
+    "alerting",
+    "alertmanager",
+    "clickhouse",
+    "golang",
+    "logs",
+    "loki",
+    "mcp-server",
+    "metrics",
+    "monitoring"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "ccfos",
+    "url": "https://github.com/ccfos"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ccfos/nightingale",
+    "huggingface": null,
+    "homepage": "https://n9e.io/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 13574,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T09:20:38Z",
+    "first_commit_at": "2020-03-11T10:25:20Z",
+    "forks": 1817,
+    "watchers": 168,
+    "open_issues": 220,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.7248,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:58.193462Z",
+  "last_refreshed_at": "2026-12-12T07:21:58.193466Z",
+  "consecutive_refresh_failures": 0
+}

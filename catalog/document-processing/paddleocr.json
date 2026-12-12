@@ -1,0 +1,60 @@
+{
+  "slug": "paddleocr",
+  "name": "PaddleOCR",
+  "tagline": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+  "category": "document-processing",
+  "tags": [
+    "ai4science",
+    "chineseocr",
+    "document-parsing",
+    "document-translation",
+    "kie",
+    "ocr",
+    "paddleocr-vl",
+    "pdf-extractor-rag",
+    "pdf-parser",
+    "pdf2markdown"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "PaddlePaddle",
+    "url": "https://github.com/PaddlePaddle"
+  },
+  "source": {
+    "primary": "github",
+    "github": "PaddlePaddle/PaddleOCR",
+    "huggingface": null,
+    "homepage": "https://www.paddleocr.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 94226,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-03T07:14:18Z",
+    "first_commit_at": "2020-05-08T10:38:16Z",
+    "forks": 11802,
+    "watchers": 571,
+    "open_issues": 314,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.7811,
+  "rank_in_category": 4,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:46.491482Z",
+  "last_refreshed_at": "2026-12-12T07:17:46.491486Z",
+  "consecutive_refresh_failures": 0
+}

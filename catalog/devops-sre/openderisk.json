@@ -1,0 +1,62 @@
+{
+  "slug": "openderisk",
+  "name": "OpenDerisk",
+  "tagline": "AI-Native Risk Intelligence Systems, OpenDeRisk——Your application system risk intelligent manager provides 7* 24-hour comprehensive and in-depth protection.",
+  "category": "devops-sre",
+  "tags": [
+    "agent",
+    "ai-sre",
+    "aigc",
+    "devops",
+    "mcp",
+    "multi-agent-systems",
+    "multi-agents-orchestration",
+    "rag",
+    "risk",
+    "rl"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "derisk-ai",
+    "url": "https://github.com/derisk-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "derisk-ai/OpenDerisk",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 986,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-17T12:04:16Z",
+    "first_commit_at": "2025-04-23T13:30:26Z",
+    "forks": 130,
+    "watchers": 18,
+    "open_issues": 10,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5446,
+  "rank_in_category": 47,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:23:17.311876Z",
+  "last_refreshed_at": "2026-12-12T07:23:17.311879Z",
+  "consecutive_refresh_failures": 0
+}

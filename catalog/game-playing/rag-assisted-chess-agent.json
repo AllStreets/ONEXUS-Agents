@@ -1,0 +1,60 @@
+{
+  "slug": "rag-assisted-chess-agent",
+  "name": "rag-assisted-chess-agent",
+  "tagline": "An agent-assisted chess analysis system combining Stockfish, RAG, and a modular web architecture, designed as an extensible foundation for future LLM-driven autonomy.",
+  "category": "game-playing",
+  "tags": [
+    "agent-assisted",
+    "ai-assistant",
+    "angular",
+    "chess",
+    "chess-engine",
+    "decision-support",
+    "fastapi",
+    "milvus",
+    "nlp",
+    "rag"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "sparkup",
+    "url": "https://github.com/sparkup"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sparkup/rag-assisted-chess-agent",
+    "huggingface": null,
+    "homepage": "https://chess-agent.demo.sparkup.dev/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-02-10T13:28:25Z",
+    "first_commit_at": "2026-02-01T20:57:36Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2689,
+  "rank_in_category": 178,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:55:04.824118Z",
+  "last_refreshed_at": "2026-12-12T07:55:04.824123Z",
+  "consecutive_refresh_failures": 0
+}

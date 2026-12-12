@@ -1,0 +1,62 @@
+{
+  "slug": "nuclear",
+  "name": "nuclear",
+  "tagline": "Streaming music player that finds free music for you",
+  "category": "music",
+  "tags": [
+    "desktop-app",
+    "linux",
+    "mac",
+    "mcp",
+    "mcp-server",
+    "music",
+    "music-player",
+    "react",
+    "rust",
+    "spotify"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "nukeop",
+    "url": "https://github.com/nukeop"
+  },
+  "source": {
+    "primary": "github",
+    "github": "nukeop/nuclear",
+    "huggingface": null,
+    "homepage": "https://nuclearplayer.com/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 19150,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T00:00:46Z",
+    "first_commit_at": "2016-09-22T22:58:21Z",
+    "forks": 1366,
+    "watchers": 166,
+    "open_issues": 7,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.7574,
+  "rank_in_category": 2,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:48.952347Z",
+  "last_refreshed_at": "2026-12-12T07:52:48.952351Z",
+  "consecutive_refresh_failures": 0
+}

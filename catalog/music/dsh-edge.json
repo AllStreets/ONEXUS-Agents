@@ -1,0 +1,57 @@
+{
+  "slug": "dsh-edge",
+  "name": "dsh-edge",
+  "tagline": "Your DeepSeek Harness, anywhere — deploy a persistent personal coding agent to Cloudflare Workers in one command.",
+  "category": "music",
+  "tags": [
+    "ai-agents",
+    "byok",
+    "cloudflare-workers",
+    "deepseek",
+    "deepseek-harness",
+    "durable-objects",
+    "self-hosted"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "pawaca",
+    "url": "https://github.com/pawaca"
+  },
+  "source": {
+    "primary": "github",
+    "github": "pawaca/dsh-edge",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 34,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-10T07:42:13Z",
+    "first_commit_at": "2026-08-20T15:16:48Z",
+    "forks": 9,
+    "watchers": 0,
+    "open_issues": 14,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3996,
+  "rank_in_category": 71,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:35.119188Z",
+  "last_refreshed_at": "2026-12-12T07:53:35.119217Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "commune-cookbook",
+  "name": "commune-cookbook",
+  "tagline": "Code recipes for email & SMS in AI agents — LangChain, CrewAI, OpenAI Agents SDK, Claude, n8n. Inbox, threading, webhooks, phone numbers. commune.email",
+  "category": "email-scheduling",
+  "tags": [
+    "agent-tools",
+    "ai",
+    "ai-agents",
+    "claude",
+    "crewai",
+    "email",
+    "email-agent",
+    "email-api",
+    "examples",
+    "langchain"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "commune-dev",
+    "url": "https://github.com/commune-dev"
+  },
+  "source": {
+    "primary": "github",
+    "github": "commune-dev/commune-cookbook",
+    "huggingface": null,
+    "homepage": "https://commune.email/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2,
+    "downloads_30d": null,
+    "last_commit_at": "2026-06-26T09:32:35Z",
+    "first_commit_at": "2026-02-28T07:58:18Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 41,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "crewai",
+      "langchain",
+      "mcp",
+      "openai-agents-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3788,
+  "rank_in_category": 61,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:18:55.114669Z",
+  "last_refreshed_at": "2026-12-12T07:18:55.114674Z",
+  "consecutive_refresh_failures": 0
+}

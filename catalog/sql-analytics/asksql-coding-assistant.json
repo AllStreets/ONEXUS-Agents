@@ -1,0 +1,60 @@
+{
+  "slug": "asksql-coding-assistant",
+  "name": "asksql_coding_assistant",
+  "tagline": "Local-first SQL agent that turns questions into reviewable, executable, auditable SQL. Auto-generates an OSI semantic layer, plans before writing, asks instead of guessing. CLI + web UI · MySQL · any ",
+  "category": "sql-analytics",
+  "tags": [
+    "agent",
+    "cli",
+    "codex",
+    "coding-agents",
+    "data-analysis",
+    "database",
+    "deepseek",
+    "mysql",
+    "natural-language-to-sql",
+    "nl2sql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "AskSqlAI",
+    "url": "https://github.com/AskSqlAI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "AskSqlAI/asksql_coding_assistant",
+    "huggingface": null,
+    "homepage": "https://asksql.ai/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 30,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T05:46:20Z",
+    "first_commit_at": "2026-11-22T06:41:43Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2514,
+  "rank_in_category": 107,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:26.578441Z",
+  "last_refreshed_at": "2026-12-12T07:59:26.578446Z",
+  "consecutive_refresh_failures": 0
+}

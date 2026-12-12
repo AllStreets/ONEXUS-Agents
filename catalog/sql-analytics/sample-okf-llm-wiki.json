@@ -1,0 +1,62 @@
+{
+  "slug": "sample-okf-llm-wiki",
+  "name": "sample-okf-llm-wiki",
+  "tagline": "Data Wiki turns data into portable knowledge bundles following Open Knowledge Format (OKF) and serves them to AI agents over the Model Context Protocol (MCP).",
+  "category": "sql-analytics",
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "aws-glue",
+    "context",
+    "context-engineering",
+    "data-wiki",
+    "llm-wiki",
+    "mcp",
+    "model-context-protocol",
+    "okf"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "aws-samples",
+    "url": "https://github.com/aws-samples"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aws-samples/sample-okf-llm-wiki",
+    "huggingface": null,
+    "homepage": "https://aws-samples.github.io/sample-okf-llm-wiki/"
+  },
+  "license": "MIT-0",
+  "metrics": {
+    "stars": 37,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T12:38:22Z",
+    "first_commit_at": "2026-07-06T13:52:48Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.351,
+  "rank_in_category": 44,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:25.699988Z",
+  "last_refreshed_at": "2026-12-12T08:00:25.699992Z",
+  "consecutive_refresh_failures": 0
+}

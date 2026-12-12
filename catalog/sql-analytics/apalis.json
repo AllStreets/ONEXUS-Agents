@@ -1,0 +1,60 @@
+{
+  "slug": "apalis",
+  "name": "apalis",
+  "tagline": "Type-safe, extensible, and high-performance background processing library for Rust",
+  "category": "sql-analytics",
+  "tags": [
+    "background-jobs",
+    "background-tasks",
+    "broker",
+    "job-scheduler",
+    "message-queue",
+    "postgres",
+    "queue",
+    "redis",
+    "rust",
+    "sqlite"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "apalis-dev",
+    "url": "https://github.com/apalis-dev"
+  },
+  "source": {
+    "primary": "github",
+    "github": "apalis-dev/apalis",
+    "huggingface": null,
+    "homepage": "https://apalis.dev/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1530,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T06:06:55Z",
+    "first_commit_at": "2022-06-04T11:18:05Z",
+    "forks": 106,
+    "watchers": 5,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4122,
+  "rank_in_category": 19,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:12.697748Z",
+  "last_refreshed_at": "2026-12-12T08:00:12.697751Z",
+  "consecutive_refresh_failures": 0
+}

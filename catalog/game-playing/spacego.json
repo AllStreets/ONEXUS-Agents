@@ -1,0 +1,60 @@
+{
+  "slug": "spacego",
+  "name": "SpaceGo",
+  "tagline": "SpaceGo (维空弈) — from-scratch AlphaZero-style Go engine in C++17/CUDA: HMGS-DP search, 8-expert CA-MOE (62M params), GTP, full training stack. Research prototype; benchmarks and known limits documented",
+  "category": "game-playing",
+  "tags": [
+    "alpha-zero",
+    "alphazero",
+    "board-game",
+    "computer-go",
+    "cpp17",
+    "cuda",
+    "deep-learning",
+    "game-ai",
+    "game-playing",
+    "go"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "117658czy",
+    "url": "https://github.com/117658czy"
+  },
+  "source": {
+    "primary": "github",
+    "github": "117658czy/SpaceGo",
+    "huggingface": null,
+    "homepage": "https://117658czy.github.io/SpaceGo/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-08T06:29:04Z",
+    "first_commit_at": "2026-10-25T05:24:37Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 13,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3701,
+  "rank_in_category": 116,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:54:05.281909Z",
+  "last_refreshed_at": "2026-12-12T07:54:05.281914Z",
+  "consecutive_refresh_failures": 0
+}

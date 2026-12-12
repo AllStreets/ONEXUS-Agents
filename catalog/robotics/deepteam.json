@@ -1,0 +1,55 @@
+{
+  "slug": "deepteam",
+  "name": "deepteam",
+  "tagline": "DeepTeam is a framework to red team LLMs and AI agents.",
+  "category": "robotics",
+  "tags": [
+    "llm-guardrails",
+    "llm-red-teaming",
+    "llm-safety",
+    "llm-seecurity",
+    "python"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "confident-ai",
+    "url": "https://github.com/confident-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "confident-ai/deepteam",
+    "huggingface": null,
+    "homepage": "https://trydeepteam.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 3149,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T06:55:11Z",
+    "first_commit_at": "2025-03-05T06:34:21Z",
+    "forks": 519,
+    "watchers": 19,
+    "open_issues": 80,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6883,
+  "rank_in_category": 20,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:56:23.095323Z",
+  "last_refreshed_at": "2026-12-12T07:56:23.095328Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "tpt-vertex",
+  "name": "tpt-vertex",
+  "tagline": "A parametric 3D CAD platform built for the collaborative era. WebGPU-powered rendering, real-time multi-user editing via CRDTs, and Git-like version control for 3D geometry. The open, cross-platform a",
+  "category": "3d-cad",
+  "tags": [
+    "3d-cad",
+    "cad",
+    "cad-kernel",
+    "parametric-cad",
+    "rust"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "tpt-solutions",
+    "url": "https://github.com/tpt-solutions"
+  },
+  "source": {
+    "primary": "github",
+    "github": "tpt-solutions/tpt-vertex",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T00:44:09Z",
+    "first_commit_at": "2026-07-17T03:33:18Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 14,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4196,
+  "rank_in_category": 65,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:01:01.897957Z",
+  "last_refreshed_at": "2026-12-12T08:01:01.897961Z",
+  "consecutive_refresh_failures": 0
+}

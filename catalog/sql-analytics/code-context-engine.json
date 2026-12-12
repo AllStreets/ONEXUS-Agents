@@ -1,0 +1,62 @@
+{
+  "slug": "code-context-engine",
+  "name": "code-context-engine",
+  "tagline": "Save 94% on AI coding tokens. Index your codebase, agents search instead of reading files. Works with Claude Code, Codex, Copilot, Cursor, Gemini CLI. Local MCP server, free, open source.",
+  "category": "sql-analytics",
+  "tags": [
+    "ai-coding",
+    "claude",
+    "claude-code",
+    "code-indexing",
+    "codex",
+    "copilot",
+    "cursor",
+    "gemini-cli",
+    "github-copilot",
+    "llm-tools"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "elara-labs",
+    "url": "https://github.com/elara-labs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "elara-labs/code-context-engine",
+    "huggingface": null,
+    "homepage": "https://elara-labs.github.io/code-context-engine/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 474,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-23T19:54:42Z",
+    "first_commit_at": "2026-04-27T11:22:39Z",
+    "forks": 68,
+    "watchers": 4,
+    "open_issues": 22,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3491,
+  "rank_in_category": 45,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:44.827511Z",
+  "last_refreshed_at": "2026-12-12T08:00:44.827515Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "screenquest",
+  "name": "screenquest",
+  "tagline": "A local vision game agent for Apple Silicon. Screenshot perception, Laya/Core ML decisions, Qwen/MLX planning, camera control, loot clicks, and evidence-based review.",
+  "category": "game-playing",
+  "tags": [
+    "apple-silicon",
+    "computer-vision",
+    "coreml",
+    "game-agent",
+    "laya",
+    "local-ai",
+    "mlx",
+    "qwen"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "DanielTea",
+    "url": "https://github.com/DanielTea"
+  },
+  "source": {
+    "primary": "github",
+    "github": "DanielTea/screenquest",
+    "huggingface": null,
+    "homepage": "https://github.com/DanielTea/screenquest#architecture"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 5,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-21T17:53:45Z",
+    "first_commit_at": "2026-09-21T16:14:16Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3367,
+  "rank_in_category": 142,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:49.780693Z",
+  "last_refreshed_at": "2026-12-12T07:53:49.780697Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "joebro",
+  "name": "JoeBro",
+  "tagline": "The Mac workspace for your agents: Claude Code, Codex and OpenCode, plus your own Ollama, LM Studio or API models. Shared memory, Night Shift, iPhone companion. Local-first, no account. GPLv3.",
+  "category": "spreadsheet-excel",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "ai-assistant",
+    "anti-big-tech",
+    "claude-code",
+    "codex",
+    "llm",
+    "local-first",
+    "localai",
+    "localllama"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "joexk1",
+    "url": "https://github.com/joexk1"
+  },
+  "source": {
+    "primary": "github",
+    "github": "joexk1/JoeBro",
+    "huggingface": null,
+    "homepage": "https://joebro.pages.dev/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 110,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-06T21:54:30Z",
+    "first_commit_at": "2026-06-16T12:11:35Z",
+    "forks": 17,
+    "watchers": 4,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3859,
+  "rank_in_category": 5,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:56.042844Z",
+  "last_refreshed_at": "2026-12-12T07:58:56.042848Z",
+  "consecutive_refresh_failures": 0
+}

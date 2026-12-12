@@ -1,0 +1,62 @@
+{
+  "slug": "agentrq",
+  "name": "agentrq",
+  "tagline": "AgentRQ: Self-learning task manager and orchestrator for AI Agents. Self-hosted! Control your own agents from wherever you want Mobile, Web, Desktop. Designed to work well with your own Claude subscri",
+  "category": "knowledge-management",
+  "tags": [
+    "a2ui",
+    "acp-client",
+    "acp-gateway",
+    "agentic-ai",
+    "agentic-workflow",
+    "agents",
+    "ai-memory",
+    "claude-code",
+    "claude-plugin",
+    "dsh-plugin"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "agentrq",
+    "url": "https://github.com/agentrq"
+  },
+  "source": {
+    "primary": "github",
+    "github": "agentrq/agentrq",
+    "huggingface": null,
+    "homepage": "https://agentrq.com/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 1210,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T21:15:07Z",
+    "first_commit_at": "2026-03-24T08:35:45Z",
+    "forks": 87,
+    "watchers": 1,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6703,
+  "rank_in_category": 43,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:57:22.363855Z",
+  "last_refreshed_at": "2026-12-12T07:57:22.363859Z",
+  "consecutive_refresh_failures": 0
+}

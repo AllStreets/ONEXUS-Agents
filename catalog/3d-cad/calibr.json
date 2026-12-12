@@ -1,0 +1,60 @@
+{
+  "slug": "calibr",
+  "name": "calibr",
+  "tagline": "Free, open-source 3D CAD, FEA simulation, 2D drawings, sheet metal, and CNC CAM studio in pure Rust",
+  "category": "3d-cad",
+  "tags": [
+    "3d-cad",
+    "3d-printing",
+    "brep",
+    "cad",
+    "cam",
+    "cnc",
+    "engineering",
+    "fea",
+    "iges",
+    "mechanical-engineering"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "ml-rust",
+    "url": "https://github.com/ml-rust"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ml-rust/calibr",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T13:10:34Z",
+    "first_commit_at": "2026-12-06T07:59:03Z",
+    "forks": 2,
+    "watchers": 1,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4606,
+  "rank_in_category": 52,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:58.021261Z",
+  "last_refreshed_at": "2026-12-12T08:00:58.021265Z",
+  "consecutive_refresh_failures": 0
+}

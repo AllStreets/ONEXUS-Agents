@@ -1,0 +1,60 @@
+{
+  "slug": "execution-guided-text-to-sql-post-training",
+  "name": "Execution-Guided-Text-to-SQL-Post-Training",
+  "tagline": "Execution-guided Retrieved-Schema Text-to-SQL post-training pipeline with SQLite feedback, Column-Minimal Repair, LoRA SFT/DPO, preference mining, pair-quality filtering, and clean-split Spider evalua",
+  "category": "sql-analytics",
+  "tags": [
+    "dpo",
+    "llm",
+    "lora",
+    "post-training",
+    "preference-optimization",
+    "self-repair",
+    "sft",
+    "spider",
+    "sql-agent",
+    "test2sql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "thdwhtls",
+    "url": "https://github.com/thdwhtls"
+  },
+  "source": {
+    "primary": "github",
+    "github": "thdwhtls/Execution-Guided-Text-to-SQL-Post-Training",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 4,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-09T02:43:45Z",
+    "first_commit_at": "2026-07-03T05:50:18Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1447,
+  "rank_in_category": 192,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:33.432427Z",
+  "last_refreshed_at": "2026-12-12T07:59:33.432431Z",
+  "consecutive_refresh_failures": 0
+}

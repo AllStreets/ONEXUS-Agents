@@ -1,0 +1,49 @@
+{
+  "slug": "anydoc",
+  "name": "anydoc",
+  "tagline": "Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown. Built in Rust, with Node.js and Python bindings.",
+  "category": "document-processing",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "firecrawl",
+    "url": "https://github.com/firecrawl"
+  },
+  "source": {
+    "primary": "github",
+    "github": "firecrawl/anydoc",
+    "huggingface": null,
+    "homepage": "https://firecrawl.github.io/anydoc/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 23950,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-18T20:15:51Z",
+    "first_commit_at": "2026-08-03T16:36:14Z",
+    "forks": 1577,
+    "watchers": 57,
+    "open_issues": 143,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6726,
+  "rank_in_category": 17,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:08.830359Z",
+  "last_refreshed_at": "2026-12-12T07:17:08.830364Z",
+  "consecutive_refresh_failures": 0
+}

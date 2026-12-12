@@ -1,0 +1,53 @@
+{
+  "slug": "kaos",
+  "name": "kaos",
+  "tagline": "A local-first multi-agent harness. Every agent runs in an isolated, auditable runtime backed by one SQLite file — a flight recorder for your fleet. Its memory self-tunes with use (neuroplasticity). An",
+  "category": "scientific-research",
+  "tags": [
+    "harness",
+    "harness-engineering",
+    "multi-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "canivel",
+    "url": "https://github.com/canivel"
+  },
+  "source": {
+    "primary": "github",
+    "github": "canivel/kaos",
+    "huggingface": null,
+    "homepage": "https://canivel.github.io/kaos/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 11,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T03:06:26Z",
+    "first_commit_at": "2026-03-30T16:05:00Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 25,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4518,
+  "rank_in_category": 143,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:29:55.573542Z",
+  "last_refreshed_at": "2026-12-12T07:29:55.573551Z",
+  "consecutive_refresh_failures": 0
+}

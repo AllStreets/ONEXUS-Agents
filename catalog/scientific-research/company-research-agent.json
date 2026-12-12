@@ -1,0 +1,62 @@
+{
+  "slug": "company-research-agent",
+  "name": "company-research-agent",
+  "tagline": "An agentic company research tool powered by LangGraph and Tavily that conducts deep diligence on companies using a multi-agent framework. It leverages OpenRouter on the backend for rapid inference wit",
+  "category": "scientific-research",
+  "tags": [
+    "agents",
+    "ai",
+    "company",
+    "financial-analysis",
+    "gemini",
+    "gemini-3-flash",
+    "langchain",
+    "langgraph-python",
+    "multi-agent-systems",
+    "openai"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "guy-hartstein",
+    "url": "https://github.com/guy-hartstein"
+  },
+  "source": {
+    "primary": "github",
+    "github": "guy-hartstein/company-research-agent",
+    "huggingface": null,
+    "homepage": "https://companyresearcher.tavily.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 2328,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T14:23:12Z",
+    "first_commit_at": "2025-02-12T18:11:06Z",
+    "forks": 322,
+    "watchers": 15,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6924,
+  "rank_in_category": 16,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:28:44.665234Z",
+  "last_refreshed_at": "2026-12-12T07:28:44.665239Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "alphastream",
+  "name": "alphastream",
+  "tagline": "alphastream 是一个由 AI 驱动的投资决策平台，通过多 Agent 协同编排系统，实时流式输出覆盖全球金融市场的深度洞察。基于 LangGraph 和 Python 构建，它无缝整合技术指标、基本面数据、资金流向分析和情绪智能，形成动态自适应的工作流。不同于传统的回测工具，alphastream 通过 SSE 将完整的决策过程——从数据获取、工具调用到最终推理——全程可视化，为投资者提",
+  "category": "financial-modeling",
+  "tags": [],
+  "author": {
+    "type": "user",
+    "handle": "lc2panda",
+    "url": "https://github.com/lc2panda"
+  },
+  "source": {
+    "primary": "github",
+    "github": "lc2panda/alphastream",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 900,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-07T09:26:46Z",
+    "first_commit_at": "2025-03-07T13:44:30Z",
+    "forks": 204,
+    "watchers": 12,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.472,
+  "rank_in_category": 58,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:19:40.788567Z",
+  "last_refreshed_at": "2026-12-12T07:19:40.788572Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "mcp-for-beginners",
+  "name": "mcp-for-beginners",
+  "tagline": "This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for",
+  "category": "coding",
+  "tags": [
+    "csharp",
+    "java",
+    "javascript",
+    "javascript-applications",
+    "mcp",
+    "mcp-client",
+    "mcp-security",
+    "mcp-server",
+    "model",
+    "model-context-protocol"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "microsoft",
+    "url": "https://github.com/microsoft"
+  },
+  "source": {
+    "primary": "github",
+    "github": "microsoft/mcp-for-beginners",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 17851,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T21:25:16Z",
+    "first_commit_at": "2025-04-04T20:46:17Z",
+    "forks": 5730,
+    "watchers": 131,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4972,
+  "rank_in_category": 9,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:46.426176Z",
+  "last_refreshed_at": "2026-12-12T07:11:46.426182Z",
+  "consecutive_refresh_failures": 0
+}

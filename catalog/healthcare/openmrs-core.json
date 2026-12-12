@@ -1,0 +1,59 @@
+{
+  "slug": "openmrs-core",
+  "name": "openmrs-core",
+  "tagline": "OpenMRS API and web application code",
+  "category": "healthcare",
+  "tags": [
+    "ehr",
+    "emr",
+    "health",
+    "healthcare",
+    "hospital",
+    "java",
+    "medical-records",
+    "openmrs",
+    "openmrs-community"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "openmrs",
+    "url": "https://github.com/openmrs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "openmrs/openmrs-core",
+    "huggingface": null,
+    "homepage": "http://openmrs.org/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 2021,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T22:36:27Z",
+    "first_commit_at": "2006-05-02T15:02:17Z",
+    "forks": 4530,
+    "watchers": 149,
+    "open_issues": 377,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6445,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:37:39.278623Z",
+  "last_refreshed_at": "2026-12-12T07:37:39.278627Z",
+  "consecutive_refresh_failures": 0
+}

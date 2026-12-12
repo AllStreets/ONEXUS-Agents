@@ -1,0 +1,63 @@
+{
+  "slug": "generative-ai",
+  "name": "generative-ai",
+  "tagline": "Comprehensive resources on Generative AI, including a detailed roadmap, projects, use cases, interview preparation, and coding preparation.",
+  "category": "pdf-forms",
+  "tags": [
+    "agentic-ai",
+    "agentic-framework",
+    "claude",
+    "gemini",
+    "genai",
+    "genai-usecase",
+    "generative-ai",
+    "interview-questions",
+    "langchain",
+    "langgraph"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "genieincodebottle",
+    "url": "https://github.com/genieincodebottle"
+  },
+  "source": {
+    "primary": "github",
+    "github": "genieincodebottle/generative-ai",
+    "huggingface": null,
+    "homepage": "https://aimlcompanion.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2687,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T03:27:16Z",
+    "first_commit_at": "2024-01-09T11:10:20Z",
+    "forks": 653,
+    "watchers": 42,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.0,
+  "rank_in_category": 114,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:29.172057Z",
+  "last_refreshed_at": "2026-12-12T07:58:29.172061Z",
+  "consecutive_refresh_failures": 0
+}

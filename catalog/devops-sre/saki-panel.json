@@ -1,0 +1,62 @@
+{
+  "slug": "saki-panel",
+  "name": "Saki-Panel",
+  "tagline": "Next-gen AI-native server ops panel with an in-workspace SRE agent. Crash self-healing, safe rollbacks, Docker/game servers, and local Ollama support.",
+  "category": "devops-sre",
+  "tags": [
+    "ai-agent",
+    "devops",
+    "docker",
+    "fastify",
+    "homelab",
+    "incident-response",
+    "linux",
+    "local-llm",
+    "mcp",
+    "minecraft"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "EthanChan050430",
+    "url": "https://github.com/EthanChan050430"
+  },
+  "source": {
+    "primary": "github",
+    "github": "EthanChan050430/Saki-Panel",
+    "huggingface": null,
+    "homepage": "https://dreamstarry.top/saki-panel/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 185,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-19T21:52:45Z",
+    "first_commit_at": "2026-04-28T23:02:32Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4915,
+  "rank_in_category": 67,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:32.097716Z",
+  "last_refreshed_at": "2026-12-12T07:22:32.097720Z",
+  "consecutive_refresh_failures": 0
+}

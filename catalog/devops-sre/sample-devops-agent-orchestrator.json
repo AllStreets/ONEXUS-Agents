@@ -1,0 +1,53 @@
+{
+  "slug": "sample-devops-agent-orchestrator",
+  "name": "sample-devops-agent-orchestrator",
+  "tagline": "Collect AWS DevOps Agent topology and investigations from every account in an organization, centralize them in an S3 bucket in a hub account, build a Neptune Analytics graph of cross-account service r",
+  "category": "devops-sre",
+  "tags": [
+    "devops-agent",
+    "devops-agent-mcp",
+    "devops-agents"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "aws-samples",
+    "url": "https://github.com/aws-samples"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aws-samples/sample-devops-agent-orchestrator",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT-0",
+  "metrics": {
+    "stars": 3,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T17:19:00Z",
+    "first_commit_at": "2026-08-13T18:03:39Z",
+    "forks": 1,
+    "watchers": 1,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3641,
+  "rank_in_category": 149,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:48.688723Z",
+  "last_refreshed_at": "2026-12-12T07:21:48.688728Z",
+  "consecutive_refresh_failures": 0
+}

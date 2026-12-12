@@ -1,0 +1,60 @@
+{
+  "slug": "gist-agent",
+  "name": "gist-agent",
+  "tagline": "AI-powered data analysis agent that turns CSV/Excel uploads into SQL queries, insights, and charts through a ReAct workflow.",
+  "category": "sql-analytics",
+  "tags": [
+    "ai-agents",
+    "chart-generation",
+    "data-analysis",
+    "function-calling",
+    "llm",
+    "nestjs",
+    "openai",
+    "sql-agent",
+    "sse",
+    "text-to-sql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "jingjing20",
+    "url": "https://github.com/jingjing20"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jingjing20/gist-agent",
+    "huggingface": null,
+    "homepage": "https://ai-data-analysis.wangzhihao.top/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 3,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-01T03:59:25Z",
+    "first_commit_at": "2026-03-06T06:46:47Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2044,
+  "rank_in_category": 147,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:34.747991Z",
+  "last_refreshed_at": "2026-12-12T07:59:34.747995Z",
+  "consecutive_refresh_failures": 0
+}

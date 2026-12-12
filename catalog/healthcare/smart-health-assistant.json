@@ -1,0 +1,62 @@
+{
+  "slug": "smart-health-assistant",
+  "name": "Smart-Health-Assistant",
+  "tagline": "对标蚂蚁阿福的开源大健康 AI 助手：LangGraph 多智能体 + 实时语音问诊（开放麦、可打断，流式 ASR/TTS）+ RAG、报告解读、拍照问药与链路评估。Open-source AI health assistant inspired by Ant Afu: LangGraph multi-agent, realtime voice agent (open mic, barge-in,",
+  "category": "healthcare",
+  "tags": [
+    "agent-skills",
+    "ai-agent",
+    "ai-healthcare",
+    "fastapi",
+    "healthcare",
+    "langchain",
+    "langgraph",
+    "medical-ai",
+    "multi-agent",
+    "multimodal"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "wananing",
+    "url": "https://github.com/wananing"
+  },
+  "source": {
+    "primary": "github",
+    "github": "wananing/Smart-Health-Assistant",
+    "huggingface": null,
+    "homepage": "https://wananing.github.io/Smart-Health-Assistant/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 53,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T10:27:20Z",
+    "first_commit_at": "2026-02-28T07:17:32Z",
+    "forks": 11,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4589,
+  "rank_in_category": 46,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:38:13.446074Z",
+  "last_refreshed_at": "2026-12-12T07:38:13.446079Z",
+  "consecutive_refresh_failures": 0
+}

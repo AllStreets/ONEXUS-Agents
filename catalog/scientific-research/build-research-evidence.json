@@ -1,0 +1,58 @@
+{
+  "slug": "build-research-evidence",
+  "name": "build-research-evidence",
+  "tagline": "面向 AI/CS 科研的多 Skill 实验智能体：助力全自动科研实验，以 Claim 驱动、骨干实验优先、独立结果审计与 Evidence Freeze，把发散的模型能力收束为可追溯、可复现、可收敛的论文证据。",
+  "category": "scientific-research",
+  "tags": [
+    "agentic-ai",
+    "ai-research",
+    "automated-experiments",
+    "codex-skills",
+    "evidence-driven",
+    "machine-learning",
+    "reproducible-research",
+    "research-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "cpt13-g",
+    "url": "https://github.com/cpt13-g"
+  },
+  "source": {
+    "primary": "github",
+    "github": "cpt13-g/build-research-evidence",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 57,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-21T07:58:32Z",
+    "first_commit_at": "2026-09-13T16:03:29Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3897,
+  "rank_in_category": 183,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:28:15.458880Z",
+  "last_refreshed_at": "2026-12-12T07:28:15.458884Z",
+  "consecutive_refresh_failures": 0
+}

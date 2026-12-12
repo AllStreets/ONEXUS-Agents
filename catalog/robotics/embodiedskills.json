@@ -1,0 +1,49 @@
+{
+  "slug": "embodiedskills",
+  "name": "EmbodiedSkills",
+  "tagline": "A modular embodied-agent runtime for RoboTwin, combining VLM-based grounding, subgoal scheduling, OpenPI/pi0.5 action generation, and execution-time verification.",
+  "category": "robotics",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "ZJU4EmbodiedAI",
+    "url": "https://github.com/ZJU4EmbodiedAI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ZJU4EmbodiedAI/EmbodiedSkills",
+    "huggingface": null,
+    "homepage": "https://zju4embodiedai.github.io/EmbodiedSkills/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 248,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-09T06:09:41Z",
+    "first_commit_at": "2026-06-08T11:28:35Z",
+    "forks": 0,
+    "watchers": 1,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4574,
+  "rank_in_category": 111,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:56:13.063329Z",
+  "last_refreshed_at": "2026-12-12T07:56:13.063334Z",
+  "consecutive_refresh_failures": 0
+}

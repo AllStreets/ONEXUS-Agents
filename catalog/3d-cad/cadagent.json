@@ -1,0 +1,55 @@
+{
+  "slug": "cadagent",
+  "name": "CadAgent",
+  "tagline": "一个FreeCad插件，使用AI Agent辅助cad建模（text-to-cad）",
+  "category": "3d-cad",
+  "tags": [
+    "cad",
+    "cadagent",
+    "freecad",
+    "plugins",
+    "text-to-cad"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "SSSSSia",
+    "url": "https://github.com/SSSSSia"
+  },
+  "source": {
+    "primary": "github",
+    "github": "SSSSSia/CadAgent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 11,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-14T18:33:57Z",
+    "first_commit_at": "2026-05-21T04:01:04Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4183,
+  "rank_in_category": 66,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:01:24.034553Z",
+  "last_refreshed_at": "2026-12-12T08:01:24.034557Z",
+  "consecutive_refresh_failures": 0
+}

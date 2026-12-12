@@ -1,0 +1,60 @@
+{
+  "slug": "weaviate",
+  "name": "weaviate",
+  "tagline": "Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a c",
+  "category": "search-rag",
+  "tags": [
+    "approximate-nearest-neighbor-search",
+    "generative-search",
+    "grpc",
+    "hnsw",
+    "hybrid-search",
+    "image-search",
+    "information-retrieval",
+    "mlops",
+    "nearest-neighbor-search",
+    "neural-search"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "weaviate",
+    "url": "https://github.com/weaviate"
+  },
+  "source": {
+    "primary": "github",
+    "github": "weaviate/weaviate",
+    "huggingface": null,
+    "homepage": "https://weaviate.io/developers/weaviate/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 16993,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T20:51:49Z",
+    "first_commit_at": "2016-03-30T15:03:17Z",
+    "forks": 1450,
+    "watchers": 138,
+    "open_issues": 926,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4506,
+  "rank_in_category": 21,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:08:51.878653Z",
+  "last_refreshed_at": "2026-12-12T07:08:51.878659Z",
+  "consecutive_refresh_failures": 0
+}

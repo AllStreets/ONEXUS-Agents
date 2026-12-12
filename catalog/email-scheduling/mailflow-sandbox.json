@@ -1,0 +1,53 @@
+{
+  "slug": "mailflow-sandbox",
+  "name": "mailflow-sandbox",
+  "tagline": "See which jobs would run under weekday windows, time zones, suppression rules, and sending caps. The simulation uses a queue you paste in.",
+  "category": "email-scheduling",
+  "tags": [
+    "email-deliverability",
+    "email-scheduling",
+    "simulation"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "MusaBukhari237",
+    "url": "https://github.com/MusaBukhari237"
+  },
+  "source": {
+    "primary": "github",
+    "github": "MusaBukhari237/mailflow-sandbox",
+    "huggingface": null,
+    "homepage": "https://musabukhari237.github.io/mailflow-sandbox/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-21T03:02:33Z",
+    "first_commit_at": "2026-11-17T06:08:29Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3616,
+  "rank_in_category": 66,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:19:11.748149Z",
+  "last_refreshed_at": "2026-12-12T07:19:11.748154Z",
+  "consecutive_refresh_failures": 0
+}

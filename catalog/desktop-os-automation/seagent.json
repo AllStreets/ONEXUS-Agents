@@ -1,0 +1,58 @@
+{
+  "slug": "seagent",
+  "name": "SEAgent",
+  "tagline": "[ICML-2026] Official implementation of \"SEAgent: Self-Evolving Computer Use Agent with Autonomous Learning from Experience\"",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agent",
+    "computer-use-agent",
+    "grpo",
+    "gui-agent",
+    "osworld",
+    "rl",
+    "self-evolving-systems",
+    "vllm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "SunzeY",
+    "url": "https://github.com/SunzeY"
+  },
+  "source": {
+    "primary": "github",
+    "github": "SunzeY/SEAgent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 265,
+    "downloads_30d": null,
+    "last_commit_at": "2025-08-07T03:48:48Z",
+    "first_commit_at": "2025-08-06T07:01:27Z",
+    "forks": 28,
+    "watchers": 11,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2622,
+  "rank_in_category": 172,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:48.415573Z",
+  "last_refreshed_at": "2026-12-12T07:13:48.415577Z",
+  "consecutive_refresh_failures": 0
+}

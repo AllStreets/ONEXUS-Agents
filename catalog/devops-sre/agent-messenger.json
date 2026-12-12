@@ -1,0 +1,60 @@
+{
+  "slug": "agent-messenger",
+  "name": "agent-messenger",
+  "tagline": "Messenger automation CLI & SDK for AI agents",
+  "category": "devops-sre",
+  "tags": [
+    "channeltalk",
+    "discord",
+    "imessage",
+    "instagram",
+    "kakaotalk",
+    "line",
+    "slack",
+    "teams",
+    "telegram",
+    "webex"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "agent-messenger",
+    "url": "https://github.com/agent-messenger"
+  },
+  "source": {
+    "primary": "github",
+    "github": "agent-messenger/agent-messenger",
+    "huggingface": null,
+    "homepage": "https://agent-messenger.dev/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 272,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T05:55:35Z",
+    "first_commit_at": "2026-01-26T05:51:21Z",
+    "forks": 54,
+    "watchers": 1,
+    "open_issues": 13,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5018,
+  "rank_in_category": 60,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:23:48.759681Z",
+  "last_refreshed_at": "2026-12-12T07:23:48.759686Z",
+  "consecutive_refresh_failures": 0
+}

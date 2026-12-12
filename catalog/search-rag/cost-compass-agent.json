@@ -1,0 +1,58 @@
+{
+  "slug": "cost-compass-agent",
+  "name": "Cost-Compass-Agent",
+  "tagline": "AI agent that answers cost-of-living questions about Spain by combining RAG over official documents, SQL over statistical tables and live public APIs. Benchmarks retrieval strategies and LLMs.  Topics",
+  "category": "search-rag",
+  "tags": [
+    "llm",
+    "ollama",
+    "pydantic-ai",
+    "python3",
+    "rag-agent",
+    "retrieval-augmented-generation",
+    "spain",
+    "text-to-sql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "rafaroman18",
+    "url": "https://github.com/rafaroman18"
+  },
+  "source": {
+    "primary": "github",
+    "github": "rafaroman18/Cost-Compass-Agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T20:08:52Z",
+    "first_commit_at": "2026-11-23T16:11:49Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2038,
+  "rank_in_category": 172,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:08:25.844674Z",
+  "last_refreshed_at": "2026-12-12T07:08:25.844678Z",
+  "consecutive_refresh_failures": 0
+}

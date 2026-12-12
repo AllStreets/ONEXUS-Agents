@@ -1,0 +1,59 @@
+{
+  "slug": "windowsagentarena",
+  "name": "WindowsAgentArena",
+  "tagline": "Windows Agent Arena (WAA) 🪟 is a scalable OS platform for testing and benchmarking of multi-modal AI agents.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agentic",
+    "ai",
+    "ai-agent",
+    "ai-benchmark",
+    "ai-research",
+    "computer",
+    "computer-use",
+    "desktop-agent",
+    "windows"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "microsoft",
+    "url": "https://github.com/microsoft"
+  },
+  "source": {
+    "primary": "github",
+    "github": "microsoft/WindowsAgentArena",
+    "huggingface": null,
+    "homepage": "https://microsoft.github.io/WindowsAgentArena"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 930,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-26T18:14:01Z",
+    "first_commit_at": "2024-07-29T15:31:40Z",
+    "forks": 110,
+    "watchers": 8,
+    "open_issues": 43,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3881,
+  "rank_in_category": 64,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:54.032312Z",
+  "last_refreshed_at": "2026-12-12T07:13:54.032316Z",
+  "consecutive_refresh_failures": 0
+}

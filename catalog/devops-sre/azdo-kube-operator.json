@@ -1,0 +1,58 @@
+{
+  "slug": "azdo-kube-operator",
+  "name": "azdo-kube-operator",
+  "tagline": "Kubernetes operator that runs and scales self-hosted Azure DevOps agents from pipeline queue demand.",
+  "category": "devops-sre",
+  "tags": [
+    "autoscaling",
+    "azure-devops",
+    "cicd",
+    "golang",
+    "kubernetes",
+    "operator",
+    "platform-engineering",
+    "self-hosted-agents"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Simplifi-ED",
+    "url": "https://github.com/Simplifi-ED"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Simplifi-ED/azdo-kube-operator",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 15,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T17:47:54Z",
+    "first_commit_at": "2025-01-26T22:15:37Z",
+    "forks": 1,
+    "watchers": 1,
+    "open_issues": 51,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.431,
+  "rank_in_category": 107,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:46.125036Z",
+  "last_refreshed_at": "2026-12-12T07:22:46.125040Z",
+  "consecutive_refresh_failures": 0
+}

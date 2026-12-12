@@ -1,0 +1,60 @@
+{
+  "slug": "pixeltable-food-bank-pantry",
+  "name": "pixeltable-food-bank-pantry",
+  "tagline": "A food bank pantry assistant: policy documents split by heading into an embedding index, stock levels with days-of-supply, and a gpt-4o-mini agent that answers from the best passage or calls a low-sto",
+  "category": "search-rag",
+  "tags": [
+    "ai",
+    "food-bank",
+    "multimodal",
+    "nonprofit",
+    "pixeltable",
+    "pixeltable-example",
+    "python",
+    "rag",
+    "rag-agent",
+    "secrets-management"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "pierrebrunelle",
+    "url": "https://github.com/pierrebrunelle"
+  },
+  "source": {
+    "primary": "github",
+    "github": "pierrebrunelle/pixeltable-food-bank-pantry",
+    "huggingface": null,
+    "homepage": "https://pierrebrunelle.github.io/awesome-pixeltable-apps/#pixeltable-food-bank-pantry"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-04T16:52:34Z",
+    "first_commit_at": "2026-12-04T16:52:28Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1981,
+  "rank_in_category": 175,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:08:25.167270Z",
+  "last_refreshed_at": "2026-12-12T07:08:25.167274Z",
+  "consecutive_refresh_failures": 0
+}

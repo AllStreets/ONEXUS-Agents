@@ -1,0 +1,49 @@
+{
+  "slug": "sqlite-sync",
+  "name": "sqlite-sync",
+  "tagline": "CRDT-based offline-first sync for SQLite. Syncs automatically with SQLite Cloud, PostgreSQL, and Supabase. No conflicts, no data loss, no backend to build. For offline-first apps and AI agents.",
+  "category": "e-commerce",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "sqliteai",
+    "url": "https://github.com/sqliteai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sqliteai/sqlite-sync",
+    "huggingface": null,
+    "homepage": "https://sqlite.ai/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 620,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-26T15:25:22Z",
+    "first_commit_at": "2025-05-13T07:32:24Z",
+    "forks": 25,
+    "watchers": 5,
+    "open_issues": 15,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.525,
+  "rank_in_category": 35,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:50:31.706401Z",
+  "last_refreshed_at": "2026-12-12T07:50:31.706406Z",
+  "consecutive_refresh_failures": 0
+}

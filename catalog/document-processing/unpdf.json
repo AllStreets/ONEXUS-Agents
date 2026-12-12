@@ -1,0 +1,56 @@
+{
+  "slug": "unpdf",
+  "name": "unpdf",
+  "tagline": "High-performance Rust PDF extraction library with Markdown/JSON output, CJK/RTL support, multi-column layout detection, and Python/.NET/CLI bindings.",
+  "category": "document-processing",
+  "tags": [
+    "cjk",
+    "document-extraction",
+    "ffi",
+    "markdown",
+    "pdf",
+    "rust"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "iyulab",
+    "url": "https://github.com/iyulab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "iyulab/unpdf",
+    "huggingface": null,
+    "homepage": "https://iyulab.github.io/unpdf/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 71,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-06T03:46:31Z",
+    "first_commit_at": "2026-01-27T11:14:14Z",
+    "forks": 7,
+    "watchers": 2,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5052,
+  "rank_in_category": 60,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:09.540963Z",
+  "last_refreshed_at": "2026-12-12T07:16:09.540967Z",
+  "consecutive_refresh_failures": 0
+}

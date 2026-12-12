@@ -1,0 +1,60 @@
+{
+  "slug": "websitebench",
+  "name": "WebsiteBench",
+  "tagline": "Can AI agents rebuild websites through browser exploration?",
+  "category": "browser-automation",
+  "tags": [
+    "agent-evaluation",
+    "ai",
+    "ai-agents",
+    "benchmark",
+    "benchmarking",
+    "browser-automation",
+    "browser-use",
+    "full-stack",
+    "harbor",
+    "harbor-framework"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "TIGER-AI-Lab",
+    "url": "https://github.com/TIGER-AI-Lab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "TIGER-AI-Lab/WebsiteBench",
+    "huggingface": null,
+    "homepage": "https://website-bench.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 1042,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T05:36:32Z",
+    "first_commit_at": "2026-11-04T12:58:50Z",
+    "forks": 59,
+    "watchers": 1,
+    "open_issues": 120,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.381,
+  "rank_in_category": 95,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:07.779091Z",
+  "last_refreshed_at": "2026-12-12T07:11:07.779095Z",
+  "consecutive_refresh_failures": 0
+}

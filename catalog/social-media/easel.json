@@ -1,0 +1,61 @@
+{
+  "slug": "easel",
+  "name": "Easel",
+  "tagline": "An open-source AI agent for social media — discover trends, create content, publish everywhere, and learn what works across Xiaohongshu, Douyin, Zhihu, Bilibili, and more.🎨一个开源的 AI 社交媒体智能体——发现热点趋势、创作内",
+  "category": "social-media",
+  "tags": [
+    "agent",
+    "agent-skill",
+    "content-automation",
+    "content-creation",
+    "content-generation",
+    "mcp",
+    "openclaw",
+    "social-media",
+    "social-media-management"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "ZJU-REAL",
+    "url": "https://github.com/ZJU-REAL"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ZJU-REAL/Easel",
+    "huggingface": null,
+    "homepage": "https://zju-real.github.io/Easel/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 5361,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T04:15:05Z",
+    "first_commit_at": "2026-08-28T02:22:28Z",
+    "forks": 881,
+    "watchers": 23,
+    "open_issues": 18,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.7532,
+  "rank_in_category": 2,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:46:29.543408Z",
+  "last_refreshed_at": "2026-12-12T07:46:29.543413Z",
+  "consecutive_refresh_failures": 0
+}

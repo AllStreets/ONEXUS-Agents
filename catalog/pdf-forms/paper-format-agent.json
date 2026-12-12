@@ -1,0 +1,62 @@
+{
+  "slug": "paper-format-agent",
+  "name": "paper_format_agent",
+  "tagline": "DOCX formatter for academic papers with a content-fingerprint guard: proves your text is never altered, only the formatting. Also installable as an agent skill. 毕业论文、学位论文的 Word 自动排版：按格式要求改字体字号、行距、缩进、标",
+  "category": "pdf-forms",
+  "tags": [
+    "academic-writing",
+    "agent-skill",
+    "chinese",
+    "document-formatting",
+    "docx",
+    "formatter",
+    "local-first",
+    "mcp-server",
+    "microsoft-word",
+    "paper-formatting"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "zxyasfas",
+    "url": "https://github.com/zxyasfas"
+  },
+  "source": {
+    "primary": "github",
+    "github": "zxyasfas/paper_format_agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 89,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-29T06:29:51Z",
+    "first_commit_at": "2026-05-05T07:55:41Z",
+    "forks": 10,
+    "watchers": 0,
+    "open_issues": 19,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4958,
+  "rank_in_category": 52,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:24.082137Z",
+  "last_refreshed_at": "2026-12-12T07:58:24.082141Z",
+  "consecutive_refresh_failures": 0
+}

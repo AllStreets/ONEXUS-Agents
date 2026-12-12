@@ -1,0 +1,62 @@
+{
+  "slug": "instagram-sales-agent",
+  "name": "instagram-sales-agent",
+  "tagline": "AI sales agent for Instagram: your posts and reels become a product catalog (instagrapi sidecar + Gemini), a Claude commerce agent answers \"how much?\" in a site widget and a link-in-bio chat. Self-hos",
+  "category": "sales-crm",
+  "tags": [
+    "ai-agent",
+    "anthropic",
+    "chat-widget",
+    "claude",
+    "commerce-agents",
+    "creator-economy",
+    "ecommerce",
+    "gemini",
+    "instagram",
+    "instagram-automation"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "DanikVR",
+    "url": "https://github.com/DanikVR"
+  },
+  "source": {
+    "primary": "github",
+    "github": "DanikVR/instagram-sales-agent",
+    "huggingface": null,
+    "homepage": "https://comag.vibevox.pro/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 2,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-06T09:17:02Z",
+    "first_commit_at": "2026-09-06T08:05:01Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3309,
+  "rank_in_category": 113,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:42:08.926740Z",
+  "last_refreshed_at": "2026-12-12T07:42:08.926744Z",
+  "consecutive_refresh_failures": 0
+}

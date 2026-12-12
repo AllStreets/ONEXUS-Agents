@@ -1,0 +1,62 @@
+{
+  "slug": "hive",
+  "name": "hive",
+  "tagline": "Multi-Agent Harness for Production AI",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent",
+    "agent-framework",
+    "agent-skills",
+    "anthropic",
+    "automation",
+    "autonomous-agents",
+    "claude",
+    "harness",
+    "harness-engineering",
+    "human-in-the-loop"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "aden-hive",
+    "url": "https://github.com/aden-hive"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aden-hive/hive",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 11218,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T20:06:10Z",
+    "first_commit_at": "2026-01-14T04:13:05Z",
+    "forks": 5627,
+    "watchers": 230,
+    "open_issues": 1136,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4712,
+  "rank_in_category": 74,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:31.580968Z",
+  "last_refreshed_at": "2026-12-12T07:34:31.580972Z",
+  "consecutive_refresh_failures": 0
+}

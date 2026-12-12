@@ -1,0 +1,55 @@
+{
+  "slug": "axios",
+  "name": "axios",
+  "tagline": "Promise based HTTP client for the browser and node.js",
+  "category": "coding",
+  "tags": [
+    "hacktoberfest",
+    "http-client",
+    "javascript",
+    "nodejs",
+    "promise"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "axios",
+    "url": "https://github.com/axios"
+  },
+  "source": {
+    "primary": "github",
+    "github": "axios/axios",
+    "huggingface": null,
+    "homepage": "https://axios-http.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 109386,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T18:54:23Z",
+    "first_commit_at": "2014-08-18T22:30:27Z",
+    "forks": 12654,
+    "watchers": 1204,
+    "open_issues": 157,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4622,
+  "rank_in_category": 34,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:12:51.539645Z",
+  "last_refreshed_at": "2026-12-12T07:12:51.539650Z",
+  "consecutive_refresh_failures": 0
+}

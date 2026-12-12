@@ -1,0 +1,60 @@
+{
+  "slug": "cluedatasetsearch",
+  "name": "CLUEDatasetSearch",
+  "tagline": "搜索所有中文NLP数据集，附常用英文NLP数据集",
+  "category": "scientific-research",
+  "tags": [
+    "chinese",
+    "corpus",
+    "datasets",
+    "knowledge-graph",
+    "machine-reading-comprehension",
+    "machine-translation",
+    "match",
+    "ner",
+    "nlp",
+    "qa"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "CLUEbenchmark",
+    "url": "https://github.com/CLUEbenchmark"
+  },
+  "source": {
+    "primary": "github",
+    "github": "CLUEbenchmark/CLUEDatasetSearch",
+    "huggingface": null,
+    "homepage": "https://www.cluebenchmarks.com/dataSet_search.html"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 4459,
+    "downloads_30d": null,
+    "last_commit_at": "2022-11-21T08:04:52Z",
+    "first_commit_at": "2020-02-21T16:01:31Z",
+    "forks": 621,
+    "watchers": 59,
+    "open_issues": 11,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.497,
+  "rank_in_category": 112,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:56.761558Z",
+  "last_refreshed_at": "2026-12-12T07:17:56.761564Z",
+  "consecutive_refresh_failures": 0
+}

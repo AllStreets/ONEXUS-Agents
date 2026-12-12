@@ -1,0 +1,49 @@
+{
+  "slug": "dgx-spark-playbooks",
+  "name": "dgx-spark-playbooks",
+  "tagline": "Collection of step-by-step playbooks for setting up AI/ML workloads on NVIDIA DGX Spark devices with Blackwell architecture.",
+  "category": "healthcare",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "NVIDIA",
+    "url": "https://github.com/NVIDIA"
+  },
+  "source": {
+    "primary": "github",
+    "github": "NVIDIA/dgx-spark-playbooks",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 1545,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T19:02:42Z",
+    "first_commit_at": "2025-10-03T20:46:11Z",
+    "forks": 330,
+    "watchers": 57,
+    "open_issues": 97,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5895,
+  "rank_in_category": 15,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:38:55.285072Z",
+  "last_refreshed_at": "2026-12-12T07:38:55.285076Z",
+  "consecutive_refresh_failures": 0
+}

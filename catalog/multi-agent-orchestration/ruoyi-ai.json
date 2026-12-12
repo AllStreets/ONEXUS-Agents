@@ -1,0 +1,57 @@
+{
+  "slug": "ruoyi-ai",
+  "name": "ruoyi-ai",
+  "tagline": "Enterprise-grade AI agent framework with multi-provider LLM management, secure knowledge bases and high-precision RAG, visual workflow orchestration, and multi-agent coordination.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent",
+    "ai",
+    "knowledge",
+    "mcp",
+    "rag"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ageerle",
+    "url": "https://github.com/ageerle"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ageerle/ruoyi-ai",
+    "huggingface": null,
+    "homepage": "https://doc.ruoyiai.chat/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 5858,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-19T10:18:52Z",
+    "first_commit_at": "2024-01-16T04:16:41Z",
+    "forks": 1441,
+    "watchers": 43,
+    "open_issues": 16,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5107,
+  "rank_in_category": 33,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:35:22.813727Z",
+  "last_refreshed_at": "2026-12-12T07:35:22.813731Z",
+  "consecutive_refresh_failures": 0
+}

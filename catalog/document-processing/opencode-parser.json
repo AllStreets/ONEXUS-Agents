@@ -1,0 +1,60 @@
+{
+  "slug": "opencode-parser",
+  "name": "opencode-parser",
+  "tagline": "Parse any file in opencode. Supports PDF, DOCX, XLSX, PPTX, images, EPUB, HTML, Markdown, Jupyter, archives, and plain text.",
+  "category": "document-processing",
+  "tags": [
+    "csv",
+    "document-extraction",
+    "document-parser",
+    "docx",
+    "epub",
+    "file-parser",
+    "json",
+    "jupyter",
+    "llm-tool",
+    "magic-bytes"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "TejasS1233",
+    "url": "https://github.com/TejasS1233"
+  },
+  "source": {
+    "primary": "github",
+    "github": "TejasS1233/opencode-parser",
+    "huggingface": null,
+    "homepage": "https://www.npmjs.com/package/opencode-parser"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 74,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-29T09:18:34Z",
+    "first_commit_at": "2026-06-04T16:30:44Z",
+    "forks": 4,
+    "watchers": 1,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4367,
+  "rank_in_category": 93,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:08.883612Z",
+  "last_refreshed_at": "2026-12-12T07:16:08.883616Z",
+  "consecutive_refresh_failures": 0
+}

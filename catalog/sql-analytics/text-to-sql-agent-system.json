@@ -1,0 +1,61 @@
+{
+  "slug": "text-to-sql-agent-system",
+  "name": "text-to-sql-agent-system",
+  "tagline": "面向企业结构化数据问数的可控 Text-to-SQL Agent 工程实践，覆盖语义预检、多路元数据召回、LangGraph 编排、SQL 安全校验、有界纠错、Recovery Agent 与真实链路评测闭环。",
+  "category": "sql-analytics",
+  "tags": [
+    "agent",
+    "elasticsearch",
+    "evaluation",
+    "fastapi",
+    "langgraph",
+    "qdrant",
+    "sqlglot",
+    "sse",
+    "text-to-sql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "fengyede79",
+    "url": "https://github.com/fengyede79"
+  },
+  "source": {
+    "primary": "github",
+    "github": "fengyede79/text-to-sql-agent-system",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 81,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-11T11:37:52Z",
+    "first_commit_at": "2026-06-29T12:15:46Z",
+    "forks": 5,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2319,
+  "rank_in_category": 124,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:52.418480Z",
+  "last_refreshed_at": "2026-12-12T07:59:52.418483Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "autosheet-mcp",
+  "name": "autosheet-mcp",
+  "tagline": "Agent for Google Sheets work: formulas, charts, data cleanup, consolidation, web research, and bulk AI processing of rows.",
+  "category": "spreadsheet-excel",
+  "tags": [
+    "autosheet",
+    "claude-plugin",
+    "codex-plugin",
+    "google-sheets",
+    "mcp",
+    "spreadsheet-agent",
+    "spreadsheets"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "run-autosheet",
+    "url": "https://github.com/run-autosheet"
+  },
+  "source": {
+    "primary": "github",
+    "github": "run-autosheet/autosheet-mcp",
+    "huggingface": null,
+    "homepage": "https://autosheet.com/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T22:21:50Z",
+    "first_commit_at": "2026-07-21T17:38:55Z",
+    "forks": 3,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3038,
+  "rank_in_category": 19,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:48.742663Z",
+  "last_refreshed_at": "2026-12-12T07:58:48.742667Z",
+  "consecutive_refresh_failures": 0
+}

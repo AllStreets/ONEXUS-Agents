@@ -1,0 +1,58 @@
+{
+  "slug": "jevfire",
+  "name": "jevfire",
+  "tagline": "JEV-inspired parallel decisions for CUDA LLMs. One context, many decisions. vLLM API, game-agent examples, and reproducible benchmarks.",
+  "category": "game-playing",
+  "tags": [
+    "cuda",
+    "game-ai",
+    "inference",
+    "jev",
+    "llm",
+    "parallel-decoding",
+    "structured-output",
+    "vllm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "kikoncuo",
+    "url": "https://github.com/kikoncuo"
+  },
+  "source": {
+    "primary": "github",
+    "github": "kikoncuo/jevfire",
+    "huggingface": null,
+    "homepage": "https://kikoncuo.github.io/jevfire/learn.html"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 76,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-18T08:47:45Z",
+    "first_commit_at": "2026-09-16T14:45:51Z",
+    "forks": 9,
+    "watchers": 0,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4406,
+  "rank_in_category": 78,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:54:10.871264Z",
+  "last_refreshed_at": "2026-12-12T07:54:10.871268Z",
+  "consecutive_refresh_failures": 0
+}

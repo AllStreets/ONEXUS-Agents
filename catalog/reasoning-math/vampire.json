@@ -1,0 +1,49 @@
+{
+  "slug": "vampire",
+  "name": "vampire",
+  "tagline": "The Vampire Theorem Prover",
+  "category": "reasoning-math",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "vprover",
+    "url": "https://github.com/vprover"
+  },
+  "source": {
+    "primary": "github",
+    "github": "vprover/vampire",
+    "huggingface": null,
+    "homepage": "https://vprover.github.io/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 458,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T18:29:14Z",
+    "first_commit_at": "2008-10-29T15:19:54Z",
+    "forks": 86,
+    "watchers": 22,
+    "open_issues": 53,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3934,
+  "rank_in_category": 33,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:33:22.118635Z",
+  "last_refreshed_at": "2026-12-12T07:33:22.118639Z",
+  "consecutive_refresh_failures": 0
+}

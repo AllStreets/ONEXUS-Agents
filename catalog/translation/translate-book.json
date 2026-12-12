@@ -1,0 +1,60 @@
+{
+  "slug": "translate-book",
+  "name": "translate-book",
+  "tagline": "An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language using parallel subagents.",
+  "category": "translation",
+  "tags": [
+    "agent-skills",
+    "ai-translation",
+    "book-translation",
+    "claude-code",
+    "codex",
+    "cursor",
+    "ebook",
+    "epub",
+    "llm",
+    "openclaw"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "deusyu",
+    "url": "https://github.com/deusyu"
+  },
+  "source": {
+    "primary": "github",
+    "github": "deusyu/translate-book",
+    "huggingface": null,
+    "homepage": "https://translate.dyu.sh/en/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2569,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T14:29:23Z",
+    "first_commit_at": "2026-03-15T12:04:50Z",
+    "forks": 297,
+    "watchers": 6,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.0,
+  "rank_in_category": 143,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:06:14.800434Z",
+  "last_refreshed_at": "2026-12-12T07:06:14.800438Z",
+  "consecutive_refresh_failures": 0
+}

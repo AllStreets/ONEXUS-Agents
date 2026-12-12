@@ -1,0 +1,62 @@
+{
+  "slug": "liu-xiaoyan-skill",
+  "name": "liu-xiaoyan-skill",
+  "tagline": "四六级/考研英语 AI 陪练：阅读证据、听力复盘、长难句、作文批改与复习计划。刘晓艳风格，非官方。Chinese CET-4/6 & postgraduate English tutoring Agent Skill.",
+  "category": "education-tutoring",
+  "tags": [
+    "agent-skills",
+    "ai-tutor",
+    "anthropic",
+    "cet4",
+    "cet6",
+    "chinese",
+    "claude",
+    "claude-code",
+    "claude-code-skill",
+    "claude-skill"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "tong666-bit",
+    "url": "https://github.com/tong666-bit"
+  },
+  "source": {
+    "primary": "github",
+    "github": "tong666-bit/liu-xiaoyan-skill",
+    "huggingface": null,
+    "homepage": "https://github.com/tong666-bit/liu-xiaoyan-skill/blob/master/examples/showcase.md"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 25,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-09T02:08:28Z",
+    "first_commit_at": "2026-06-14T05:31:53Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3258,
+  "rank_in_category": 108,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:30:01.866939Z",
+  "last_refreshed_at": "2026-12-12T07:30:01.866943Z",
+  "consecutive_refresh_failures": 0
+}

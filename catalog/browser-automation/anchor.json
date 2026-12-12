@@ -1,0 +1,60 @@
+{
+  "slug": "anchor",
+  "name": "ANCHOR",
+  "tagline": "A web automation agent that runs on your computer: describe a task in plain language, a small local LLM plans it, and it heals itself when the site changes.",
+  "category": "browser-automation",
+  "tags": [
+    "ai-agents",
+    "browser-automation",
+    "human-in-the-loop",
+    "llm",
+    "llm-agents",
+    "local-llm",
+    "ollama",
+    "playwright",
+    "python-automation",
+    "python3"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "LucasDantas2701",
+    "url": "https://github.com/LucasDantas2701"
+  },
+  "source": {
+    "primary": "github",
+    "github": "LucasDantas2701/ANCHOR",
+    "huggingface": null,
+    "homepage": "https://lucasdantas2701.github.io/ANCHOR/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 7,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-20T18:25:02Z",
+    "first_commit_at": "2026-09-20T20:48:25Z",
+    "forks": 1,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2645,
+  "rank_in_category": 165,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:53.568490Z",
+  "last_refreshed_at": "2026-12-12T07:11:53.568495Z",
+  "consecutive_refresh_failures": 0
+}

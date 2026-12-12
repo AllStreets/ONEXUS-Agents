@@ -1,0 +1,60 @@
+{
+  "slug": "cloud-sre-agent",
+  "name": "cloud-sre-agent",
+  "tagline": "An autonomous SRE agent that monitors cloud logs across multiple platforms, leveraging AI models from various providers to detect anomalies, perform root cause analysis, and automate remediation by cr",
+  "category": "devops-sre",
+  "tags": [
+    "ai-agents",
+    "ai-ops",
+    "automation",
+    "aws",
+    "cloud",
+    "devops",
+    "gcp",
+    "gemini-ai",
+    "google-cloud",
+    "incident-response"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "avivl",
+    "url": "https://github.com/avivl"
+  },
+  "source": {
+    "primary": "github",
+    "github": "avivl/cloud-sre-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 55,
+    "downloads_30d": null,
+    "last_commit_at": "2026-06-29T11:57:30Z",
+    "first_commit_at": "2025-08-31T18:55:55Z",
+    "forks": 6,
+    "watchers": 2,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3185,
+  "rank_in_category": 178,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:37.153770Z",
+  "last_refreshed_at": "2026-12-12T07:22:37.153775Z",
+  "consecutive_refresh_failures": 0
+}

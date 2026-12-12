@@ -1,0 +1,59 @@
+{
+  "slug": "agentscad",
+  "name": "AgentSCAD",
+  "tagline": "AI-native CAD agent converting natural-language requests into validated OpenSCAD artifacts with automated geometry repair and manufacturing validation.",
+  "category": "3d-cad",
+  "tags": [
+    "3d-printing",
+    "ai-agent",
+    "cad",
+    "geometry-processing",
+    "harness-engineering",
+    "openscad",
+    "skills",
+    "text-to-cad",
+    "typescript"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Kevoyuan",
+    "url": "https://github.com/Kevoyuan"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Kevoyuan/AgentSCAD",
+    "huggingface": null,
+    "homepage": "https://agentscad.vercel.app/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 30,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T16:32:03Z",
+    "first_commit_at": "2026-04-25T16:16:39Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4976,
+  "rank_in_category": 44,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:01:07.248301Z",
+  "last_refreshed_at": "2026-12-12T08:01:07.248305Z",
+  "consecutive_refresh_failures": 0
+}

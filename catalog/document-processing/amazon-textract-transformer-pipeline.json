@@ -1,0 +1,56 @@
+{
+  "slug": "amazon-textract-transformer-pipeline",
+  "name": "amazon-textract-transformer-pipeline",
+  "tagline": "Post-process Amazon Textract results with Hugging Face transformer models for document understanding",
+  "category": "document-processing",
+  "tags": [
+    "amazon-textract",
+    "document-analysis",
+    "huggingface-transformers",
+    "ocr"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "aws-samples",
+    "url": "https://github.com/aws-samples"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aws-samples/amazon-textract-transformer-pipeline",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT-0",
+  "metrics": {
+    "stars": 106,
+    "downloads_30d": null,
+    "last_commit_at": "2024-12-14T15:09:18Z",
+    "first_commit_at": "2021-09-14T16:16:04Z",
+    "forks": 23,
+    "watchers": 22,
+    "open_issues": 14,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "transformers"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4213,
+  "rank_in_category": 99,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:39.773755Z",
+  "last_refreshed_at": "2026-12-12T07:17:39.773760Z",
+  "consecutive_refresh_failures": 0
+}

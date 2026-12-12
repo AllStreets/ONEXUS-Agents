@@ -1,0 +1,57 @@
+{
+  "slug": "roborun",
+  "name": "RoboRun",
+  "tagline": "Roborun SDK, the latest iteration of RoboRun: run robot arms from a sentence and your camera view. Drivers, cameras, safety, Stop and simulation stay on your machine. Apache-2.0.",
+  "category": "robotics",
+  "tags": [
+    "mujoco",
+    "python",
+    "robot-arm",
+    "robot-control",
+    "robotics",
+    "sdk",
+    "simulation"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "publu",
+    "url": "https://github.com/publu"
+  },
+  "source": {
+    "primary": "github",
+    "github": "publu/RoboRun",
+    "huggingface": null,
+    "homepage": "https://roborun.app/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 132,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-05T08:08:57Z",
+    "first_commit_at": "2026-06-03T18:12:52Z",
+    "forks": 1,
+    "watchers": 1,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5126,
+  "rank_in_category": 76,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:56:37.881952Z",
+  "last_refreshed_at": "2026-12-12T07:56:37.881956Z",
+  "consecutive_refresh_failures": 0
+}

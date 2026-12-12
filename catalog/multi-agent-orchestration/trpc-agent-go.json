@@ -1,0 +1,62 @@
+{
+  "slug": "trpc-agent-go",
+  "name": "trpc-agent-go",
+  "tagline": "A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "a2a",
+    "a2a-protocol",
+    "ag-ui",
+    "agent",
+    "agent-framework",
+    "ai",
+    "ai-agents",
+    "evaluation",
+    "go",
+    "golang"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "trpc-group",
+    "url": "https://github.com/trpc-group"
+  },
+  "source": {
+    "primary": "github",
+    "github": "trpc-group/trpc-agent-go",
+    "huggingface": null,
+    "homepage": "https://trpc-group.github.io/trpc-agent-go/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 1963,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T16:25:18Z",
+    "first_commit_at": "2025-05-14T13:51:35Z",
+    "forks": 350,
+    "watchers": 18,
+    "open_issues": 242,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4969,
+  "rank_in_category": 42,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:09:15.431301Z",
+  "last_refreshed_at": "2026-12-12T07:09:15.431306Z",
+  "consecutive_refresh_failures": 0
+}

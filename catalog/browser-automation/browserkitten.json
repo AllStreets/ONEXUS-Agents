@@ -1,0 +1,59 @@
+{
+  "slug": "browserkitten",
+  "name": "BrowserKitten",
+  "tagline": "A Chrome side-panel agent for your signed-in browser. Read pages, take action, create files, and run local follow-ups. Bring your own models.",
+  "category": "browser-automation",
+  "tags": [
+    "ai-agent",
+    "browser-agent",
+    "browser-automation",
+    "byok",
+    "chrome-extension",
+    "javascript",
+    "llm",
+    "local-first",
+    "manifest-v3"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Player-YN",
+    "url": "https://github.com/Player-YN"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Player-YN/BrowserKitten",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1927,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-05T17:16:32Z",
+    "first_commit_at": "2026-08-28T10:56:56Z",
+    "forks": 18,
+    "watchers": 3,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3566,
+  "rank_in_category": 110,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:10:55.291029Z",
+  "last_refreshed_at": "2026-12-12T07:10:55.291034Z",
+  "consecutive_refresh_failures": 0
+}

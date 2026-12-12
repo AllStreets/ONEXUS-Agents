@@ -1,0 +1,57 @@
+{
+  "slug": "db-agent",
+  "name": "db-agent",
+  "tagline": "Production text-to-SQL agent for Databricks, Snowflake, and AWS — safety guardrails, schema-aware, deployable in one command",
+  "category": "sql-analytics",
+  "tags": [
+    "ai-agent",
+    "ai-governance-layer",
+    "aws-datalake",
+    "databricks",
+    "natural-language-sql",
+    "snowflake",
+    "text-to-sql"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "db-agent",
+    "url": "https://github.com/db-agent"
+  },
+  "source": {
+    "primary": "github",
+    "github": "db-agent/db-agent",
+    "huggingface": null,
+    "homepage": "https://db-agent.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 31,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-17T13:22:28Z",
+    "first_commit_at": "2024-02-02T03:08:06Z",
+    "forks": 32,
+    "watchers": 1,
+    "open_issues": 15,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3254,
+  "rank_in_category": 54,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:56.229505Z",
+  "last_refreshed_at": "2026-12-12T07:59:56.229509Z",
+  "consecutive_refresh_failures": 0
+}

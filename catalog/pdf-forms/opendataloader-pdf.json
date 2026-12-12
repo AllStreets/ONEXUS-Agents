@@ -1,0 +1,60 @@
+{
+  "slug": "opendataloader-pdf",
+  "name": "opendataloader-pdf",
+  "tagline": "PDF Parser for AI-ready data. Open-source.",
+  "category": "pdf-forms",
+  "tags": [
+    "ai",
+    "bounding-box",
+    "document-parsing",
+    "html",
+    "java",
+    "json",
+    "llm",
+    "markdown",
+    "ocr",
+    "opendataloader"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "opendataloader-project",
+    "url": "https://github.com/opendataloader-project"
+  },
+  "source": {
+    "primary": "github",
+    "github": "opendataloader-project/opendataloader-pdf",
+    "huggingface": null,
+    "homepage": "https://opendataloader.org/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 30446,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T05:44:37Z",
+    "first_commit_at": "2025-05-13T05:48:02Z",
+    "forks": 2902,
+    "watchers": 100,
+    "open_issues": 19,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.7824,
+  "rank_in_category": 1,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:04.118260Z",
+  "last_refreshed_at": "2026-12-12T07:58:04.118264Z",
+  "consecutive_refresh_failures": 0
+}

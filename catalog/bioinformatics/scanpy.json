@@ -1,0 +1,59 @@
+{
+  "slug": "scanpy",
+  "name": "scanpy",
+  "tagline": "Single-cell analysis in Python. Scales to >100M cells.",
+  "category": "bioinformatics",
+  "tags": [
+    "anndata",
+    "bioinformatics",
+    "data-science",
+    "machine-learning",
+    "python",
+    "scanpy",
+    "scverse",
+    "transcriptomics",
+    "visualize-data"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "scverse",
+    "url": "https://github.com/scverse"
+  },
+  "source": {
+    "primary": "github",
+    "github": "scverse/scanpy",
+    "huggingface": null,
+    "homepage": "https://scanpy.scverse.org/"
+  },
+  "license": "BSD-3-Clause",
+  "metrics": {
+    "stars": 2640,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T13:03:30Z",
+    "first_commit_at": "2017-01-29T11:28:41Z",
+    "forks": 817,
+    "watchers": 50,
+    "open_issues": 402,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6182,
+  "rank_in_category": 6,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:11.434008Z",
+  "last_refreshed_at": "2026-12-12T07:27:11.434012Z",
+  "consecutive_refresh_failures": 0
+}

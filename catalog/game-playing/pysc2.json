@@ -1,0 +1,56 @@
+{
+  "slug": "pysc2",
+  "name": "pysc2",
+  "tagline": "StarCraft II Learning Environment",
+  "category": "game-playing",
+  "tags": [
+    "blizzard-api",
+    "deepmind",
+    "machine-learning",
+    "reinforcement-learning",
+    "starcraft-ii",
+    "starcraft-ii-replays"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "google-deepmind",
+    "url": "https://github.com/google-deepmind"
+  },
+  "source": {
+    "primary": "github",
+    "github": "google-deepmind/pysc2",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 8341,
+    "downloads_30d": null,
+    "last_commit_at": "2024-07-23T16:54:42Z",
+    "first_commit_at": "2017-07-25T18:16:57Z",
+    "forks": 1164,
+    "watchers": 338,
+    "open_issues": 65,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5485,
+  "rank_in_category": 32,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:54:43.692670Z",
+  "last_refreshed_at": "2026-12-12T07:54:43.692674Z",
+  "consecutive_refresh_failures": 0
+}

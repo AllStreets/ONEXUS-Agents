@@ -1,0 +1,55 @@
+{
+  "slug": "mediainfo-js",
+  "name": "mediainfo.js",
+  "tagline": "Extract media file metadata in the browser using WebAssembly.",
+  "category": "browser-automation",
+  "tags": [
+    "emscripten",
+    "javascript",
+    "media",
+    "mediainfo",
+    "wasm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "buzz",
+    "url": "https://github.com/buzz"
+  },
+  "source": {
+    "primary": "github",
+    "github": "buzz/mediainfo.js",
+    "huggingface": null,
+    "homepage": "https://mediainfo.js.org/"
+  },
+  "license": "BSD-2-Clause",
+  "metrics": {
+    "stars": 883,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-15T16:19:30Z",
+    "first_commit_at": "2016-02-23T12:56:13Z",
+    "forks": 121,
+    "watchers": 6,
+    "open_issues": 7,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.41,
+  "rank_in_category": 76,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:12:45.880178Z",
+  "last_refreshed_at": "2026-12-12T07:12:45.880183Z",
+  "consecutive_refresh_failures": 0
+}

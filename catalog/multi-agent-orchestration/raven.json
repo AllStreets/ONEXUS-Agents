@@ -1,0 +1,62 @@
+{
+  "slug": "raven",
+  "name": "Raven",
+  "tagline": "The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "codex",
+    "evermind",
+    "hermes",
+    "hermes-agent",
+    "llm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "EverMind-AI",
+    "url": "https://github.com/EverMind-AI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "EverMind-AI/Raven",
+    "huggingface": null,
+    "homepage": "https://raven.evermind.ai/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 6477,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T06:09:51Z",
+    "first_commit_at": "2026-06-28T16:23:07Z",
+    "forks": 295,
+    "watchers": 12,
+    "open_issues": 49,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4348,
+  "rank_in_category": 135,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:36:07.501883Z",
+  "last_refreshed_at": "2026-12-12T07:36:07.501887Z",
+  "consecutive_refresh_failures": 0
+}

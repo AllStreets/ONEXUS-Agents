@@ -1,0 +1,60 @@
+{
+  "slug": "marcus",
+  "name": "MARCUS",
+  "tagline": "MARCUS turns chemistry papers (PDF) into checked chemical structures for the COCONUT natural products database: structure recognition with DECIMER, MolScribe and MolParser, text annotation, R-group (M",
+  "category": "pdf-forms",
+  "tags": [
+    "chemical-structure-recognition",
+    "cheminformatics",
+    "chemistry",
+    "coconut",
+    "data-curation",
+    "decimer",
+    "docling",
+    "ketcher",
+    "llama-cpp",
+    "markush"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Kohulan",
+    "url": "https://github.com/Kohulan"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Kohulan/MARCUS",
+    "huggingface": null,
+    "homepage": "https://marcus.decimer.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 34,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T14:31:44Z",
+    "first_commit_at": "2025-04-08T10:58:50Z",
+    "forks": 7,
+    "watchers": 2,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5504,
+  "rank_in_category": 41,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:10.937434Z",
+  "last_refreshed_at": "2026-12-12T07:58:10.937438Z",
+  "consecutive_refresh_failures": 0
+}

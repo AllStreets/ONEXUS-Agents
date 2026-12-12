@@ -1,0 +1,57 @@
+{
+  "slug": "devops-skills",
+  "name": "devops-skills",
+  "tagline": "A collection of reusable DevOps Agent Skills for incident response, infrastructure auditing, Kubernetes, Terraform, CI/CD, observability, security, and platform engineering.",
+  "category": "devops-sre",
+  "tags": [
+    "agent-skill",
+    "agent-skills",
+    "agents",
+    "devops-agent-skills",
+    "devops-agents",
+    "devops-skills",
+    "skills"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "NotHarshhaa",
+    "url": "https://github.com/NotHarshhaa"
+  },
+  "source": {
+    "primary": "github",
+    "github": "NotHarshhaa/devops-skills",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 25,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-19T07:41:19Z",
+    "first_commit_at": "2026-07-12T09:49:13Z",
+    "forks": 8,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3113,
+  "rank_in_category": 185,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:23.940588Z",
+  "last_refreshed_at": "2026-12-12T07:22:23.940593Z",
+  "consecutive_refresh_failures": 0
+}

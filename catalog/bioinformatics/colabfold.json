@@ -1,0 +1,54 @@
+{
+  "slug": "colabfold",
+  "name": "ColabFold",
+  "tagline": "Making Protein folding accessible to all!",
+  "category": "bioinformatics",
+  "tags": [
+    "bioinformatics",
+    "multiple-sequence-alignment",
+    "protein-structure",
+    "structure-prediction"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "sokrypton",
+    "url": "https://github.com/sokrypton"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sokrypton/ColabFold",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 3019,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T18:47:15Z",
+    "first_commit_at": "2021-07-19T23:24:37Z",
+    "forks": 766,
+    "watchers": 59,
+    "open_issues": 423,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6176,
+  "rank_in_category": 7,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:10.771668Z",
+  "last_refreshed_at": "2026-12-12T07:27:10.771672Z",
+  "consecutive_refresh_failures": 0
+}

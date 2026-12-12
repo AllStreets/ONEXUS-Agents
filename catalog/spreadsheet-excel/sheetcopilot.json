@@ -1,0 +1,54 @@
+{
+  "slug": "sheetcopilot",
+  "name": "SheetCopilot",
+  "tagline": "We release a general framework for prompting LLMs to manipulate software in a closed-loop manner.",
+  "category": "spreadsheet-excel",
+  "tags": [
+    "artificial-intelligence",
+    "embodied-ai",
+    "llm",
+    "llm-based-agent"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "BraveGroup",
+    "url": "https://github.com/BraveGroup"
+  },
+  "source": {
+    "primary": "github",
+    "github": "BraveGroup/SheetCopilot",
+    "huggingface": null,
+    "homepage": "https://sheetcopilot.github.io/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 165,
+    "downloads_30d": null,
+    "last_commit_at": "2026-06-25T03:26:49Z",
+    "first_commit_at": "2023-06-09T23:59:17Z",
+    "forks": 14,
+    "watchers": 4,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2734,
+  "rank_in_category": 28,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:55.758799Z",
+  "last_refreshed_at": "2026-12-12T07:58:55.758804Z",
+  "consecutive_refresh_failures": 0
+}

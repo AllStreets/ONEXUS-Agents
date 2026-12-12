@@ -1,0 +1,49 @@
+{
+  "slug": "terraform-azurerm-aci-devops-agent",
+  "name": "terraform-azurerm-aci-devops-agent",
+  "tagline": "Terraform Module to deploy a Azure DevOps self-hosted agents on Azure Container Instance",
+  "category": "devops-sre",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "Azure",
+    "url": "https://github.com/Azure"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Azure/terraform-azurerm-aci-devops-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 103,
+    "downloads_30d": null,
+    "last_commit_at": "2024-08-14T20:18:57Z",
+    "first_commit_at": "2020-06-01T06:54:34Z",
+    "forks": 68,
+    "watchers": 4,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3177,
+  "rank_in_category": 180,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:14.145408Z",
+  "last_refreshed_at": "2026-12-12T07:22:14.145413Z",
+  "consecutive_refresh_failures": 0
+}

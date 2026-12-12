@@ -1,0 +1,62 @@
+{
+  "slug": "design-os-studio",
+  "name": "design-os-studio",
+  "tagline": "Native, GPU-accelerated interface design tool built in Rust. Opens and saves .fig files, runs your own coding agent on the open file, ships an MCP server. FREE + source-available (PolyForm Shield).",
+  "category": "3d-cad",
+  "tags": [
+    "claude-code",
+    "codex",
+    "design-os",
+    "design-systems",
+    "design-tool",
+    "desktop-app",
+    "fig-file",
+    "figma",
+    "figma-alternative",
+    "gpu"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "jangtrinh",
+    "url": "https://github.com/jangtrinh"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jangtrinh/design-os-studio",
+    "huggingface": null,
+    "homepage": "https://jangtrinh.github.io/design-os-studio/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 172,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T09:45:11Z",
+    "first_commit_at": "2026-10-15T08:27:10Z",
+    "forks": 24,
+    "watchers": 4,
+    "open_issues": 605,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6432,
+  "rank_in_category": 8,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:01:42.598137Z",
+  "last_refreshed_at": "2026-12-12T08:01:42.598141Z",
+  "consecutive_refresh_failures": 0
+}

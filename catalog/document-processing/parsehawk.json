@@ -1,0 +1,60 @@
+{
+  "slug": "parsehawk",
+  "name": "parsehawk",
+  "tagline": "Turn documents into structured JSON with local-first document AI. Run 100% locally by default, with API, CLI, and Web UI.",
+  "category": "document-processing",
+  "tags": [
+    "artificial-intelligence",
+    "classification",
+    "document-ai",
+    "document-processing",
+    "extraction",
+    "json",
+    "json-schema",
+    "llm",
+    "markdown",
+    "pdf"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "parsehawk",
+    "url": "https://github.com/parsehawk"
+  },
+  "source": {
+    "primary": "github",
+    "github": "parsehawk/parsehawk",
+    "huggingface": null,
+    "homepage": "https://docs.parsehawk.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 76,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-20T13:46:35Z",
+    "first_commit_at": "2026-06-25T09:11:03Z",
+    "forks": 10,
+    "watchers": 2,
+    "open_issues": 62,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4656,
+  "rank_in_category": 79,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:18:29.613115Z",
+  "last_refreshed_at": "2026-12-12T07:18:29.613119Z",
+  "consecutive_refresh_failures": 0
+}

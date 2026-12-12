@@ -1,0 +1,59 @@
+{
+  "slug": "fleck",
+  "name": "Fleck",
+  "tagline": "Local-first notes for the macOS menu bar, with on-device dictation and optional agent access to the notes you choose.",
+  "category": "sales-crm",
+  "tags": [
+    "dictation",
+    "local-first",
+    "macos",
+    "mcp",
+    "mpl-2-0",
+    "notes",
+    "swift"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "elevatesoft",
+    "url": "https://github.com/elevatesoft"
+  },
+  "source": {
+    "primary": "github",
+    "github": "elevatesoft/Fleck",
+    "huggingface": null,
+    "homepage": "https://tryfleck.app/"
+  },
+  "license": "MPL-2.0",
+  "metrics": {
+    "stars": 110,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T06:55:45Z",
+    "first_commit_at": "2026-07-23T15:08:26Z",
+    "forks": 0,
+    "watchers": 1,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6071,
+  "rank_in_category": 12,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:44:00.718348Z",
+  "last_refreshed_at": "2026-12-12T07:44:00.718352Z",
+  "consecutive_refresh_failures": 0
+}

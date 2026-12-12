@@ -1,0 +1,60 @@
+{
+  "slug": "euron-open-crm",
+  "name": "euron-open-crm",
+  "tagline": "Self-hosted multi-tenant CRM: leads, deals, email + WhatsApp inbox, campaigns, tickets, workflows, Twilio/Exotel telephony, AI copilot and product signals, with an operator console that sells plans an",
+  "category": "sales-crm",
+  "tags": [
+    "ai-copilot",
+    "amazon-ses",
+    "aws",
+    "crm",
+    "exotel",
+    "express",
+    "kysely",
+    "multi-tenant",
+    "open-source-crm",
+    "postgresql"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "euron-sde-team",
+    "url": "https://github.com/euron-sde-team"
+  },
+  "source": {
+    "primary": "github",
+    "github": "euron-sde-team/euron-open-crm",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 3,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-02T10:37:15Z",
+    "first_commit_at": "2026-11-02T10:37:04Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.384,
+  "rank_in_category": 94,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:42:30.834105Z",
+  "last_refreshed_at": "2026-12-12T07:42:30.834110Z",
+  "consecutive_refresh_failures": 0
+}

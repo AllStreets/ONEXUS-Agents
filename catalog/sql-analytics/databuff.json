@@ -1,0 +1,60 @@
+{
+  "slug": "databuff",
+  "name": "databuff",
+  "tagline": "DataBuff is an AI-native APM built on Opentelemetry，with multi-agent troubleshooting out of the box.",
+  "category": "sql-analytics",
+  "tags": [
+    "aiops",
+    "apm",
+    "application-monitoring",
+    "devops",
+    "distributed-tracing",
+    "ebpf",
+    "java",
+    "llm-observability",
+    "microservices",
+    "monitoring"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "databufflabs",
+    "url": "https://github.com/databufflabs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "databufflabs/databuff",
+    "huggingface": null,
+    "homepage": "https://databuff.ai/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 731,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-06T13:02:42Z",
+    "first_commit_at": "2026-06-18T02:06:27Z",
+    "forks": 146,
+    "watchers": 19,
+    "open_issues": 12,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3229,
+  "rank_in_category": 56,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:43.224701Z",
+  "last_refreshed_at": "2026-12-12T08:00:43.224704Z",
+  "consecutive_refresh_failures": 0
+}

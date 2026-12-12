@@ -1,0 +1,60 @@
+{
+  "slug": "llm-wiki-agent",
+  "name": "llm-wiki-agent",
+  "tagline": "A personal knowledge base that builds and maintains itself. Drop in sources — Claude (or Codex/Gemini) reads them, extracts knowledge, and maintains a persistent interlinked wiki. Works with Claude Co",
+  "category": "knowledge-management",
+  "tags": [
+    "ai-agent",
+    "ai-tools",
+    "automation",
+    "claude-code",
+    "codex",
+    "gemini",
+    "generative-ai",
+    "knowledge-base",
+    "knowledge-graph",
+    "llm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "SamurAIGPT",
+    "url": "https://github.com/SamurAIGPT"
+  },
+  "source": {
+    "primary": "github",
+    "github": "SamurAIGPT/llm-wiki-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 3792,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T06:59:37Z",
+    "first_commit_at": "2023-04-21T08:31:00Z",
+    "forks": 437,
+    "watchers": 34,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6772,
+  "rank_in_category": 37,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:57:48.468885Z",
+  "last_refreshed_at": "2026-12-12T07:57:48.468888Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "llmrobofund",
+  "name": "LLMRoboFund",
+  "tagline": "LLMRoboFund is a powerful chatbot empowered with Multi-document RAG. The chatbot is equipped with RetrievalQA and SQL Agents to ease the investment research",
+  "category": "sql-analytics",
+  "tags": [
+    "chatbot",
+    "langchain",
+    "llm",
+    "multi-document",
+    "retreivalqa",
+    "sql-agent",
+    "vector-database"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "dfavenfre",
+    "url": "https://github.com/dfavenfre"
+  },
+  "source": {
+    "primary": "github",
+    "github": "dfavenfre/LLMRoboFund",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 7,
+    "downloads_30d": null,
+    "last_commit_at": "2023-12-18T08:27:36Z",
+    "first_commit_at": "2023-12-04T09:00:21Z",
+    "forks": 1,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1675,
+  "rank_in_category": 174,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:30.695621Z",
+  "last_refreshed_at": "2026-12-12T07:59:30.695625Z",
+  "consecutive_refresh_failures": 0
+}

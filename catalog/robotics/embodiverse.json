@@ -1,0 +1,55 @@
+{
+  "slug": "embodiverse",
+  "name": "EmbodiVerse",
+  "tagline": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+  "category": "robotics",
+  "tags": [
+    "benchmark",
+    "embodied-agent",
+    "embodied-ai",
+    "foundation-models",
+    "physical-ai"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "MirroS-Lab",
+    "url": "https://github.com/MirroS-Lab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "MirroS-Lab/EmbodiVerse",
+    "huggingface": null,
+    "homepage": "https://embodiverse.github.io/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 240,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T11:47:15Z",
+    "first_commit_at": "2026-11-25T07:34:13Z",
+    "forks": 4,
+    "watchers": 2,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5341,
+  "rank_in_category": 65,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:55:18.799098Z",
+  "last_refreshed_at": "2026-12-12T07:55:18.799102Z",
+  "consecutive_refresh_failures": 0
+}

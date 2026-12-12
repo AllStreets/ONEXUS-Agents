@@ -1,0 +1,49 @@
+{
+  "slug": "agent-memory-server",
+  "name": "agent-memory-server",
+  "tagline": "Fast and flexible memory for agents and AI applications using Redis",
+  "category": "education-tutoring",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "redis",
+    "url": "https://github.com/redis"
+  },
+  "source": {
+    "primary": "github",
+    "github": "redis/agent-memory-server",
+    "huggingface": null,
+    "homepage": "https://redis.github.io/agent-memory-server/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 331,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-17T20:18:05Z",
+    "first_commit_at": "2025-03-15T00:33:16Z",
+    "forks": 66,
+    "watchers": 8,
+    "open_issues": 56,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4821,
+  "rank_in_category": 35,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:31:36.516333Z",
+  "last_refreshed_at": "2026-12-12T07:31:36.516338Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "traceway",
+  "name": "traceway",
+  "tagline": "The only tool you need to know what is happening and how to fix it.",
+  "category": "devops-sre",
+  "tags": [
+    "alerting",
+    "exception-tracker",
+    "issue-tracking",
+    "logs",
+    "metrics",
+    "monitoring",
+    "observability-platform",
+    "open-telemetry",
+    "otel",
+    "session-replay"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "tracewayapp",
+    "url": "https://github.com/tracewayapp"
+  },
+  "source": {
+    "primary": "github",
+    "github": "tracewayapp/traceway",
+    "huggingface": null,
+    "homepage": "https://tracewayapp.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1834,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T20:41:32Z",
+    "first_commit_at": "2025-12-18T03:35:03Z",
+    "forks": 106,
+    "watchers": 4,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5492,
+  "rank_in_category": 46,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:23:14.681576Z",
+  "last_refreshed_at": "2026-12-12T07:23:14.681580Z",
+  "consecutive_refresh_failures": 0
+}

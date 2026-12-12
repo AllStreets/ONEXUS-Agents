@@ -1,0 +1,63 @@
+{
+  "slug": "langfuse",
+  "name": "langfuse",
+  "tagline": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or us",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "ai-gateway",
+    "analytics",
+    "evaluation",
+    "gateway",
+    "langchain",
+    "large-language-models",
+    "llama-index",
+    "llm",
+    "llm-evaluation",
+    "llm-gateway"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "langfuse",
+    "url": "https://github.com/langfuse"
+  },
+  "source": {
+    "primary": "github",
+    "github": "langfuse/langfuse",
+    "huggingface": null,
+    "homepage": "https://langfuse.com/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 38519,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:24:23Z",
+    "first_commit_at": "2023-05-18T17:47:28Z",
+    "forks": 4448,
+    "watchers": 115,
+    "open_issues": 1335,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "llamaindex"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5145,
+  "rank_in_category": 29,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:35:40.216299Z",
+  "last_refreshed_at": "2026-12-12T07:35:40.216304Z",
+  "consecutive_refresh_failures": 0
+}

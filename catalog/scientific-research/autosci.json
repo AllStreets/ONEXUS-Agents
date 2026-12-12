@@ -1,0 +1,57 @@
+{
+  "slug": "autosci",
+  "name": "AutoSci",
+  "tagline": "AutoSci: Your Personal Research Agent — an AI partner that remembers all of your research. (https://autosci.pkudair.site | arXiv:2605.31468)",
+  "category": "scientific-research",
+  "tags": [
+    "ai-for-science",
+    "latex",
+    "llm-agent",
+    "paper-writing",
+    "pku-dair",
+    "research-agent",
+    "scientific-research"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "PKU-DAIR",
+    "url": "https://github.com/PKU-DAIR"
+  },
+  "source": {
+    "primary": "github",
+    "github": "PKU-DAIR/AutoSci",
+    "huggingface": null,
+    "homepage": "https://autosci.pkudair.site/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1748,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T05:03:18Z",
+    "first_commit_at": "2026-04-09T14:10:57Z",
+    "forks": 221,
+    "watchers": 16,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6308,
+  "rank_in_category": 45,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:28:01.970466Z",
+  "last_refreshed_at": "2026-12-12T07:28:01.970471Z",
+  "consecutive_refresh_failures": 0
+}

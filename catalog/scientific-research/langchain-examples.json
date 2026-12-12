@@ -1,0 +1,62 @@
+{
+  "slug": "langchain-examples",
+  "name": "langchain-examples",
+  "tagline": "A Streamlit app with four LangChain tools: web research agent, summaries, news digest and chat with docs. Uses OpenAI, pgvector and your choice of search API.",
+  "category": "scientific-research",
+  "tags": [
+    "ai-agents",
+    "example",
+    "firecrawl",
+    "langchain",
+    "llm",
+    "openai",
+    "pgvector",
+    "postgres",
+    "python",
+    "rag"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "alphasecio",
+    "url": "https://github.com/alphasecio"
+  },
+  "source": {
+    "primary": "github",
+    "github": "alphasecio/langchain-examples",
+    "huggingface": null,
+    "homepage": "https://go.alphasec.io/langchain-examples"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 553,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-24T06:29:49Z",
+    "first_commit_at": "2023-05-19T06:34:46Z",
+    "forks": 149,
+    "watchers": 4,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5958,
+  "rank_in_category": 58,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:28:52.528868Z",
+  "last_refreshed_at": "2026-12-12T07:28:52.528872Z",
+  "consecutive_refresh_failures": 0
+}

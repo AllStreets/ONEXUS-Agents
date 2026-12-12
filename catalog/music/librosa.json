@@ -1,0 +1,56 @@
+{
+  "slug": "librosa",
+  "name": "librosa",
+  "tagline": "Python library for audio and music analysis",
+  "category": "music",
+  "tags": [
+    "audio",
+    "dsp",
+    "librosa",
+    "music",
+    "python",
+    "scipy"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "librosa",
+    "url": "https://github.com/librosa"
+  },
+  "source": {
+    "primary": "github",
+    "github": "librosa/librosa",
+    "huggingface": null,
+    "homepage": "https://librosa.org/"
+  },
+  "license": "ISC",
+  "metrics": {
+    "stars": 9974,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T03:49:26Z",
+    "first_commit_at": "2012-10-20T14:21:01Z",
+    "forks": 1271,
+    "watchers": 134,
+    "open_issues": 42,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6706,
+  "rank_in_category": 16,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:54.206070Z",
+  "last_refreshed_at": "2026-12-12T07:52:54.206075Z",
+  "consecutive_refresh_failures": 0
+}

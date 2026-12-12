@@ -1,0 +1,54 @@
+{
+  "slug": "mirix",
+  "name": "MIRIX",
+  "tagline": "Mirix is a multi-agent personal assistant designed to track on-screen activities and answer user questions intelligently. By capturing real-time visual data and consolidating it into structured memori",
+  "category": "knowledge-management",
+  "tags": [
+    "llm-agents",
+    "llm-memory",
+    "memory-agents",
+    "personal-assistant"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Mirix-AI",
+    "url": "https://github.com/Mirix-AI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Mirix-AI/MIRIX",
+    "huggingface": null,
+    "homepage": "https://mirix.io/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 3528,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T17:28:54Z",
+    "first_commit_at": "2025-04-11T12:24:52Z",
+    "forks": 277,
+    "watchers": 11,
+    "open_issues": 44,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6563,
+  "rank_in_category": 50,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:10:34.595661Z",
+  "last_refreshed_at": "2026-12-12T07:10:34.595666Z",
+  "consecutive_refresh_failures": 0
+}

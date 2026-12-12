@@ -1,0 +1,58 @@
+{
+  "slug": "postgres-claude-skills-generator",
+  "name": "postgres-claude-skills-generator",
+  "tagline": "Chion AI - Postgres SQL skills generator for Claude Code, Codex, and Cursor. Connect your database, ask analytics questions, verify the answers — Chion.ai compiles re-exportable workspace with a CHION",
+  "category": "sql-analytics",
+  "tags": [
+    "ai-agents-for-business",
+    "claude-skills",
+    "codex-skills",
+    "cursor-skills",
+    "postgresql",
+    "skills-generator",
+    "sql",
+    "sql-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "jonfdag-dot",
+    "url": "https://github.com/jonfdag-dot"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jonfdag-dot/postgres-claude-skills-generator",
+    "huggingface": null,
+    "homepage": "https://chion.ai/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-05-04T14:33:47Z",
+    "first_commit_at": "2026-05-02T03:24:55Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1392,
+  "rank_in_category": 197,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:31.360102Z",
+  "last_refreshed_at": "2026-12-12T07:59:31.360107Z",
+  "consecutive_refresh_failures": 0
+}

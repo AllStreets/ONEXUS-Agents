@@ -1,0 +1,60 @@
+{
+  "slug": "roamarr",
+  "name": "Roamarr",
+  "tagline": "The private, self-hosted travel organizer for every moving part of a trip. Track flights, stays, documents, companions, reminders, expenses, and sharing in one itinerary hub - all powered by SvelteKit",
+  "category": "travel-planning",
+  "tags": [
+    "docker",
+    "itinerary",
+    "mongreldb",
+    "nodejs",
+    "podman",
+    "privacy",
+    "self-hosted",
+    "svelte",
+    "sveltekit",
+    "travel"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "visorcraft",
+    "url": "https://github.com/visorcraft"
+  },
+  "source": {
+    "primary": "github",
+    "github": "visorcraft/Roamarr",
+    "huggingface": null,
+    "homepage": "https://www.roamarr.com/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 13,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T01:59:25Z",
+    "first_commit_at": "2026-06-23T20:01:31Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4996,
+  "rank_in_category": 32,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:40:38.948035Z",
+  "last_refreshed_at": "2026-12-12T07:40:38.948039Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "puppetai-esp32",
+  "name": "PuppetAI-ESP32",
+  "tagline": "An end-to-end AI controller bridging a locally fine-tuned Large Language Model (TinyLlama 1.1B) with an ESP32 microcontroller to autonomously drive a 5-DOF string puppet via a custom physical motion D",
+  "category": "robotics",
+  "tags": [
+    "ai-robotics",
+    "esp32",
+    "esp32-project",
+    "llm-controller",
+    "lora-finetuning",
+    "platformio",
+    "robotics",
+    "servos",
+    "tinyllama",
+    "websockets"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Linkesh-K-V",
+    "url": "https://github.com/Linkesh-K-V"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Linkesh-K-V/PuppetAI-ESP32",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-27T20:52:03Z",
+    "first_commit_at": "2026-09-27T20:43:33Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.307,
+  "rank_in_category": 180,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:55:41.920318Z",
+  "last_refreshed_at": "2026-12-12T07:55:41.920323Z",
+  "consecutive_refresh_failures": 0
+}

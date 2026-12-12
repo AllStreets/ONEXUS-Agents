@@ -1,0 +1,56 @@
+{
+  "slug": "qwen3-travel-planning-agent",
+  "name": "qwen3-travel-planning-agent",
+  "tagline": "Qwen3 travel planning agent with function calling, supervised fine-tuning, and RAG",
+  "category": "travel-planning",
+  "tags": [
+    "fine-tuning",
+    "function-calling",
+    "milvus",
+    "qwen3",
+    "rag",
+    "travel-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "jhao808",
+    "url": "https://github.com/jhao808"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jhao808/qwen3-travel-planning-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-25T21:07:32Z",
+    "first_commit_at": "2026-09-25T21:06:58Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3054,
+  "rank_in_category": 110,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:40:20.952322Z",
+  "last_refreshed_at": "2026-12-12T07:40:20.952325Z",
+  "consecutive_refresh_failures": 0
+}

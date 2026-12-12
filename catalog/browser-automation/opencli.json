@@ -1,0 +1,62 @@
+{
+  "slug": "opencli",
+  "name": "OpenCLI",
+  "tagline": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+  "category": "browser-automation",
+  "tags": [
+    "agent-browser",
+    "ai-agent",
+    "ai-agents",
+    "ai-tools",
+    "automation",
+    "browser-automation",
+    "browser-use",
+    "chrome-extension",
+    "claude-code",
+    "cli"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "jackwener",
+    "url": "https://github.com/jackwener"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jackwener/OpenCLI",
+    "huggingface": null,
+    "homepage": "https://opencli.info/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 33197,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T19:56:48Z",
+    "first_commit_at": "2026-03-14T22:10:23Z",
+    "forks": 3330,
+    "watchers": 67,
+    "open_issues": 384,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5388,
+  "rank_in_category": 9,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:03.628979Z",
+  "last_refreshed_at": "2026-12-12T07:11:03.628983Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "medical-agent",
+  "name": "medical-agent",
+  "tagline": "Medical Agent / 医疗智能体 / 医疗 AI Agent —— 医院级临床协同平台：16 个领域服务 · 913 个 HTTP 端点 · EMR/医嘱/药房/收费/危急值闭环 · FHIR R4 · HL7 v2 · CDS · 证据优先的 RAG 问答",
+  "category": "healthcare",
+  "tags": [
+    "ai-agent",
+    "clinical-ai",
+    "clinical-decision-support-system",
+    "emri",
+    "fastapi-backend",
+    "fhir-server",
+    "healthcare-ai",
+    "hl7v3",
+    "hospital-information-systems",
+    "hospital-management-system"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "poincare-lijiashu",
+    "url": "https://github.com/poincare-lijiashu"
+  },
+  "source": {
+    "primary": "github",
+    "github": "poincare-lijiashu/medical-agent",
+    "huggingface": null,
+    "homepage": "https://poincare-lijiashu.github.io/medical-agent/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 2,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T00:22:49Z",
+    "first_commit_at": "2026-09-07T02:12:05Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3569,
+  "rank_in_category": 94,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:37:08.470821Z",
+  "last_refreshed_at": "2026-12-12T07:37:08.470825Z",
+  "consecutive_refresh_failures": 0
+}

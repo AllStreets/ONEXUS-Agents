@@ -1,0 +1,62 @@
+{
+  "slug": "crucible",
+  "name": "crucible",
+  "tagline": "3D engine that AI agents drive",
+  "category": "cooking",
+  "tags": [
+    "3d",
+    "3d-engine",
+    "agentic-ai",
+    "ai-agents",
+    "blender",
+    "claude-code",
+    "game-engine",
+    "gaussian-splatting",
+    "gltf",
+    "javascript"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "codepawl",
+    "url": "https://github.com/codepawl"
+  },
+  "source": {
+    "primary": "github",
+    "github": "codepawl/crucible",
+    "huggingface": null,
+    "homepage": "https://crucible.codepawl.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1175,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:48:59Z",
+    "first_commit_at": "2026-10-08T20:06:27Z",
+    "forks": 118,
+    "watchers": 1,
+    "open_issues": 25,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6761,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:31.268284Z",
+  "last_refreshed_at": "2026-12-12T07:52:31.268288Z",
+  "consecutive_refresh_failures": 0
+}

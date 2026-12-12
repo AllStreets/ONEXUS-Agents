@@ -1,0 +1,53 @@
+{
+  "slug": "glm-ocr",
+  "name": "GLM-OCR",
+  "tagline": "GLM-OCR: Accurate ×  Fast × Comprehensive",
+  "category": "document-processing",
+  "tags": [
+    "glm",
+    "image2text",
+    "ocr"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "zai-org",
+    "url": "https://github.com/zai-org"
+  },
+  "source": {
+    "primary": "github",
+    "github": "zai-org/GLM-OCR",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 7626,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-14T01:46:03Z",
+    "first_commit_at": "2026-02-02T12:59:43Z",
+    "forks": 684,
+    "watchers": 28,
+    "open_issues": 85,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.614,
+  "rank_in_category": 33,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:54.303160Z",
+  "last_refreshed_at": "2026-12-12T07:17:54.303164Z",
+  "consecutive_refresh_failures": 0
+}

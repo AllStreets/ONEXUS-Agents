@@ -1,0 +1,49 @@
+{
+  "slug": "cloudflare-os",
+  "name": "cloudflare-os",
+  "tagline": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
+  "category": "coding",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "cloudflare",
+    "url": "https://github.com/cloudflare"
+  },
+  "source": {
+    "primary": "github",
+    "github": "cloudflare/cloudflare-os",
+    "huggingface": null,
+    "homepage": "https://os.cloudflare.app/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 11963,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T02:34:57Z",
+    "first_commit_at": "2026-04-15T22:22:53Z",
+    "forks": 1498,
+    "watchers": 43,
+    "open_issues": 251,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3941,
+  "rank_in_category": 158,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:46.235436Z",
+  "last_refreshed_at": "2026-12-12T07:14:46.235441Z",
+  "consecutive_refresh_failures": 0
+}

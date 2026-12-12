@@ -1,0 +1,58 @@
+{
+  "slug": "retain-pdf",
+  "name": "retain-pdf",
+  "tagline": "在保留版面、公式与结构的前提下进行 PDF 翻译，适用于科研与技术文档",
+  "category": "document-processing",
+  "tags": [
+    "document-ai",
+    "document-processing",
+    "layout-preserving",
+    "ocr",
+    "pdf",
+    "scientific-papers",
+    "translation",
+    "typst"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "wxyhgk",
+    "url": "https://github.com/wxyhgk"
+  },
+  "source": {
+    "primary": "github",
+    "github": "wxyhgk/retain-pdf",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2787,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T11:30:14Z",
+    "first_commit_at": "2026-03-29T10:55:41Z",
+    "forks": 305,
+    "watchers": 9,
+    "open_issues": 25,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6427,
+  "rank_in_category": 23,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:18.879168Z",
+  "last_refreshed_at": "2026-12-12T07:16:18.879171Z",
+  "consecutive_refresh_failures": 0
+}

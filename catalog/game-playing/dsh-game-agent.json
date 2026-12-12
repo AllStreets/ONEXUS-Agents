@@ -1,0 +1,58 @@
+{
+  "slug": "dsh-game-agent",
+  "name": "dsh-game-agent",
+  "tagline": "让你的大肥鱼 / Agent 通过工具自主玩游戏、接受观众指令并复盘经验；当前适配修改版红警 2 网页接口。",
+  "category": "game-playing",
+  "tags": [
+    "agent",
+    "ai-agent",
+    "bilibili",
+    "deepseek-harness",
+    "dsh-plugin",
+    "game-agent",
+    "game-automation",
+    "red-alert-2"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "XiaoZheBrother",
+    "url": "https://github.com/XiaoZheBrother"
+  },
+  "source": {
+    "primary": "github",
+    "github": "XiaoZheBrother/dsh-game-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-04T15:29:43Z",
+    "first_commit_at": "2026-11-07T05:39:52Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3957,
+  "rank_in_category": 98,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:51.084936Z",
+  "last_refreshed_at": "2026-12-12T07:53:51.084941Z",
+  "consecutive_refresh_failures": 0
+}

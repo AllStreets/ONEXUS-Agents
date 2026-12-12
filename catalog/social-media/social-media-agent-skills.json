@@ -1,0 +1,62 @@
+{
+  "slug": "social-media-agent-skills",
+  "name": "social-media-agent-skills",
+  "tagline": "Social media research skills for AI agents: outlier posts, comment mining, transcripts, ad library teardowns, influencer prospecting and social listening across TikTok, Instagram, YouTube, X, Reddit a",
+  "category": "social-media",
+  "tags": [
+    "ad-library",
+    "agent-skills",
+    "claude-code-plugin",
+    "claude-skills",
+    "influencer-marketing",
+    "instagram",
+    "linkedin",
+    "marketing-skills",
+    "mcp-server",
+    "reddit"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "ScrapeAtlas",
+    "url": "https://github.com/ScrapeAtlas"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ScrapeAtlas/social-media-agent-skills",
+    "huggingface": null,
+    "homepage": "https://scrapeatlas.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 102,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-05T09:15:57Z",
+    "first_commit_at": "2026-11-04T10:43:38Z",
+    "forks": 5,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5688,
+  "rank_in_category": 34,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:47:03.340709Z",
+  "last_refreshed_at": "2026-12-12T07:47:03.340712Z",
+  "consecutive_refresh_failures": 0
+}

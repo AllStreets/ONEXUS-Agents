@@ -1,0 +1,62 @@
+{
+  "slug": "shuttle",
+  "name": "shuttle",
+  "tagline": "A Chromium fork built for AI agents: built-in MCP server, per-agent logged-in identities, sessions as tab groups",
+  "category": "browser-automation",
+  "tags": [
+    "agent-browser",
+    "agentic-browser",
+    "ai-agents",
+    "ai-browser",
+    "browser",
+    "browser-agent",
+    "browser-automation",
+    "cdp",
+    "chromium",
+    "claude-code"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "shuttle-browser",
+    "url": "https://github.com/shuttle-browser"
+  },
+  "source": {
+    "primary": "github",
+    "github": "shuttle-browser/shuttle",
+    "huggingface": null,
+    "homepage": "https://www.shuttlebrowser.com/"
+  },
+  "license": "BSD-3-Clause",
+  "metrics": {
+    "stars": 87,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T06:48:53Z",
+    "first_commit_at": "2026-10-05T23:30:09Z",
+    "forks": 12,
+    "watchers": 0,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4103,
+  "rank_in_category": 75,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:31.176766Z",
+  "last_refreshed_at": "2026-12-12T07:13:31.176771Z",
+  "consecutive_refresh_failures": 0
+}

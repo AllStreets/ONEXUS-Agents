@@ -1,0 +1,60 @@
+{
+  "slug": "dash",
+  "name": "dash",
+  "tagline": "Data Apps & Dashboards for Python. No JavaScript Required.",
+  "category": "bioinformatics",
+  "tags": [
+    "ai",
+    "bioinformatics",
+    "charting",
+    "dash",
+    "dashboards",
+    "data-science",
+    "data-visualization",
+    "finance",
+    "flask",
+    "gui-framework"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "plotly",
+    "url": "https://github.com/plotly"
+  },
+  "source": {
+    "primary": "github",
+    "github": "plotly/dash",
+    "huggingface": null,
+    "homepage": "https://plotly.com/dash"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 24527,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T18:27:40Z",
+    "first_commit_at": "2015-04-10T01:53:08Z",
+    "forks": 2374,
+    "watchers": 420,
+    "open_issues": 426,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6759,
+  "rank_in_category": 2,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:05.387569Z",
+  "last_refreshed_at": "2026-12-12T07:27:05.387574Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "create-agent",
+  "name": "create-agent",
+  "tagline": "One command from a sentence to a rigged, animated 3D agent you can embed anywhere.",
+  "category": "3d-cad",
+  "tags": [
+    "3d",
+    "ai-agents",
+    "avatar",
+    "claude-code-plugin",
+    "glb",
+    "rigging",
+    "text-to-3d",
+    "three-ws"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "nirholas",
+    "url": "https://github.com/nirholas"
+  },
+  "source": {
+    "primary": "github",
+    "github": "nirholas/create-agent",
+    "huggingface": null,
+    "homepage": "https://nirholas.github.io/create-agent/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T05:36:38Z",
+    "first_commit_at": "2026-09-03T17:28:27Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4328,
+  "rank_in_category": 62,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:01:12.386009Z",
+  "last_refreshed_at": "2026-12-12T08:01:12.386013Z",
+  "consecutive_refresh_failures": 0
+}

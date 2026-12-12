@@ -1,0 +1,62 @@
+{
+  "slug": "pebkac-chrome",
+  "name": "pebkac-chrome",
+  "tagline": "pebkac Chrome Nonautomation - A Local LLM-Driven Web Co-Browser using Smolagents, Zendriver, Trafilatura.",
+  "category": "browser-automation",
+  "tags": [
+    "ai",
+    "ai-browser",
+    "ai-browser-automation",
+    "ai-browser-control",
+    "aibrowser",
+    "atlas",
+    "automation",
+    "chrome",
+    "claude",
+    "claude-ai"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "michaelsoftmd",
+    "url": "https://github.com/michaelsoftmd"
+  },
+  "source": {
+    "primary": "github",
+    "github": "michaelsoftmd/pebkac-chrome",
+    "huggingface": null,
+    "homepage": "https://akickintheteeth.com/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 81,
+    "downloads_30d": null,
+    "last_commit_at": "2026-04-14T07:49:38Z",
+    "first_commit_at": "2025-09-11T04:41:53Z",
+    "forks": 7,
+    "watchers": 2,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "smolagents"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2579,
+  "rank_in_category": 169,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:21.233990Z",
+  "last_refreshed_at": "2026-12-12T07:11:21.233994Z",
+  "consecutive_refresh_failures": 0
+}

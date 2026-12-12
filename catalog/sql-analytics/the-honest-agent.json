@@ -1,0 +1,62 @@
+{
+  "slug": "the-honest-agent",
+  "name": "the_honest_agent",
+  "tagline": "Open-source evals for agentic analytics: test your AI analytics agent's accuracy and provenance over its own MCP server.",
+  "category": "sql-analytics",
+  "tags": [
+    "agent-evaluation",
+    "agentic-analytics",
+    "ai-agents",
+    "duckdb",
+    "evals",
+    "llm-evaluation",
+    "mcp",
+    "motherduck",
+    "snowflake",
+    "text-to-sql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "jlcoto",
+    "url": "https://github.com/jlcoto"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jlcoto/the_honest_agent",
+    "huggingface": null,
+    "homepage": "https://thehonestagent.dev/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 9,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T16:35:06Z",
+    "first_commit_at": "2026-09-18T14:46:31Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3212,
+  "rank_in_category": 57,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:39.197625Z",
+  "last_refreshed_at": "2026-12-12T08:00:39.197629Z",
+  "consecutive_refresh_failures": 0
+}

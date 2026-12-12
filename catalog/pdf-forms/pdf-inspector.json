@@ -1,0 +1,60 @@
+{
+  "slug": "pdf-inspector",
+  "name": "pdf-inspector",
+  "tagline": "Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs text-based PDFs to enable smart routing decisions.",
+  "category": "pdf-forms",
+  "tags": [
+    "markdown",
+    "nodejs",
+    "ocr-routing",
+    "pdf",
+    "pdf-classification",
+    "pdf-extraction",
+    "pdf-parser",
+    "python",
+    "rust",
+    "text-extraction"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "firecrawl",
+    "url": "https://github.com/firecrawl"
+  },
+  "source": {
+    "primary": "github",
+    "github": "firecrawl/pdf-inspector",
+    "huggingface": null,
+    "homepage": "https://firecrawl.github.io/pdf-inspector/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 20331,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T11:42:33Z",
+    "first_commit_at": "2026-02-06T19:44:47Z",
+    "forks": 1407,
+    "watchers": 52,
+    "open_issues": 299,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.7451,
+  "rank_in_category": 2,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:04.424140Z",
+  "last_refreshed_at": "2026-12-12T07:58:04.424144Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "micro-ros-agent",
+  "name": "micro-ROS-Agent",
+  "tagline": "ROS 2 package using Micro XRCE-DDS Agent.",
+  "category": "robotics",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "micro-ROS",
+    "url": "https://github.com/micro-ROS"
+  },
+  "source": {
+    "primary": "github",
+    "github": "micro-ROS/micro-ROS-Agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 205,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-17T07:03:45Z",
+    "first_commit_at": "2018-11-05T10:00:28Z",
+    "forks": 111,
+    "watchers": 11,
+    "open_issues": 44,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5923,
+  "rank_in_category": 44,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:56:30.293793Z",
+  "last_refreshed_at": "2026-12-12T07:56:30.293798Z",
+  "consecutive_refresh_failures": 0
+}

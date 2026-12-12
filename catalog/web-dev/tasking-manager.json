@@ -1,0 +1,57 @@
+{
+  "slug": "tasking-manager",
+  "name": "tasking-manager",
+  "tagline": "Tasking Manager - The tool to team up for mapping in OpenStreetMap",
+  "category": "web-dev",
+  "tags": [
+    "fastapi",
+    "javascript",
+    "openstreetmap",
+    "postgis",
+    "postgresql",
+    "python",
+    "reactjs"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "hotosm",
+    "url": "https://github.com/hotosm"
+  },
+  "source": {
+    "primary": "github",
+    "github": "hotosm/tasking-manager",
+    "huggingface": null,
+    "homepage": "https://tasks.hotosm.org/"
+  },
+  "license": "BSD-2-Clause",
+  "metrics": {
+    "stars": 619,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T10:19:57Z",
+    "first_commit_at": "2017-02-02T14:31:35Z",
+    "forks": 332,
+    "watchers": 30,
+    "open_issues": 480,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.574,
+  "rank_in_category": 44,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:07:32.050176Z",
+  "last_refreshed_at": "2026-12-12T07:07:32.050180Z",
+  "consecutive_refresh_failures": 0
+}

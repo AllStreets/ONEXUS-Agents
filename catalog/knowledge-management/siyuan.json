@@ -1,0 +1,62 @@
+{
+  "slug": "siyuan",
+  "name": "siyuan",
+  "tagline": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+  "category": "knowledge-management",
+  "tags": [
+    "agentic-ai",
+    "ai-agent",
+    "knowledge-base",
+    "local-first",
+    "markdown",
+    "mcp",
+    "mindmap",
+    "note-taking",
+    "self-hosted",
+    "siyuan"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "siyuan-note",
+    "url": "https://github.com/siyuan-note"
+  },
+  "source": {
+    "primary": "github",
+    "github": "siyuan-note/siyuan",
+    "huggingface": null,
+    "homepage": "https://b3log.org/siyuan"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 47658,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:11:49Z",
+    "first_commit_at": "2020-08-30T09:21:35Z",
+    "forks": 3154,
+    "watchers": 173,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.8136,
+  "rank_in_category": 1,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:01.875103Z",
+  "last_refreshed_at": "2026-12-12T07:13:01.875108Z",
+  "consecutive_refresh_failures": 0
+}

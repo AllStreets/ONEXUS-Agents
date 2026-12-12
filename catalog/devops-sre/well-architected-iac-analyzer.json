@@ -1,0 +1,60 @@
+{
+  "slug": "well-architected-iac-analyzer",
+  "name": "well-architected-iac-analyzer",
+  "tagline": "Sample Generative AI tool for evaluating Infrastructure as Code and architecture diagrams against AWS Well-Architected best practices.",
+  "category": "devops-sre",
+  "tags": [
+    "amazon-bedrock",
+    "aws",
+    "aws-well-architected",
+    "cdk",
+    "claude-ai",
+    "cloud-optimization",
+    "cloudformation",
+    "generative-ai",
+    "iac",
+    "iac-analyzer"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "aws-samples",
+    "url": "https://github.com/aws-samples"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aws-samples/well-architected-iac-analyzer",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT-0",
+  "metrics": {
+    "stars": 501,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-03T01:21:50Z",
+    "first_commit_at": "2024-10-28T22:49:27Z",
+    "forks": 94,
+    "watchers": 8,
+    "open_issues": 9,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5363,
+  "rank_in_category": 51,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:59.102477Z",
+  "last_refreshed_at": "2026-12-12T07:22:59.102481Z",
+  "consecutive_refresh_failures": 0
+}

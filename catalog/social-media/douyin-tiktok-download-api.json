@@ -1,0 +1,62 @@
+{
+  "slug": "douyin-tiktok-download-api",
+  "name": "Douyin_TikTok_Download_API",
+  "tagline": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and w",
+  "category": "social-media",
+  "tags": [
+    "crawler",
+    "data-collection",
+    "douyin",
+    "douyin-api",
+    "downloader",
+    "fastapi",
+    "mcp-server",
+    "model-context-protocol",
+    "openapi",
+    "rest-api"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Evil0ctal",
+    "url": "https://github.com/Evil0ctal"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Evil0ctal/Douyin_TikTok_Download_API",
+    "huggingface": null,
+    "homepage": "https://douyin.wtf/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 21876,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-06T07:26:04Z",
+    "first_commit_at": "2026-09-07T08:28:47Z",
+    "forks": 3039,
+    "watchers": 107,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.7948,
+  "rank_in_category": 1,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:46:25.758094Z",
+  "last_refreshed_at": "2026-12-12T07:46:25.758098Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "gemini-api-cli",
+  "name": "gemini-api-cli",
+  "tagline": "An (experimental) CLI for the Gemini API",
+  "category": "pdf-forms",
+  "tags": [
+    "gemini",
+    "gemini-api"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "google-gemini",
+    "url": "https://github.com/google-gemini"
+  },
+  "source": {
+    "primary": "github",
+    "github": "google-gemini/gemini-api-cli",
+    "huggingface": null,
+    "homepage": "https://ai.google.dev/gemini-api/docs"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 5123,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T20:22:56Z",
+    "first_commit_at": "2026-04-29T14:54:25Z",
+    "forks": 363,
+    "watchers": 20,
+    "open_issues": 63,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6952,
+  "rank_in_category": 6,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:38.499661Z",
+  "last_refreshed_at": "2026-12-12T07:58:38.499665Z",
+  "consecutive_refresh_failures": 0
+}

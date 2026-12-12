@@ -1,0 +1,60 @@
+{
+  "slug": "datasets",
+  "name": "datasets",
+  "tagline": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools",
+  "category": "bioinformatics",
+  "tags": [
+    "ai",
+    "arrow",
+    "artificial-intelligence",
+    "audio",
+    "bioinformatics",
+    "computer-vision",
+    "datasets",
+    "deep-learning",
+    "huggingface",
+    "llm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "huggingface",
+    "url": "https://github.com/huggingface"
+  },
+  "source": {
+    "primary": "github",
+    "github": "huggingface/datasets",
+    "huggingface": null,
+    "homepage": "https://huggingface.co/docs/datasets"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 22236,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T15:57:27Z",
+    "first_commit_at": "2020-04-14T08:35:50Z",
+    "forks": 3736,
+    "watchers": 296,
+    "open_issues": 1849,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6771,
+  "rank_in_category": 1,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:05.992655Z",
+  "last_refreshed_at": "2026-12-12T07:27:05.992659Z",
+  "consecutive_refresh_failures": 0
+}

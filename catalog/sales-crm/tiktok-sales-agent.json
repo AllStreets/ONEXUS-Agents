@@ -1,0 +1,62 @@
+{
+  "slug": "tiktok-sales-agent",
+  "name": "tiktok-sales-agent",
+  "tagline": "AI sales agent for TikTok: a public TikTok profile becomes a product catalog (yt-dlp + Gemini transcription), a Claude commerce agent sells it in a site widget and a link-in-bio chat. Self-hosted, Apa",
+  "category": "sales-crm",
+  "tags": [
+    "ai-agent",
+    "anthropic",
+    "chat-widget",
+    "claude",
+    "commerce-agents",
+    "creator-economy",
+    "ecommerce",
+    "gemini",
+    "link-in-bio",
+    "product-catalog"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "DanikVR",
+    "url": "https://github.com/DanikVR"
+  },
+  "source": {
+    "primary": "github",
+    "github": "DanikVR/tiktok-sales-agent",
+    "huggingface": null,
+    "homepage": "https://comag.vibevox.pro/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-06T09:16:59Z",
+    "first_commit_at": "2026-09-06T08:05:00Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3144,
+  "rank_in_category": 118,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:42:10.321436Z",
+  "last_refreshed_at": "2026-12-12T07:42:10.321440Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "memory-os",
+  "name": "memory-os",
+  "tagline": "A 7-layer memory operating system for Hermes Agent — persistent memory with Qdrant, structured facts, fabric recall, auto-curated wiki, and surgical context injection. Runs locally, any LLM provider.",
+  "category": "search-rag",
+  "tags": [
+    "ai-memory",
+    "context-injection",
+    "docker",
+    "ground-truth",
+    "hermes-agent",
+    "local-first",
+    "open-source",
+    "persistent-memory",
+    "qdrant",
+    "rag"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ClaudioDrews",
+    "url": "https://github.com/ClaudioDrews"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ClaudioDrews/memory-os",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1432,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T01:41:05Z",
+    "first_commit_at": "2026-05-31T19:50:25Z",
+    "forks": 132,
+    "watchers": 13,
+    "open_issues": 12,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3652,
+  "rank_in_category": 50,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:09:17.412459Z",
+  "last_refreshed_at": "2026-12-12T07:09:17.412463Z",
+  "consecutive_refresh_failures": 0
+}

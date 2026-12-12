@@ -1,0 +1,62 @@
+{
+  "slug": "playwright-agent-skills",
+  "name": "playwright-agent-skills",
+  "tagline": "Playwright skills for writing, reviewing, and debugging reliable end-to-end tests.",
+  "category": "browser-automation",
+  "tags": [
+    "agent-skills",
+    "claude-ai",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "codex-skill",
+    "codex-skills",
+    "e2e-testing",
+    "e2e-testing-tools"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "hzijad",
+    "url": "https://github.com/hzijad"
+  },
+  "source": {
+    "primary": "github",
+    "github": "hzijad/playwright-agent-skills",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 9,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-16T10:39:16Z",
+    "first_commit_at": "2026-07-15T22:18:29Z",
+    "forks": 0,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.2684,
+  "rank_in_category": 164,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:14.427780Z",
+  "last_refreshed_at": "2026-12-12T07:13:14.427785Z",
+  "consecutive_refresh_failures": 0
+}

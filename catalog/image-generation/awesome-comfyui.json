@@ -3,27 +3,35 @@
   "name": "awesome-comfyui",
   "tagline": "A collection of awesome custom nodes for ComfyUI",
   "category": "image-generation",
-  "tags": [],
+  "tags": [
+    "ai",
+    "awesome-list",
+    "awesome-readme",
+    "comfyui",
+    "comfyui-custom-node",
+    "comfyui-nodes",
+    "generative-ai"
+  ],
   "author": {
-    "type": "org",
-    "handle": "ComfyUI-Workflow",
-    "url": "https://github.com/ComfyUI-Workflow"
+    "type": "user",
+    "handle": "jalberty2018",
+    "url": "https://github.com/jalberty2018"
   },
   "source": {
     "primary": "github",
-    "github": "ComfyUI-Workflow/awesome-comfyui",
+    "github": "jalberty2018/awesome-comfyui",
     "huggingface": null,
     "homepage": null
   },
   "license": "GPL-3.0",
   "metrics": {
-    "stars": 751,
+    "stars": 58,
     "downloads_30d": null,
-    "last_commit_at": "2025-07-24T00:15:02Z",
-    "first_commit_at": "2024-10-05T08:09:45Z",
-    "forks": 53,
-    "watchers": 27,
-    "open_issues": 4,
+    "last_commit_at": "2026-12-12T04:10:49Z",
+    "first_commit_at": "2025-07-27T14:54:01Z",
+    "forks": 4,
+    "watchers": 1,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -41,9 +49,9 @@
   "runnable": false,
   "adapter_ref": null,
   "composite_score": 0.0,
-  "rank_in_category": 204,
+  "rank_in_category": 207,
   "discovered_via": "auto",
-  "first_seen_at": "2026-11-11T20:58:15.551278Z",
-  "last_refreshed_at": "2026-12-11T07:06:20.639513Z",
+  "first_seen_at": "2026-12-12T07:00:40.840059Z",
+  "last_refreshed_at": "2026-12-12T07:00:40.840064Z",
   "consecutive_refresh_failures": 0
 }

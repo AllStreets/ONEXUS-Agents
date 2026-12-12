@@ -1,0 +1,62 @@
+{
+  "slug": "llm-scraper",
+  "name": "llm-scraper",
+  "tagline": "Turn any webpage into structured data using LLMs",
+  "category": "browser-automation",
+  "tags": [
+    "ai",
+    "artificial-intelligence",
+    "browser",
+    "browser-automation",
+    "gpt",
+    "gpt-4",
+    "langchain",
+    "llama",
+    "llm",
+    "openai"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "mishushakov",
+    "url": "https://github.com/mishushakov"
+  },
+  "source": {
+    "primary": "github",
+    "github": "mishushakov/llm-scraper",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 6975,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-26T08:02:15Z",
+    "first_commit_at": "2024-04-20T17:06:57Z",
+    "forks": 450,
+    "watchers": 34,
+    "open_issues": 11,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.451,
+  "rank_in_category": 53,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:18.703827Z",
+  "last_refreshed_at": "2026-12-12T07:11:18.703831Z",
+  "consecutive_refresh_failures": 0
+}

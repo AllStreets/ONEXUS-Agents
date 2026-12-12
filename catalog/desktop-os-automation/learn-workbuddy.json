@@ -1,0 +1,62 @@
+{
+  "slug": "learn-workbuddy",
+  "name": "learn-workbuddy",
+  "tagline": "从 0 复刻 WorkBuddy-style 桌面 AI 助手 Harness：24 章 Python 教程，覆盖 Agent Loop、工具调用、记忆系统、Sidecar、沙盒审计、DeepSeek/OpenAI 评测轨迹",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agent-harness",
+    "ai-agent",
+    "anthropic",
+    "context-engineering",
+    "deepseek",
+    "desktop-agent",
+    "memory-system",
+    "openai",
+    "python",
+    "tool-calling"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "adongwanai",
+    "url": "https://github.com/adongwanai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "adongwanai/learn-workbuddy",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 587,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-03T05:18:08Z",
+    "first_commit_at": "2026-07-08T09:00:56Z",
+    "forks": 94,
+    "watchers": 2,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3861,
+  "rank_in_category": 66,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:55.029110Z",
+  "last_refreshed_at": "2026-12-12T07:13:55.029114Z",
+  "consecutive_refresh_failures": 0
+}

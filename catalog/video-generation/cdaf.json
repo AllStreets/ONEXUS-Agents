@@ -1,0 +1,60 @@
+{
+  "slug": "cdaf",
+  "name": "cdaf",
+  "tagline": "CDAF (Cached Descriptive Asset Files) - open sidecar format for video so AI agents stop re-analyzing the same footage. Spec, CLI, agent skill, reproducible benchmark.",
+  "category": "video-generation",
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "file-format",
+    "gemini",
+    "llm",
+    "remotion",
+    "sidecar",
+    "token-optimization",
+    "video",
+    "video-understanding"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "UditAkhourii",
+    "url": "https://github.com/UditAkhourii"
+  },
+  "source": {
+    "primary": "github",
+    "github": "UditAkhourii/cdaf",
+    "huggingface": null,
+    "homepage": "https://zenodo.org/records/22110594"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 225,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-28T05:07:23Z",
+    "first_commit_at": "2026-08-26T09:12:41Z",
+    "forks": 12,
+    "watchers": 0,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2903,
+  "rank_in_category": 95,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:18:12.446154Z",
+  "last_refreshed_at": "2026-12-12T07:18:12.446158Z",
+  "consecutive_refresh_failures": 0
+}

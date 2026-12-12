@@ -1,0 +1,49 @@
+{
+  "slug": "capsule-memory",
+  "name": "capsule-memory",
+  "tagline": "Cross-session memory. Reads local memory state and injects it into the system prompt through hooks. Part of Unicity AOS.",
+  "category": "knowledge-management",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "unicity-aos",
+    "url": "https://github.com/unicity-aos"
+  },
+  "source": {
+    "primary": "github",
+    "github": "unicity-aos/capsule-memory",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 8429,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-09T19:29:34Z",
+    "first_commit_at": "2026-03-16T11:30:27Z",
+    "forks": 20,
+    "watchers": 10,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4892,
+  "rank_in_category": 137,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:47.049298Z",
+  "last_refreshed_at": "2026-12-12T07:14:47.049302Z",
+  "consecutive_refresh_failures": 0
+}

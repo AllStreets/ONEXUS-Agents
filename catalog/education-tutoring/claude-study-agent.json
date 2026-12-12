@@ -1,0 +1,60 @@
+{
+  "slug": "claude-study-agent",
+  "name": "claude-study-agent",
+  "tagline": "AI study agent for university courses, built on Claude Code. Learns from your own slides, PDFs and lecture recordings, quizzes you with spaced repetition, tracks mistakes, and builds mock exams.",
+  "category": "education-tutoring",
+  "tags": [
+    "ai-agent",
+    "anki-alternative",
+    "claude",
+    "claude-code",
+    "education",
+    "exam-prep",
+    "flashcards",
+    "llm",
+    "local-first",
+    "notebooklm-alternative"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "dymchenkko",
+    "url": "https://github.com/dymchenkko"
+  },
+  "source": {
+    "primary": "github",
+    "github": "dymchenkko/claude-study-agent",
+    "huggingface": null,
+    "homepage": "https://dymchenkko.github.io/claude-study-agent/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 7,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T06:59:51Z",
+    "first_commit_at": "2026-10-10T11:31:11Z",
+    "forks": 0,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3515,
+  "rank_in_category": 96,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:31:26.314171Z",
+  "last_refreshed_at": "2026-12-12T07:31:26.314175Z",
+  "consecutive_refresh_failures": 0
+}

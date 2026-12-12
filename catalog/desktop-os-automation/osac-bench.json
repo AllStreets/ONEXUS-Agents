@@ -1,0 +1,60 @@
+{
+  "slug": "osac-bench",
+  "name": "osac-bench",
+  "tagline": "Research benchmark for evidence-grounded OS-agent collaboration, continuous state diagnosis, scoped memory reuse, and stale-state rejection.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agent-benchmark",
+    "agent-collaboration",
+    "continuous-tasks",
+    "deterministic-evaluation",
+    "evidence-grounding",
+    "linux-operations",
+    "memory-evaluation",
+    "multi-agent-systems",
+    "os-agent",
+    "research-only"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "likecheng110",
+    "url": "https://github.com/likecheng110"
+  },
+  "source": {
+    "primary": "github",
+    "github": "likecheng110/osac-bench",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 16,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-29T07:09:03Z",
+    "first_commit_at": "2026-07-29T06:42:49Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2054,
+  "rank_in_category": 215,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:41.226345Z",
+  "last_refreshed_at": "2026-12-12T07:14:41.226350Z",
+  "consecutive_refresh_failures": 0
+}

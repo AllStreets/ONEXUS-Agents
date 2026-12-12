@@ -1,0 +1,59 @@
+{
+  "slug": "extralit",
+  "name": "extralit",
+  "tagline": "Fast and accurate systematic literature data extraction with LLM assistance",
+  "category": "pdf-forms",
+  "tags": [
+    "annotation-tool",
+    "data-extraction",
+    "document-ai",
+    "human-in-the-loop",
+    "literature-review",
+    "llm",
+    "ocr",
+    "pdf-extraction",
+    "systematic-review"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Extralit",
+    "url": "https://github.com/Extralit"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Extralit/extralit",
+    "huggingface": null,
+    "homepage": "https://extralit.ai/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 50,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T21:27:25Z",
+    "first_commit_at": "2023-10-22T01:14:09Z",
+    "forks": 49,
+    "watchers": 7,
+    "open_issues": 28,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5915,
+  "rank_in_category": 33,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:10.330965Z",
+  "last_refreshed_at": "2026-12-12T07:58:10.330969Z",
+  "consecutive_refresh_failures": 0
+}

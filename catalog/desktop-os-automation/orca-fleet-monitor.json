@@ -1,0 +1,59 @@
+{
+  "slug": "orca-fleet-monitor",
+  "name": "orca-fleet-monitor",
+  "tagline": "Orca plugin that shows the live performance of every machine your Orca reaches (this computer and each paired Orca server) in one sidebar panel. Basic stats need nothing on the remote; install the plu",
+  "category": "desktop-os-automation",
+  "tags": [
+    "activity-monitor",
+    "cpu",
+    "memory",
+    "monitoring",
+    "orca",
+    "orca-plugin",
+    "performance",
+    "system-monitor",
+    "task-manager"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "mswdev",
+    "url": "https://github.com/mswdev"
+  },
+  "source": {
+    "primary": "github",
+    "github": "mswdev/orca-fleet-monitor",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 85,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T01:10:45Z",
+    "first_commit_at": "2026-11-12T00:42:03Z",
+    "forks": 7,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3202,
+  "rank_in_category": 128,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:07:09.345593Z",
+  "last_refreshed_at": "2026-12-12T07:07:09.345599Z",
+  "consecutive_refresh_failures": 0
+}

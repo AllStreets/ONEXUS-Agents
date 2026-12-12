@@ -1,0 +1,59 @@
+{
+  "slug": "yinchao-ai-music-skill",
+  "name": "yinchao-ai-music-skill",
+  "tagline": "AI 音乐生成 Agent Skill：支持文字/歌词生成歌曲、参考音频创作、BGM 与歌曲续写",
+  "category": "music",
+  "tags": [
+    "agent-skills",
+    "ai-music",
+    "ai-song-generator",
+    "deepseek-harness",
+    "dsh-plugin",
+    "lyrics-to-song",
+    "music-generation",
+    "text-to-music",
+    "yinchao"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "yinhcao",
+    "url": "https://github.com/yinhcao"
+  },
+  "source": {
+    "primary": "github",
+    "github": "yinhcao/yinchao-ai-music-skill",
+    "huggingface": null,
+    "homepage": "https://platform.yinchaoyongxian.com/?register_channel=github"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 25,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-02T06:20:04Z",
+    "first_commit_at": "2026-08-20T03:30:17Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3732,
+  "rank_in_category": 82,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:24.327960Z",
+  "last_refreshed_at": "2026-12-12T07:53:24.327964Z",
+  "consecutive_refresh_failures": 0
+}

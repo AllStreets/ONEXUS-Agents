@@ -1,0 +1,58 @@
+{
+  "slug": "campus-knowledge-agent",
+  "name": "campus-knowledge-agent",
+  "tagline": "校园知识服务 Agent 智能体平台：基于 FastAPI、Qwen3 与 RAG，贯通公开资料解析、时间范围检索、证据溯源及人工审核。",
+  "category": "knowledge-management",
+  "tags": [
+    "agent",
+    "document-processing",
+    "fastapi",
+    "human-in-the-loop",
+    "knowledge-base",
+    "ollama",
+    "python",
+    "rag"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "2430816465",
+    "url": "https://github.com/2430816465"
+  },
+  "source": {
+    "primary": "github",
+    "github": "2430816465/campus-knowledge-agent",
+    "huggingface": null,
+    "homepage": "https://zlyb.cloud/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 99,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-14T17:56:48Z",
+    "first_commit_at": "2026-10-14T02:04:31Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4007,
+  "rank_in_category": 189,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:57:00.121165Z",
+  "last_refreshed_at": "2026-12-12T07:57:00.121169Z",
+  "consecutive_refresh_failures": 0
+}

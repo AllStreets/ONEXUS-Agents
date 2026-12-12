@@ -1,0 +1,60 @@
+{
+  "slug": "lite-crm",
+  "name": "lite-crm",
+  "tagline": "Open-source CRM that runs on your own Cloudflare account: leads, deals, invoices, documents and e-signing.",
+  "category": "sales-crm",
+  "tags": [
+    "cloudflare",
+    "cloudflare-d1",
+    "cloudflare-r2",
+    "cloudflare-worker",
+    "cloudflare-workers",
+    "crm",
+    "crm-platform",
+    "e-signature",
+    "hono",
+    "invoicing"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "humanlysystems",
+    "url": "https://github.com/humanlysystems"
+  },
+  "source": {
+    "primary": "github",
+    "github": "humanlysystems/lite-crm",
+    "huggingface": null,
+    "homepage": "https://litecrm.org/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T06:41:59Z",
+    "first_commit_at": "2026-12-03T17:23:46Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3905,
+  "rank_in_category": 88,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:42:35.360912Z",
+  "last_refreshed_at": "2026-12-12T07:42:35.360916Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "clawrouter",
+  "name": "ClawRouter",
+  "tagline": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
+  "category": "reasoning-math",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "cost-optimization",
+    "deepseek",
+    "gemini",
+    "llm",
+    "llm-router",
+    "micropayments",
+    "openai"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "BlockRunAI",
+    "url": "https://github.com/BlockRunAI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "BlockRunAI/ClawRouter",
+    "huggingface": null,
+    "homepage": "https://www.npmjs.com/package/@blockrun/clawrouter"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 6675,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T03:42:50Z",
+    "first_commit_at": "2026-02-03T17:31:55Z",
+    "forks": 651,
+    "watchers": 68,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4167,
+  "rank_in_category": 25,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:32:48.059591Z",
+  "last_refreshed_at": "2026-12-12T07:32:48.059596Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "spotify-downloader",
+  "name": "spotify-downloader",
+  "tagline": "Download your Spotify playlists and songs along with album art and metadata (from YouTube if a match is found).",
+  "category": "music",
+  "tags": [
+    "download-music",
+    "hacktoberfest",
+    "mp3",
+    "music",
+    "playlists",
+    "python",
+    "song",
+    "song-lyrics",
+    "spotdl",
+    "spotdl-cli"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "spotDL",
+    "url": "https://github.com/spotDL"
+  },
+  "source": {
+    "primary": "github",
+    "github": "spotDL/spotify-downloader",
+    "huggingface": null,
+    "homepage": "https://spotdl.readthedocs.io/en/latest/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 27133,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-06T14:25:50Z",
+    "first_commit_at": "2016-07-06T18:19:20Z",
+    "forks": 2358,
+    "watchers": 220,
+    "open_issues": 93,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6898,
+  "rank_in_category": 7,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:48.063278Z",
+  "last_refreshed_at": "2026-12-12T07:52:48.063283Z",
+  "consecutive_refresh_failures": 0
+}

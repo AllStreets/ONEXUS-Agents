@@ -1,0 +1,62 @@
+{
+  "slug": "heym",
+  "name": "heym",
+  "tagline": "Build agentic systems. Run them with confidence. Orchestrate agents, automate business processes, inspect every execution, and keep humans in control. Deploy Heym on your own infrastructure(k8s - dock",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "a2a",
+    "a2a-mcp",
+    "a2a-server",
+    "agentic-ai",
+    "ai-agents",
+    "ai-agents-framework",
+    "ai-assistant",
+    "automation",
+    "coding-agent",
+    "evals"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "heymrun",
+    "url": "https://github.com/heymrun"
+  },
+  "source": {
+    "primary": "github",
+    "github": "heymrun/heym",
+    "huggingface": null,
+    "homepage": "https://heym.run/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 1807,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T13:03:11Z",
+    "first_commit_at": "2026-04-27T05:08:33Z",
+    "forks": 136,
+    "watchers": 39,
+    "open_issues": 9,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4661,
+  "rank_in_category": 82,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:35:43.914859Z",
+  "last_refreshed_at": "2026-12-12T07:35:43.914864Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "sre-incident-agent-mcp",
+  "name": "sre-incident-agent-mcp",
+  "tagline": "Autonomous SRE Incident Investigation Agent with pgvector + Titan V2 Runbook KB, Read/Write-Isolated FastMCP Server, and LangGraph Human Approval Gate — Live 30-Incident AWS Bedrock Evaluated",
+  "category": "devops-sre",
+  "tags": [
+    "agentic-ai",
+    "aws-bedrock",
+    "fastmcp",
+    "langgraph",
+    "mcp",
+    "observability",
+    "pgvector",
+    "sre-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ritwikareddykancharla",
+    "url": "https://github.com/ritwikareddykancharla"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ritwikareddykancharla/sre-incident-agent-mcp",
+    "huggingface": null,
+    "homepage": "https://d8m8enr25q9ci.cloudfront.net/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-06T04:58:09Z",
+    "first_commit_at": "2026-12-06T04:25:05Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3792,
+  "rank_in_category": 136,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:09.447993Z",
+  "last_refreshed_at": "2026-12-12T07:22:09.447998Z",
+  "consecutive_refresh_failures": 0
+}

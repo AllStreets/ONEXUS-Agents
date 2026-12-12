@@ -1,0 +1,49 @@
+{
+  "slug": "nix-amd-ai",
+  "name": "nix-amd-ai",
+  "tagline": "AMD AI inference stack for NixOS (XRT, XDNA plugin, FastFlowLM, Lemonade)",
+  "category": "reasoning-math",
+  "tags": [],
+  "author": {
+    "type": "user",
+    "handle": "noamsto",
+    "url": "https://github.com/noamsto"
+  },
+  "source": {
+    "primary": "github",
+    "github": "noamsto/nix-amd-ai",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 96,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T23:32:57Z",
+    "first_commit_at": "2026-04-16T17:38:28Z",
+    "forks": 14,
+    "watchers": 0,
+    "open_issues": 14,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3176,
+  "rank_in_category": 72,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:03.199642Z",
+  "last_refreshed_at": "2026-12-12T07:34:03.199646Z",
+  "consecutive_refresh_failures": 0
+}

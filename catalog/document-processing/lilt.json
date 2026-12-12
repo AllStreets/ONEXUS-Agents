@@ -1,0 +1,57 @@
+{
+  "slug": "lilt",
+  "name": "LiLT",
+  "tagline": "Official PyTorch implementation of LiLT: A Simple yet Effective Language-Independent Layout Transformer for Structured Document Understanding (ACL 2022)",
+  "category": "document-processing",
+  "tags": [
+    "document-ai",
+    "document-analysis",
+    "document-understanding",
+    "information-extraction",
+    "multilingual-models",
+    "multimodal-pre-trained-model",
+    "nlp"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "jpWang",
+    "url": "https://github.com/jpWang"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jpWang/LiLT",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 372,
+    "downloads_30d": null,
+    "last_commit_at": "2022-10-31T01:55:58Z",
+    "first_commit_at": "2022-03-01T03:34:40Z",
+    "forks": 40,
+    "watchers": 5,
+    "open_issues": 14,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.416,
+  "rank_in_category": 101,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:34.518913Z",
+  "last_refreshed_at": "2026-12-12T07:17:34.518918Z",
+  "consecutive_refresh_failures": 0
+}

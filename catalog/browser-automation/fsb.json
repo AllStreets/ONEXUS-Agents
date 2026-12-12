@@ -1,0 +1,61 @@
+{
+  "slug": "fsb",
+  "name": "FSB",
+  "tagline": "DOM-first AI browser automation for Chrome and MCP clients.",
+  "category": "browser-automation",
+  "tags": [
+    "agents",
+    "automation",
+    "browser-agent",
+    "chrome-extension",
+    "full-self-browsing",
+    "gemini-cli-extension",
+    "lattice",
+    "manifest-v3",
+    "mcp"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "fullselfbrowsing",
+    "url": "https://github.com/fullselfbrowsing"
+  },
+  "source": {
+    "primary": "github",
+    "github": "fullselfbrowsing/FSB",
+    "huggingface": null,
+    "homepage": "https://full-selfbrowsing.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 209,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T18:50:35Z",
+    "first_commit_at": "2025-07-29T15:18:37Z",
+    "forks": 16,
+    "watchers": 2,
+    "open_issues": 21,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4521,
+  "rank_in_category": 51,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:10:59.390838Z",
+  "last_refreshed_at": "2026-12-12T07:10:59.390843Z",
+  "consecutive_refresh_failures": 0
+}

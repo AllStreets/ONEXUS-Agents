@@ -1,0 +1,62 @@
+{
+  "slug": "agy-nexus-mcp",
+  "name": "agy-nexus-mcp",
+  "tagline": "Two-doorway MCP server to steer your IDE from Gemini, track quota % left, and route helper models.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "ai-coding-assistant",
+    "antigravity-ide",
+    "claude-code",
+    "developer-tools",
+    "gemini",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "multi-agent-orchestration",
+    "progressive-web-app"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "FrankXLT",
+    "url": "https://github.com/FrankXLT"
+  },
+  "source": {
+    "primary": "github",
+    "github": "FrankXLT/agy-nexus-mcp",
+    "huggingface": null,
+    "homepage": "https://projects.oaworkbench.org/agy-nexus-mcp/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 17,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T19:38:10Z",
+    "first_commit_at": "2026-11-03T02:26:45Z",
+    "forks": 3,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3432,
+  "rank_in_category": 273,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:58.602843Z",
+  "last_refreshed_at": "2026-12-12T07:34:58.602846Z",
+  "consecutive_refresh_failures": 0
+}

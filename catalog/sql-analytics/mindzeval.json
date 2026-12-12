@@ -1,0 +1,56 @@
+{
+  "slug": "mindzeval",
+  "name": "mindzeval",
+  "tagline": "MindzEval proves your SQL agent is accurate and safe before it reaches users, and keeps proving it on every change.",
+  "category": "sql-analytics",
+  "tags": [
+    "evals",
+    "llm-evaluation",
+    "nl2sql",
+    "python",
+    "sql-agent",
+    "text-to-sql"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "MindzKonnected",
+    "url": "https://github.com/MindzKonnected"
+  },
+  "source": {
+    "primary": "github",
+    "github": "MindzKonnected/mindzeval",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 5,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-04T13:29:03Z",
+    "first_commit_at": "2026-10-16T08:42:08Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2241,
+  "rank_in_category": 130,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:32.158781Z",
+  "last_refreshed_at": "2026-12-12T07:59:32.158785Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "inferd",
+  "name": "inferd",
+  "tagline": "Native Apple Silicon inference engine for many AI agents at once: C++/Metal, agent-contexts API, 8-bit paged KV, SSD tier (Qwen3.8)",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agents",
+    "apple-silicon",
+    "llm-inference",
+    "metal",
+    "mlx",
+    "qwen"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Incept5-AI",
+    "url": "https://github.com/Incept5-AI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Incept5-AI/inferd",
+    "huggingface": null,
+    "homepage": "https://inferd.incept5.ai/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 101,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T09:49:50Z",
+    "first_commit_at": "2026-11-03T21:55:25Z",
+    "forks": 13,
+    "watchers": 3,
+    "open_issues": 7,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3233,
+  "rank_in_category": 302,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:18.811866Z",
+  "last_refreshed_at": "2026-12-12T07:17:18.811870Z",
+  "consecutive_refresh_failures": 0
+}

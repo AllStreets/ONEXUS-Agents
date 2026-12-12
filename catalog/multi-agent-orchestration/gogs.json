@@ -1,0 +1,60 @@
+{
+  "slug": "gogs",
+  "name": "gogs",
+  "tagline": "The painless way to host your own Git service",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-orchestration",
+    "agentic-ai",
+    "agentic-workflow",
+    "docker",
+    "git",
+    "go",
+    "gogs",
+    "kubernetes",
+    "mysql",
+    "postgresql"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "gogs",
+    "url": "https://github.com/gogs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "gogs/gogs",
+    "huggingface": null,
+    "homepage": "https://gogs.io/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 48041,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-01T23:33:50Z",
+    "first_commit_at": "2014-02-12T02:01:43Z",
+    "forks": 5079,
+    "watchers": 999,
+    "open_issues": 771,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4935,
+  "rank_in_category": 44,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:42.436086Z",
+  "last_refreshed_at": "2026-12-12T07:34:42.436091Z",
+  "consecutive_refresh_failures": 0
+}

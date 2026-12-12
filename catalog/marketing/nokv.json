@@ -1,0 +1,56 @@
+{
+  "slug": "nokv",
+  "name": "NoKV",
+  "tagline": "A filesystem for agent shared workspace",
+  "category": "marketing",
+  "tags": [
+    "agent-infrastructure",
+    "ai4science",
+    "distributed-systems",
+    "object-storage",
+    "rust",
+    "workspace"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "NoKV-Lab",
+    "url": "https://github.com/NoKV-Lab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "NoKV-Lab/NoKV",
+    "huggingface": null,
+    "homepage": "https://nokv.io/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 515,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T09:18:26Z",
+    "first_commit_at": "2024-08-23T13:24:22Z",
+    "forks": 62,
+    "watchers": 8,
+    "open_issues": 22,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6246,
+  "rank_in_category": 27,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:45:57.982994Z",
+  "last_refreshed_at": "2026-12-12T07:45:57.982998Z",
+  "consecutive_refresh_failures": 0
+}

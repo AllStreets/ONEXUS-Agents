@@ -1,0 +1,60 @@
+{
+  "slug": "real-time-data-pipeline",
+  "name": "real-time-data-pipeline",
+  "tagline": "📡 Real-time data pipeline with Kafka, Flink, Iceberg, Trino, MinIO, and Superset. Ideal for learning data systems.",
+  "category": "sql-analytics",
+  "tags": [
+    "apache-flink",
+    "apache-iceberg",
+    "apache-kafka",
+    "apache-superset",
+    "aws",
+    "big-data",
+    "data-engineering",
+    "data-pipeline",
+    "data-visualization",
+    "docker"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "abeltavares",
+    "url": "https://github.com/abeltavares"
+  },
+  "source": {
+    "primary": "github",
+    "github": "abeltavares/real-time-data-pipeline",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 82,
+    "downloads_30d": null,
+    "last_commit_at": "2025-01-18T18:52:26Z",
+    "first_commit_at": "2025-01-12T00:22:41Z",
+    "forks": 17,
+    "watchers": 3,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2099,
+  "rank_in_category": 143,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:38.965382Z",
+  "last_refreshed_at": "2026-12-12T07:59:38.965386Z",
+  "consecutive_refresh_failures": 0
+}

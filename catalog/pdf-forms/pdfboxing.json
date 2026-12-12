@@ -1,0 +1,54 @@
+{
+  "slug": "pdfboxing",
+  "name": "pdfboxing",
+  "tagline": "Nice wrapper of PDFBox in Clojure",
+  "category": "pdf-forms",
+  "tags": [
+    "clojure",
+    "pdf",
+    "pdf-forms",
+    "pdfbox"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "dotemacs",
+    "url": "https://github.com/dotemacs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "dotemacs/pdfboxing",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "BSD-3-Clause",
+  "metrics": {
+    "stars": 187,
+    "downloads_30d": null,
+    "last_commit_at": "2024-12-16T15:11:02Z",
+    "first_commit_at": "2013-12-12T20:54:17Z",
+    "forks": 38,
+    "watchers": 5,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4208,
+  "rank_in_category": 83,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:13.920477Z",
+  "last_refreshed_at": "2026-12-12T07:58:13.920481Z",
+  "consecutive_refresh_failures": 0
+}

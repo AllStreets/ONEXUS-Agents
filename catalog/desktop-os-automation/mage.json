@@ -1,0 +1,60 @@
+{
+  "slug": "mage",
+  "name": "Mage",
+  "tagline": "Mage",
+  "category": "desktop-os-automation",
+  "tags": [
+    "computer-use",
+    "computer-use-agent",
+    "flow-matching",
+    "gui-agent",
+    "image-editing",
+    "microsoft",
+    "multimodal",
+    "osworld",
+    "reinforcement-learning",
+    "streaming-video"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "microsoft",
+    "url": "https://github.com/microsoft"
+  },
+  "source": {
+    "primary": "github",
+    "github": "microsoft/Mage",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1814,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-02T16:02:14Z",
+    "first_commit_at": "2026-06-15T07:22:30Z",
+    "forks": 185,
+    "watchers": 12,
+    "open_issues": 24,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3769,
+  "rank_in_category": 76,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:45.661027Z",
+  "last_refreshed_at": "2026-12-12T07:13:45.661031Z",
+  "consecutive_refresh_failures": 0
+}

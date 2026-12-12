@@ -1,0 +1,60 @@
+{
+  "slug": "chidori",
+  "name": "chidori",
+  "tagline": "The agent framework where every run is durable, replayable, and resumable by default.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-framework",
+    "agents",
+    "ai",
+    "checkpointing",
+    "deterministic",
+    "durable-execution",
+    "javascript-engine",
+    "llm",
+    "replay",
+    "resumable"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "ThousandBirdsInc",
+    "url": "https://github.com/ThousandBirdsInc"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ThousandBirdsInc/chidori",
+    "huggingface": null,
+    "homepage": "https://thousandbirdsinc.github.io/chidori/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 1372,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-16T04:06:18Z",
+    "first_commit_at": "2023-07-19T23:21:46Z",
+    "forks": 65,
+    "watchers": 13,
+    "open_issues": 18,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4042,
+  "rank_in_category": 177,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:20:40.080660Z",
+  "last_refreshed_at": "2026-12-12T07:20:40.080665Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "mnemosyne",
+  "name": "mnemosyne",
+  "tagline": "Zero-cloud AI memory that works everywhere. SQLite-backed. One pure-Python dependency.",
+  "category": "knowledge-management",
+  "tags": [
+    "agents",
+    "ai",
+    "hermes",
+    "hermes-agent",
+    "ml",
+    "nousresearch"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "mnemosyne-oss",
+    "url": "https://github.com/mnemosyne-oss"
+  },
+  "source": {
+    "primary": "github",
+    "github": "mnemosyne-oss/mnemosyne",
+    "huggingface": null,
+    "homepage": "https://mnemosyne.site/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 3813,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T03:15:47Z",
+    "first_commit_at": "2026-04-05T14:59:04Z",
+    "forks": 354,
+    "watchers": 17,
+    "open_issues": 166,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6421,
+  "rank_in_category": 60,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:31.283800Z",
+  "last_refreshed_at": "2026-12-12T07:14:31.283804Z",
+  "consecutive_refresh_failures": 0
+}

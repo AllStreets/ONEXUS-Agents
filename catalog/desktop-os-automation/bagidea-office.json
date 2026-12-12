@@ -1,0 +1,63 @@
+{
+  "slug": "bagidea-office",
+  "name": "bagidea-office",
+  "tagline": "A living AI-agent office on your desktop wallpaper — Claude Code agents that walk, work, delegate, learn & hold meetings. Per-agent swappable models (Claude/GLM/DeepSeek/Qwen/Kimi/OpenAI/Gemini/Groq/O",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agent-orchestration",
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "automation",
+    "autonomous-agents",
+    "claude",
+    "claude-code",
+    "desktop-wallpaper",
+    "gemini"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "bagidea",
+    "url": "https://github.com/bagidea"
+  },
+  "source": {
+    "primary": "github",
+    "github": "bagidea/bagidea-office",
+    "huggingface": null,
+    "homepage": "https://bagidea.github.io/bagidea-office/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 269,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-21T19:08:26Z",
+    "first_commit_at": "2026-06-03T21:21:42Z",
+    "forks": 77,
+    "watchers": 1,
+    "open_issues": 23,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4149,
+  "rank_in_category": 46,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:20:06.547555Z",
+  "last_refreshed_at": "2026-12-12T07:20:06.547561Z",
+  "consecutive_refresh_failures": 0
+}

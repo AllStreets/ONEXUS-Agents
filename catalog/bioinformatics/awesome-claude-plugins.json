@@ -1,0 +1,63 @@
+{
+  "slug": "awesome-claude-plugins",
+  "name": "awesome-claude-plugins",
+  "tagline": "Community-maintained directory of plugins in Anthropic's official Claude Plugins catalog — 535 plugins (skills, MCP servers, slash commands, sub-agents, hooks) for Claude Code and Cowork. Not affiliat",
+  "category": "bioinformatics",
+  "tags": [
+    "ai-tools",
+    "anthropic",
+    "awesome",
+    "awesome-list",
+    "claude",
+    "claude-code",
+    "claude-cowork",
+    "mcp",
+    "model-context-protocol",
+    "plugins"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "rdmgator12",
+    "url": "https://github.com/rdmgator12"
+  },
+  "source": {
+    "primary": "github",
+    "github": "rdmgator12/awesome-claude-plugins",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "CC0-1.0",
+  "metrics": {
+    "stars": 21,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-22T17:05:04Z",
+    "first_commit_at": "2026-05-16T12:54:09Z",
+    "forks": 11,
+    "watchers": 0,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.0,
+  "rank_in_category": 71,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:46.641822Z",
+  "last_refreshed_at": "2026-12-12T07:27:46.641827Z",
+  "consecutive_refresh_failures": 0
+}

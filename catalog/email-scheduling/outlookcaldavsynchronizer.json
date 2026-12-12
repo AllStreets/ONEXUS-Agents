@@ -1,0 +1,58 @@
+{
+  "slug": "outlookcaldavsynchronizer",
+  "name": "outlookcaldavsynchronizer",
+  "tagline": "Sync Outlook with Google, SOGo, Nextcloud or any other CalDAV/CardDAV server",
+  "category": "email-scheduling",
+  "tags": [
+    "caldav",
+    "calendar",
+    "carddav",
+    "contacts",
+    "google-calendar",
+    "outlook",
+    "synchronization",
+    "tasks"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "aluxnimm",
+    "url": "https://github.com/aluxnimm"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aluxnimm/outlookcaldavsynchronizer",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 1103,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-17T11:55:38Z",
+    "first_commit_at": "2015-02-24T22:23:31Z",
+    "forks": 112,
+    "watchers": 59,
+    "open_issues": 181,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5227,
+  "rank_in_category": 32,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:34.579484Z",
+  "last_refreshed_at": "2026-12-12T07:21:34.579488Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "browser",
+  "name": "browser",
+  "tagline": "Lightpanda: the headless browser designed for AI and automation",
+  "category": "browser-automation",
+  "tags": [
+    "browser",
+    "browser-automation",
+    "cdp",
+    "headless",
+    "lightpanda",
+    "playwright",
+    "puppeteer",
+    "zig"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "lightpanda-io",
+    "url": "https://github.com/lightpanda-io"
+  },
+  "source": {
+    "primary": "github",
+    "github": "lightpanda-io/browser",
+    "huggingface": null,
+    "homepage": "https://lightpanda.io/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 43134,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T05:21:04Z",
+    "first_commit_at": "2023-02-07T15:19:34Z",
+    "forks": 2193,
+    "watchers": 107,
+    "open_issues": 92,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.508,
+  "rank_in_category": 19,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:12.012300Z",
+  "last_refreshed_at": "2026-12-12T07:11:12.012305Z",
+  "consecutive_refresh_failures": 0
+}

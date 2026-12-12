@@ -1,0 +1,57 @@
+{
+  "slug": "pluck-mcp-x402-starter",
+  "name": "pluck-mcp-x402-starter",
+  "tagline": "Pluck MCP + x402 starter: runnable TikTok Shop / ecommerce agent template with live samples (MIT)",
+  "category": "e-commerce",
+  "tags": [
+    "ecommerce-agent",
+    "mcp",
+    "pluck",
+    "tiktok-shop",
+    "x402"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "putri43",
+    "url": "https://github.com/putri43"
+  },
+  "source": {
+    "primary": "github",
+    "github": "putri43/pluck-mcp-x402-starter",
+    "huggingface": null,
+    "homepage": "https://plucklive.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T10:28:01Z",
+    "first_commit_at": "2026-12-09T10:27:48Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3838,
+  "rank_in_category": 73,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:48:30.795072Z",
+  "last_refreshed_at": "2026-12-12T07:48:30.795076Z",
+  "consecutive_refresh_failures": 0
+}

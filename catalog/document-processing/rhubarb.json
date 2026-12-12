@@ -1,0 +1,55 @@
+{
+  "slug": "rhubarb",
+  "name": "rhubarb",
+  "tagline": "A Python framework for multi-modal document understanding with Amazon Bedrock",
+  "category": "document-processing",
+  "tags": [
+    "amazon-bedrock",
+    "document-processing",
+    "generative-ai",
+    "intelligent-document-processing",
+    "multi-modal"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "awslabs",
+    "url": "https://github.com/awslabs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "awslabs/rhubarb",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 102,
+    "downloads_30d": null,
+    "last_commit_at": "2026-03-23T22:15:53Z",
+    "first_commit_at": "2024-04-17T01:26:01Z",
+    "forks": 14,
+    "watchers": 6,
+    "open_issues": 25,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4063,
+  "rank_in_category": 107,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:40.174266Z",
+  "last_refreshed_at": "2026-12-12T07:17:40.174270Z",
+  "consecutive_refresh_failures": 0
+}

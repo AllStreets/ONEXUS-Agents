@@ -1,0 +1,60 @@
+{
+  "slug": "ruach-studio",
+  "name": "Ruach_Studio",
+  "tagline": "Ruach Studio: a free, open-source, local AI music generator, an open alternative to SUNO, powered by YuE2-RS-FTW-4.6B. YuE2 Musician, Drama 3 Narrator, QWEN Writer, Refiner (30+ nodes, Piano Roll, DAW",
+  "category": "music",
+  "tags": [
+    "ai-music",
+    "ai-music-generation",
+    "ai-music-generator",
+    "ai-music-production",
+    "comfyui",
+    "gguf",
+    "local-ai",
+    "music-generation",
+    "music-studio",
+    "self-hosted-ai"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "igrbible",
+    "url": "https://github.com/igrbible"
+  },
+  "source": {
+    "primary": "github",
+    "github": "igrbible/Ruach_Studio",
+    "huggingface": null,
+    "homepage": "https://ruachstudio.art/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 144,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T12:51:14Z",
+    "first_commit_at": "2026-10-05T22:27:04Z",
+    "forks": 18,
+    "watchers": 0,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4704,
+  "rank_in_category": 47,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:13.306684Z",
+  "last_refreshed_at": "2026-12-12T07:53:13.306689Z",
+  "consecutive_refresh_failures": 0
+}

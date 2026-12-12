@@ -1,0 +1,62 @@
+{
+  "slug": "awesome-cad-agent",
+  "name": "awesome-cad-agent",
+  "tagline": "A curated list of open-source CAD MCP servers, AI agents, agent skills, and harness plugins.",
+  "category": "3d-cad",
+  "tags": [
+    "3d-modeling",
+    "agent-skills",
+    "ai-agents",
+    "awesome-list",
+    "cad",
+    "computer-aided-design",
+    "dwg",
+    "dxf",
+    "generative-design",
+    "llm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "mlightcad",
+    "url": "https://github.com/mlightcad"
+  },
+  "source": {
+    "primary": "github",
+    "github": "mlightcad/awesome-cad-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 25,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T05:02:45Z",
+    "first_commit_at": "2026-11-06T01:49:24Z",
+    "forks": 7,
+    "watchers": 0,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.0,
+  "rank_in_category": 112,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:01:07.590866Z",
+  "last_refreshed_at": "2026-12-12T08:01:07.590870Z",
+  "consecutive_refresh_failures": 0
+}

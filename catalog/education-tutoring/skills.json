@@ -1,0 +1,54 @@
+{
+  "slug": "skills",
+  "name": "skills",
+  "tagline": "Skills for teaching agents how to build on Cloudflare.",
+  "category": "education-tutoring",
+  "tags": [
+    "agents",
+    "cloudflare",
+    "skills",
+    "workers"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "cloudflare",
+    "url": "https://github.com/cloudflare"
+  },
+  "source": {
+    "primary": "github",
+    "github": "cloudflare/skills",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 3658,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T02:57:28Z",
+    "first_commit_at": "2025-12-10T01:01:20Z",
+    "forks": 390,
+    "watchers": 32,
+    "open_issues": 62,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5623,
+  "rank_in_category": 15,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:30:48.282424Z",
+  "last_refreshed_at": "2026-12-12T07:30:48.282428Z",
+  "consecutive_refresh_failures": 0
+}

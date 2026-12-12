@@ -1,0 +1,60 @@
+{
+  "slug": "stratif-io",
+  "name": "stratif.io",
+  "tagline": "Open-source warehouse-native product analytics for DuckDB, Snowflake, ClickHouse, Databricks, and Postgres. Funnels, retention, paths — directly on your warehouse, no ingestion pipeline, no per-event ",
+  "category": "sql-analytics",
+  "tags": [
+    "analytics",
+    "business-intelligence",
+    "clickhouse",
+    "cohort-analysis",
+    "data-visualization",
+    "databricks",
+    "docker",
+    "duckdb",
+    "funnel-analysis",
+    "open-source"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "stratif-io",
+    "url": "https://github.com/stratif-io"
+  },
+  "source": {
+    "primary": "github",
+    "github": "stratif-io/stratif.io",
+    "huggingface": null,
+    "homepage": "https://stratif.io/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 13,
+    "downloads_30d": null,
+    "last_commit_at": "2026-04-30T20:05:29Z",
+    "first_commit_at": "2026-03-18T12:18:11Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1584,
+  "rank_in_category": 183,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:39.277348Z",
+  "last_refreshed_at": "2026-12-12T07:59:39.277352Z",
+  "consecutive_refresh_failures": 0
+}

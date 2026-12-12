@@ -1,0 +1,60 @@
+{
+  "slug": "chromedp",
+  "name": "chromedp",
+  "tagline": "Drive Chrome from Go over the Chrome DevTools Protocol: browser automation, web scraping, testing, screenshots and PDFs. No Node, Selenium or WebDriver.",
+  "category": "browser-automation",
+  "tags": [
+    "automation",
+    "browser-automation",
+    "cdp",
+    "chrome",
+    "chrome-devtools",
+    "chrome-devtools-protocol",
+    "chromium",
+    "e2e-testing",
+    "go",
+    "golang"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "chromedp",
+    "url": "https://github.com/chromedp"
+  },
+  "source": {
+    "primary": "github",
+    "github": "chromedp/chromedp",
+    "huggingface": null,
+    "homepage": "https://chromedp.dev/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 13415,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T23:49:17Z",
+    "first_commit_at": "2017-01-24T14:54:30Z",
+    "forks": 891,
+    "watchers": 154,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4696,
+  "rank_in_category": 37,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:16.112291Z",
+  "last_refreshed_at": "2026-12-12T07:11:16.112295Z",
+  "consecutive_refresh_failures": 0
+}

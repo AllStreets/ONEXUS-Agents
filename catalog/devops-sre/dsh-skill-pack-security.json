@@ -1,0 +1,60 @@
+{
+  "slug": "dsh-skill-pack-security",
+  "name": "dsh-skill-pack-security",
+  "tagline": "MOVED to dsh-security-pack — https://github.com/PerryLink/dsh-security-pack. This repository is a pointer/backup; the old npm package @perrylink/dsh-skill-pack-security-provider is deprecated.",
+  "category": "devops-sre",
+  "tags": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "gate",
+    "plugin-vet",
+    "prompt-injection",
+    "security",
+    "security-audit",
+    "skill-pack",
+    "skills"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "PerryLink",
+    "url": "https://github.com/PerryLink"
+  },
+  "source": {
+    "primary": "github",
+    "github": "PerryLink/dsh-skill-pack-security",
+    "huggingface": null,
+    "homepage": "https://github.com/PerryLink/dsh-security-pack"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 25,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T13:31:20Z",
+    "first_commit_at": "2026-08-13T19:27:19Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": true,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1318,
+  "rank_in_category": 256,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:23:35.734388Z",
+  "last_refreshed_at": "2026-12-12T07:23:35.734391Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "lunon-deep-research",
+  "name": "lunon-deep-research",
+  "tagline": "Lunon Deep Research: an AI research agent built for institutional-quality analysis. Evaluated on DeepResearch Bench.",
+  "category": "scientific-research",
+  "tags": [
+    "ai-agents",
+    "deep-research",
+    "deepresearch-bench",
+    "llm",
+    "multi-agent",
+    "research-agent"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "LunonAI",
+    "url": "https://github.com/LunonAI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "LunonAI/lunon-deep-research",
+    "huggingface": null,
+    "homepage": "https://lunon.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 83,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-28T14:30:42Z",
+    "first_commit_at": "2026-05-19T01:39:48Z",
+    "forks": 12,
+    "watchers": 1,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4948,
+  "rank_in_category": 115,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:28:10.761279Z",
+  "last_refreshed_at": "2026-12-12T07:28:10.761283Z",
+  "consecutive_refresh_failures": 0
+}

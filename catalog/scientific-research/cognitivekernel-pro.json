@@ -1,0 +1,52 @@
+{
+  "slug": "cognitivekernel-pro",
+  "name": "CognitiveKernel-Pro",
+  "tagline": "Deep Research Agent CognitiveKernel-Pro from Tencent AI Lab. Paper: https://arxiv.org/pdf/2508.00414",
+  "category": "scientific-research",
+  "tags": [
+    "agent",
+    "llm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Tencent",
+    "url": "https://github.com/Tencent"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Tencent/CognitiveKernel-Pro",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 532,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-21T09:01:41Z",
+    "first_commit_at": "2025-08-04T13:28:21Z",
+    "forks": 57,
+    "watchers": 6,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5284,
+  "rank_in_category": 91,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:28:53.233519Z",
+  "last_refreshed_at": "2026-12-12T07:28:53.233523Z",
+  "consecutive_refresh_failures": 0
+}

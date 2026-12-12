@@ -1,0 +1,60 @@
+{
+  "slug": "muhammarajs",
+  "name": "MuhammaraJS",
+  "tagline": "Create, read, and modify PDFs in JavaScript. One C++ PDFWriter core shipped twice: a native Node.js/Electron addon with prebuilt binaries (@muhammara/native) and a browser-safe, byte-first WebAssembly",
+  "category": "pdf-forms",
+  "tags": [
+    "browser",
+    "browser-pdf-js",
+    "browser-pdf-tool",
+    "cpp",
+    "electron",
+    "hummus-recipe",
+    "jsdom",
+    "node",
+    "pdf",
+    "pdf-document"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "julianhille",
+    "url": "https://github.com/julianhille"
+  },
+  "source": {
+    "primary": "github",
+    "github": "julianhille/MuhammaraJS",
+    "huggingface": null,
+    "homepage": "https://muhammarajs.readthedocs.io/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 308,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T20:54:10Z",
+    "first_commit_at": "2020-05-04T23:06:35Z",
+    "forks": 62,
+    "watchers": 7,
+    "open_issues": 39,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6362,
+  "rank_in_category": 17,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:06.349043Z",
+  "last_refreshed_at": "2026-12-12T07:58:06.349048Z",
+  "consecutive_refresh_failures": 0
+}

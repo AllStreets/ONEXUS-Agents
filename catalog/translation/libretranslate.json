@@ -1,0 +1,55 @@
+{
+  "slug": "libretranslate",
+  "name": "LibreTranslate",
+  "tagline": "Free and Open Source Machine Translation API. Self-hosted, offline capable and easy to setup.",
+  "category": "translation",
+  "tags": [
+    "api",
+    "machine",
+    "translate",
+    "translation",
+    "translator"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "LibreTranslate",
+    "url": "https://github.com/LibreTranslate"
+  },
+  "source": {
+    "primary": "github",
+    "github": "LibreTranslate/LibreTranslate",
+    "huggingface": null,
+    "homepage": "https://libretranslate.com/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 17968,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T11:51:35Z",
+    "first_commit_at": "2020-12-19T19:19:34Z",
+    "forks": 1884,
+    "watchers": 111,
+    "open_issues": 137,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6844,
+  "rank_in_category": 5,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:06:05.906895Z",
+  "last_refreshed_at": "2026-12-12T07:06:05.906900Z",
+  "consecutive_refresh_failures": 0
+}

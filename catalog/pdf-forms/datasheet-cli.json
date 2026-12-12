@@ -1,0 +1,60 @@
+{
+  "slug": "datasheet-cli",
+  "name": "datasheet-cli",
+  "tagline": "Search electronic parts, download datasheets, and extract structured data for LLM agents — Mouser & DigiKey CLI in Rust",
+  "category": "pdf-forms",
+  "tags": [
+    "ai-agents",
+    "bom",
+    "cli",
+    "datasheet",
+    "digikey",
+    "eda",
+    "electronics",
+    "llm",
+    "mouser",
+    "pdf-extraction"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "akiselev",
+    "url": "https://github.com/akiselev"
+  },
+  "source": {
+    "primary": "github",
+    "github": "akiselev/datasheet-cli",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 32,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-28T06:28:24Z",
+    "first_commit_at": "2026-01-27T04:53:42Z",
+    "forks": 1,
+    "watchers": 1,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4882,
+  "rank_in_category": 59,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:11.272273Z",
+  "last_refreshed_at": "2026-12-12T07:58:11.272278Z",
+  "consecutive_refresh_failures": 0
+}

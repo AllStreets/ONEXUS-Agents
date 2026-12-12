@@ -1,0 +1,63 @@
+{
+  "slug": "captain-claw",
+  "name": "captain-claw",
+  "tagline": "Command a fleet of AI agents, on every deck, every desk, every wrist. Self-hosted multi-agent platform with memory, a coding pipeline, Flows, a team kiosk and voice devices. Any LLM, or 100% local wit",
+  "category": "reasoning-math",
+  "tags": [
+    "agent-memory",
+    "agent-orchestration",
+    "agentic-coding",
+    "agentic-workflow",
+    "ai-agents",
+    "ai-assistants",
+    "anthropic",
+    "autonomous-agents",
+    "llm",
+    "local-llm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "kstevica",
+    "url": "https://github.com/kstevica"
+  },
+  "source": {
+    "primary": "github",
+    "github": "kstevica/captain-claw",
+    "huggingface": null,
+    "homepage": "https://captain-claw.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 204,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T22:40:20Z",
+    "first_commit_at": "2026-02-17T12:35:26Z",
+    "forks": 29,
+    "watchers": 2,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4023,
+  "rank_in_category": 28,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:01.233490Z",
+  "last_refreshed_at": "2026-12-12T07:34:01.233495Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "gh-infra",
+  "name": "gh-infra",
+  "tagline": "Declarative GitHub infrastructure management via YAML",
+  "category": "devops-sre",
+  "tags": [
+    "cli",
+    "gh-extension",
+    "github",
+    "go"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "babarot",
+    "url": "https://github.com/babarot"
+  },
+  "source": {
+    "primary": "github",
+    "github": "babarot/gh-infra",
+    "huggingface": null,
+    "homepage": "http://babarot.me/gh-infra"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 167,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T10:58:21Z",
+    "first_commit_at": "2026-03-20T15:40:38Z",
+    "forks": 10,
+    "watchers": 1,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4704,
+  "rank_in_category": 85,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:24:23.740450Z",
+  "last_refreshed_at": "2026-12-12T07:24:23.740454Z",
+  "consecutive_refresh_failures": 0
+}

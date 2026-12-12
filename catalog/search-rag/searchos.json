@@ -1,0 +1,49 @@
+{
+  "slug": "searchos",
+  "name": "SearchOS",
+  "tagline": "Schedule search agents the way an OS schedules processes.",
+  "category": "search-rag",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "antins-labs",
+    "url": "https://github.com/antins-labs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "antins-labs/SearchOS",
+    "huggingface": null,
+    "homepage": "https://antins-labs.github.io/SearchOS/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 420,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-19T09:16:26Z",
+    "first_commit_at": "2026-06-03T06:35:07Z",
+    "forks": 32,
+    "watchers": 12,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3199,
+  "rank_in_category": 73,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:09:30.410062Z",
+  "last_refreshed_at": "2026-12-12T07:09:30.410066Z",
+  "consecutive_refresh_failures": 0
+}

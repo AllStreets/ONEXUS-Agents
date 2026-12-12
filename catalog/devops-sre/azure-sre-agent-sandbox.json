@@ -1,0 +1,53 @@
+{
+  "slug": "azure-sre-agent-sandbox",
+  "name": "azure-sre-agent-sandbox",
+  "tagline": "Fully automated deployment of Azure SRE Agent, multi-pod AKS, and \"break scenarios\" with prompt guides to experiment with Azure SRE Agent.",
+  "category": "devops-sre",
+  "tags": [
+    "azure",
+    "azure-sre-agent",
+    "sre"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "matthansen0",
+    "url": "https://github.com/matthansen0"
+  },
+  "source": {
+    "primary": "github",
+    "github": "matthansen0/azure-sre-agent-sandbox",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 81,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-04T16:00:31Z",
+    "first_commit_at": "2026-01-30T16:09:03Z",
+    "forks": 56,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4711,
+  "rank_in_category": 82,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:34.312339Z",
+  "last_refreshed_at": "2026-12-12T07:22:34.312343Z",
+  "consecutive_refresh_failures": 0
+}

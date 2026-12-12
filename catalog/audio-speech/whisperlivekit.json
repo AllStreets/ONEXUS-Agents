@@ -1,0 +1,60 @@
+{
+  "slug": "whisperlivekit",
+  "name": "WhisperLiveKit",
+  "tagline": "Real-time, local speech-to-text with streaming ASR, speaker diarization, translation, and OpenAI/Deepgram-compatible APIs.",
+  "category": "audio-speech",
+  "tags": [
+    "automatic-speech-recognition",
+    "fastapi",
+    "python",
+    "pytorch",
+    "real-time",
+    "speaker-diarization",
+    "speech-recognition",
+    "speech-to-text",
+    "streaming",
+    "translation"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "QuentinFuxa",
+    "url": "https://github.com/QuentinFuxa"
+  },
+  "source": {
+    "primary": "github",
+    "github": "QuentinFuxa/WhisperLiveKit",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 11444,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T08:24:15Z",
+    "first_commit_at": "2024-12-19T10:49:09Z",
+    "forks": 1180,
+    "watchers": 59,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.642,
+  "rank_in_category": 15,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:05:55.472502Z",
+  "last_refreshed_at": "2026-12-12T07:05:55.472507Z",
+  "consecutive_refresh_failures": 0
+}

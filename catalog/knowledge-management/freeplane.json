@@ -1,0 +1,60 @@
+{
+  "slug": "freeplane",
+  "name": "freeplane",
+  "tagline": "Application for Mind Mapping, Knowledge Management, Project Management. Develop, organize and communicate your ideas and knowledge in the most effective way.",
+  "category": "knowledge-management",
+  "tags": [
+    "groovy-scripts",
+    "java",
+    "knowledge-management",
+    "latex",
+    "markdown",
+    "mindmap",
+    "mindmap-editor",
+    "mindmapping",
+    "mindmaps",
+    "note-taking"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "freeplane",
+    "url": "https://github.com/freeplane"
+  },
+  "source": {
+    "primary": "github",
+    "github": "freeplane/freeplane",
+    "huggingface": null,
+    "homepage": "https://www.freeplane.org/"
+  },
+  "license": "GPL-2.0",
+  "metrics": {
+    "stars": 4576,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T21:49:35Z",
+    "first_commit_at": "2012-09-13T08:55:51Z",
+    "forks": 517,
+    "watchers": 86,
+    "open_issues": 494,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6755,
+  "rank_in_category": 40,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:56:52.912168Z",
+  "last_refreshed_at": "2026-12-12T07:56:52.912172Z",
+  "consecutive_refresh_failures": 0
+}

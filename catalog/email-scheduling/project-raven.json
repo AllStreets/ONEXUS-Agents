@@ -1,0 +1,62 @@
+{
+  "slug": "project-raven",
+  "name": "project-raven",
+  "tagline": "Open-source AI meeting copilot - real-time transcription, echo cancellation, and AI assistance. Captures system audio + mic, cancels echo via WebRTC AEC3, transcribes with Deepgram, and gives you Clau",
+  "category": "email-scheduling",
+  "tags": [
+    "ai",
+    "anthropic",
+    "byok",
+    "deepgram",
+    "echo-cancellation",
+    "electron",
+    "local-first",
+    "macos",
+    "meeting-assistant",
+    "meeting-notes"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Laxcorp-Research",
+    "url": "https://github.com/Laxcorp-Research"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Laxcorp-Research/project-raven",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 439,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-15T14:36:34Z",
+    "first_commit_at": "2026-02-05T17:13:09Z",
+    "forks": 424,
+    "watchers": 132,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5954,
+  "rank_in_category": 22,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:39.638856Z",
+  "last_refreshed_at": "2026-12-12T07:21:39.638860Z",
+  "consecutive_refresh_failures": 0
+}

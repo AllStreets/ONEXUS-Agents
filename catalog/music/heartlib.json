@@ -1,0 +1,58 @@
+{
+  "slug": "heartlib",
+  "name": "heartlib",
+  "tagline": "HeartMuLa: open-source music foundation models by MuLa Labs (song generation, covers, codec, transcription). Try them online at heartmula.com",
+  "category": "music",
+  "tags": [
+    "ai-music",
+    "audio-codec",
+    "cover-song",
+    "music-ai",
+    "music-generation",
+    "music-remix",
+    "pytorch",
+    "text-to-music"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "HeartMuLa",
+    "url": "https://github.com/HeartMuLa"
+  },
+  "source": {
+    "primary": "github",
+    "github": "HeartMuLa/heartlib",
+    "huggingface": null,
+    "homepage": "https://heartmula.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 3877,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T02:55:49Z",
+    "first_commit_at": "2026-01-15T07:53:15Z",
+    "forks": 488,
+    "watchers": 62,
+    "open_issues": 100,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6066,
+  "rank_in_category": 25,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:56.569643Z",
+  "last_refreshed_at": "2026-12-12T07:52:56.569648Z",
+  "consecutive_refresh_failures": 0
+}

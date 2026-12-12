@@ -1,0 +1,53 @@
+{
+  "slug": "gameworld",
+  "name": "GameWorld",
+  "tagline": "GameWorld: Towards Standardized and Verifiable Evaluation of Multimodal Game Agents",
+  "category": "game-playing",
+  "tags": [
+    "agent",
+    "benchmark",
+    "computer-use"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "gameworld-project",
+    "url": "https://github.com/gameworld-project"
+  },
+  "source": {
+    "primary": "github",
+    "github": "gameworld-project/GameWorld",
+    "huggingface": null,
+    "homepage": "https://gameworld-project.github.io/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 347,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T05:31:18Z",
+    "first_commit_at": "2026-04-15T15:11:00Z",
+    "forks": 11,
+    "watchers": 9,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5743,
+  "rank_in_category": 27,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:54:09.679653Z",
+  "last_refreshed_at": "2026-12-12T07:54:09.679657Z",
+  "consecutive_refresh_failures": 0
+}

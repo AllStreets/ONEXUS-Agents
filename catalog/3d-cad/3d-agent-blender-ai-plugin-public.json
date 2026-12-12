@@ -1,0 +1,62 @@
+{
+  "slug": "3d-agent-blender-ai-plugin-public",
+  "name": "3D-Agent-Blender-AI-Plugin-PUBLIC",
+  "tagline": "3D-Agent, the AI agent for Blender: MCP server configs for Claude Code, Claude Desktop, Cursor and Codex, docs and example prompts. Paid desktop app for macOS and Windows (3d-agent.com). App source co",
+  "category": "3d-cad",
+  "tags": [
+    "3d-modeling",
+    "ai-agent",
+    "blender",
+    "blender-ai",
+    "blender-mcp",
+    "claude-code",
+    "claude-desktop",
+    "codex",
+    "cursor",
+    "mcp"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "3D-Agent-Live",
+    "url": "https://github.com/3D-Agent-Live"
+  },
+  "source": {
+    "primary": "github",
+    "github": "3D-Agent-Live/3D-Agent-Blender-AI-Plugin-PUBLIC",
+    "huggingface": null,
+    "homepage": "https://3d-agent.com/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 4,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-14T12:52:21Z",
+    "first_commit_at": "2025-12-06T15:27:45Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5032,
+  "rank_in_category": 42,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:50.248073Z",
+  "last_refreshed_at": "2026-12-12T08:00:50.248077Z",
+  "consecutive_refresh_failures": 0
+}

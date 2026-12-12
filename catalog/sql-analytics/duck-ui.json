@@ -1,0 +1,60 @@
+{
+  "slug": "duck-ui",
+  "name": "duck-ui",
+  "tagline": "The fully open-source DuckDB workbench that runs in your browser. SQL editor, notebooks, charts, AI assistant. No install, no signup, no backend — your data never leaves the tab.",
+  "category": "sql-analytics",
+  "tags": [
+    "analytics",
+    "data-analysis",
+    "data-visualization",
+    "database",
+    "duckdb",
+    "local-first",
+    "parquet",
+    "sql",
+    "sql-editor",
+    "text-to-sql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "caioricciuti",
+    "url": "https://github.com/caioricciuti"
+  },
+  "source": {
+    "primary": "github",
+    "github": "caioricciuti/duck-ui",
+    "huggingface": null,
+    "homepage": "https://duckui.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 664,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-25T15:13:52Z",
+    "first_commit_at": "2025-01-15T18:45:23Z",
+    "forks": 45,
+    "watchers": 3,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3611,
+  "rank_in_category": 40,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:20.534772Z",
+  "last_refreshed_at": "2026-12-12T07:59:20.534776Z",
+  "consecutive_refresh_failures": 0
+}

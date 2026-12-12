@@ -1,0 +1,55 @@
+{
+  "slug": "lmms",
+  "name": "lmms",
+  "tagline": "Cross-platform music production software",
+  "category": "music",
+  "tags": [
+    "daw",
+    "hacktoberfest",
+    "midi",
+    "music",
+    "songs"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "LMMS",
+    "url": "https://github.com/LMMS"
+  },
+  "source": {
+    "primary": "github",
+    "github": "LMMS/lmms",
+    "huggingface": null,
+    "homepage": "https://lmms.io/"
+  },
+  "license": "GPL-2.0",
+  "metrics": {
+    "stars": 10811,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T19:25:03Z",
+    "first_commit_at": "2014-01-09T20:43:43Z",
+    "forks": 1356,
+    "watchers": 240,
+    "open_issues": 1510,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6724,
+  "rank_in_category": 13,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:52.944220Z",
+  "last_refreshed_at": "2026-12-12T07:52:52.944224Z",
+  "consecutive_refresh_failures": 0
+}

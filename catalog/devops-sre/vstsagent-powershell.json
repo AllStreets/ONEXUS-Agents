@@ -1,0 +1,49 @@
+{
+  "slug": "vstsagent-powershell",
+  "name": "VSTSAgent.PowerShell",
+  "tagline": "Tools for managing and automating your Azure DevOps Agents.",
+  "category": "devops-sre",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "microsoft",
+    "url": "https://github.com/microsoft"
+  },
+  "source": {
+    "primary": "github",
+    "github": "microsoft/VSTSAgent.PowerShell",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 36,
+    "downloads_30d": null,
+    "last_commit_at": "2025-12-02T23:02:14Z",
+    "first_commit_at": "2018-05-10T22:50:47Z",
+    "forks": 27,
+    "watchers": 4,
+    "open_issues": 13,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2996,
+  "rank_in_category": 194,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:19.726434Z",
+  "last_refreshed_at": "2026-12-12T07:22:19.726439Z",
+  "consecutive_refresh_failures": 0
+}

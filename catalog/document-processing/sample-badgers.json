@@ -1,0 +1,60 @@
+{
+  "slug": "sample-badgers",
+  "name": "sample-badgers",
+  "tagline": "Vision-aware document analysis on Amazon Bedrock AgentCore. BADGERS routes PDFs, Office files, images, and handwritten records through selective OCR and AI specialists to produce auditable, accessibil",
+  "category": "document-processing",
+  "tags": [
+    "agentcore",
+    "agentcore-sdk",
+    "agentic-ai",
+    "agentic-workflow",
+    "amazon-nova",
+    "badgers",
+    "cdk",
+    "claude",
+    "composable-prompts",
+    "document-extraction"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "aws-samples",
+    "url": "https://github.com/aws-samples"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aws-samples/sample-badgers",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 18,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T14:50:50Z",
+    "first_commit_at": "2026-02-03T15:12:21Z",
+    "forks": 1,
+    "watchers": 1,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4888,
+  "rank_in_category": 67,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:10.907308Z",
+  "last_refreshed_at": "2026-12-12T07:16:10.907313Z",
+  "consecutive_refresh_failures": 0
+}

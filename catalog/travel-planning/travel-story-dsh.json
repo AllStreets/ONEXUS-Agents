@@ -1,0 +1,62 @@
+{
+  "slug": "travel-story-dsh",
+  "name": "travel-story-dsh",
+  "tagline": "🧳 把 Travel Story 搬进 DeepSeek Harness：AI 直接帮你规划行程、查天气、驱动地图的旅行插件（18 个 agent 工具）",
+  "category": "travel-planning",
+  "tags": [
+    "agent-tools",
+    "ai-agent",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "itinerary",
+    "llm",
+    "maplibre",
+    "mcp"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "wang-bool",
+    "url": "https://github.com/wang-bool"
+  },
+  "source": {
+    "primary": "github",
+    "github": "wang-bool/travel-story-dsh",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 8,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-17T03:57:08Z",
+    "first_commit_at": "2026-11-12T03:46:45Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5132,
+  "rank_in_category": 29,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:40:45.164711Z",
+  "last_refreshed_at": "2026-12-12T07:40:45.164715Z",
+  "consecutive_refresh_failures": 0
+}

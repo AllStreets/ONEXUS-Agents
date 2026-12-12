@@ -1,19 +1,19 @@
 {
   "slug": "hdb-price-predictor",
   "name": "hdb-price-predictor",
-  "tagline": "A Streamlit web app that predicts Singapore HDB resale flat prices using a pre-trained XGBoost model. Includes an interactive transaction map, light/dark theme toggle, and Docker support for easy depl",
+  "tagline": "In-browser Singapore property valuation engine for HDB flats and private condominiums powered by dual XGBoost models (< 1ms JS inference). Features interactive transaction maps and two prediction mode",
   "category": "real-estate",
   "tags": [
+    "client-side-ml",
+    "condominium",
     "data-science",
-    "docker",
-    "folium",
     "geospatial",
+    "hdb",
     "housing",
+    "in-browser-ai",
     "interactive-map",
-    "machine-learning",
-    "prediction",
-    "real-estate",
-    "singapore"
+    "leaflet",
+    "machine-learning"
   ],
   "author": {
     "type": "user",
@@ -24,15 +24,15 @@
     "primary": "github",
     "github": "seehiong/hdb-price-predictor",
     "huggingface": null,
-    "homepage": "https://hdb-price-predictor-xgb.streamlit.app/"
+    "homepage": "https://seahill.studio/projects/hdb-price-predictor"
   },
   "license": "Unknown",
   "metrics": {
-    "stars": 212,
+    "stars": 275,
     "downloads_30d": null,
-    "last_commit_at": "2025-07-16T14:10:24Z",
+    "last_commit_at": "2026-09-12T04:02:00Z",
     "first_commit_at": "2025-05-13T14:24:52Z",
-    "forks": 24,
+    "forks": 26,
     "watchers": 4,
     "open_issues": 0,
     "archived": false,
@@ -41,20 +41,20 @@
     "library_name": null,
     "pipeline_tag": null,
     "contributors_count": null,
-    "releases_total": 0,
+    "releases_total": null,
     "latest_release_at": null,
     "commits_90d": null,
     "has_ci": null,
-    "readme_length": 27711,
+    "readme_length": null,
     "frameworks": []
   },
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4459,
-  "rank_in_category": 25,
+  "composite_score": 0.5224,
+  "rank_in_category": 29,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-21T14:43:13.768750Z",
-  "last_refreshed_at": "2026-11-29T23:20:45.380605Z",
-  "consecutive_refresh_failures": 27
+  "last_refreshed_at": "2026-12-12T07:51:23.472339Z",
+  "consecutive_refresh_failures": 0
 }

@@ -1,0 +1,53 @@
+{
+  "slug": "sxdevops",
+  "name": "sxdevops",
+  "tagline": "SxDevOps 是一个面向真实运维现场的开源智能运维 Agent 平台。它把 CMDB、可观测性、事件中心、任务中心、工单审批、容器管理、RBAC 等平台能力组织成 Agent 可调用、可审计、可确认的运维工作流。",
+  "category": "devops-sre",
+  "tags": [
+    "aiops",
+    "devops",
+    "sre-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "aiyiyi121",
+    "url": "https://github.com/aiyiyi121"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aiyiyi121/sxdevops",
+    "huggingface": null,
+    "homepage": "https://sxdevops.top/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 390,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-03T03:32:08Z",
+    "first_commit_at": "2026-02-27T10:13:11Z",
+    "forks": 151,
+    "watchers": 5,
+    "open_issues": 9,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4679,
+  "rank_in_category": 87,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:58.832593Z",
+  "last_refreshed_at": "2026-12-12T07:21:58.832597Z",
+  "consecutive_refresh_failures": 0
+}

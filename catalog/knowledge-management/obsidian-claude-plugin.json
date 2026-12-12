@@ -1,0 +1,60 @@
+{
+  "slug": "obsidian-claude-plugin",
+  "name": "obsidian-claude-plugin",
+  "tagline": "Obsidian sidebar chat for your local Claude Code agent: streamed replies, tool calls, diffs, permission prompts, plan mode and session history.",
+  "category": "knowledge-management",
+  "tags": [
+    "agent-sdk",
+    "ai-agent",
+    "chat",
+    "claude",
+    "claude-code",
+    "llm",
+    "obsidian",
+    "obsidian-ai",
+    "obsidian-md",
+    "obsidian-plugin"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "vsaraikin",
+    "url": "https://github.com/vsaraikin"
+  },
+  "source": {
+    "primary": "github",
+    "github": "vsaraikin/obsidian-claude-plugin",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-18T10:04:05Z",
+    "first_commit_at": "2026-10-17T15:08:31Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3478,
+  "rank_in_category": 223,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:56:48.566629Z",
+  "last_refreshed_at": "2026-12-12T07:56:48.566633Z",
+  "consecutive_refresh_failures": 0
+}

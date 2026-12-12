@@ -1,0 +1,60 @@
+{
+  "slug": "fastdocparse",
+  "name": "fastdocparse",
+  "tagline": "Extract structured data from semi-structured documents using any OpenAI-compatible LLM, with per-field grounding and confidence.",
+  "category": "document-processing",
+  "tags": [
+    "document-extraction",
+    "document-processing",
+    "invoice-extraction",
+    "llm",
+    "ocr",
+    "ollama",
+    "openai",
+    "pdf",
+    "python",
+    "structured-data-extraction"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "pranjalparmar",
+    "url": "https://github.com/pranjalparmar"
+  },
+  "source": {
+    "primary": "github",
+    "github": "pranjalparmar/fastdocparse",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 13,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-20T15:40:44Z",
+    "first_commit_at": "2026-08-29T10:16:48Z",
+    "forks": 18,
+    "watchers": 0,
+    "open_issues": 23,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4695,
+  "rank_in_category": 76,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:11.823376Z",
+  "last_refreshed_at": "2026-12-12T07:16:11.823380Z",
+  "consecutive_refresh_failures": 0
+}

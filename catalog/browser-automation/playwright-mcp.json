@@ -1,0 +1,62 @@
+{
+  "slug": "playwright-mcp",
+  "name": "playwright_mcp",
+  "tagline": "invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetected browser automation, scraping, computer",
+  "category": "browser-automation",
+  "tags": [
+    "ai-tools",
+    "antidetect-browser",
+    "autonomous-agents",
+    "browser-agent",
+    "browser-automation",
+    "claude-code-plugin",
+    "computer-use",
+    "gemini-cli",
+    "gemini-cli-extension",
+    "job-hunting"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "oss-invisible",
+    "url": "https://github.com/oss-invisible"
+  },
+  "source": {
+    "primary": "github",
+    "github": "oss-invisible/playwright_mcp",
+    "huggingface": null,
+    "homepage": "https://github.com/feder-cr/invisible_playwright_mcp/wiki"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 648,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-24T15:16:44Z",
+    "first_commit_at": "2026-09-29T23:06:00Z",
+    "forks": 60,
+    "watchers": 9,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4143,
+  "rank_in_category": 72,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:10:57.127713Z",
+  "last_refreshed_at": "2026-12-12T07:10:57.127717Z",
+  "consecutive_refresh_failures": 0
+}

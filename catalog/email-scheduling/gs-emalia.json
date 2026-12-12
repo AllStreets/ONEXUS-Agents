@@ -1,0 +1,62 @@
+{
+  "slug": "gs-emalia",
+  "name": "GS-Emalia",
+  "tagline": "An agent that lives in your email, and the typed Python IMAP/SMTP toolkit behind it",
+  "category": "email-scheduling",
+  "tags": [
+    "agent-tools",
+    "ai-agent",
+    "anthropic",
+    "assistant",
+    "cli",
+    "email",
+    "email-agent",
+    "email-automation",
+    "gmail",
+    "imap"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "CoronRing",
+    "url": "https://github.com/CoronRing"
+  },
+  "source": {
+    "primary": "github",
+    "github": "CoronRing/GS-Emalia",
+    "huggingface": null,
+    "homepage": "https://pypi.org/project/emalia/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 3,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-07T08:50:48Z",
+    "first_commit_at": "2023-04-23T06:09:56Z",
+    "forks": 0,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3775,
+  "rank_in_category": 62,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:18:54.454001Z",
+  "last_refreshed_at": "2026-12-12T07:18:54.454006Z",
+  "consecutive_refresh_failures": 0
+}

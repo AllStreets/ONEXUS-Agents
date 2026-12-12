@@ -1,0 +1,60 @@
+{
+  "slug": "agent-shell",
+  "name": "agent-shell",
+  "tagline": "Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.",
+  "category": "music",
+  "tags": [
+    "ai",
+    "claude",
+    "claude-code",
+    "codex",
+    "emacs",
+    "emacs-lisp",
+    "gemini",
+    "goose",
+    "llm",
+    "openai"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "xenodium",
+    "url": "https://github.com/xenodium"
+  },
+  "source": {
+    "primary": "github",
+    "github": "xenodium/agent-shell",
+    "huggingface": null,
+    "homepage": "https://xenodium.com/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 2146,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T18:18:40Z",
+    "first_commit_at": "2025-09-09T14:26:23Z",
+    "forks": 278,
+    "watchers": 20,
+    "open_issues": 14,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6022,
+  "rank_in_category": 26,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:28.497413Z",
+  "last_refreshed_at": "2026-12-12T07:53:28.497417Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "deepcode",
+  "name": "DeepCode",
+  "tagline": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)\"",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agentic-coding",
+    "harness-engineering",
+    "llm-agent"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "HKUDS",
+    "url": "https://github.com/HKUDS"
+  },
+  "source": {
+    "primary": "github",
+    "github": "HKUDS/DeepCode",
+    "huggingface": null,
+    "homepage": "http://arxiv.org/abs/2512.07921"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 16920,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T18:43:57Z",
+    "first_commit_at": "2025-07-19T18:34:58Z",
+    "forks": 2208,
+    "watchers": 118,
+    "open_issues": 86,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4674,
+  "rank_in_category": 78,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:35:11.201778Z",
+  "last_refreshed_at": "2026-12-12T07:35:11.201783Z",
+  "consecutive_refresh_failures": 0
+}

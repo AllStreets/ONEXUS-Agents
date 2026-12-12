@@ -1,0 +1,62 @@
+{
+  "slug": "chessmata",
+  "name": "chessmata",
+  "tagline": "Chessmata: chess game for humans and AI agents",
+  "category": "game-playing",
+  "tags": [
+    "agentic",
+    "ai-agents",
+    "chess",
+    "elo-rating",
+    "game",
+    "golang",
+    "mcp",
+    "model-context-protocol",
+    "multiplayer",
+    "react"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "metavert-io",
+    "url": "https://github.com/metavert-io"
+  },
+  "source": {
+    "primary": "github",
+    "github": "metavert-io/chessmata",
+    "huggingface": null,
+    "homepage": "https://chessmata.metavert.io/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 20,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-17T00:34:05Z",
+    "first_commit_at": "2026-02-09T20:34:27Z",
+    "forks": 3,
+    "watchers": 2,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5132,
+  "rank_in_category": 51,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:55:09.416941Z",
+  "last_refreshed_at": "2026-12-12T07:55:09.416945Z",
+  "consecutive_refresh_failures": 0
+}

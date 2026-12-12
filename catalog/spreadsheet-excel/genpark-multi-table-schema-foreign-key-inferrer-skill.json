@@ -1,0 +1,62 @@
+{
+  "slug": "genpark-multi-table-schema-foreign-key-inferrer-skill",
+  "name": "genpark-multi-table-schema-foreign-key-inferrer-skill",
+  "tagline": "Relational database foreign key & ERD path inferrer (Dataherald)",
+  "category": "spreadsheet-excel",
+  "tags": [
+    "agent-skills",
+    "business-intelligence",
+    "data-analytics",
+    "livedocs",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "python",
+    "skills",
+    "spreadsheet-agent"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Alpha-Park",
+    "url": "https://github.com/Alpha-Park"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Alpha-Park/genpark-multi-table-schema-foreign-key-inferrer-skill",
+    "huggingface": null,
+    "homepage": "https://genpark.ai/mcp"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-04T08:37:03Z",
+    "first_commit_at": "2026-09-04T08:36:37Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.2074,
+  "rank_in_category": 47,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:50.425732Z",
+  "last_refreshed_at": "2026-12-12T07:58:50.425737Z",
+  "consecutive_refresh_failures": 0
+}

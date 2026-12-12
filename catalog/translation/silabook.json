@@ -1,0 +1,56 @@
+{
+  "slug": "silabook",
+  "name": "silaBook",
+  "tagline": "Công cụ Dịch eBook từ tiếng Anh sang tiếng Việt bằng Gemini. Có khả năng bảo toàn ảnh trong bản dịch ở một số định dạng đầu vào nhất định.",
+  "category": "translation",
+  "tags": [
+    "ai-studio",
+    "ai-translation",
+    "ai-wrapper",
+    "book-translation",
+    "english-vietnamese",
+    "gemini-api"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "kiencang",
+    "url": "https://github.com/kiencang"
+  },
+  "source": {
+    "primary": "github",
+    "github": "kiencang/silaBook",
+    "huggingface": null,
+    "homepage": "https://silabook.wpsila.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 47,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-04T07:28:54Z",
+    "first_commit_at": "2026-05-07T10:06:02Z",
+    "forks": 10,
+    "watchers": 2,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4232,
+  "rank_in_category": 56,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:06:22.191623Z",
+  "last_refreshed_at": "2026-12-12T07:06:22.191628Z",
+  "consecutive_refresh_failures": 0
+}

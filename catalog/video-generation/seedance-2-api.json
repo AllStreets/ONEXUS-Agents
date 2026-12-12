@@ -1,19 +1,19 @@
 {
   "slug": "seedance-2-api",
   "name": "Seedance-2-API",
-  "tagline": "Seedance 3.0 API & Seedance 3 API updates. Uncensored Seedance 2 API search? This Python SDK covers standard Seedance 2.0/2.5 workflows and Seedance 2.5 Flash Spicy routes; for relaxed-moderation Seed",
+  "tagline": "Seedance 2.6 API, Seedance 3.0 & Seedance 2.5 updates. Uncensored Seedance 2 API search? This Python SDK covers standard Seedance 2.0/2.5 workflows and Seedance 2.5 Flash Spicy routes; for relaxed-mod",
   "category": "video-generation",
   "tags": [
     "ai-video-generation",
-    "bytedance",
     "bytedance-seedance",
-    "image-to-video-api",
     "muapi",
     "python-api-wrapper",
     "seedance-2-0",
     "seedance-2-5",
     "seedance-2-5-flash",
-    "seedance-2-5-flash-spicy"
+    "seedance-2-5-flash-spicy",
+    "seedance-2-5-flash-spicy-api",
+    "seedance-2-6"
   ],
   "author": {
     "type": "user",
@@ -30,7 +30,7 @@
   "metrics": {
     "stars": 367,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-30T07:33:33Z",
+    "last_commit_at": "2026-12-11T14:27:24Z",
     "first_commit_at": "2024-04-13T15:51:45Z",
     "forks": 64,
     "watchers": 5,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4477,
-  "rank_in_category": 23,
+  "composite_score": 0.4575,
+  "rank_in_category": 22,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-25T14:29:38.601303Z",
-  "last_refreshed_at": "2026-12-11T07:07:25.583555Z",
+  "last_refreshed_at": "2026-12-12T07:01:56.976190Z",
   "consecutive_refresh_failures": 0
 }

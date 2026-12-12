@@ -1,0 +1,60 @@
+{
+  "slug": "health-agent-environment",
+  "name": "Health-Agent-Environment",
+  "tagline": "HAEnv — synthetic longitudinal patients with code-derived gold, for evaluating health agents over time",
+  "category": "healthcare",
+  "tags": [
+    "agent-evals",
+    "benchmark",
+    "clinical-decision-support",
+    "evaluation-harness",
+    "health",
+    "healthcare-ai",
+    "llm-benchmark",
+    "llm-evaluation",
+    "longitudinal-data",
+    "medical-ai"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "thetahealth",
+    "url": "https://github.com/thetahealth"
+  },
+  "source": {
+    "primary": "github",
+    "github": "thetahealth/Health-Agent-Environment",
+    "huggingface": null,
+    "homepage": "https://thetahealth.github.io/Health-Agent-Environment/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 328,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-06T16:13:05Z",
+    "first_commit_at": "2026-09-30T08:33:53Z",
+    "forks": 9,
+    "watchers": 1,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4772,
+  "rank_in_category": 36,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:37:55.232284Z",
+  "last_refreshed_at": "2026-12-12T07:37:55.232289Z",
+  "consecutive_refresh_failures": 0
+}
