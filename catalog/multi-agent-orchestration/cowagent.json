@@ -1,0 +1,62 @@
+{
+  "slug": "cowagent",
+  "name": "CowAgent",
+  "tagline": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-lin",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "chatgpt-on-wechat",
+    "claude",
+    "claude-code",
+    "codex",
+    "cowagent",
+    "deepseek",
+    "harness"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "zhayujie",
+    "url": "https://github.com/zhayujie"
+  },
+  "source": {
+    "primary": "github",
+    "github": "zhayujie/CowAgent",
+    "huggingface": null,
+    "homepage": "https://cowagent.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 48317,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T04:30:53Z",
+    "first_commit_at": "2022-08-09T16:04:10Z",
+    "forks": 10468,
+    "watchers": 310,
+    "open_issues": 57,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5727,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:19.367413Z",
+  "last_refreshed_at": "2026-12-12T07:34:19.367417Z",
+  "consecutive_refresh_failures": 0
+}

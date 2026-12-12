@@ -1,0 +1,62 @@
+{
+  "slug": "vibes-plug",
+  "name": "vibes-plug",
+  "tagline": "Universal AI Agent Swarm & MCP plugin with 183 executable skills & 9 subagents for Antigravity, Claude Code, Cursor, Windsurf & Codex. Anti-Slop, MCP Apps, A2A.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "a2a-protocol",
+    "agent-evals",
+    "agentic-ai",
+    "ai-agents",
+    "ai-coding-agent",
+    "anti-slop",
+    "antigravity",
+    "claude-code",
+    "cursor-rules",
+    "developer-tools"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "roedyrustam",
+    "url": "https://github.com/roedyrustam"
+  },
+  "source": {
+    "primary": "github",
+    "github": "roedyrustam/vibes-plug",
+    "huggingface": null,
+    "homepage": "https://roedyrustam.github.io/vibes-plug/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 135,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T03:13:53Z",
+    "first_commit_at": "2026-05-21T21:03:32Z",
+    "forks": 31,
+    "watchers": 3,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4116,
+  "rank_in_category": 166,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:36:24.268143Z",
+  "last_refreshed_at": "2026-12-12T07:36:24.268147Z",
+  "consecutive_refresh_failures": 0
+}

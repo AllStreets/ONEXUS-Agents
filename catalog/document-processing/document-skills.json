@@ -1,0 +1,60 @@
+{
+  "slug": "document-skills",
+  "name": "document-SKILLs",
+  "tagline": "Claude Code and Codex SKILLs for PDF, Excel, Word, and PowerPoint manipulation — extraction, forms, formulas, tracked changes, adapted from Anthropic skills.",
+  "category": "document-processing",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "document-processing",
+    "docx",
+    "excel",
+    "pdf-extraction",
+    "pptx"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "appautomaton",
+    "url": "https://github.com/appautomaton"
+  },
+  "source": {
+    "primary": "github",
+    "github": "appautomaton/document-SKILLs",
+    "huggingface": null,
+    "homepage": "https://appautomaton.com/document-SKILLs/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 194,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-15T15:04:58Z",
+    "first_commit_at": "2026-01-24T00:06:34Z",
+    "forks": 14,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4696,
+  "rank_in_category": 75,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:25.443062Z",
+  "last_refreshed_at": "2026-12-12T07:16:25.443066Z",
+  "consecutive_refresh_failures": 0
+}

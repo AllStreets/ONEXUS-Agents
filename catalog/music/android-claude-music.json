@@ -1,0 +1,60 @@
+{
+  "slug": "android-claude-music",
+  "name": "android-claude-music",
+  "tagline": "和你的 AI 一起听歌 —— 它自己会给你点歌，不用你开口。放歌走虚拟副屏不占你的屏；AI 跑在手机 Termux 本地，adb 直读播放状态，免 Root 免电脑，实测走酷狗。",
+  "category": "music",
+  "tags": [
+    "adb",
+    "ai-companion",
+    "android",
+    "claude-code",
+    "human-ai",
+    "kugou",
+    "kugou-music",
+    "listen-together",
+    "lyrics",
+    "music"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "xvxv-stack7",
+    "url": "https://github.com/xvxv-stack7"
+  },
+  "source": {
+    "primary": "github",
+    "github": "xvxv-stack7/android-claude-music",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-30T20:37:49Z",
+    "first_commit_at": "2026-09-21T17:28:46Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.235,
+  "rank_in_category": 146,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:44.104168Z",
+  "last_refreshed_at": "2026-12-12T07:52:44.104173Z",
+  "consecutive_refresh_failures": 0
+}

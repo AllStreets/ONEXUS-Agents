@@ -1,0 +1,54 @@
+{
+  "slug": "bruce-drawio",
+  "name": "bruce-drawio",
+  "tagline": "跨平台的 draw.io (diagrams.net) 图表生成技能，适用于 Claude Code、codex、zcode、workbuddy、OpenClaw 等各类 AI 编程 Agent。Agent 直接生成 drawio XML，校验后通过 CLI 导出图片；没有桌面版时自动降级为 draw.io 官网打开链接。",
+  "category": "pdf-forms",
+  "tags": [
+    "diagram",
+    "drawio",
+    "openclaw",
+    "skill"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "bruc3van",
+    "url": "https://github.com/bruc3van"
+  },
+  "source": {
+    "primary": "github",
+    "github": "bruc3van/bruce-drawio",
+    "huggingface": null,
+    "homepage": "https://x.com/bruc3van"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 117,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-11T12:38:08Z",
+    "first_commit_at": "2026-03-20T03:37:17Z",
+    "forks": 15,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4214,
+  "rank_in_category": 81,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:34.729181Z",
+  "last_refreshed_at": "2026-12-12T07:58:34.729185Z",
+  "consecutive_refresh_failures": 0
+}

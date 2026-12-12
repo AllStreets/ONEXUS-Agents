@@ -1,0 +1,54 @@
+{
+  "slug": "aws-sdk-ruby",
+  "name": "aws-sdk-ruby",
+  "tagline": "The official AWS SDK for Ruby",
+  "category": "devops-sre",
+  "tags": [
+    "aws",
+    "aws-sdk",
+    "cloud",
+    "ruby"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "aws",
+    "url": "https://github.com/aws"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aws/aws-sdk-ruby",
+    "huggingface": null,
+    "homepage": "https://aws.amazon.com/sdk-for-ruby/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 3651,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T22:41:33Z",
+    "first_commit_at": "2013-06-14T00:55:08Z",
+    "forks": 1232,
+    "watchers": 126,
+    "open_issues": 25,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6228,
+  "rank_in_category": 15,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:53.961326Z",
+  "last_refreshed_at": "2026-12-12T07:22:53.961330Z",
+  "consecutive_refresh_failures": 0
+}

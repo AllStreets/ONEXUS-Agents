@@ -1,0 +1,60 @@
+{
+  "slug": "tonefold",
+  "name": "tonefold",
+  "tagline": "Open-source AI music composer app. Describe a song to Claude, get chords, melody, bass and drums in a piano roll you can edit, hear and export. Optional CLAP/VST3 plugin for DAWs.",
+  "category": "music",
+  "tags": [
+    "ai-music",
+    "clap",
+    "claude",
+    "claude-agent-sdk",
+    "daw",
+    "fl-studio",
+    "midi",
+    "music-composition",
+    "nih-plug",
+    "piano-roll"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "vkfolio",
+    "url": "https://github.com/vkfolio"
+  },
+  "source": {
+    "primary": "github",
+    "github": "vkfolio/tonefold",
+    "huggingface": null,
+    "homepage": "https://tonefold.vkfolio.com/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 37,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-08T16:41:02Z",
+    "first_commit_at": "2026-09-05T00:05:08Z",
+    "forks": 7,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3626,
+  "rank_in_category": 88,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:33.992079Z",
+  "last_refreshed_at": "2026-12-12T07:53:33.992083Z",
+  "consecutive_refresh_failures": 0
+}

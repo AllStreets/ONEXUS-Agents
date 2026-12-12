@@ -1,0 +1,62 @@
+{
+  "slug": "openplod",
+  "name": "OpenPlod",
+  "tagline": "Local-first Plaud Note Pro audio vault. Direct Bluetooth imports, Mistral/Voxtral transcription, Markdown documents, AI chat, REST API and MCP. Tauri macOS app; experimental Android.",
+  "category": "audio-speech",
+  "tags": [
+    "android",
+    "audio-recorder",
+    "audio-vault",
+    "bluetooth-low-energy",
+    "local-first",
+    "macos",
+    "markdown",
+    "mcp-server",
+    "mistral-ai",
+    "model-context-protocol"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "RemiPelloux",
+    "url": "https://github.com/RemiPelloux"
+  },
+  "source": {
+    "primary": "github",
+    "github": "RemiPelloux/OpenPlod",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 52,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-15T08:57:19Z",
+    "first_commit_at": "2026-09-04T08:12:07Z",
+    "forks": 12,
+    "watchers": 1,
+    "open_issues": 17,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4803,
+  "rank_in_category": 52,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:18:32.129058Z",
+  "last_refreshed_at": "2026-12-12T07:18:32.129063Z",
+  "consecutive_refresh_failures": 0
+}

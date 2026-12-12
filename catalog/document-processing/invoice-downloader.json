@@ -1,0 +1,60 @@
+{
+  "slug": "invoice-downloader",
+  "name": "Invoice-Downloader",
+  "tagline": "电子发票整理与报销准备工具：从邮箱批量收集 PDF/OFD/XML 发票，OCR 识别、分类归档并生成 Excel 汇总；提供 Windows/macOS 桌面版与 DSH 插件。",
+  "category": "document-processing",
+  "tags": [
+    "deepseek-harness",
+    "desktop-app",
+    "document-processing",
+    "dsh-plugin",
+    "e-invoice",
+    "email",
+    "expense-management",
+    "fapiao",
+    "imap",
+    "invoice"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "EthanYoQ",
+    "url": "https://github.com/EthanYoQ"
+  },
+  "source": {
+    "primary": "github",
+    "github": "EthanYoQ/Invoice-Downloader",
+    "huggingface": null,
+    "homepage": "https://github.com/EthanYoQ/Invoice-Downloader/releases/latest"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 570,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T14:28:23Z",
+    "first_commit_at": "2026-03-02T03:40:29Z",
+    "forks": 61,
+    "watchers": 7,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5926,
+  "rank_in_category": 40,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:22.050701Z",
+  "last_refreshed_at": "2026-12-12T07:16:22.050706Z",
+  "consecutive_refresh_failures": 0
+}

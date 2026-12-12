@@ -1,0 +1,59 @@
+{
+  "slug": "eino",
+  "name": "eino",
+  "tagline": "The ultimate LLM/AI application development framework in Go.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "ai",
+    "ai-application",
+    "ai-framework",
+    "langchain",
+    "langchain-for-go",
+    "langchaingo",
+    "llm-application"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "cloudwego",
+    "url": "https://github.com/cloudwego"
+  },
+  "source": {
+    "primary": "github",
+    "github": "cloudwego/eino",
+    "huggingface": null,
+    "homepage": "https://www.cloudwego.io/docs/eino/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 13840,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T11:22:35Z",
+    "first_commit_at": "2024-12-04T06:47:29Z",
+    "forks": 1193,
+    "watchers": 78,
+    "open_issues": 360,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4886,
+  "rank_in_category": 54,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:36:03.493693Z",
+  "last_refreshed_at": "2026-12-12T07:36:03.493697Z",
+  "consecutive_refresh_failures": 0
+}

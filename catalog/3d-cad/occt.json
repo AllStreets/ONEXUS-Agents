@@ -1,0 +1,58 @@
+{
+  "slug": "occt",
+  "name": "OCCT",
+  "tagline": "OCCT is an open-source software development platform for 3D CAD, CAM, CAE.",
+  "category": "3d-cad",
+  "tags": [
+    "3d",
+    "3d-cad",
+    "cad",
+    "cae",
+    "cam",
+    "occt",
+    "occt3d",
+    "opencascade"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Open-Cascade-SAS",
+    "url": "https://github.com/Open-Cascade-SAS"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Open-Cascade-SAS/OCCT",
+    "huggingface": null,
+    "homepage": "https://occt3d.com/"
+  },
+  "license": "LGPL-2.1",
+  "metrics": {
+    "stars": 3275,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T23:53:05Z",
+    "first_commit_at": "2020-03-16T15:04:06Z",
+    "forks": 802,
+    "watchers": 58,
+    "open_issues": 395,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.7379,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:53.402973Z",
+  "last_refreshed_at": "2026-12-12T08:00:53.402977Z",
+  "consecutive_refresh_failures": 0
+}

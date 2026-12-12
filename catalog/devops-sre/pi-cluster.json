@@ -1,0 +1,60 @@
+{
+  "slug": "pi-cluster",
+  "name": "pi-cluster",
+  "tagline": "Pi Kubernetes Cluster. Homelab kubernetes cluster automated with Ansible, Terraform and FluxCD",
+  "category": "devops-sre",
+  "tags": [
+    "ansible",
+    "arm64",
+    "cluster",
+    "fluxcd",
+    "gitops",
+    "homelab",
+    "k3s",
+    "kubernetes",
+    "raspberry-pi",
+    "terraform"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ricsanfre",
+    "url": "https://github.com/ricsanfre"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ricsanfre/pi-cluster",
+    "huggingface": null,
+    "homepage": "https://picluster.ricsanfre.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 596,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T23:16:15Z",
+    "first_commit_at": "2021-06-24T16:28:48Z",
+    "forks": 95,
+    "watchers": 6,
+    "open_issues": 31,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5528,
+  "rank_in_category": 43,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:23:20.027014Z",
+  "last_refreshed_at": "2026-12-12T07:23:20.027018Z",
+  "consecutive_refresh_failures": 0
+}

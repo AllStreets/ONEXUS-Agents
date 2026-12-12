@@ -1,0 +1,62 @@
+{
+  "slug": "thinkwithblack-skill",
+  "name": "thinkwithblack-skill",
+  "tagline": "365 free AI marketing skills (zh-TW/en) for ChatGPT, Claude, Gemini, Claude Code & Cursor — copywriting, ads budget, margin, CRM, email. 365 個免費 AI 行銷 Skills",
+  "category": "marketing",
+  "tags": [
+    "agent-skills",
+    "ai-marketing",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "copywriting",
+    "cursor",
+    "digital-marketing",
+    "ecommerce"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "backtrue",
+    "url": "https://github.com/backtrue"
+  },
+  "source": {
+    "primary": "github",
+    "github": "backtrue/thinkwithblack-skill",
+    "huggingface": null,
+    "homepage": "https://thinkwithblack.com/marketing-skills/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 284,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T16:07:12Z",
+    "first_commit_at": "2026-10-09T15:02:32Z",
+    "forks": 29,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6383,
+  "rank_in_category": 22,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:45:11.134730Z",
+  "last_refreshed_at": "2026-12-12T07:45:11.134735Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "gaia",
+  "name": "gaia",
+  "tagline": "Build AI agents for your PC",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agents",
+    "ai",
+    "aipc",
+    "amd",
+    "genai",
+    "local",
+    "privacy",
+    "ryzenai"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "amd",
+    "url": "https://github.com/amd"
+  },
+  "source": {
+    "primary": "github",
+    "github": "amd/gaia",
+    "huggingface": null,
+    "homepage": "https://github.com/amd/gaia"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1681,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:16:22Z",
+    "first_commit_at": "2024-12-16T01:25:56Z",
+    "forks": 258,
+    "watchers": 15,
+    "open_issues": 645,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4499,
+  "rank_in_category": 32,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:19:39.908538Z",
+  "last_refreshed_at": "2026-12-12T07:19:39.908542Z",
+  "consecutive_refresh_failures": 0
+}

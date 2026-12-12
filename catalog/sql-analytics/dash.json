@@ -1,0 +1,53 @@
+{
+  "slug": "dash",
+  "name": "dash",
+  "tagline": "A self-learning data agent built with systems engineering principles. It grounds answers in 6 layers of context and improves with every query.",
+  "category": "sql-analytics",
+  "tags": [
+    "agno",
+    "ai-agents",
+    "text-to-sql"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "agno-agi",
+    "url": "https://github.com/agno-agi"
+  },
+  "source": {
+    "primary": "github",
+    "github": "agno-agi/dash",
+    "huggingface": null,
+    "homepage": "https://agno.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 2283,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-10T10:21:52Z",
+    "first_commit_at": "2026-01-30T13:54:17Z",
+    "forks": 257,
+    "watchers": 18,
+    "open_issues": 14,
+    "archived": false,
+    "is_fork": false,
+    "is_template": true,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.234,
+  "rank_in_category": 123,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:18.464689Z",
+  "last_refreshed_at": "2026-12-12T07:59:18.464693Z",
+  "consecutive_refresh_failures": 0
+}

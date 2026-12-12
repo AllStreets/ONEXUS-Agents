@@ -1,0 +1,62 @@
+{
+  "slug": "lemma-platform",
+  "name": "lemma-platform",
+  "tagline": "Multiplayer harness that shapes around your work. Agents, apps and workflows your team shares, used from Slack, Telegram, WhatsApp, Teams, Email, Web or your own AI agent.",
+  "category": "pdf-forms",
+  "tags": [
+    "agent-harness",
+    "agentic-ai",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "internal-tools",
+    "mcp",
+    "mcp-apps",
+    "mcp-server",
+    "multiplayer-ai"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "lemma-work",
+    "url": "https://github.com/lemma-work"
+  },
+  "source": {
+    "primary": "github",
+    "github": "lemma-work/lemma-platform",
+    "huggingface": null,
+    "homepage": "https://lemma.work/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 670,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T11:36:08Z",
+    "first_commit_at": "2026-06-23T12:53:55Z",
+    "forks": 92,
+    "watchers": 5,
+    "open_issues": 19,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6918,
+  "rank_in_category": 8,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:30.490751Z",
+  "last_refreshed_at": "2026-12-12T07:58:30.490755Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "teachmecoding",
+  "name": "TeachMeCoding",
+  "tagline": "Local-first AI coding tutor with personalized roadmaps, lessons, hands-on practice, and execution-backed assessments. 本地 AI 编程老师：生成学习路线和课件，在真实项目中练习，用运行结果辅助测评。",
+  "category": "education-tutoring",
+  "tags": [
+    "agent-skills",
+    "ai-agent",
+    "ai-agents",
+    "ai-tutor",
+    "coding-education",
+    "education",
+    "interactive-learning",
+    "learn-to-code",
+    "llm",
+    "local-first"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "liangxiao777",
+    "url": "https://github.com/liangxiao777"
+  },
+  "source": {
+    "primary": "github",
+    "github": "liangxiao777/TeachMeCoding",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 246,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-30T02:42:38Z",
+    "first_commit_at": "2026-09-29T06:21:32Z",
+    "forks": 11,
+    "watchers": 18,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4614,
+  "rank_in_category": 45,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:31:08.641620Z",
+  "last_refreshed_at": "2026-12-12T07:31:08.641624Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "commune",
+  "name": "commune",
+  "tagline": "Open-source email & SMS infrastructure for AI agents. Programmatic inboxes, BullMQ queuing, webhook delivery, prompt injection detection, vector search. Self-hostable.",
+  "category": "email-scheduling",
+  "tags": [
+    "agent-tools",
+    "ai",
+    "ai-agents",
+    "backend",
+    "bullmq",
+    "commune",
+    "email",
+    "email-agent",
+    "email-api",
+    "email-infrastructure"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "commune-dev",
+    "url": "https://github.com/commune-dev"
+  },
+  "source": {
+    "primary": "github",
+    "github": "commune-dev/commune",
+    "huggingface": null,
+    "homepage": "https://commune.email/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-06-23T12:53:39Z",
+    "first_commit_at": "2026-02-12T10:59:27Z",
+    "forks": 0,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.295,
+  "rank_in_category": 110,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:18:53.271603Z",
+  "last_refreshed_at": "2026-12-12T07:18:53.271608Z",
+  "consecutive_refresh_failures": 0
+}

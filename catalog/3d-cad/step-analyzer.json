@@ -1,0 +1,53 @@
+{
+  "slug": "step-analyzer",
+  "name": "step-analyzer",
+  "tagline": "Read the hierarchical assembly structure of a STEP file",
+  "category": "3d-cad",
+  "tags": [
+    "3d-cad",
+    "pythonocc",
+    "step"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "dblanding",
+    "url": "https://github.com/dblanding"
+  },
+  "source": {
+    "primary": "github",
+    "github": "dblanding/step-analyzer",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 13,
+    "downloads_30d": null,
+    "last_commit_at": "2020-04-06T11:41:50Z",
+    "first_commit_at": "2020-03-06T17:45:34Z",
+    "forks": 3,
+    "watchers": 2,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3107,
+  "rank_in_category": 98,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:56.281579Z",
+  "last_refreshed_at": "2026-12-12T08:00:56.281583Z",
+  "consecutive_refresh_failures": 0
+}

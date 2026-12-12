@@ -1,0 +1,62 @@
+{
+  "slug": "awesome-blender",
+  "name": "awesome-blender",
+  "tagline": "🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.",
+  "category": "3d-cad",
+  "tags": [
+    "3d",
+    "3d-assets",
+    "3d-modeling",
+    "3d-models",
+    "awesome",
+    "awesome-list",
+    "blender",
+    "blender-addon",
+    "blender-extension",
+    "blender-mcp"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "agmmnn",
+    "url": "https://github.com/agmmnn"
+  },
+  "source": {
+    "primary": "github",
+    "github": "agmmnn/awesome-blender",
+    "huggingface": null,
+    "homepage": "https://awesome-blender.vercel.app/"
+  },
+  "license": "CC0-1.0",
+  "metrics": {
+    "stars": 7941,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T00:36:05Z",
+    "first_commit_at": "2020-01-19T21:40:20Z",
+    "forks": 512,
+    "watchers": 193,
+    "open_issues": 11,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.0,
+  "rank_in_category": 131,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:01:39.668981Z",
+  "last_refreshed_at": "2026-12-12T08:01:39.668985Z",
+  "consecutive_refresh_failures": 0
+}

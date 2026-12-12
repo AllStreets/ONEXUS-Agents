@@ -1,0 +1,59 @@
+{
+  "slug": "waygent",
+  "name": "WAygent",
+  "tagline": "基于 LangGraph 的 AI 旅行规划：对话补全需求、地图与交通查询、约束优化、可视化行程和持久化任务。",
+  "category": "travel-planning",
+  "tags": [
+    "agent",
+    "amap",
+    "docker-compose",
+    "fastapi",
+    "langgraph",
+    "react",
+    "travel-planning"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "sagiri942",
+    "url": "https://github.com/sagiri942"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sagiri942/WAygent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 20,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-18T09:12:57Z",
+    "first_commit_at": "2026-10-18T09:10:50Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.422,
+  "rank_in_category": 68,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:40:53.635741Z",
+  "last_refreshed_at": "2026-12-12T07:40:53.635745Z",
+  "consecutive_refresh_failures": 0
+}

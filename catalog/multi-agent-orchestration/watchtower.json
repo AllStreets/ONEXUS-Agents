@@ -1,0 +1,62 @@
+{
+  "slug": "watchtower",
+  "name": "watchtower",
+  "tagline": "Watchtower - Beginner-friendly AI-powered penetration testing automation CLI with orchestrated agentic workflows.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agentic-workflow",
+    "ai-cybersecurity",
+    "automation-testing",
+    "claude",
+    "langgraph",
+    "ollama",
+    "pentest",
+    "pentesting",
+    "red-team",
+    "security"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "fzn0x",
+    "url": "https://github.com/fzn0x"
+  },
+  "source": {
+    "primary": "github",
+    "github": "fzn0x/watchtower",
+    "huggingface": null,
+    "homepage": "https://fzn0x.github.io/watchtower/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 227,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-24T08:01:47Z",
+    "first_commit_at": "2026-02-27T14:00:57Z",
+    "forks": 36,
+    "watchers": 2,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3448,
+  "rank_in_category": 270,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:35:45.879309Z",
+  "last_refreshed_at": "2026-12-12T07:35:45.879313Z",
+  "consecutive_refresh_failures": 0
+}

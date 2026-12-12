@@ -1,0 +1,58 @@
+{
+  "slug": "mgarlbot",
+  "name": "mgarlbot",
+  "tagline": "Skill-guided DevOps agent built on MECE for chat, shell, VPS deployment, Docker, GitLab, AWS EC2",
+  "category": "devops-sre",
+  "tags": [
+    "ai-agents",
+    "devops",
+    "docker",
+    "garfield",
+    "infrastructure",
+    "multi-agent",
+    "python",
+    "server"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "frontier-ai-next",
+    "url": "https://github.com/frontier-ai-next"
+  },
+  "source": {
+    "primary": "github",
+    "github": "frontier-ai-next/mgarlbot",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 17,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-07T20:45:54Z",
+    "first_commit_at": "2026-07-11T11:47:26Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2535,
+  "rank_in_category": 221,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:44.500998Z",
+  "last_refreshed_at": "2026-12-12T07:22:44.501002Z",
+  "consecutive_refresh_failures": 0
+}

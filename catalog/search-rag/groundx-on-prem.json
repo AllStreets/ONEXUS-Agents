@@ -1,0 +1,49 @@
+{
+  "slug": "groundx-on-prem",
+  "name": "groundx-on-prem",
+  "tagline": "A Kubernetes deployable instance of GroundX  for document parsing, storage, and search.",
+  "category": "search-rag",
+  "tags": [],
+  "author": {
+    "type": "user",
+    "handle": "eyelevelai",
+    "url": "https://github.com/eyelevelai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "eyelevelai/groundx-on-prem",
+    "huggingface": null,
+    "homepage": "https://www.eyelevel.ai/product/rag-on-prem"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 822,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T22:36:20Z",
+    "first_commit_at": "2024-08-20T18:36:20Z",
+    "forks": 91,
+    "watchers": 7,
+    "open_issues": 11,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3857,
+  "rank_in_category": 40,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:18:05.292510Z",
+  "last_refreshed_at": "2026-12-12T07:18:05.292515Z",
+  "consecutive_refresh_failures": 0
+}

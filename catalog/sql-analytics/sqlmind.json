@@ -1,0 +1,63 @@
+{
+  "slug": "sqlmind",
+  "name": "sqlmind",
+  "tagline": "SQL intelligence layer for LLM agents — phase-locked generation, property graph schema, 10 dialects, MCP server",
+  "category": "sql-analytics",
+  "tags": [
+    "agents",
+    "ai",
+    "google-adk",
+    "langchain",
+    "langgraph",
+    "langgraph-python",
+    "llm",
+    "mcp",
+    "mcp-server",
+    "nlp"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "VeloceAI",
+    "url": "https://github.com/VeloceAI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "VeloceAI/sqlmind",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 3,
+    "downloads_30d": null,
+    "last_commit_at": "2026-06-27T11:39:46Z",
+    "first_commit_at": "2026-06-27T10:34:12Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.2027,
+  "rank_in_category": 148,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:35.106279Z",
+  "last_refreshed_at": "2026-12-12T07:59:35.106284Z",
+  "consecutive_refresh_failures": 0
+}

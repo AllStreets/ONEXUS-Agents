@@ -1,0 +1,60 @@
+{
+  "slug": "atomspace",
+  "name": "atomspace",
+  "tagline": "The OpenCog (hyper-)graph database and graph rewriting system",
+  "category": "game-playing",
+  "tags": [
+    "atomspace",
+    "graph-database",
+    "graph-rewriting",
+    "knowledge-base",
+    "knowledge-graph",
+    "knowledge-representation",
+    "logic-programming",
+    "query-engine",
+    "query-language",
+    "relational-algebra"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "opencog",
+    "url": "https://github.com/opencog"
+  },
+  "source": {
+    "primary": "github",
+    "github": "opencog/atomspace",
+    "huggingface": null,
+    "homepage": "https://wiki.opencog.org/w/AtomSpace"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 1021,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-23T05:42:54Z",
+    "first_commit_at": "2015-04-27T16:32:57Z",
+    "forks": 255,
+    "watchers": 82,
+    "open_issues": 68,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6587,
+  "rank_in_category": 14,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:54:58.724865Z",
+  "last_refreshed_at": "2026-12-12T07:54:58.724869Z",
+  "consecutive_refresh_failures": 0
+}

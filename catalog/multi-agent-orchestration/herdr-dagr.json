@@ -1,0 +1,58 @@
+{
+  "slug": "herdr-dagr",
+  "name": "herdr-dagr",
+  "tagline": "Your agent swarm as a live DAG: an orchestration graph with attempts, review gates, and evidence, in a herdr split pane.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agents",
+    "dag",
+    "herdr-plugin",
+    "multi-agent",
+    "orchestration",
+    "rust",
+    "swarm",
+    "tui"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "aemrebarut",
+    "url": "https://github.com/aemrebarut"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aemrebarut/herdr-dagr",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 160,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-23T06:07:01Z",
+    "first_commit_at": "2026-08-14T18:59:27Z",
+    "forks": 11,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2484,
+  "rank_in_category": 396,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:36:22.322604Z",
+  "last_refreshed_at": "2026-12-12T07:36:22.322607Z",
+  "consecutive_refresh_failures": 0
+}

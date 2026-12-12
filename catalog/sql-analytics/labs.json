@@ -1,0 +1,49 @@
+{
+  "slug": "labs",
+  "name": "labs",
+  "tagline": "Experimental projects from the MotherDuck team.",
+  "category": "sql-analytics",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "motherduckdb",
+    "url": "https://github.com/motherduckdb"
+  },
+  "source": {
+    "primary": "github",
+    "github": "motherduckdb/labs",
+    "huggingface": null,
+    "homepage": "https://postgres-vs-motherduck.vercel.app/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 24,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-10T18:36:12Z",
+    "first_commit_at": "2026-05-26T21:31:53Z",
+    "forks": 3,
+    "watchers": 0,
+    "open_issues": 71,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2599,
+  "rank_in_category": 97,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:26.346740Z",
+  "last_refreshed_at": "2026-12-12T08:00:26.346746Z",
+  "consecutive_refresh_failures": 0
+}

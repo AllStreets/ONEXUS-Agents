@@ -1,0 +1,58 @@
+{
+  "slug": "dsh-mcp-manager",
+  "name": "dsh-mcp-manager",
+  "tagline": "MCP server manager plugin for DeepSeek Harness: Settings → MCP page, OAuth (PKCE + dynamic client registration) or static-token auth, tools registered as mcp__<name>__*",
+  "category": "real-estate",
+  "tags": [
+    "cordis",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp",
+    "model-context-protocol",
+    "oauth"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "hyqhyq3",
+    "url": "https://github.com/hyqhyq3"
+  },
+  "source": {
+    "primary": "github",
+    "github": "hyqhyq3/dsh-mcp-manager",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 37,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T10:11:44Z",
+    "first_commit_at": "2026-08-13T16:13:51Z",
+    "forks": 12,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5995,
+  "rank_in_category": 16,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:51:51.313834Z",
+  "last_refreshed_at": "2026-12-12T07:51:51.313839Z",
+  "consecutive_refresh_failures": 0
+}

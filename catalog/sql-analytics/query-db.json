@@ -1,0 +1,63 @@
+{
+  "slug": "query-db",
+  "name": "query-db",
+  "tagline": "Natural-language-to-SQL agent built with LangGraph and FastAPI. Ask questions in plain English, get answers from your database. Powers QueryDB (querydb.in) — self-host or use free at querydb.in",
+  "category": "sql-analytics",
+  "tags": [
+    "ai-agent",
+    "anthropic",
+    "database-chatbot",
+    "fastapi",
+    "langchain-python",
+    "langgraph",
+    "litellm",
+    "natural-language-processing",
+    "nl2sql",
+    "openai"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "s4rath",
+    "url": "https://github.com/s4rath"
+  },
+  "source": {
+    "primary": "github",
+    "github": "s4rath/query-db",
+    "huggingface": null,
+    "homepage": "https://www.querydb.in/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-10T09:25:18Z",
+    "first_commit_at": "2026-07-07T14:06:49Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1655,
+  "rank_in_category": 176,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:31.062630Z",
+  "last_refreshed_at": "2026-12-12T07:59:31.062636Z",
+  "consecutive_refresh_failures": 0
+}

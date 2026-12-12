@@ -1,0 +1,57 @@
+{
+  "slug": "seafile",
+  "name": "seafile",
+  "tagline": "Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views",
+  "category": "knowledge-management",
+  "tags": [
+    "cloud-storage",
+    "document-management",
+    "file-sharing",
+    "file-sync",
+    "knowledge-management",
+    "markdown",
+    "wiki"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "haiwen",
+    "url": "https://github.com/haiwen"
+  },
+  "source": {
+    "primary": "github",
+    "github": "haiwen/seafile",
+    "huggingface": null,
+    "homepage": "http://seafile.com/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 15535,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T09:19:07Z",
+    "first_commit_at": "2012-07-12T06:47:55Z",
+    "forks": 1680,
+    "watchers": 433,
+    "open_issues": 112,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.712,
+  "rank_in_category": 26,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:56:50.643781Z",
+  "last_refreshed_at": "2026-12-12T07:56:50.643785Z",
+  "consecutive_refresh_failures": 0
+}

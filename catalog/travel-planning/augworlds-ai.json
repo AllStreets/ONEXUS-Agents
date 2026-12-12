@@ -1,0 +1,62 @@
+{
+  "slug": "augworlds-ai",
+  "name": "augworlds-ai",
+  "tagline": "Travel World is the agent-native travel product of Augmented Worlds (augworlds.ai), an invite-only private beta in which members get a personal travel agent that searches and compares real flights and",
+  "category": "travel-planning",
+  "tags": [
+    "a2a",
+    "ai-agents",
+    "apis-json",
+    "company",
+    "flights",
+    "hotels",
+    "marketplace",
+    "mcp",
+    "oauth",
+    "travel"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "api-evangelist",
+    "url": "https://github.com/api-evangelist"
+  },
+  "source": {
+    "primary": "github",
+    "github": "api-evangelist/augworlds-ai",
+    "huggingface": null,
+    "homepage": "https://augworlds.ai/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-29T02:34:28Z",
+    "first_commit_at": "2026-10-26T03:21:02Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4085,
+  "rank_in_category": 74,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:40:18.739969Z",
+  "last_refreshed_at": "2026-12-12T07:40:18.739974Z",
+  "consecutive_refresh_failures": 0
+}

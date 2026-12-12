@@ -1,0 +1,63 @@
+{
+  "slug": "eastgenesis",
+  "name": "EastGenesis",
+  "tagline": "CaoGen — a vendor-neutral, local-first AI work desktop. Multi-provider agent runtime, GUI automation, MCP, Git worktree, task orchestration, effect ledger, and 3D office workspace. macOS/Windows/Linux",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agent-os",
+    "ai-agent",
+    "ai-workbench",
+    "anthropic",
+    "autonomous-agent",
+    "coding-agent",
+    "computer-use-agent",
+    "desktop-agent",
+    "developer-tools",
+    "electron"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "opengenesishq",
+    "url": "https://github.com/opengenesishq"
+  },
+  "source": {
+    "primary": "github",
+    "github": "opengenesishq/EastGenesis",
+    "huggingface": null,
+    "homepage": "https://www.caogen.dev/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 113,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-27T08:54:20Z",
+    "first_commit_at": "2026-07-05T05:58:27Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3389,
+  "rank_in_category": 110,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:56.270612Z",
+  "last_refreshed_at": "2026-12-12T07:13:56.270616Z",
+  "consecutive_refresh_failures": 0
+}

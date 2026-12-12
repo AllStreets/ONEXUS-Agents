@@ -1,0 +1,60 @@
+{
+  "slug": "k8s-aibom",
+  "name": "k8s-aibom",
+  "tagline": "k8s-aibom makes the AI identity of every workload a Kubernetes-native fact, derived rather than declared: which model, runtime, agent framework and provider each workload runs, with evidence and a con",
+  "category": "e-commerce",
+  "tags": [
+    "ai-governance",
+    "aibom",
+    "cyclonedx",
+    "kubernetes",
+    "kubernetes-controller",
+    "ml-bom",
+    "mlops",
+    "sbom",
+    "sigstore",
+    "supply-chain-security"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "GoogleCloudPlatform",
+    "url": "https://github.com/GoogleCloudPlatform"
+  },
+  "source": {
+    "primary": "github",
+    "github": "GoogleCloudPlatform/k8s-aibom",
+    "huggingface": null,
+    "homepage": "https://googlecloudplatform.github.io/k8s-aibom/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 77,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T23:23:44Z",
+    "first_commit_at": "2026-06-05T23:24:40Z",
+    "forks": 33,
+    "watchers": 1,
+    "open_issues": 24,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4805,
+  "rank_in_category": 47,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:50:38.464707Z",
+  "last_refreshed_at": "2026-12-12T07:50:38.464710Z",
+  "consecutive_refresh_failures": 0
+}

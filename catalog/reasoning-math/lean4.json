@@ -1,0 +1,52 @@
+{
+  "slug": "lean4",
+  "name": "lean4",
+  "tagline": "Lean 4 programming language and theorem prover",
+  "category": "reasoning-math",
+  "tags": [
+    "lean",
+    "lean4"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "leanprover",
+    "url": "https://github.com/leanprover"
+  },
+  "source": {
+    "primary": "github",
+    "github": "leanprover/lean4",
+    "huggingface": null,
+    "homepage": "https://lean-lang.org/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 10889,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T02:25:33Z",
+    "first_commit_at": "2013-07-16T01:43:32Z",
+    "forks": 1196,
+    "watchers": 89,
+    "open_issues": 2041,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4565,
+  "rank_in_category": 7,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:33:13.736066Z",
+  "last_refreshed_at": "2026-12-12T07:33:13.736070Z",
+  "consecutive_refresh_failures": 0
+}

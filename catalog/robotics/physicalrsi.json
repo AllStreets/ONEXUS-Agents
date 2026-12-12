@@ -1,0 +1,55 @@
+{
+  "slug": "physicalrsi",
+  "name": "PhysicalRSI",
+  "tagline": "preview of PhysicalRSI infra an engine",
+  "category": "robotics",
+  "tags": [
+    "embodied-agent",
+    "embodied-ai",
+    "physical-ai",
+    "robotics",
+    "rsi"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "PhysicalRSI",
+    "url": "https://github.com/PhysicalRSI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "PhysicalRSI/PhysicalRSI",
+    "huggingface": null,
+    "homepage": "https://mmlab.hk/research/PhysicalRSI"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 165,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-01T19:09:34Z",
+    "first_commit_at": "2026-10-04T15:14:18Z",
+    "forks": 5,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4586,
+  "rank_in_category": 108,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:55:20.674964Z",
+  "last_refreshed_at": "2026-12-12T07:55:20.674969Z",
+  "consecutive_refresh_failures": 0
+}

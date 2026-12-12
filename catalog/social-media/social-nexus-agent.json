@@ -1,0 +1,62 @@
+{
+  "slug": "social-nexus-agent",
+  "name": "social-nexus-agent",
+  "tagline": "Social Nexus Agent — Open-source 9-platform social media agent (YouTube, Instagram, Facebook, Threads, WhatsApp, X, TikTok, LinkedIn, Reddit) with Rust policy core, Playwright, yt-dlp, FFmpeg, 82-Rule",
+  "category": "social-media",
+  "tags": [
+    "ai-agents",
+    "claude-mcp",
+    "facebook-automation",
+    "fastapi",
+    "ffmpeg",
+    "instagram-automation",
+    "linkedin-automation",
+    "mcp-server",
+    "meta-agent",
+    "ollama"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "muhdfaisalwork-gif",
+    "url": "https://github.com/muhdfaisalwork-gif"
+  },
+  "source": {
+    "primary": "github",
+    "github": "muhdfaisalwork-gif/social-nexus-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-03T16:53:58Z",
+    "first_commit_at": "2026-10-19T19:51:39Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4538,
+  "rank_in_category": 65,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:46:21.817369Z",
+  "last_refreshed_at": "2026-12-12T07:46:21.817373Z",
+  "consecutive_refresh_failures": 0
+}

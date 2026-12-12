@@ -1,0 +1,55 @@
+{
+  "slug": "cadomatic",
+  "name": "CADomatic",
+  "tagline": "An AI powered CAD design generator for FreeCAD",
+  "category": "3d-cad",
+  "tags": [
+    "3d-cad",
+    "cad",
+    "design",
+    "freecad",
+    "llm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "yas1nsyed",
+    "url": "https://github.com/yas1nsyed"
+  },
+  "source": {
+    "primary": "github",
+    "github": "yas1nsyed/CADomatic",
+    "huggingface": null,
+    "homepage": "https://huggingface.co/spaces/Yas1n/CADomatic"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 35,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-29T20:17:51Z",
+    "first_commit_at": "2025-07-21T15:24:39Z",
+    "forks": 9,
+    "watchers": 0,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5363,
+  "rank_in_category": 32,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:55.381049Z",
+  "last_refreshed_at": "2026-12-12T08:00:55.381053Z",
+  "consecutive_refresh_failures": 0
+}

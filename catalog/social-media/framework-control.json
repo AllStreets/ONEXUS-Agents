@@ -1,0 +1,60 @@
+{
+  "slug": "framework-control",
+  "name": "framework-control",
+  "tagline": "A local lightweight Linux/Windows service with a Svelte web UI for Framework devices (Laptop 12, 13, 16, and Desktop). It exposes a loopback HTTP API to monitor telemetry and tweak fans, power, and ch",
+  "category": "social-media",
+  "tags": [
+    "daisyui",
+    "fan-control",
+    "framework-computer",
+    "framework-desktop",
+    "framework-laptop",
+    "framework13",
+    "framework16",
+    "nixos",
+    "openapi",
+    "rust"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ozturkkl",
+    "url": "https://github.com/ozturkkl"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ozturkkl/framework-control",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 341,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-18T21:07:09Z",
+    "first_commit_at": "2025-08-16T02:50:23Z",
+    "forks": 18,
+    "watchers": 8,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5666,
+  "rank_in_category": 35,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:48:21.408155Z",
+  "last_refreshed_at": "2026-12-12T07:48:21.408158Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "openpilot",
+  "name": "openpilot",
+  "tagline": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+  "category": "robotics",
+  "tags": [
+    "advanced-driver-assistance-systems",
+    "driver-assistance-systems",
+    "robotics"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "commaai",
+    "url": "https://github.com/commaai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "commaai/openpilot",
+    "huggingface": null,
+    "homepage": "https://comma.ai/openpilot"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 64382,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T04:41:19Z",
+    "first_commit_at": "2016-11-24T01:33:30Z",
+    "forks": 11476,
+    "watchers": 1315,
+    "open_issues": 173,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.7878,
+  "rank_in_category": 1,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:55:24.275808Z",
+  "last_refreshed_at": "2026-12-12T07:55:24.275813Z",
+  "consecutive_refresh_failures": 0
+}

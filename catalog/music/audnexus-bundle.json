@@ -1,0 +1,60 @@
+{
+  "slug": "audnexus-bundle",
+  "name": "Audnexus.bundle",
+  "tagline": "An Audnexus client proof of concept for Plex, providing rich author and audiobook data. Developed in Python, offering enhanced user experiences via Plex's legacy plugin agent system.",
+  "category": "music",
+  "tags": [
+    "api",
+    "audiobook",
+    "audiobook-data",
+    "audiobooks",
+    "audnexus",
+    "client",
+    "data-aggregation",
+    "plex",
+    "plex-agent",
+    "plex-media-server"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "laxamentumtech",
+    "url": "https://github.com/laxamentumtech"
+  },
+  "source": {
+    "primary": "github",
+    "github": "laxamentumtech/Audnexus.bundle",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 658,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-01T22:50:07Z",
+    "first_commit_at": "2021-09-27T03:42:18Z",
+    "forks": 33,
+    "watchers": 20,
+    "open_issues": 23,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5571,
+  "rank_in_category": 33,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:19.969761Z",
+  "last_refreshed_at": "2026-12-12T07:53:19.969766Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "ai-call-center",
+  "name": "ai-call-center",
+  "tagline": "呼叫中心，基于 FreeSWITCH，支持呼入呼出、ACD、IVR 和 WebRTC 坐席。call center",
+  "category": "sales-crm",
+  "tags": [
+    "acd",
+    "ai",
+    "call-center",
+    "contact-center",
+    "freeswitch",
+    "ivr",
+    "sip",
+    "voip",
+    "webrtc"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "dongjb741280",
+    "url": "https://github.com/dongjb741280"
+  },
+  "source": {
+    "primary": "github",
+    "github": "dongjb741280/ai-call-center",
+    "huggingface": null,
+    "homepage": "https://dongjb741280.github.io/ai-call-center/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 115,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T11:56:57Z",
+    "first_commit_at": "2025-08-19T08:51:23Z",
+    "forks": 9,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5828,
+  "rank_in_category": 20,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:43:59.465549Z",
+  "last_refreshed_at": "2026-12-12T07:43:59.465554Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "stoolap",
+  "name": "stoolap",
+  "tagline": "A Modern Embedded SQL Database written in Rust",
+  "category": "sql-analytics",
+  "tags": [
+    "database",
+    "embedded-sql",
+    "mvcc",
+    "rust",
+    "sql"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "stoolap",
+    "url": "https://github.com/stoolap"
+  },
+  "source": {
+    "primary": "github",
+    "github": "stoolap/stoolap",
+    "huggingface": null,
+    "homepage": "https://stoolap.io/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 1278,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T01:36:40Z",
+    "first_commit_at": "2025-12-11T20:26:42Z",
+    "forks": 55,
+    "watchers": 10,
+    "open_issues": 17,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3874,
+  "rank_in_category": 30,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:13.062405Z",
+  "last_refreshed_at": "2026-12-12T08:00:13.062409Z",
+  "consecutive_refresh_failures": 0
+}

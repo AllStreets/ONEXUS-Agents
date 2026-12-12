@@ -1,0 +1,60 @@
+{
+  "slug": "llm-travel-argumentation-agent",
+  "name": "LLM-Travel-Argumentation-Agent",
+  "tagline": "Multi-agent workflow automation with a custom orchestration layer: dynamic role assignment, message bus, QC reviewer gate and PostgreSQL memory (OpenAI Agents SDK, FastAPI).",
+  "category": "travel-planning",
+  "tags": [
+    "ai-agents",
+    "fastapi",
+    "llm",
+    "multi-agent-systems",
+    "openai-agents-sdk",
+    "postgresql",
+    "python",
+    "travel-planning"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "zaheer-ahmed-git",
+    "url": "https://github.com/zaheer-ahmed-git"
+  },
+  "source": {
+    "primary": "github",
+    "github": "zaheer-ahmed-git/LLM-Travel-Argumentation-Agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 9,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-23T00:27:46Z",
+    "first_commit_at": "2026-05-29T20:22:28Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "openai-agents-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4533,
+  "rank_in_category": 54,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:40:56.241794Z",
+  "last_refreshed_at": "2026-12-12T07:40:56.241798Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "deepfolio",
+  "name": "deepfolio",
+  "tagline": "AI deep-research agent that turns any question into a cited report: plans searches, reads real sources, verifies evidence. Self-hosted, multi-provider, Docker-ready.",
+  "category": "scientific-research",
+  "tags": [
+    "ai-agent",
+    "citations",
+    "deep-research",
+    "docker",
+    "llm",
+    "nuxtjs",
+    "rag",
+    "research-assistant",
+    "self-hosted",
+    "web-search"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "AnotiaWang",
+    "url": "https://github.com/AnotiaWang"
+  },
+  "source": {
+    "primary": "github",
+    "github": "AnotiaWang/deepfolio",
+    "huggingface": null,
+    "homepage": "https://deep-research.ataw.top/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 2233,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T01:15:45Z",
+    "first_commit_at": "2025-02-11T01:05:47Z",
+    "forks": 315,
+    "watchers": 17,
+    "open_issues": 13,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6675,
+  "rank_in_category": 32,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:28:45.313300Z",
+  "last_refreshed_at": "2026-12-12T07:28:45.313304Z",
+  "consecutive_refresh_failures": 0
+}

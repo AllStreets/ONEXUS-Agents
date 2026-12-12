@@ -26,15 +26,15 @@
     "huggingface": null,
     "homepage": "https://il.ly/skills"
   },
-  "license": "Unknown",
+  "license": "MIT",
   "metrics": {
-    "stars": 1749,
+    "stars": 2376,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-20T11:35:56Z",
+    "last_commit_at": "2026-12-03T13:11:02Z",
     "first_commit_at": "2026-06-10T18:58:51Z",
-    "forks": 181,
-    "watchers": 6,
-    "open_issues": 2,
+    "forks": 254,
+    "watchers": 8,
+    "open_issues": 4,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -49,12 +49,12 @@
     "frameworks": []
   },
   "benchmarks": [],
-  "runnable": true,
-  "adapter_ref": "mcp/stdio",
-  "composite_score": 0.6742,
-  "rank_in_category": 4,
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6274,
+  "rank_in_category": 24,
   "discovered_via": "auto",
-  "first_seen_at": "2026-11-21T20:33:07.081364Z",
-  "last_refreshed_at": "2026-12-06T23:32:44.979978Z",
-  "consecutive_refresh_failures": 18
+  "first_seen_at": "2026-12-12T06:56:54.453907Z",
+  "last_refreshed_at": "2026-12-12T06:56:54.453911Z",
+  "consecutive_refresh_failures": 0
 }

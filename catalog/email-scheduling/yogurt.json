@@ -1,0 +1,62 @@
+{
+  "slug": "yogurt",
+  "name": "yogurt",
+  "tagline": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+  "category": "email-scheduling",
+  "tags": [
+    "ai-meeting-assistant",
+    "ai-notetaker",
+    "electron",
+    "granola-alternative",
+    "linux",
+    "llama-cpp",
+    "local-ai",
+    "local-first",
+    "macos",
+    "mcp"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "FrigadeHQ",
+    "url": "https://github.com/FrigadeHQ"
+  },
+  "source": {
+    "primary": "github",
+    "github": "FrigadeHQ/yogurt",
+    "huggingface": null,
+    "homepage": "https://yogurt.so/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 4666,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T02:01:14Z",
+    "first_commit_at": "2026-11-10T21:46:49Z",
+    "forks": 449,
+    "watchers": 10,
+    "open_issues": 98,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.7046,
+  "rank_in_category": 8,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:09.321843Z",
+  "last_refreshed_at": "2026-12-12T07:21:09.321847Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "pdfmux",
+  "name": "pdfmux",
+  "tagline": "PDF extraction that audits its own output — and certifies any other extractor's, catching pages they silently dropped. Verify signed manifests offline: free, MIT, no account. 0.903 on opendataloader-b",
+  "category": "pdf-forms",
+  "tags": [
+    "ai-agent",
+    "docling",
+    "document-ai",
+    "document-parsing",
+    "langchain",
+    "llamaindex",
+    "llm",
+    "mcp",
+    "mcp-server",
+    "ocr"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "NameetP",
+    "url": "https://github.com/NameetP"
+  },
+  "source": {
+    "primary": "github",
+    "github": "NameetP/pdfmux",
+    "huggingface": null,
+    "homepage": "https://pdfmux.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 89,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T07:33:00Z",
+    "first_commit_at": "2026-03-03T16:32:24Z",
+    "forks": 16,
+    "watchers": 1,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "llamaindex",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6328,
+  "rank_in_category": 19,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:08.867990Z",
+  "last_refreshed_at": "2026-12-12T07:58:08.867995Z",
+  "consecutive_refresh_failures": 0
+}

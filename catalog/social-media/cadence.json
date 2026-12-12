@@ -1,0 +1,62 @@
+{
+  "slug": "cadence",
+  "name": "cadence",
+  "tagline": "A local social media scheduler run by Claude Code, Codex or any AI agent over MCP: captions, hashtags, calendar, approval and publishing to TikTok, Instagram and YouTube",
+  "category": "social-media",
+  "tags": [
+    "agentcut",
+    "ai-agent",
+    "ai-social-media",
+    "claude",
+    "claude-code",
+    "codex",
+    "content-calendar",
+    "harness-agnostic",
+    "instagram",
+    "local-first"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "0xPasho",
+    "url": "https://github.com/0xPasho"
+  },
+  "source": {
+    "primary": "github",
+    "github": "0xPasho/cadence",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 2,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-24T21:54:46Z",
+    "first_commit_at": "2026-09-24T07:40:51Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3919,
+  "rank_in_category": 89,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:46:56.316856Z",
+  "last_refreshed_at": "2026-12-12T07:46:56.316862Z",
+  "consecutive_refresh_failures": 0
+}

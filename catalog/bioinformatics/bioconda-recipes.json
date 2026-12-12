@@ -1,0 +1,54 @@
+{
+  "slug": "bioconda-recipes",
+  "name": "bioconda-recipes",
+  "tagline": "Conda recipes for the bioconda channel.",
+  "category": "bioinformatics",
+  "tags": [
+    "bioinformatics",
+    "conda",
+    "hacktoberfest",
+    "package-management"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "bioconda",
+    "url": "https://github.com/bioconda"
+  },
+  "source": {
+    "primary": "github",
+    "github": "bioconda/bioconda-recipes",
+    "huggingface": null,
+    "homepage": "https://bioconda.github.io/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1892,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:22:56Z",
+    "first_commit_at": "2015-09-12T20:33:30Z",
+    "forks": 4319,
+    "watchers": 89,
+    "open_issues": 1466,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6303,
+  "rank_in_category": 4,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:17.582475Z",
+  "last_refreshed_at": "2026-12-12T07:27:17.582480Z",
+  "consecutive_refresh_failures": 0
+}

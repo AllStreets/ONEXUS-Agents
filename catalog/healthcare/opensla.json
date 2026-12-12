@@ -1,0 +1,58 @@
+{
+  "slug": "opensla",
+  "name": "OpenSLA",
+  "tagline": "Open Sensor-Language-Action (SLA) Models",
+  "category": "healthcare",
+  "tags": [
+    "healthcare-ai",
+    "multimodal-large-language-models",
+    "sensor",
+    "sensor-action",
+    "sensor-language-action",
+    "sensor-language-model",
+    "time-series",
+    "time-series-analysis"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "yang-ai-lab",
+    "url": "https://github.com/yang-ai-lab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "yang-ai-lab/OpenSLA",
+    "huggingface": null,
+    "homepage": "https://yang-ai-lab.github.io/OpenSLA"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 48,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-07T17:50:00Z",
+    "first_commit_at": "2026-10-07T05:13:57Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3577,
+  "rank_in_category": 93,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:38:05.451498Z",
+  "last_refreshed_at": "2026-12-12T07:38:05.451502Z",
+  "consecutive_refresh_failures": 0
+}

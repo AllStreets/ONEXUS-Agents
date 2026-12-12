@@ -1,0 +1,54 @@
+{
+  "slug": "foldseek",
+  "name": "foldseek",
+  "tagline": "Foldseek enables fast and sensitive comparisons of large structure sets.",
+  "category": "bioinformatics",
+  "tags": [
+    "alignments",
+    "bioinformatics",
+    "clustering",
+    "protein-structure"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "steineggerlab",
+    "url": "https://github.com/steineggerlab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "steineggerlab/foldseek",
+    "huggingface": null,
+    "homepage": "https://foldseek.com/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 1339,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T03:29:54Z",
+    "first_commit_at": "2018-09-28T17:00:26Z",
+    "forks": 167,
+    "watchers": 20,
+    "open_issues": 195,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5806,
+  "rank_in_category": 16,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:22.620466Z",
+  "last_refreshed_at": "2026-12-12T07:27:22.620470Z",
+  "consecutive_refresh_failures": 0
+}

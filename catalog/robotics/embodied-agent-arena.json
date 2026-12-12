@@ -1,0 +1,56 @@
+{
+  "slug": "embodied-agent-arena",
+  "name": "embodied-agent-arena",
+  "tagline": "Ten frontier VLM agents, five robotic capabilities, 1,000 cases. GeoProbe and traceable analyses of geometry, spatial reasoning, affordance, planning, and manipulation.",
+  "category": "robotics",
+  "tags": [
+    "benchmark",
+    "embodied-ai",
+    "robot-manipulation",
+    "robotics",
+    "spatial-reasoning",
+    "vision-language-models"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "embodied-agent-arena",
+    "url": "https://github.com/embodied-agent-arena"
+  },
+  "source": {
+    "primary": "github",
+    "github": "embodied-agent-arena/embodied-agent-arena",
+    "huggingface": null,
+    "homepage": "https://embodied-agent-arena.github.io/embodied-agent-arena/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 119,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-14T11:35:15Z",
+    "first_commit_at": "2026-09-28T15:48:15Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4584,
+  "rank_in_category": 109,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:56:15.295106Z",
+  "last_refreshed_at": "2026-12-12T07:56:15.295110Z",
+  "consecutive_refresh_failures": 0
+}

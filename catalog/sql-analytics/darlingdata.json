@@ -1,0 +1,60 @@
+{
+  "slug": "darlingdata",
+  "name": "DarlingData",
+  "tagline": "Free SQL Server troubleshooting procedures: sp_QuickieStore, sp_PressureDetector, sp_HumanEvents, sp_HealthParser, sp_LogHunter, sp_IndexCleanup, sp_PerfCheck, sp_QueryReproBuilder, sp_QuickieCache an",
+  "category": "sql-analytics",
+  "tags": [
+    "azure-sql",
+    "dba",
+    "extended-events",
+    "index-tuning",
+    "microsoft-sql-server",
+    "performance",
+    "performance-analysis-scripts",
+    "performance-monitoring",
+    "query-store",
+    "sql-server"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "erikdarlingdata",
+    "url": "https://github.com/erikdarlingdata"
+  },
+  "source": {
+    "primary": "github",
+    "github": "erikdarlingdata/DarlingData",
+    "huggingface": null,
+    "homepage": "https://erikdarling.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 732,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-01T23:01:53Z",
+    "first_commit_at": "2019-02-09T23:43:29Z",
+    "forks": 206,
+    "watchers": 42,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.406,
+  "rank_in_category": 22,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:14.238374Z",
+  "last_refreshed_at": "2026-12-12T08:00:14.238377Z",
+  "consecutive_refresh_failures": 0
+}

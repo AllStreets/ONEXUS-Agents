@@ -1,0 +1,62 @@
+{
+  "slug": "coral",
+  "name": "coral",
+  "tagline": "Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with fewer tokens.",
+  "category": "reasoning-math",
+  "tags": [
+    "agent-security",
+    "ai-agents",
+    "code-mode",
+    "mcp",
+    "mcp-gateway",
+    "mcp-server",
+    "model-context-protocol",
+    "rust",
+    "self-hosted",
+    "typescript"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "withcoral",
+    "url": "https://github.com/withcoral"
+  },
+  "source": {
+    "primary": "github",
+    "github": "withcoral/coral",
+    "huggingface": null,
+    "homepage": "https://withcoral.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 5052,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:15:55Z",
+    "first_commit_at": "2026-04-03T20:56:07Z",
+    "forks": 235,
+    "watchers": 15,
+    "open_issues": 246,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4662,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:33:59.228542Z",
+  "last_refreshed_at": "2026-12-12T07:33:59.228547Z",
+  "consecutive_refresh_failures": 0
+}

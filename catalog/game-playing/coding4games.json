@@ -1,0 +1,56 @@
+{
+  "slug": "coding4games",
+  "name": "Coding4Games",
+  "tagline": "Coding4Games: Can Modern Coding Agents Play Modern Video Games?",
+  "category": "game-playing",
+  "tags": [
+    "benchmark",
+    "coding-agents",
+    "game-ai",
+    "game-playing",
+    "video-games",
+    "wsl2"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "GVCLab",
+    "url": "https://github.com/GVCLab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "GVCLab/Coding4Games",
+    "huggingface": null,
+    "homepage": "https://coding4game.github.io/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 25,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-25T03:00:38Z",
+    "first_commit_at": "2026-11-14T11:43:21Z",
+    "forks": 0,
+    "watchers": 2,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4589,
+  "rank_in_category": 66,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:57.377709Z",
+  "last_refreshed_at": "2026-12-12T07:53:57.377712Z",
+  "consecutive_refresh_failures": 0
+}

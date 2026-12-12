@@ -1,0 +1,56 @@
+{
+  "slug": "kodacad2",
+  "name": "kodacad2",
+  "tagline": "A port of KodaCAD 0.2.2 from PythonOCC + PyQt5 + Conda to OCP + PySide6 + uv.",
+  "category": "3d-cad",
+  "tags": [
+    "3d-cad",
+    "cad",
+    "occt",
+    "ocp",
+    "step",
+    "vhothomebrew"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "dblanding",
+    "url": "https://github.com/dblanding"
+  },
+  "source": {
+    "primary": "github",
+    "github": "dblanding/kodacad2",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T01:56:37Z",
+    "first_commit_at": "2026-07-11T20:41:39Z",
+    "forks": 3,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4146,
+  "rank_in_category": 68,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:01:03.033684Z",
+  "last_refreshed_at": "2026-12-12T08:01:03.033688Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "docling-studio",
+  "name": "docling-Studio",
+  "tagline": "Chunkless RAG for AI agents, powered by Docling. Parse your PDFs, inspect every title, table and box on the page, then let any MCP client (Claude, Cursor…) read only the sections it needs under a toke",
+  "category": "pdf-forms",
+  "tags": [
+    "chunking",
+    "docling",
+    "document-ai",
+    "document-parsing",
+    "embeddings",
+    "fastapi",
+    "knowledge-graph",
+    "neo4j",
+    "ocr",
+    "opensearch"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "scub-france",
+    "url": "https://github.com/scub-france"
+  },
+  "source": {
+    "primary": "github",
+    "github": "scub-france/docling-Studio",
+    "huggingface": null,
+    "homepage": "https://pier-jean-docling-studio.hf.space/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 283,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T22:35:51Z",
+    "first_commit_at": "2025-05-13T13:18:56Z",
+    "forks": 29,
+    "watchers": 0,
+    "open_issues": 61,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6145,
+  "rank_in_category": 25,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:06.686609Z",
+  "last_refreshed_at": "2026-12-12T07:58:06.686613Z",
+  "consecutive_refresh_failures": 0
+}

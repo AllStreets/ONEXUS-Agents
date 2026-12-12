@@ -1,0 +1,49 @@
+{
+  "slug": "duckdb-analytics-agent",
+  "name": "duckdb-analytics-agent",
+  "tagline": "A versioned Analytics Agent on top of DuckDB",
+  "category": "sql-analytics",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "early-signal-tech",
+    "url": "https://github.com/early-signal-tech"
+  },
+  "source": {
+    "primary": "github",
+    "github": "early-signal-tech/duckdb-analytics-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 33,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-28T15:25:45Z",
+    "first_commit_at": "2026-10-19T19:31:36Z",
+    "forks": 3,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2544,
+  "rank_in_category": 104,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:33.944620Z",
+  "last_refreshed_at": "2026-12-12T08:00:33.944624Z",
+  "consecutive_refresh_failures": 0
+}

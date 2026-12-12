@@ -1,0 +1,62 @@
+{
+  "slug": "performancemonitor",
+  "name": "PerformanceMonitor",
+  "tagline": "Free, open-source SQL Server and Postgres performance monitoring. Collectors, real-time alerts, graphical plan viewer, MCP server for AI analysis. Supports SQL 2016-2025, Azure SQL, AWS RDS, Postgres,",
+  "category": "devops-sre",
+  "tags": [
+    "aws-rds",
+    "azure-sql",
+    "database-monitoring",
+    "dba-tools",
+    "deadlock",
+    "deadlocks",
+    "duckdb",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "erikdarlingdata",
+    "url": "https://github.com/erikdarlingdata"
+  },
+  "source": {
+    "primary": "github",
+    "github": "erikdarlingdata/PerformanceMonitor",
+    "huggingface": null,
+    "homepage": "https://erikdarling.com/free-sql-server-performance-monitoring/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 546,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T05:14:09Z",
+    "first_commit_at": "2026-02-11T16:42:25Z",
+    "forks": 118,
+    "watchers": 10,
+    "open_issues": 29,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6091,
+  "rank_in_category": 24,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:19:47.037111Z",
+  "last_refreshed_at": "2026-12-12T07:19:47.037116Z",
+  "consecutive_refresh_failures": 0
+}

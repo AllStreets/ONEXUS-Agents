@@ -1,0 +1,60 @@
+{
+  "slug": "audio-mcp",
+  "name": "audio-mcp",
+  "tagline": "MCP server for text-to-speech, speech-to-text, ARKit lipsync tracks and motion-capture clips for 3D agents.",
+  "category": "3d-cad",
+  "tags": [
+    "avatar",
+    "claude-code-plugin",
+    "lipsync",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "speech-to-text",
+    "text-to-speech"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "nirholas",
+    "url": "https://github.com/nirholas"
+  },
+  "source": {
+    "primary": "github",
+    "github": "nirholas/audio-mcp",
+    "huggingface": null,
+    "homepage": "https://nirholas.github.io/audio-mcp/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 10,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T09:16:41Z",
+    "first_commit_at": "2026-06-30T23:19:57Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5217,
+  "rank_in_category": 34,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:01:08.931811Z",
+  "last_refreshed_at": "2026-12-12T08:01:08.931816Z",
+  "consecutive_refresh_failures": 0
+}

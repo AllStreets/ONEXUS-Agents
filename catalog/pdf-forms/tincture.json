@@ -1,0 +1,60 @@
+{
+  "slug": "tincture",
+  "name": "tincture",
+  "tagline": "Typographic-quality PDF generation for Elixir. Zero dependencies — no Chrome, no wkhtmltopdf. TeX hyphenation, Knuth-Plass line breaking, TrueType/OpenType embedding with subsetting, forms and AES-256",
+  "category": "pdf-forms",
+  "tags": [
+    "acroform",
+    "beam",
+    "elixir",
+    "erlang",
+    "erlguten",
+    "font-subsetting",
+    "hex-package",
+    "hyphenation",
+    "knuth-plass",
+    "opentype"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "thatsme",
+    "url": "https://github.com/thatsme"
+  },
+  "source": {
+    "primary": "github",
+    "github": "thatsme/tincture",
+    "huggingface": null,
+    "homepage": "https://github.com/thatsme/tincture"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 32,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-03T17:48:20Z",
+    "first_commit_at": "2026-07-26T06:10:42Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4606,
+  "rank_in_category": 70,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:17.876249Z",
+  "last_refreshed_at": "2026-12-12T07:58:17.876255Z",
+  "consecutive_refresh_failures": 0
+}

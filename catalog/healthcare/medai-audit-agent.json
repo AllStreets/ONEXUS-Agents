@@ -1,0 +1,56 @@
+{
+  "slug": "medai-audit-agent",
+  "name": "medai-audit-agent",
+  "tagline": "A LangGraph-based medical research agent with provenance tracking, a hash-chained audit log, human-in-the-loop approval for sensitive actions, tool-failure detection/recovery, and an experimental eval",
+  "category": "healthcare",
+  "tags": [
+    "ai-agent",
+    "ai-agent-framework",
+    "medical-ai-agent",
+    "research-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "raselahmed1337",
+    "url": "https://github.com/raselahmed1337"
+  },
+  "source": {
+    "primary": "github",
+    "github": "raselahmed1337/medai-audit-agent",
+    "huggingface": null,
+    "homepage": "https://medai-audit-agent.onrender.com/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-13T22:32:05Z",
+    "first_commit_at": "2026-09-04T00:34:25Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2453,
+  "rank_in_category": 158,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:37:09.177112Z",
+  "last_refreshed_at": "2026-12-12T07:37:09.177116Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "vectordb-recipes",
+  "name": "vectordb-recipes",
+  "tagline": "Resource, examples & tutorials for multimodal AI, RAG and agents using vector search and LLMs",
+  "category": "search-rag",
+  "tags": [
+    "agents",
+    "ai",
+    "deep-learning",
+    "embeddings",
+    "fine-tuning",
+    "gpt",
+    "gpt-4-vision",
+    "lancedb",
+    "langchain",
+    "llama-index"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "lancedb",
+    "url": "https://github.com/lancedb"
+  },
+  "source": {
+    "primary": "github",
+    "github": "lancedb/vectordb-recipes",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 995,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-04T06:49:01Z",
+    "first_commit_at": "2023-06-25T06:10:35Z",
+    "forks": 172,
+    "watchers": 9,
+    "open_issues": 9,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "llamaindex"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.0,
+  "rank_in_category": 266,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:59.578021Z",
+  "last_refreshed_at": "2026-12-12T07:16:59.578027Z",
+  "consecutive_refresh_failures": 0
+}

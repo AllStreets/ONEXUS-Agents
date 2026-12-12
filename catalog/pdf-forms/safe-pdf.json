@@ -1,0 +1,59 @@
+{
+  "slug": "safe-pdf",
+  "name": "safe-pdf",
+  "tagline": "A PDF reader and renderer ",
+  "category": "pdf-forms",
+  "tags": [
+    "adobe",
+    "graphics",
+    "pdf",
+    "pdf-engine",
+    "pdf-extraction",
+    "pdf-parser",
+    "pdf-reader",
+    "pdf-viewer",
+    "rust"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Velli20",
+    "url": "https://github.com/Velli20"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Velli20/safe-pdf",
+    "huggingface": null,
+    "homepage": "https://velli20.github.io/safe-pdf"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 53,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T20:21:14Z",
+    "first_commit_at": "2025-04-21T17:35:35Z",
+    "forks": 4,
+    "watchers": 1,
+    "open_issues": 149,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5553,
+  "rank_in_category": 40,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:09.971750Z",
+  "last_refreshed_at": "2026-12-12T07:58:09.971753Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "ai-trip-optimizer",
+  "name": "AI-Trip-Optimizer",
+  "tagline": "AI trip planner for India: real flight, train, bus and hotel prices, an explainable Trade-off Ledger, festival fare alerts, customisable tour packages and a weekend planner. Next.js + FastAPI + LangGr",
+  "category": "travel-planning",
+  "tags": [
+    "fastapi",
+    "india",
+    "langgraph",
+    "nextjs",
+    "postgresql",
+    "python",
+    "travel",
+    "trip-planner",
+    "typescript"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "bhuvan-somisetty",
+    "url": "https://github.com/bhuvan-somisetty"
+  },
+  "source": {
+    "primary": "github",
+    "github": "bhuvan-somisetty/AI-Trip-Optimizer",
+    "huggingface": null,
+    "homepage": "https://ai-trip-optimizer.vercel.app/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 9,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T19:35:53Z",
+    "first_commit_at": "2026-09-13T14:42:17Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4698,
+  "rank_in_category": 46,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:40:43.820828Z",
+  "last_refreshed_at": "2026-12-12T07:40:43.820831Z",
+  "consecutive_refresh_failures": 0
+}

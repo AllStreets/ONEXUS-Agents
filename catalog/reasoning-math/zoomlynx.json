@@ -1,0 +1,60 @@
+{
+  "slug": "zoomlynx",
+  "name": "ZoomLynx",
+  "tagline": "ZoomLynx is a 4B visual reasoning agent for high-resolution images. With a single zoom tool, it learns when to inspect, where to zoom, and when to stop. Aperture-580 evaluates these decisions on 580 q",
+  "category": "reasoning-math",
+  "tags": [
+    "active-perception",
+    "aperture-580",
+    "benchmark",
+    "computer-vision",
+    "preference-optimization",
+    "reinforcement-learning",
+    "tool-use",
+    "vision-language-model",
+    "visual-question-answering",
+    "visual-reasoning"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Skywalker-yqz",
+    "url": "https://github.com/Skywalker-yqz"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Skywalker-yqz/ZoomLynx",
+    "huggingface": null,
+    "homepage": "https://skywalker-yqz.github.io/ZoomLynx/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 16,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-05T11:48:12Z",
+    "first_commit_at": "2026-12-01T08:43:44Z",
+    "forks": 0,
+    "watchers": 1,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2512,
+  "rank_in_category": 134,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:32:39.182495Z",
+  "last_refreshed_at": "2026-12-12T07:32:39.182499Z",
+  "consecutive_refresh_failures": 0
+}

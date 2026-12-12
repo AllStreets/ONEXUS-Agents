@@ -1,0 +1,62 @@
+{
+  "slug": "lokalbot",
+  "name": "LokalBot",
+  "tagline": "Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS, and Android. Free and open source (GPLv3).",
+  "category": "email-scheduling",
+  "tags": [
+    "autocomplete",
+    "claude-code",
+    "dictation",
+    "gemma",
+    "gpui",
+    "linux",
+    "llama-cpp",
+    "local-ai",
+    "macos",
+    "mcp"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "stevyhacker",
+    "url": "https://github.com/stevyhacker"
+  },
+  "source": {
+    "primary": "github",
+    "github": "stevyhacker/LokalBot",
+    "huggingface": null,
+    "homepage": "https://www.lokalbot.com/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 142,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T21:02:20Z",
+    "first_commit_at": "2026-06-11T10:09:55Z",
+    "forks": 23,
+    "watchers": 1,
+    "open_issues": 25,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.614,
+  "rank_in_category": 18,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:20:55.632268Z",
+  "last_refreshed_at": "2026-12-12T07:20:55.632274Z",
+  "consecutive_refresh_failures": 0
+}

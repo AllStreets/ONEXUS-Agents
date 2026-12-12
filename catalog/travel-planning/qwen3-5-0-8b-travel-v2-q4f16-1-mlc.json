@@ -1,0 +1,60 @@
+{
+  "slug": "qwen3-5-0-8b-travel-v2-q4f16-1-mlc",
+  "name": "qwen3.5-0.8b-travel-v2-q4f16_1-MLC",
+  "tagline": "alenkaz/qwen3.5-0.8b-travel-v2-q4f16_1-MLC — None",
+  "category": "travel-planning",
+  "tags": [
+    "mlc-llm",
+    "web-llm",
+    "webgpu",
+    "tool-calling",
+    "agent",
+    "travel",
+    "slovenian",
+    "sl",
+    "en",
+    "base_model:Qwen/Qwen3.5-0.8B"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "alenkaz",
+    "url": "https://huggingface.co/alenkaz"
+  },
+  "source": {
+    "primary": "huggingface",
+    "github": null,
+    "huggingface": "alenkaz/qwen3.5-0.8b-travel-v2-q4f16_1-MLC",
+    "homepage": null
+  },
+  "license": "apache-2.0",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": 0,
+    "last_commit_at": "2026-12-11T08:31:30Z",
+    "first_commit_at": "2026-12-11T08:24:41Z",
+    "forks": null,
+    "watchers": null,
+    "open_issues": null,
+    "archived": null,
+    "is_fork": null,
+    "is_template": null,
+    "library_name": "mlc-llm",
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4231,
+  "rank_in_category": 67,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:41:57.004285Z",
+  "last_refreshed_at": "2026-12-12T07:41:57.004287Z",
+  "consecutive_refresh_failures": 0
+}

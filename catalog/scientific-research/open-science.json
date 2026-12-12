@@ -1,0 +1,62 @@
+{
+  "slug": "open-science",
+  "name": "open-science",
+  "tagline": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and trac",
+  "category": "scientific-research",
+  "tags": [
+    "agent-skills",
+    "ai-agent",
+    "ai-for-science",
+    "ai-research",
+    "ai-research-workbench",
+    "ai-workbench",
+    "desktop-app",
+    "local-first",
+    "mcp",
+    "model-agnostic"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "aipoch",
+    "url": "https://github.com/aipoch"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aipoch/open-science",
+    "huggingface": null,
+    "homepage": "https://aipoch.com/open-science"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 4962,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T03:56:02Z",
+    "first_commit_at": "2026-07-03T02:35:10Z",
+    "forks": 538,
+    "watchers": 184,
+    "open_issues": 54,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.7317,
+  "rank_in_category": 13,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:28:18.894982Z",
+  "last_refreshed_at": "2026-12-12T07:28:18.894985Z",
+  "consecutive_refresh_failures": 0
+}

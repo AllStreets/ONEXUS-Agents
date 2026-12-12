@@ -1,0 +1,59 @@
+{
+  "slug": "benchmark",
+  "name": "benchmark",
+  "tagline": "Open benchmarks for browser agents: BU Bench V2.1, 200 real web tasks. Rerun them with your own API keys.",
+  "category": "browser-automation",
+  "tags": [
+    "ai-agents",
+    "benchmark",
+    "browser-agent",
+    "browser-automation",
+    "browser-use",
+    "bu-bench",
+    "evals",
+    "llm-evaluation",
+    "web-agents"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "browser-use",
+    "url": "https://github.com/browser-use"
+  },
+  "source": {
+    "primary": "github",
+    "github": "browser-use/benchmark",
+    "huggingface": null,
+    "homepage": "https://browser-use.com/benchmarks/agents"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 183,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T17:56:43Z",
+    "first_commit_at": "2026-01-26T19:35:03Z",
+    "forks": 33,
+    "watchers": 0,
+    "open_issues": 17,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3778,
+  "rank_in_category": 97,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:00.389545Z",
+  "last_refreshed_at": "2026-12-12T07:11:00.389549Z",
+  "consecutive_refresh_failures": 0
+}

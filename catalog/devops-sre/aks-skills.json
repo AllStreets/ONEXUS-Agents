@@ -1,0 +1,62 @@
+{
+  "slug": "aks-skills",
+  "name": "AKS-Skills",
+  "tagline": "DEPRECATED: AKS Skills moved to the azure-skills marketplace (aks-skills@azure-skills). Source: microsoft/GitHub-Copilot-for-Azure",
+  "category": "devops-sre",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "aks",
+    "azure",
+    "claude",
+    "devops",
+    "github-copilot",
+    "kubernetes",
+    "mcp",
+    "sre-agent"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Azure",
+    "url": "https://github.com/Azure"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Azure/AKS-Skills",
+    "huggingface": null,
+    "homepage": "https://github.com/microsoft/azure-skills"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-12T06:13:39Z",
+    "first_commit_at": "2026-03-06T01:13:17Z",
+    "forks": 2,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": true,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.1173,
+  "rank_in_category": 258,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:03.381563Z",
+  "last_refreshed_at": "2026-12-12T07:22:03.381567Z",
+  "consecutive_refresh_failures": 0
+}

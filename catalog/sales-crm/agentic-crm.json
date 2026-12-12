@@ -1,0 +1,62 @@
+{
+  "slug": "agentic-crm",
+  "name": "agentic-crm",
+  "tagline": "Open-source, self-hosted CRM for AI agents. MCP-native, with human approval, proof of every promise and one Go binary + SQLite. Alternative to Salesforce/HubSpot for agent teams.",
+  "category": "sales-crm",
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "crm",
+    "golang",
+    "grokbot",
+    "hubspot-alternative",
+    "lead-generation",
+    "lgpd"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "criptogus",
+    "url": "https://github.com/criptogus"
+  },
+  "source": {
+    "primary": "github",
+    "github": "criptogus/agentic-crm",
+    "huggingface": null,
+    "homepage": "https://zeroagency.ai/products/agentic-crm"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 8,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T20:32:47Z",
+    "first_commit_at": "2026-12-03T13:19:34Z",
+    "forks": 2,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5212,
+  "rank_in_category": 42,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:42:01.843549Z",
+  "last_refreshed_at": "2026-12-12T07:42:01.843553Z",
+  "consecutive_refresh_failures": 0
+}

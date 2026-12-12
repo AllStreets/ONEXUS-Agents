@@ -1,19 +1,19 @@
 {
   "slug": "ai-real-estate-assistant",
   "name": "ai-real-estate-assistant",
-  "tagline": "Open-source AI real estate search with RAG, vector search, multi-provider LLMs, FastAPI, Next.js, ChromaDB, and a live demo.",
+  "tagline": "Open-source AI real estate assistant: RAG + vector search over your own listings, 17 LLM providers, FastAPI + Next.js. Run it on your own server with Docker, or try the live demo.",
   "category": "real-estate",
   "tags": [
+    "ai-assistant",
     "artificial-intelligence",
     "chatbot",
     "chromadb",
+    "docker",
     "fastapi",
+    "langchain",
     "llm",
     "nextjs",
-    "open-source",
-    "property-search",
-    "python",
-    "rag"
+    "open-source"
   ],
   "author": {
     "type": "user",
@@ -24,37 +24,39 @@
     "primary": "github",
     "github": "AleksNeStu/ai-real-estate-assistant",
     "huggingface": null,
-    "homepage": "https://realestate-web-dz1y.onrender.com/"
+    "homepage": "https://realty.kittray.com/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 300,
+    "stars": 332,
     "downloads_30d": null,
-    "last_commit_at": "2026-08-17T20:46:29Z",
+    "last_commit_at": "2026-12-11T23:40:20Z",
     "first_commit_at": "2024-07-27T11:01:19Z",
-    "forks": 115,
+    "forks": 119,
     "watchers": 6,
-    "open_issues": 10,
+    "open_issues": 5,
     "archived": false,
     "is_fork": false,
     "is_template": false,
     "library_name": null,
     "pipeline_tag": null,
     "contributors_count": null,
-    "releases_total": 25,
-    "latest_release_at": "2026-11-11T12:45:25Z",
+    "releases_total": null,
+    "latest_release_at": null,
     "commits_90d": null,
     "has_ci": null,
-    "readme_length": 29268,
-    "frameworks": []
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
   },
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.6363,
+  "composite_score": 0.7042,
   "rank_in_category": 7,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-21T14:43:08.051516Z",
-  "last_refreshed_at": "2026-11-29T23:20:44.096421Z",
-  "consecutive_refresh_failures": 27
+  "last_refreshed_at": "2026-12-12T07:51:21.464216Z",
+  "consecutive_refresh_failures": 0
 }

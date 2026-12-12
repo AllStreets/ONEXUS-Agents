@@ -1,0 +1,49 @@
+{
+  "slug": "hermit",
+  "name": "hermit",
+  "tagline": "An ultra-fast & ultra-lean agent harness with minimal tools designed to run on a raspberry pi4 with 1GB, made with Rust",
+  "category": "reasoning-math",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "heysudo",
+    "url": "https://github.com/heysudo"
+  },
+  "source": {
+    "primary": "github",
+    "github": "heysudo/hermit",
+    "huggingface": null,
+    "homepage": "https://heysudo.xyz/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 258,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T05:32:37Z",
+    "first_commit_at": "2026-08-18T05:15:13Z",
+    "forks": 21,
+    "watchers": 9,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3228,
+  "rank_in_category": 67,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:33:48.508622Z",
+  "last_refreshed_at": "2026-12-12T07:33:48.508626Z",
+  "consecutive_refresh_failures": 0
+}

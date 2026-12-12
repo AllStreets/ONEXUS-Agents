@@ -1,0 +1,63 @@
+{
+  "slug": "agent-network",
+  "name": "agent-network",
+  "tagline": "Self-hosted multi-agent orchestration for Claude Code, Codex, OpenCode & Grok — unite every machine into one AI engineering legion with native desktop/mobile apps & 3D Legion dashboard. Apache-2.0.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-network",
+    "agent-orchestration",
+    "ai-agents",
+    "anthropic",
+    "claude-code",
+    "codex",
+    "dashboard",
+    "deepseek",
+    "desktop-app",
+    "devtools"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "sleep2agi",
+    "url": "https://github.com/sleep2agi"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sleep2agi/agent-network",
+    "huggingface": null,
+    "homepage": "https://anet.sh/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 129,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:16:01Z",
+    "first_commit_at": "2026-05-10T11:57:49Z",
+    "forks": 17,
+    "watchers": 1,
+    "open_issues": 270,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4093,
+  "rank_in_category": 169,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:36:44.150863Z",
+  "last_refreshed_at": "2026-12-12T07:36:44.150867Z",
+  "consecutive_refresh_failures": 0
+}

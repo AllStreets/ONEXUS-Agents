@@ -1,0 +1,58 @@
+{
+  "slug": "ingest-file",
+  "name": "ingest-file",
+  "tagline": "Ingestors extract the contents of mixed unstructured documents into structured (followthemoney) data.",
+  "category": "document-processing",
+  "tags": [
+    "document-extraction",
+    "documents",
+    "email-forensics",
+    "excel",
+    "forensics",
+    "forensics-investigations",
+    "metadata-extraction",
+    "ocr"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "alephdata",
+    "url": "https://github.com/alephdata"
+  },
+  "source": {
+    "primary": "github",
+    "github": "alephdata/ingest-file",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 70,
+    "downloads_30d": null,
+    "last_commit_at": "2025-12-19T08:10:37Z",
+    "first_commit_at": "2017-03-08T15:12:06Z",
+    "forks": 38,
+    "watchers": 1,
+    "open_issues": 35,
+    "archived": true,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.129,
+  "rank_in_category": 176,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:09.844766Z",
+  "last_refreshed_at": "2026-12-12T07:16:09.844770Z",
+  "consecutive_refresh_failures": 0
+}

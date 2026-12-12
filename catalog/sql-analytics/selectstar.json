@@ -1,0 +1,59 @@
+{
+  "slug": "selectstar",
+  "name": "SelectStar",
+  "tagline": "Next.js-native agentic database analyzer. Uses a custom TypeScript graph orchestrator (no Python) to coordinate agents for SQL generation, EDA profiling, Vega-Lite charting, and ML forecasting.",
+  "category": "sql-analytics",
+  "tags": [
+    "ai-agents",
+    "data-analysis",
+    "llm",
+    "nextjs",
+    "nl2sql",
+    "sql-agent",
+    "text-to-sql",
+    "typescript",
+    "vega-lite"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Shyamnath-Sankar",
+    "url": "https://github.com/Shyamnath-Sankar"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Shyamnath-Sankar/SelectStar",
+    "huggingface": null,
+    "homepage": "https://selectstar.genrecai.com/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 9,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-11T16:34:56Z",
+    "first_commit_at": "2026-07-05T04:15:34Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1812,
+  "rank_in_category": 166,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:30.036740Z",
+  "last_refreshed_at": "2026-12-12T07:59:30.036744Z",
+  "consecutive_refresh_failures": 0
+}

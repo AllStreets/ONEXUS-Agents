@@ -1,0 +1,60 @@
+{
+  "slug": "openphone",
+  "name": "OpenPhone",
+  "tagline": "AI-first open source operating system for various devices, based on the Android.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agents",
+    "ai",
+    "ai-phone",
+    "ai-phone-agent",
+    "android",
+    "computer-use",
+    "computer-use-agent",
+    "hardware",
+    "open-source",
+    "openai"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "interfaces-inc",
+    "url": "https://github.com/interfaces-inc"
+  },
+  "source": {
+    "primary": "github",
+    "github": "interfaces-inc/OpenPhone",
+    "huggingface": null,
+    "homepage": "https://openphone.secondly.com/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 219,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-18T22:04:55Z",
+    "first_commit_at": "2026-05-24T22:32:49Z",
+    "forks": 37,
+    "watchers": 0,
+    "open_issues": 53,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2845,
+  "rank_in_category": 157,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:49.333093Z",
+  "last_refreshed_at": "2026-12-12T07:13:49.333098Z",
+  "consecutive_refresh_failures": 0
+}

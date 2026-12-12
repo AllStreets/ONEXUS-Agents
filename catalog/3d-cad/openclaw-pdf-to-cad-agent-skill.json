@@ -1,0 +1,58 @@
+{
+  "slug": "openclaw-pdf-to-cad-agent-skill",
+  "name": "openclaw-pdf-to-cad-agent-skill",
+  "tagline": "OpenClaw agent skill for converting PDF engineering drawings into CAD delivery packages",
+  "category": "3d-cad",
+  "tags": [
+    "agent-skill",
+    "automation",
+    "cad",
+    "codex-skill",
+    "dxf",
+    "engineering-drawings",
+    "openclaw",
+    "pdf-to-cad"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "CavanJB",
+    "url": "https://github.com/CavanJB"
+  },
+  "source": {
+    "primary": "github",
+    "github": "CavanJB/openclaw-pdf-to-cad-agent-skill",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 13,
+    "downloads_30d": null,
+    "last_commit_at": "2026-05-20T08:45:59Z",
+    "first_commit_at": "2026-04-30T13:04:06Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3026,
+  "rank_in_category": 100,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:01:23.207484Z",
+  "last_refreshed_at": "2026-12-12T08:01:23.207488Z",
+  "consecutive_refresh_failures": 0
+}

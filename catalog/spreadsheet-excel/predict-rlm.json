@@ -1,0 +1,55 @@
+{
+  "slug": "predict-rlm",
+  "name": "predict-rlm",
+  "tagline": "Production focused Self-harnessed LM runtime (RLM) that allows the LM to call its sub-lm with DSPy signatures. Define your inputs, outputs, and tools — the model handles its own control flow. Get full",
+  "category": "spreadsheet-excel",
+  "tags": [
+    "dspy",
+    "llm",
+    "rlm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "avalanche-run",
+    "url": "https://github.com/avalanche-run"
+  },
+  "source": {
+    "primary": "github",
+    "github": "avalanche-run/predict-rlm",
+    "huggingface": null,
+    "homepage": "https://trampoline.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 438,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T18:49:04Z",
+    "first_commit_at": "2026-03-26T19:05:43Z",
+    "forks": 46,
+    "watchers": 5,
+    "open_issues": 13,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "dspy"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3743,
+  "rank_in_category": 7,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:10.452699Z",
+  "last_refreshed_at": "2026-12-12T07:59:10.452703Z",
+  "consecutive_refresh_failures": 0
+}

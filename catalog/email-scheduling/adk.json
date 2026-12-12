@@ -1,0 +1,59 @@
+{
+  "slug": "adk",
+  "name": "adk",
+  "tagline": "An Agent Development Kit (ADK) allowing for seamless creation of A2A-compatible agents written in Go.",
+  "category": "email-scheduling",
+  "tags": [
+    "a2a",
+    "a2a-protocol",
+    "a2a-server",
+    "adk",
+    "enterprise",
+    "inference-gateway",
+    "llm",
+    "opensource",
+    "openstandards"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "inference-gateway",
+    "url": "https://github.com/inference-gateway"
+  },
+  "source": {
+    "primary": "github",
+    "github": "inference-gateway/adk",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 27,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T18:52:36Z",
+    "first_commit_at": "2025-06-12T00:12:21Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4776,
+  "rank_in_category": 44,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:04.761539Z",
+  "last_refreshed_at": "2026-12-12T07:21:04.761544Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "lumine2-linux",
+  "name": "lumine2-linux",
+  "tagline": "An unofficial Linux client that runs the Lumine 2 game agent through llama.cpp and a headless gamescope, on a GPU too slow for real time.",
+  "category": "game-playing",
+  "tags": [
+    "amd",
+    "case-study",
+    "game-agent",
+    "gamescope",
+    "linux",
+    "llama-cpp",
+    "lumine2",
+    "python",
+    "rdna2",
+    "vulkan"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "CassieFox23",
+    "url": "https://github.com/CassieFox23"
+  },
+  "source": {
+    "primary": "github",
+    "github": "CassieFox23/lumine2-linux",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T01:40:38Z",
+    "first_commit_at": "2026-12-08T19:35:03Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3853,
+  "rank_in_category": 104,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:51.390825Z",
+  "last_refreshed_at": "2026-12-12T07:53:51.390829Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "liveapisec",
+  "name": "liveapisec",
+  "tagline": "Official CLI/SDK for LiveAPISec — log in via browser, push API specs, run security scans and gate your CI/CD.",
+  "category": "devops-sre",
+  "tags": [
+    "api-security",
+    "ci-cd",
+    "cli",
+    "dast",
+    "python",
+    "security-testing"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "LiveApiSec",
+    "url": "https://github.com/LiveApiSec"
+  },
+  "source": {
+    "primary": "github",
+    "github": "LiveApiSec/liveapisec",
+    "huggingface": null,
+    "homepage": "https://liveapisec.com/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 28,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-09T10:35:27Z",
+    "first_commit_at": "2026-08-09T20:01:45Z",
+    "forks": 1,
+    "watchers": 38,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3519,
+  "rank_in_category": 155,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:24:00.558038Z",
+  "last_refreshed_at": "2026-12-12T07:24:00.558042Z",
+  "consecutive_refresh_failures": 0
+}

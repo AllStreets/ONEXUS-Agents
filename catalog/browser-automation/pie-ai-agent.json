@@ -1,0 +1,62 @@
+{
+  "slug": "pie-ai-agent",
+  "name": "pie-ai-agent",
+  "tagline": "Pie – free, open-source AI browser agent for Chrome. Reads pages & PDFs, fills forms, extracts data, automates tabs, hands off to Claude Code. BYOK or subscribe.",
+  "category": "browser-automation",
+  "tags": [
+    "agentic-ai",
+    "ai-agent",
+    "anthropic",
+    "browser-automation",
+    "byok",
+    "chrome-devtools-protocol",
+    "chrome-extension",
+    "claude",
+    "deepseek",
+    "function-calling"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "wiseria-ai-labs",
+    "url": "https://github.com/wiseria-ai-labs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "wiseria-ai-labs/pie-ai-agent",
+    "huggingface": null,
+    "homepage": "https://pie.chat/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 99,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-26T14:16:15Z",
+    "first_commit_at": "2026-04-17T01:09:51Z",
+    "forks": 15,
+    "watchers": 1,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3604,
+  "rank_in_category": 106,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:38.171822Z",
+  "last_refreshed_at": "2026-12-12T07:11:38.171826Z",
+  "consecutive_refresh_failures": 0
+}

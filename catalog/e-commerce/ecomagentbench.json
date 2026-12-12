@@ -1,0 +1,55 @@
+{
+  "slug": "ecomagentbench",
+  "name": "EComAgentBench_",
+  "tagline": "EMNLP 2026 Industry Track | A benchmark for shopping agents on long-horizon tasks with distributed hidden intent.",
+  "category": "e-commerce",
+  "tags": [
+    "benchmark",
+    "e-commerce",
+    "emnlp2026",
+    "llm-agents",
+    "shopping-agents"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Morizeyao",
+    "url": "https://github.com/Morizeyao"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Morizeyao/EComAgentBench_",
+    "huggingface": null,
+    "homepage": "https://arxiv.org/abs/2606.17698"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 21,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-04T07:20:58Z",
+    "first_commit_at": "2026-06-14T08:19:23Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3477,
+  "rank_in_category": 88,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:49:01.837369Z",
+  "last_refreshed_at": "2026-12-12T07:49:01.837374Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "agent-network-access-probe",
+  "name": "agent-network-access-probe",
+  "tagline": "Finds and fixes agent network access risks in OpenShell and Docker sandboxes.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "access",
+    "agent",
+    "agents",
+    "allowlist",
+    "docker",
+    "egress",
+    "network",
+    "openshell",
+    "probe",
+    "sandbox"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "trustabl",
+    "url": "https://github.com/trustabl"
+  },
+  "source": {
+    "primary": "github",
+    "github": "trustabl/agent-network-access-probe",
+    "huggingface": null,
+    "homepage": "https://www.trustabl.ai/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 71,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:30:50Z",
+    "first_commit_at": "2026-09-14T10:09:48Z",
+    "forks": 57,
+    "watchers": 0,
+    "open_issues": 11,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3347,
+  "rank_in_category": 282,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:36:48.245418Z",
+  "last_refreshed_at": "2026-12-12T07:36:48.245422Z",
+  "consecutive_refresh_failures": 0
+}

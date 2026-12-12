@@ -1,0 +1,56 @@
+{
+  "slug": "health-cua",
+  "name": "health-cua",
+  "tagline": "Health-CUA: Evaluating Clinical Computer Using Agents in Electronic Health Records",
+  "category": "healthcare",
+  "tags": [
+    "benchmark",
+    "clinical-ai",
+    "computer-use-agents",
+    "ehr",
+    "fhir",
+    "llm-agents"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ybkim95",
+    "url": "https://github.com/ybkim95"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ybkim95/health-cua",
+    "huggingface": null,
+    "homepage": "https://ybkim95.github.io/health-cua/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 32,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T00:48:01Z",
+    "first_commit_at": "2026-11-08T06:17:10Z",
+    "forks": 5,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4008,
+  "rank_in_category": 68,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:37:13.482661Z",
+  "last_refreshed_at": "2026-12-12T07:37:13.482666Z",
+  "consecutive_refresh_failures": 0
+}

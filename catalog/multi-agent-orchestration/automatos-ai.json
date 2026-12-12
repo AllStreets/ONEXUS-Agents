@@ -1,0 +1,60 @@
+{
+  "slug": "automatos-ai",
+  "name": "automatos-ai",
+  "tagline": "The open-source AI Operating System — run a workforce of AI agents on your own machine. Any model, 1,000+ tools, a Knowledge Graph, and your own Claude Code as agents. Self-host with docker compose.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-orchestration",
+    "ai-agents",
+    "ai-assistant",
+    "ai-operating-system",
+    "claude-code",
+    "context-engineering",
+    "fastapi",
+    "knowledge-graph",
+    "llm",
+    "llm-tools"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "AutomatosAI",
+    "url": "https://github.com/AutomatosAI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "AutomatosAI/automatos-ai",
+    "huggingface": null,
+    "homepage": "https://automatos.app/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 85,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T23:43:47Z",
+    "first_commit_at": "2025-07-14T12:39:30Z",
+    "forks": 31,
+    "watchers": 2,
+    "open_issues": 110,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3624,
+  "rank_in_category": 239,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:51.915151Z",
+  "last_refreshed_at": "2026-12-12T07:34:51.915155Z",
+  "consecutive_refresh_failures": 0
+}

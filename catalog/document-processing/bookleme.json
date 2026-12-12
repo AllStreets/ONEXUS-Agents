@@ -1,0 +1,56 @@
+{
+  "slug": "bookleme",
+  "name": "bookleme",
+  "tagline": "读了么（BookLeme）· 把一本书编译成 Agent Skill —— 双引擎 + 可插拔体裁插件 + 逐字忠实度回验",
+  "category": "document-processing",
+  "tags": [
+    "agent-skills",
+    "book-to-skill",
+    "document-processing",
+    "knowledge-management",
+    "llm",
+    "prompt-engineering"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "bookleme",
+    "url": "https://github.com/bookleme"
+  },
+  "source": {
+    "primary": "github",
+    "github": "bookleme/bookleme",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 695,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-28T08:17:04Z",
+    "first_commit_at": "2026-11-09T03:29:27Z",
+    "forks": 5,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5147,
+  "rank_in_category": 57,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:21.460834Z",
+  "last_refreshed_at": "2026-12-12T07:16:21.460839Z",
+  "consecutive_refresh_failures": 0
+}

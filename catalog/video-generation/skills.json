@@ -1,38 +1,40 @@
 {
   "slug": "skills",
   "name": "skills",
-  "tagline": "HeyGen AI agent skills — avatar creation and video production via the v3 Video Agent pipeline",
+  "tagline": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus e",
   "category": "video-generation",
   "tags": [
+    "3d-models",
     "agent-skills",
-    "ai-agent",
-    "avatar-video",
+    "ai-agents",
+    "ai-art",
+    "blender",
     "claude-code",
-    "heygen",
-    "openclaw",
-    "skill",
-    "video"
+    "claude-skills",
+    "codex",
+    "game-assets",
+    "game-development"
   ],
   "author": {
     "type": "org",
-    "handle": "heygen-com",
-    "url": "https://github.com/heygen-com"
+    "handle": "scenario-labs",
+    "url": "https://github.com/scenario-labs"
   },
   "source": {
     "primary": "github",
-    "github": "heygen-com/skills",
+    "github": "scenario-labs/skills",
     "huggingface": null,
-    "homepage": "https://developers.heygen.com/docs/quick-start"
+    "homepage": "https://www.skills.sh/scenario-labs/skills"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 600,
+    "stars": 5034,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-08T21:21:57Z",
-    "first_commit_at": "2026-03-24T18:15:09Z",
-    "forks": 100,
-    "watchers": 1,
-    "open_issues": 9,
+    "last_commit_at": "2026-12-12T00:59:17Z",
+    "first_commit_at": "2026-08-12T10:08:50Z",
+    "forks": 487,
+    "watchers": 18,
+    "open_issues": 43,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -44,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.398,
-  "rank_in_category": 38,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5008,
+  "rank_in_category": 11,
   "discovered_via": "auto",
-  "first_seen_at": "2026-11-11T20:59:53.523594Z",
-  "last_refreshed_at": "2026-12-11T07:07:35.854530Z",
+  "first_seen_at": "2026-12-12T07:01:45.201149Z",
+  "last_refreshed_at": "2026-12-12T07:01:45.201153Z",
   "consecutive_refresh_failures": 0
 }

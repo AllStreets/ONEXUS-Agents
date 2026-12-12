@@ -1,0 +1,60 @@
+{
+  "slug": "weaver",
+  "name": "weaver",
+  "tagline": "(EMNLP 2025) Weaver: A modular agentic pipeline that dynamically combines SQL and LLMs for advanced table-based question answering",
+  "category": "sql-analytics",
+  "tags": [
+    "ai-agent",
+    "database",
+    "finqa",
+    "llm",
+    "machine-learning",
+    "multi-modal-ai",
+    "natural-language-processing",
+    "ott-qa",
+    "question-answering",
+    "reasoning-agent"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "CoRAL-ASU",
+    "url": "https://github.com/CoRAL-ASU"
+  },
+  "source": {
+    "primary": "github",
+    "github": "CoRAL-ASU/weaver",
+    "huggingface": null,
+    "homepage": "https://aclanthology.org/2025.emnlp-main.1436/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 11,
+    "downloads_30d": null,
+    "last_commit_at": "2025-07-19T18:20:18Z",
+    "first_commit_at": "2025-03-30T17:55:40Z",
+    "forks": 0,
+    "watchers": 2,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.154,
+  "rank_in_category": 185,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:28.784523Z",
+  "last_refreshed_at": "2026-12-12T07:59:28.784527Z",
+  "consecutive_refresh_failures": 0
+}

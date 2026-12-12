@@ -1,0 +1,57 @@
+{
+  "slug": "agent-plugins-spec",
+  "name": "agent-plugins-spec",
+  "tagline": "Agent Plugins — An open standard for packaging agent extensions as distributable plugins",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-plugins",
+    "agent-skills",
+    "ai-agents",
+    "mcp",
+    "specification"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "agentplugins",
+    "url": "https://github.com/agentplugins"
+  },
+  "source": {
+    "primary": "github",
+    "github": "agentplugins/agent-plugins-spec",
+    "huggingface": null,
+    "homepage": "https://agent-plugins.org/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 1517,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T00:19:04Z",
+    "first_commit_at": "2026-04-03T02:21:18Z",
+    "forks": 84,
+    "watchers": 33,
+    "open_issues": 16,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4609,
+  "rank_in_category": 90,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:57.972800Z",
+  "last_refreshed_at": "2026-12-12T07:16:57.972805Z",
+  "consecutive_refresh_failures": 0
+}

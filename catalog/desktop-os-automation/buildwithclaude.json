@@ -1,0 +1,62 @@
+{
+  "slug": "buildwithclaude",
+  "name": "buildwithclaude",
+  "tagline": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw",
+  "category": "desktop-os-automation",
+  "tags": [
+    "claude",
+    "claude-code",
+    "claude-code-commands",
+    "claude-skills",
+    "cli-tool",
+    "commands",
+    "mcp",
+    "mcp-server",
+    "mcp-tools",
+    "openclaw"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "davepoon",
+    "url": "https://github.com/davepoon"
+  },
+  "source": {
+    "primary": "github",
+    "github": "davepoon/buildwithclaude",
+    "huggingface": null,
+    "homepage": "https://www.buildwithclaude.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 3857,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T04:33:02Z",
+    "first_commit_at": "2025-07-25T02:26:45Z",
+    "forks": 868,
+    "watchers": 32,
+    "open_issues": 42,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5203,
+  "rank_in_category": 7,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:03.549288Z",
+  "last_refreshed_at": "2026-12-12T07:14:03.549292Z",
+  "consecutive_refresh_failures": 0
+}

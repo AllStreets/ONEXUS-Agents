@@ -1,0 +1,62 @@
+{
+  "slug": "paladio",
+  "name": "paladio",
+  "tagline": "A travel agency at home — plan realistic trips tailored to your tastes, catch real flight and hotel deals, and keep every booking private on your own server.",
+  "category": "travel-planning",
+  "tags": [
+    "ai-assistant",
+    "budget-tracker",
+    "docker",
+    "itinerary",
+    "mcp-server",
+    "natural-language",
+    "offline-first",
+    "open-source",
+    "price-tracker",
+    "privacy-first"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Leandro-Juan",
+    "url": "https://github.com/Leandro-Juan"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Leandro-Juan/paladio",
+    "huggingface": null,
+    "homepage": "https://paladio-xi.vercel.app/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 169,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T18:54:04Z",
+    "first_commit_at": "2026-08-15T12:44:19Z",
+    "forks": 10,
+    "watchers": 4,
+    "open_issues": 61,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6453,
+  "rank_in_category": 12,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:40:30.035699Z",
+  "last_refreshed_at": "2026-12-12T07:40:30.035704Z",
+  "consecutive_refresh_failures": 0
+}

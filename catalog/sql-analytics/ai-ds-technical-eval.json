@@ -1,0 +1,62 @@
+{
+  "slug": "ai-ds-technical-eval",
+  "name": "AI_DS_Technical_Eval",
+  "tagline": "EV fleet analytics: a next-day revenue prediction pipeline (Ridge / Random Forest / XGBoost over leakage-safe lag features) plus a LangChain SQL-agent chat assistant with input/output guardrails. Walk",
+  "category": "sql-analytics",
+  "tags": [
+    "data-science",
+    "genai",
+    "guardrails",
+    "jupyter-notebook",
+    "langchain",
+    "llm",
+    "machine-learning",
+    "ml",
+    "python",
+    "regression"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "shivadharmi",
+    "url": "https://github.com/shivadharmi"
+  },
+  "source": {
+    "primary": "github",
+    "github": "shivadharmi/AI_DS_Technical_Eval",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 4,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-21T10:57:43Z",
+    "first_commit_at": "2026-02-25T04:37:47Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.184,
+  "rank_in_category": 163,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:33.066262Z",
+  "last_refreshed_at": "2026-12-12T07:59:33.066265Z",
+  "consecutive_refresh_failures": 0
+}

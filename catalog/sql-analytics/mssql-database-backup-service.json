@@ -1,0 +1,60 @@
+{
+  "slug": "mssql-database-backup-service",
+  "name": "mssql-database-backup-service",
+  "tagline": "A quick and dirty Windows Service for running SQL commands regularly, mainly to maintain regular database backups",
+  "category": "sql-analytics",
+  "tags": [
+    "csharp",
+    "dotnet-core",
+    "dotnetcore",
+    "mssql",
+    "mssql-backup",
+    "mssql-server",
+    "mssqlserver",
+    "quartz-scheduler",
+    "scheduling-backups",
+    "sql-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "brokenthorn",
+    "url": "https://github.com/brokenthorn"
+  },
+  "source": {
+    "primary": "github",
+    "github": "brokenthorn/mssql-database-backup-service",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 12,
+    "downloads_30d": null,
+    "last_commit_at": "2020-10-07T21:01:02Z",
+    "first_commit_at": "2020-09-29T18:32:14Z",
+    "forks": 1,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1601,
+  "rank_in_category": 182,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:28.082713Z",
+  "last_refreshed_at": "2026-12-12T07:59:28.082718Z",
+  "consecutive_refresh_failures": 0
+}

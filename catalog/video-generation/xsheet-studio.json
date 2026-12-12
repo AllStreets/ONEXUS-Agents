@@ -1,0 +1,57 @@
+{
+  "slug": "xsheet-studio",
+  "name": "xsheet-studio",
+  "tagline": "Turn AI-generated stills into directable cel animation — no re-rolling. 用 AI 靜態圖做可精細調整的賽璐珞動畫（免費開源）",
+  "category": "video-generation",
+  "tags": [
+    "ai-animation",
+    "ai-image",
+    "cel-animation",
+    "limited-animation",
+    "lip-sync",
+    "tts",
+    "video-editor"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "lovemage",
+    "url": "https://github.com/lovemage"
+  },
+  "source": {
+    "primary": "github",
+    "github": "lovemage/xsheet-studio",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 38,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-30T14:58:24Z",
+    "first_commit_at": "2026-11-27T03:32:38Z",
+    "forks": 10,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3066,
+  "rank_in_category": 88,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:37.544031Z",
+  "last_refreshed_at": "2026-12-12T07:13:37.544035Z",
+  "consecutive_refresh_failures": 0
+}

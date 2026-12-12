@@ -1,0 +1,60 @@
+{
+  "slug": "lumen",
+  "name": "lumen",
+  "tagline": "Illuminate your data. Agent framework turning natural language into SQL, charts, dashboards and reports.",
+  "category": "sql-analytics",
+  "tags": [
+    "ai-agents",
+    "conversational-ai",
+    "data-exploration",
+    "data-visualization",
+    "duckdb",
+    "holoviz",
+    "llm",
+    "panel",
+    "python",
+    "rag"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "holoviz",
+    "url": "https://github.com/holoviz"
+  },
+  "source": {
+    "primary": "github",
+    "github": "holoviz/lumen",
+    "huggingface": null,
+    "homepage": "https://lumen.holoviz.org/"
+  },
+  "license": "BSD-3-Clause",
+  "metrics": {
+    "stars": 379,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T04:44:39Z",
+    "first_commit_at": "2020-05-06T17:25:16Z",
+    "forks": 106,
+    "watchers": 10,
+    "open_issues": 265,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4009,
+  "rank_in_category": 25,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:22.966989Z",
+  "last_refreshed_at": "2026-12-12T07:59:22.966994Z",
+  "consecutive_refresh_failures": 0
+}

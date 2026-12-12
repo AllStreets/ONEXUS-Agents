@@ -1,0 +1,53 @@
+{
+  "slug": "eve-sre-agent-template",
+  "name": "eve-sre-agent-template",
+  "tagline": "Meet sre, an eve incident response agent.",
+  "category": "devops-sre",
+  "tags": [
+    "agent",
+    "ai",
+    "vercel"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "vercel-labs",
+    "url": "https://github.com/vercel-labs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "vercel-labs/eve-sre-agent-template",
+    "huggingface": null,
+    "homepage": "https://vercel.com/kb/guide/eve-incident-sre-agent"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 16,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-25T02:26:46Z",
+    "first_commit_at": "2026-08-25T02:29:14Z",
+    "forks": 7,
+    "watchers": 2,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": true,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2861,
+  "rank_in_category": 204,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:23:08.679809Z",
+  "last_refreshed_at": "2026-12-12T07:23:08.679814Z",
+  "consecutive_refresh_failures": 0
+}

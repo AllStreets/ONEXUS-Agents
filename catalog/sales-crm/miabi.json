@@ -1,0 +1,60 @@
+{
+  "slug": "miabi",
+  "name": "miabi",
+  "tagline": "The open-source platform for building and operating your own cloud: apps, managed databases, multi-tenant workspaces, GitOps and CI/CD across servers, clusters and regions. No Kubernetes required.",
+  "category": "sales-crm",
+  "tags": [
+    "container-management",
+    "container-orchestration",
+    "container-registry",
+    "coolify-alternative",
+    "docker-canary-deployment",
+    "docker-cluster",
+    "docker-registry",
+    "docker-rolling-deployment",
+    "dokploy-alternative",
+    "gitops"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "miabi-io",
+    "url": "https://github.com/miabi-io"
+  },
+  "source": {
+    "primary": "github",
+    "github": "miabi-io/miabi",
+    "huggingface": null,
+    "homepage": "https://miabi.io/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 107,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:39:08Z",
+    "first_commit_at": "2026-07-11T12:06:01Z",
+    "forks": 15,
+    "watchers": 2,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5697,
+  "rank_in_category": 22,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:44:01.411665Z",
+  "last_refreshed_at": "2026-12-12T07:44:01.411669Z",
+  "consecutive_refresh_failures": 0
+}

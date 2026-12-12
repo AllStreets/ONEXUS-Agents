@@ -1,0 +1,63 @@
+{
+  "slug": "nod",
+  "name": "nod",
+  "tagline": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By ",
+  "category": "browser-automation",
+  "tags": [
+    "agents",
+    "ai-agent",
+    "ai-assistant",
+    "anthropic",
+    "automation",
+    "browser-automation",
+    "computer-use",
+    "electron",
+    "llm",
+    "local-first"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "n8n-io",
+    "url": "https://github.com/n8n-io"
+  },
+  "source": {
+    "primary": "github",
+    "github": "n8n-io/nod",
+    "huggingface": null,
+    "homepage": "https://nod.n8n.io/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 7436,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T02:16:52Z",
+    "first_commit_at": "2026-09-25T13:46:42Z",
+    "forks": 1089,
+    "watchers": 23,
+    "open_issues": 334,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5021,
+  "rank_in_category": 20,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:18.311627Z",
+  "last_refreshed_at": "2026-12-12T07:11:18.311630Z",
+  "consecutive_refresh_failures": 0
+}

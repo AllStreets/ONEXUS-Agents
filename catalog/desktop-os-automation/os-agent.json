@@ -1,0 +1,49 @@
+{
+  "slug": "os-agent",
+  "name": "os-agent",
+  "tagline": "Daemon allowing to control OS features through D-Bus",
+  "category": "desktop-os-automation",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "home-assistant",
+    "url": "https://github.com/home-assistant"
+  },
+  "source": {
+    "primary": "github",
+    "github": "home-assistant/os-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 345,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-23T17:15:54Z",
+    "first_commit_at": "2021-03-11T09:48:36Z",
+    "forks": 95,
+    "watchers": 9,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3788,
+  "rank_in_category": 73,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:11.475308Z",
+  "last_refreshed_at": "2026-12-12T07:14:11.475312Z",
+  "consecutive_refresh_failures": 0
+}

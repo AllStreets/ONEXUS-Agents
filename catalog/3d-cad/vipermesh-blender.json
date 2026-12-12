@@ -1,0 +1,62 @@
+{
+  "slug": "vipermesh-blender",
+  "name": "vipermesh-blender",
+  "tagline": "ViperMesh: free, open-source Blender MCP server and addon for AI agents. Reusable scene-editing tools, persistent local sessions and 3D scene checks.",
+  "category": "3d-cad",
+  "tags": [
+    "3d",
+    "3d-automation",
+    "3d-modeling",
+    "ai-agents",
+    "ai-assistant",
+    "blender",
+    "blender-addon",
+    "blender-ai",
+    "blender-mcp",
+    "game-development"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "OpenRootdev",
+    "url": "https://github.com/OpenRootdev"
+  },
+  "source": {
+    "primary": "github",
+    "github": "OpenRootdev/vipermesh-blender",
+    "huggingface": null,
+    "homepage": "https://openrootdev.github.io/vipermesh-blender/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 5,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T19:57:00Z",
+    "first_commit_at": "2026-07-25T13:03:46Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 9,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5285,
+  "rank_in_category": 33,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:49.932704Z",
+  "last_refreshed_at": "2026-12-12T08:00:49.932708Z",
+  "consecutive_refresh_failures": 0
+}

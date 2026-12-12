@@ -1,0 +1,60 @@
+{
+  "slug": "langchain-travel-agent",
+  "name": "langchain-travel-agent",
+  "tagline": "旅游助手：一句话出几天行程，地图按天标点连线。LangChain 1.x + 通义千问 Qwen + 高德地图 MCP + Gradio，每次提问只调用一轮工具，花费可控。",
+  "category": "travel-planning",
+  "tags": [
+    "amap",
+    "gradio",
+    "langchain",
+    "mcp",
+    "qwen",
+    "travel-planner"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "SWUSTcyt",
+    "url": "https://github.com/SWUSTcyt"
+  },
+  "source": {
+    "primary": "github",
+    "github": "SWUSTcyt/langchain-travel-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 41,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-22T18:09:34Z",
+    "first_commit_at": "2025-11-18T17:11:54Z",
+    "forks": 11,
+    "watchers": 1,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "gradio",
+      "langchain",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5708,
+  "rank_in_category": 19,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:41:19.812431Z",
+  "last_refreshed_at": "2026-12-12T07:41:19.812434Z",
+  "consecutive_refresh_failures": 0
+}

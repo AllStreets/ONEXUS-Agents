@@ -1,0 +1,60 @@
+{
+  "slug": "optio",
+  "name": "optio",
+  "tagline": "Workflow orchestration for AI agent swarms.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent",
+    "agents",
+    "ai",
+    "claude-code",
+    "codex",
+    "copilot",
+    "gemini",
+    "kubernetes",
+    "opencode",
+    "orchestration"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "jonwiggins",
+    "url": "https://github.com/jonwiggins"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jonwiggins/optio",
+    "huggingface": null,
+    "homepage": "https://optio.host/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1149,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:30:17Z",
+    "first_commit_at": "2026-03-19T19:50:12Z",
+    "forks": 148,
+    "watchers": 10,
+    "open_issues": 53,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3987,
+  "rank_in_category": 188,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:36:11.937677Z",
+  "last_refreshed_at": "2026-12-12T07:36:11.937682Z",
+  "consecutive_refresh_failures": 0
+}

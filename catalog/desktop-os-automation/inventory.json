@@ -1,0 +1,57 @@
+{
+  "slug": "inventory",
+  "name": "Inventory",
+  "tagline": " INVENTORY é um painel web que exibe dados extraídos da API do Wazuh, via SysCollector. A solução oferece acesso rápido a detalhes do sistema. Tudo é apresentado em uma interface simples para equipes ",
+  "category": "desktop-os-automation",
+  "tags": [
+    "cybersecurity",
+    "infrastructure",
+    "inventory-management",
+    "security-tools",
+    "sysadmin",
+    "wazuh",
+    "wazuh-integration"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Maarckz",
+    "url": "https://github.com/Maarckz"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Maarckz/Inventory",
+    "huggingface": null,
+    "homepage": "https://github.com/Maarckz/Inventory"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 65,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-24T00:59:36Z",
+    "first_commit_at": "2025-06-25T01:22:54Z",
+    "forks": 11,
+    "watchers": 4,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3153,
+  "rank_in_category": 130,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:12.657495Z",
+  "last_refreshed_at": "2026-12-12T07:14:12.657499Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "splee",
+  "name": "splee",
+  "tagline": "Open-source AI SDR and self-hosted cold email platform. Finds leads, writes and sends personal emails from your own mailboxes, and answers replies. Free alternative to Explee, Instantly, Smartlead, le",
+  "category": "sales-crm",
+  "tags": [
+    "ai-agent",
+    "ai-sdr",
+    "apollo-alternative",
+    "claude",
+    "cold-email",
+    "cold-outreach",
+    "email-warmup",
+    "explee-alternative",
+    "instantly-ai-alternative",
+    "instantly-alternative"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Iweisc",
+    "url": "https://github.com/Iweisc"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Iweisc/splee",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 23,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-23T15:43:15Z",
+    "first_commit_at": "2026-11-05T18:14:19Z",
+    "forks": 8,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5402,
+  "rank_in_category": 35,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:44:11.715271Z",
+  "last_refreshed_at": "2026-12-12T07:44:11.715276Z",
+  "consecutive_refresh_failures": 0
+}

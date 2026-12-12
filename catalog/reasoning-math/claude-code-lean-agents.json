@@ -1,0 +1,57 @@
+{
+  "slug": "claude-code-lean-agents",
+  "name": "claude-code-lean-agents",
+  "tagline": "Two Claude Code subagents that start at about 7.5k tokens instead of 131k: no CLAUDE.md, no skills list, no MCP tools.",
+  "category": "reasoning-math",
+  "tags": [
+    "ai-agents",
+    "anthropic",
+    "claude-code",
+    "subagents",
+    "token-optimization"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "mdalexandre",
+    "url": "https://github.com/mdalexandre"
+  },
+  "source": {
+    "primary": "github",
+    "github": "mdalexandre/claude-code-lean-agents",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 21,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-02T18:50:41Z",
+    "first_commit_at": "2026-10-10T18:54:35Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2363,
+  "rank_in_category": 143,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:33:51.542091Z",
+  "last_refreshed_at": "2026-12-12T07:33:51.542095Z",
+  "consecutive_refresh_failures": 0
+}

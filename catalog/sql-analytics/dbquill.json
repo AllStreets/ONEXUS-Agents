@@ -1,0 +1,60 @@
+{
+  "slug": "dbquill",
+  "name": "DBQuill",
+  "tagline": "Open-source, local-first AI database agent for natural-language SQL, safe writes, charts, SQLite, MySQL, and PostgreSQL.",
+  "category": "sql-analytics",
+  "tags": [
+    "ai-agent",
+    "database-agent",
+    "local-first",
+    "mysql",
+    "natural-language",
+    "natural-language-sql",
+    "nl2sql",
+    "open-source",
+    "postgresql",
+    "sql-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "jamesdffgy-source",
+    "url": "https://github.com/jamesdffgy-source"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jamesdffgy-source/DBQuill",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 30,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-18T21:44:39Z",
+    "first_commit_at": "2026-08-26T08:22:33Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.254,
+  "rank_in_category": 105,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:26.890431Z",
+  "last_refreshed_at": "2026-12-12T07:59:26.890435Z",
+  "consecutive_refresh_failures": 0
+}

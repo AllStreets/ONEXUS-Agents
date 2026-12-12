@@ -1,0 +1,60 @@
+{
+  "slug": "hoa",
+  "name": "hoa",
+  "tagline": "HOA (Humanfia Olympiad Agents): PutnamBench and olympiad problems (IMO, IOI, IPhO, IChO, IBO) solved by agents, checked in Lean 4 where possible",
+  "category": "reasoning-math",
+  "tags": [
+    "ai-agents",
+    "formal-verification",
+    "ibo",
+    "icho",
+    "imo",
+    "ioi",
+    "ipho",
+    "lean",
+    "lean4",
+    "mathlib"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "humanfia",
+    "url": "https://github.com/humanfia"
+  },
+  "source": {
+    "primary": "github",
+    "github": "humanfia/hoa",
+    "huggingface": null,
+    "homepage": "https://humanfia.ai/hoa/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 20,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-23T20:15:02Z",
+    "first_commit_at": "2026-07-18T12:41:10Z",
+    "forks": 1,
+    "watchers": 2,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2529,
+  "rank_in_category": 130,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:14.180417Z",
+  "last_refreshed_at": "2026-12-12T07:34:14.180421Z",
+  "consecutive_refresh_failures": 0
+}

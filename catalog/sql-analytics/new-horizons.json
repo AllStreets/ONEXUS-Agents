@@ -1,0 +1,60 @@
+{
+  "slug": "new-horizons",
+  "name": "new-horizons",
+  "tagline": "A normalized PostgreSQL database for a travel agency: data-integrity constraints, analytical views with window functions, data-quality checks, and CI-tested.",
+  "category": "sql-analytics",
+  "tags": [
+    "ci",
+    "data-modeling",
+    "data-quality",
+    "database-design",
+    "github-actions",
+    "normalization",
+    "postresql",
+    "relational-databases",
+    "sql",
+    "sql-analytics"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "qnicondavid",
+    "url": "https://github.com/qnicondavid"
+  },
+  "source": {
+    "primary": "github",
+    "github": "qnicondavid/new-horizons",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-09T12:53:07Z",
+    "first_commit_at": "2026-02-20T11:33:56Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1344,
+  "rank_in_category": 202,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:44.095620Z",
+  "last_refreshed_at": "2026-12-12T07:59:44.095624Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "skitz",
+  "name": "skitz",
+  "tagline": "Terminal music agent: compose and revise editable scores, render them, and build tracks from Suno songs and local GPU stem separation.",
+  "category": "music",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "mcp",
+    "music",
+    "music-generation",
+    "openai",
+    "prompt-engineering",
+    "stem-separation",
+    "suno"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "nschlaepfer",
+    "url": "https://github.com/nschlaepfer"
+  },
+  "source": {
+    "primary": "github",
+    "github": "nschlaepfer/skitz",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 11,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-23T03:55:24Z",
+    "first_commit_at": "2023-07-13T18:10:20Z",
+    "forks": 1,
+    "watchers": 1,
+    "open_issues": 10,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4822,
+  "rank_in_category": 44,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:16.343506Z",
+  "last_refreshed_at": "2026-12-12T07:53:16.343510Z",
+  "consecutive_refresh_failures": 0
+}

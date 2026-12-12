@@ -1,0 +1,53 @@
+{
+  "slug": "meeting-bot",
+  "name": "meeting-bot",
+  "tagline": "Universal meeting  bot to record Google Meet, Zoom, and Microsoft Teams — with a single API. Runs in production. Free to use, extend, and scale.",
+  "category": "email-scheduling",
+  "tags": [
+    "meeting-api",
+    "meeting-recorder",
+    "universal-meeting-bot-api"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "screenappai",
+    "url": "https://github.com/screenappai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "screenappai/meeting-bot",
+    "huggingface": null,
+    "homepage": "https://screenapp.io/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 193,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-28T09:18:43Z",
+    "first_commit_at": "2025-06-30T11:11:17Z",
+    "forks": 75,
+    "watchers": 6,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4706,
+  "rank_in_category": 45,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:11.406259Z",
+  "last_refreshed_at": "2026-12-12T07:21:11.406264Z",
+  "consecutive_refresh_failures": 0
+}

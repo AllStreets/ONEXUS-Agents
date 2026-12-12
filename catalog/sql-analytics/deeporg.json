@@ -1,0 +1,62 @@
+{
+  "slug": "deeporg",
+  "name": "deeporg",
+  "tagline": "DeepORG (formerly GraphJin) — one AI agent for your whole organization: databases, APIs, files, and code over MCP",
+  "category": "sql-analytics",
+  "tags": [
+    "agentic-ai",
+    "ai-agent",
+    "ai-agents",
+    "data-agent",
+    "database",
+    "deeporg",
+    "enterprise-ai",
+    "graphql",
+    "llm",
+    "mcp"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "dosco",
+    "url": "https://github.com/dosco"
+  },
+  "source": {
+    "primary": "github",
+    "github": "dosco/deeporg",
+    "huggingface": null,
+    "homepage": "https://deeporg.io/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 3263,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T06:38:59Z",
+    "first_commit_at": "2019-03-24T13:43:05Z",
+    "forks": 210,
+    "watchers": 43,
+    "open_issues": 17,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5022,
+  "rank_in_category": 4,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:18.149826Z",
+  "last_refreshed_at": "2026-12-12T07:59:18.149830Z",
+  "consecutive_refresh_failures": 0
+}

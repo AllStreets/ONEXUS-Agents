@@ -1,0 +1,62 @@
+{
+  "slug": "quantdinger",
+  "name": "QuantDinger",
+  "tagline": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, ",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "backtesting",
+    "crypto",
+    "finance",
+    "fintech",
+    "investment",
+    "llm",
+    "market-data",
+    "mcp"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "OpenByteInc",
+    "url": "https://github.com/OpenByteInc"
+  },
+  "source": {
+    "primary": "github",
+    "github": "OpenByteInc/QuantDinger",
+    "huggingface": null,
+    "homepage": "https://ai.quantdinger.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 14336,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T15:35:08Z",
+    "first_commit_at": "2025-12-28T19:06:49Z",
+    "forks": 2931,
+    "watchers": 89,
+    "open_issues": 41,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5216,
+  "rank_in_category": 25,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:23.733339Z",
+  "last_refreshed_at": "2026-12-12T07:34:23.733343Z",
+  "consecutive_refresh_failures": 0
+}

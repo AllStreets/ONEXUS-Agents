@@ -1,0 +1,60 @@
+{
+  "slug": "orcarouter-lite",
+  "name": "OrcaRouter-Lite",
+  "tagline": "Self-hosted LLM router with a managed safety net. OpenAI-compatible. BYOK. Single-workspace. Streaming. For more advanced routing choose hosted OrcaRouter",
+  "category": "desktop-os-automation",
+  "tags": [
+    "ai-gateway",
+    "ai-gateways",
+    "ai-model-gateway",
+    "anthropic-api",
+    "byok",
+    "gemini-api",
+    "litellm",
+    "llm-router",
+    "llm-router-server",
+    "one-api"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Continuum-AI-Corp",
+    "url": "https://github.com/Continuum-AI-Corp"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Continuum-AI-Corp/OrcaRouter-Lite",
+    "huggingface": null,
+    "homepage": "https://www.orcarouter.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 4336,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T20:02:30Z",
+    "first_commit_at": "2026-05-03T00:28:42Z",
+    "forks": 519,
+    "watchers": 338,
+    "open_issues": 61,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4316,
+  "rank_in_category": 38,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:29.394327Z",
+  "last_refreshed_at": "2026-12-12T07:14:29.394332Z",
+  "consecutive_refresh_failures": 0
+}

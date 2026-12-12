@@ -1,0 +1,56 @@
+{
+  "slug": "ants",
+  "name": "ants",
+  "tagline": "🐜🐜🐜 ants is the most powerful and reliable pooling solution for Go.",
+  "category": "document-processing",
+  "tags": [
+    "ants",
+    "go",
+    "goroutine",
+    "goroutine-pool",
+    "pool",
+    "worker-pool"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "panjf2000",
+    "url": "https://github.com/panjf2000"
+  },
+  "source": {
+    "primary": "github",
+    "github": "panjf2000/ants",
+    "huggingface": null,
+    "homepage": "https://ants.andypan.me/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 14525,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-19T13:32:18Z",
+    "first_commit_at": "2018-05-19T01:13:38Z",
+    "forks": 1439,
+    "watchers": 167,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6411,
+  "rank_in_category": 24,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:52.626070Z",
+  "last_refreshed_at": "2026-12-12T07:17:52.626076Z",
+  "consecutive_refresh_failures": 0
+}

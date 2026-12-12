@@ -1,0 +1,60 @@
+{
+  "slug": "onlyread",
+  "name": "onlyread",
+  "tagline": "Make AI browser agents read-only: a Chrome extension that refuses writes (send, post, edit, delete) before they leave the browser.",
+  "category": "browser-automation",
+  "tags": [
+    "agent-security",
+    "agentic-browser",
+    "ai-agents",
+    "ai-safety",
+    "ai-security",
+    "browser-agents",
+    "browser-automation",
+    "chatgpt",
+    "chrome-extension",
+    "claude"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "onlyreadai",
+    "url": "https://github.com/onlyreadai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "onlyreadai/onlyread",
+    "huggingface": null,
+    "homepage": "https://onlyread.ai/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 104,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T20:55:19Z",
+    "first_commit_at": "2026-11-05T11:32:23Z",
+    "forks": 27,
+    "watchers": 2,
+    "open_issues": 20,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3503,
+  "rank_in_category": 115,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:37.412116Z",
+  "last_refreshed_at": "2026-12-12T07:11:37.412120Z",
+  "consecutive_refresh_failures": 0
+}

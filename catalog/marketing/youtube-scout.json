@@ -1,0 +1,60 @@
+{
+  "slug": "youtube-scout",
+  "name": "youtube-scout",
+  "tagline": "Claude Code skill: one topic in, one ranked YouTube research workbook out. Searches YouTube Data API v3, ranks by views, engagement, momentum or breakout, and writes Videos, Channels, Summary, Comment",
+  "category": "marketing",
+  "tags": [
+    "agent-skill",
+    "ai-marketing",
+    "claude-code",
+    "claude-skill",
+    "cli",
+    "competitor-research",
+    "creator-research",
+    "hooks",
+    "marketing-research",
+    "openpyxl"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "AgriciDaniel",
+    "url": "https://github.com/AgriciDaniel"
+  },
+  "source": {
+    "primary": "github",
+    "github": "AgriciDaniel/youtube-scout",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 100,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-30T11:24:30Z",
+    "first_commit_at": "2026-09-11T13:33:19Z",
+    "forks": 18,
+    "watchers": 1,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4861,
+  "rank_in_category": 77,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:45:19.987955Z",
+  "last_refreshed_at": "2026-12-12T07:45:19.987959Z",
+  "consecutive_refresh_failures": 0
+}

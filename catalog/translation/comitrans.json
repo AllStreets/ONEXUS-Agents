@@ -1,0 +1,60 @@
+{
+  "slug": "comitrans",
+  "name": "ComiTrans",
+  "tagline": "AI manga & comic translator | AI 漫画翻译与自动嵌字桌面工具。支持日/韩/英漫画汉化，集成 OCR、LLM 翻译、自动擦字修复(Inpainting)与排版精修，支持批量图片与 PDF",
+  "category": "translation",
+  "tags": [
+    "ai-translation",
+    "comic",
+    "comic-translate",
+    "comic-translation",
+    "comic-translator",
+    "manga",
+    "manga-translation",
+    "manga-translator",
+    "ocr",
+    "onnx"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Aaaaamadeus",
+    "url": "https://github.com/Aaaaamadeus"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Aaaaamadeus/ComiTrans",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 51,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T08:00:41Z",
+    "first_commit_at": "2025-12-14T06:41:34Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4197,
+  "rank_in_category": 57,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:06:21.257422Z",
+  "last_refreshed_at": "2026-12-12T07:06:21.257427Z",
+  "consecutive_refresh_failures": 0
+}

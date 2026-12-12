@@ -1,0 +1,54 @@
+{
+  "slug": "hiveos-asic",
+  "name": "hiveos-asic",
+  "tagline": "Hive OS client for ASICs",
+  "category": "devops-sre",
+  "tags": [
+    "asic",
+    "bitcoin",
+    "litecoin",
+    "mining"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "minershive",
+    "url": "https://github.com/minershive"
+  },
+  "source": {
+    "primary": "github",
+    "github": "minershive/hiveos-asic",
+    "huggingface": null,
+    "homepage": "https://hiveos.farm/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 193,
+    "downloads_30d": null,
+    "last_commit_at": "2024-07-07T00:14:34Z",
+    "first_commit_at": "2018-04-02T13:35:58Z",
+    "forks": 85,
+    "watchers": 29,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3431,
+  "rank_in_category": 160,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:01.749238Z",
+  "last_refreshed_at": "2026-12-12T07:16:01.749243Z",
+  "consecutive_refresh_failures": 0
+}

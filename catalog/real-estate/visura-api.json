@@ -1,0 +1,59 @@
+{
+  "slug": "visura-api",
+  "name": "visura-api",
+  "tagline": "Servizio API per l'estrazione automatizzata di dati catastali dal portale SISTER",
+  "category": "real-estate",
+  "tags": [
+    "agenzia-entrate",
+    "agpl",
+    "api",
+    "cadastre",
+    "catasto",
+    "geospatial",
+    "italy",
+    "open-data",
+    "real-estate"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "zornade",
+    "url": "https://github.com/zornade"
+  },
+  "source": {
+    "primary": "github",
+    "github": "zornade/visura-api",
+    "huggingface": null,
+    "homepage": "https://zornade.com/api-particelle-catastali"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 683,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T05:35:05Z",
+    "first_commit_at": "2026-03-04T12:48:39Z",
+    "forks": 86,
+    "watchers": 13,
+    "open_issues": 13,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.67,
+  "rank_in_category": 11,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:51:15.291273Z",
+  "last_refreshed_at": "2026-12-12T07:51:15.291278Z",
+  "consecutive_refresh_failures": 0
+}

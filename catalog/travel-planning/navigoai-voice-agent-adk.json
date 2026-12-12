@@ -1,0 +1,60 @@
+{
+  "slug": "navigoai-voice-agent-adk",
+  "name": "NavigoAI_Voice_Agent_ADk",
+  "tagline": "Real-time voice travel agent on Gemini native audio + Google ADK, with Google Search and Maps MCP tools.",
+  "category": "travel-planning",
+  "tags": [
+    "ai-agents",
+    "gemini",
+    "gemini-live-api",
+    "google-adk",
+    "google-cloud",
+    "mcp",
+    "voice-agent",
+    "websockets"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Ashwinikumar1",
+    "url": "https://github.com/Ashwinikumar1"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+    "huggingface": null,
+    "homepage": "https://cloud.google.com/blog/products/ai-machine-learning/build-a-real-time-voice-agent-with-gemini-adk"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 21,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-05T11:12:39Z",
+    "first_commit_at": "2026-12-05T06:09:52Z",
+    "forks": 13,
+    "watchers": 0,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5844,
+  "rank_in_category": 18,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:41:24.768245Z",
+  "last_refreshed_at": "2026-12-12T07:41:24.768250Z",
+  "consecutive_refresh_failures": 0
+}

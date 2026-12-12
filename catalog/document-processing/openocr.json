@@ -1,0 +1,58 @@
+{
+  "slug": "openocr",
+  "name": "OpenOCR",
+  "tagline": "OpenOCR: An Open-Source Toolkit for General-OCR Research and Applications, integrates a unified training and evaluation benchmark, commercial-grade OCR and Document Parsing systems, and faithful repro",
+  "category": "document-processing",
+  "tags": [
+    "chineseocr",
+    "document-analysis",
+    "document-parsing",
+    "document-processing",
+    "ocr",
+    "ocr-pytorch",
+    "scene-text-detection",
+    "scene-text-recognition"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Topdu",
+    "url": "https://github.com/Topdu"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Topdu/OpenOCR",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 1508,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-01T12:34:46Z",
+    "first_commit_at": "2024-05-31T14:47:47Z",
+    "forks": 150,
+    "watchers": 20,
+    "open_issues": 108,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6525,
+  "rank_in_category": 22,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:20.214996Z",
+  "last_refreshed_at": "2026-12-12T07:16:20.215000Z",
+  "consecutive_refresh_failures": 0
+}

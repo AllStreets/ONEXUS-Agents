@@ -1,0 +1,57 @@
+{
+  "slug": "quorum-consensus-broker",
+  "name": "quorum-consensus-broker",
+  "tagline": "An AI agent that settles group decisions without a group chat - it negotiates privately with each person on their own channel (email + Telegram) behind one caspian-sdk handler.",
+  "category": "email-scheduling",
+  "tags": [
+    "ai-agent",
+    "caspian-sdk",
+    "email-agent",
+    "hackathon",
+    "multi-channel",
+    "python",
+    "telegram-bot"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "AryanMashalkar",
+    "url": "https://github.com/AryanMashalkar"
+  },
+  "source": {
+    "primary": "github",
+    "github": "AryanMashalkar/quorum-consensus-broker",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-01T05:45:23Z",
+    "first_commit_at": "2026-08-01T05:31:29Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2709,
+  "rank_in_category": 126,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:19:00.039009Z",
+  "last_refreshed_at": "2026-12-12T07:19:00.039013Z",
+  "consecutive_refresh_failures": 0
+}

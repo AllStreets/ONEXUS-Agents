@@ -1,0 +1,62 @@
+{
+  "slug": "agent-architecture",
+  "name": "Agent-Architecture",
+  "tagline": "Visual multi-agent system designer for Claude Code. 60 agents, 62 presets, Five Minds Protocol, HITL gates, cost modelling and Live    Simulation - see the team run before you spend a token. Installab",
+  "category": "devops-sre",
+  "tags": [
+    "agent-orchestration",
+    "ai-agents",
+    "anthropic",
+    "claude-code",
+    "five-minds",
+    "hitl",
+    "multi-agent",
+    "no-build",
+    "single-file",
+    "visual-designer"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "TheJacksonCode",
+    "url": "https://github.com/TheJacksonCode"
+  },
+  "source": {
+    "primary": "github",
+    "github": "TheJacksonCode/Agent-Architecture",
+    "huggingface": null,
+    "homepage": "https://thejacksoncode.github.io/Agent-Architecture/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 116,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-24T05:52:58Z",
+    "first_commit_at": "2026-04-07T12:07:13Z",
+    "forks": 13,
+    "watchers": 3,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3783,
+  "rank_in_category": 141,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:24:25.761495Z",
+  "last_refreshed_at": "2026-12-12T07:24:25.761499Z",
+  "consecutive_refresh_failures": 0
+}

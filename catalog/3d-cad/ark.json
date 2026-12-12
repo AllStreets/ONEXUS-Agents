@@ -1,0 +1,62 @@
+{
+  "slug": "ark",
+  "name": "Ark",
+  "tagline": "Open-source parametric CAD for humans and AI agents, for Windows and Linux. C++ / Open CASCADE. Windows Studio; Linux headless CLI/MCP.",
+  "category": "3d-cad",
+  "tags": [
+    "3d-modeling",
+    "agentic",
+    "agentic-cad",
+    "agentic-manufacturing",
+    "agentic-tools",
+    "ai-agents",
+    "ai-cad",
+    "cad",
+    "cad-ai",
+    "cad-automation"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "CenturyMesh",
+    "url": "https://github.com/CenturyMesh"
+  },
+  "source": {
+    "primary": "github",
+    "github": "CenturyMesh/Ark",
+    "huggingface": null,
+    "homepage": "https://github.com/CenturyMesh/Ark/releases"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 2,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T00:49:26Z",
+    "first_commit_at": "2026-09-22T17:26:12Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4802,
+  "rank_in_category": 48,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:47.922365Z",
+  "last_refreshed_at": "2026-12-12T08:00:47.922370Z",
+  "consecutive_refresh_failures": 0
+}

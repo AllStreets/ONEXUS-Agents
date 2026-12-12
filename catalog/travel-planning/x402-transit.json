@@ -1,0 +1,60 @@
+{
+  "slug": "x402-transit",
+  "name": "x402-transit",
+  "tagline": "Pay-per-query transit trip planner and live delay API over x402: plans ($0.002) and delay snapshots ($0.001) from a public GTFS and GTFS-Realtime feed (MBTA by default), paid in USDC on Base or Solana",
+  "category": "travel-planning",
+  "tags": [
+    "agentic-commerce",
+    "ai-agents",
+    "base",
+    "claude-code-plugin",
+    "express",
+    "gtfs",
+    "gtfs-realtime",
+    "http-402",
+    "mbta",
+    "micropayments"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "nirholas",
+    "url": "https://github.com/nirholas"
+  },
+  "source": {
+    "primary": "github",
+    "github": "nirholas/x402-transit",
+    "huggingface": null,
+    "homepage": "https://nirholas.github.io/x402-transit/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 8,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T23:15:19Z",
+    "first_commit_at": "2026-08-07T03:51:55Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4497,
+  "rank_in_category": 56,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:40:44.463344Z",
+  "last_refreshed_at": "2026-12-12T07:40:44.463347Z",
+  "consecutive_refresh_failures": 0
+}

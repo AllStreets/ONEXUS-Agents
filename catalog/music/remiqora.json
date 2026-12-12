@@ -1,0 +1,60 @@
+{
+  "slug": "remiqora",
+  "name": "remiqora",
+  "tagline": "Free, open-source local AI music studio: ACE-Step 1.5 and YuE2-3B text-to-music, stem separation, an AI arranger that adds parts to your track, a multitrack DAW, MIDI transcription and LoRA training.",
+  "category": "music",
+  "tags": [
+    "ace-step",
+    "ai-arranger",
+    "ai-music",
+    "apple-silicon",
+    "daw",
+    "demucs",
+    "generative-ai",
+    "local-ai",
+    "lora",
+    "macos"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "inikolax",
+    "url": "https://github.com/inikolax"
+  },
+  "source": {
+    "primary": "github",
+    "github": "inikolax/remiqora",
+    "huggingface": null,
+    "homepage": "https://remiqora.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 268,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T06:03:14Z",
+    "first_commit_at": "2026-09-17T13:09:15Z",
+    "forks": 36,
+    "watchers": 7,
+    "open_issues": 10,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4996,
+  "rank_in_category": 40,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:10.577674Z",
+  "last_refreshed_at": "2026-12-12T07:53:10.577678Z",
+  "consecutive_refresh_failures": 0
+}

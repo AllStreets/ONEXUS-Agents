@@ -1,0 +1,59 @@
+{
+  "slug": "cjkfold",
+  "name": "cjkfold",
+  "tagline": "Fold look-alike CJK glyphs (Kangxi radicals, CJK radical supplements) so text extracted from PDFs matches again.",
+  "category": "pdf-forms",
+  "tags": [
+    "chinese",
+    "cjk",
+    "nfkc",
+    "nlp",
+    "pdf-extraction",
+    "rag",
+    "retrieval",
+    "text-normalization",
+    "unicode"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "cdcailf",
+    "url": "https://github.com/cdcailf"
+  },
+  "source": {
+    "primary": "github",
+    "github": "cdcailf/cjkfold",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 200,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-15T04:04:53Z",
+    "first_commit_at": "2026-10-13T02:16:26Z",
+    "forks": 9,
+    "watchers": 9,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4624,
+  "rank_in_category": 69,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:07.907770Z",
+  "last_refreshed_at": "2026-12-12T07:58:07.907775Z",
+  "consecutive_refresh_failures": 0
+}

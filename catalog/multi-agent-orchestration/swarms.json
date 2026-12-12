@@ -1,0 +1,62 @@
+{
+  "slug": "swarms",
+  "name": "swarms",
+  "tagline": "The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agentic-ai",
+    "agentic-workflow",
+    "agents",
+    "ai",
+    "artificial-intelligence",
+    "chatgpt",
+    "claude-code",
+    "gpt4all",
+    "huggingface",
+    "langchain"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "kyegomez",
+    "url": "https://github.com/kyegomez"
+  },
+  "source": {
+    "primary": "github",
+    "github": "kyegomez/swarms",
+    "huggingface": null,
+    "homepage": "https://docs.swarms.world/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 7442,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T06:25:01Z",
+    "first_commit_at": "2023-07-06T01:14:46Z",
+    "forks": 1091,
+    "watchers": 64,
+    "open_issues": 647,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4833,
+  "rank_in_category": 61,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:35:15.725810Z",
+  "last_refreshed_at": "2026-12-12T07:35:15.725815Z",
+  "consecutive_refresh_failures": 0
+}

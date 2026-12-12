@@ -1,0 +1,60 @@
+{
+  "slug": "versus-incident",
+  "name": "versus-incident",
+  "tagline": "The self-hosted AI SRE agent. You don't have to monitor your systems alone. Versus Incident will keep track of your services, applications, and systems, detect new or unexpected problems, and provide ",
+  "category": "devops-sre",
+  "tags": [
+    "ai",
+    "ai-agent",
+    "ai-tools",
+    "alert",
+    "aws",
+    "devops",
+    "devops-agent",
+    "golang",
+    "helm",
+    "kubernetes"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "VersusControl",
+    "url": "https://github.com/VersusControl"
+  },
+  "source": {
+    "primary": "github",
+    "github": "VersusControl/versus-incident",
+    "huggingface": null,
+    "homepage": "https://versusincident.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 980,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T14:34:40Z",
+    "first_commit_at": "2025-02-04T15:21:06Z",
+    "forks": 180,
+    "watchers": 9,
+    "open_issues": 29,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5613,
+  "rank_in_category": 38,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:43.834890Z",
+  "last_refreshed_at": "2026-12-12T07:21:43.834894Z",
+  "consecutive_refresh_failures": 0
+}

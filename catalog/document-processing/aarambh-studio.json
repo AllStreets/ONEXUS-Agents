@@ -1,0 +1,60 @@
+{
+  "slug": "aarambh-studio",
+  "name": "aarambh-studio",
+  "tagline": "🦀 Decoder-only LLM built from scratch in pure Rust using Candle — no Python, no PyTorch. Gated DeltaNet + sparse attention, fine-grained MoE, native video/document understanding, long-horizon tool age",
+  "category": "document-processing",
+  "tags": [
+    "ai-agents",
+    "candle",
+    "decoder-only",
+    "deep-learning",
+    "dora",
+    "from-scratch",
+    "gguf",
+    "grpo",
+    "large-language-model",
+    "llm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "AarambhDevHub",
+    "url": "https://github.com/AarambhDevHub"
+  },
+  "source": {
+    "primary": "github",
+    "github": "AarambhDevHub/aarambh-studio",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 115,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-21T09:28:12Z",
+    "first_commit_at": "2026-06-24T08:51:01Z",
+    "forks": 37,
+    "watchers": 2,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4152,
+  "rank_in_category": 103,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:39.344308Z",
+  "last_refreshed_at": "2026-12-12T07:17:39.344312Z",
+  "consecutive_refresh_failures": 0
+}

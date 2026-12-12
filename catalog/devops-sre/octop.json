@@ -1,0 +1,57 @@
+{
+  "slug": "octop",
+  "name": "Octop",
+  "tagline": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+  "category": "devops-sre",
+  "tags": [
+    "agent",
+    "agentic-ai",
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "local-first",
+    "long-term-memory"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "TencentCloud",
+    "url": "https://github.com/TencentCloud"
+  },
+  "source": {
+    "primary": "github",
+    "github": "TencentCloud/Octop",
+    "huggingface": null,
+    "homepage": "https://octop.cloud/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 13357,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T09:01:43Z",
+    "first_commit_at": "2026-07-09T14:32:36Z",
+    "forks": 1894,
+    "watchers": 82,
+    "open_issues": 694,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6126,
+  "rank_in_category": 21,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:24:18.249930Z",
+  "last_refreshed_at": "2026-12-12T07:24:18.249934Z",
+  "consecutive_refresh_failures": 0
+}

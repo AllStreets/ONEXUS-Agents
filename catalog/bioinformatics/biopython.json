@@ -1,0 +1,59 @@
+{
+  "slug": "biopython",
+  "name": "biopython",
+  "tagline": "Official git repository for Biopython (originally converted from CVS)",
+  "category": "bioinformatics",
+  "tags": [
+    "bioinformatics",
+    "biopython",
+    "dna",
+    "genomics",
+    "phylogenetics",
+    "protein",
+    "protein-structure",
+    "python",
+    "sequence-alignment"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "biopython",
+    "url": "https://github.com/biopython"
+  },
+  "source": {
+    "primary": "github",
+    "github": "biopython/biopython",
+    "huggingface": null,
+    "homepage": "http://biopython.org/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 5296,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T21:57:06Z",
+    "first_commit_at": "1999-12-08T00:11:02Z",
+    "forks": 2010,
+    "watchers": 165,
+    "open_issues": 639,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6427,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:06.642136Z",
+  "last_refreshed_at": "2026-12-12T07:27:06.642140Z",
+  "consecutive_refresh_failures": 0
+}

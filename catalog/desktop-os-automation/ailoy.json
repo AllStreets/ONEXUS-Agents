@@ -1,0 +1,60 @@
+{
+  "slug": "ailoy",
+  "name": "ailoy",
+  "tagline": "The open-source agent SDK that gives every agent its own VM. Each VM is a microVM sandbox where the agent installs software, runs code and uses the GPU. Python, Node.js and Rust.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agent",
+    "agent-builder",
+    "agentic-ai",
+    "ai-agents",
+    "computer-use-agent",
+    "gpu",
+    "gpu-acceleration",
+    "gpu-passthrough",
+    "javascript",
+    "llm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "brekkylab",
+    "url": "https://github.com/brekkylab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "brekkylab/ailoy",
+    "huggingface": null,
+    "homepage": "https://ailoy.co/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 306,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T06:55:00Z",
+    "first_commit_at": "2025-05-12T10:22:42Z",
+    "forks": 28,
+    "watchers": 6,
+    "open_issues": 34,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3898,
+  "rank_in_category": 63,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:48.005999Z",
+  "last_refreshed_at": "2026-12-12T07:13:48.006004Z",
+  "consecutive_refresh_failures": 0
+}

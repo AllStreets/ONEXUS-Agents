@@ -1,0 +1,60 @@
+{
+  "slug": "galaxy",
+  "name": "galaxy",
+  "tagline": "Data intensive science for everyone.",
+  "category": "bioinformatics",
+  "tags": [
+    "bioinformatics",
+    "dna",
+    "genomics",
+    "hacktoberfest",
+    "ngs",
+    "pipeline",
+    "science",
+    "sequencing",
+    "usegalaxy",
+    "workflow"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "galaxyproject",
+    "url": "https://github.com/galaxyproject"
+  },
+  "source": {
+    "primary": "github",
+    "github": "galaxyproject/galaxy",
+    "huggingface": null,
+    "homepage": "https://galaxyproject.org/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 1918,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T18:59:44Z",
+    "first_commit_at": "2006-11-15T16:28:21Z",
+    "forks": 1195,
+    "watchers": 61,
+    "open_issues": 2805,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.616,
+  "rank_in_category": 8,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:16.878176Z",
+  "last_refreshed_at": "2026-12-12T07:27:16.878185Z",
+  "consecutive_refresh_failures": 0
+}

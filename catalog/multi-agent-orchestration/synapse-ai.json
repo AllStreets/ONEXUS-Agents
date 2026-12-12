@@ -1,0 +1,62 @@
+{
+  "slug": "synapse-ai",
+  "name": "synapse-ai",
+  "tagline": "SynapseOrch: AI workflows that follow the plan. Describe a job, approve the steps, run them on any model, local or cloud. MCP server included. Open source (AGPL-3.0).",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "ai-agents",
+    "custom-agents",
+    "custom-tools",
+    "directed-acyclic-graph",
+    "human-in-the-loop",
+    "llm-agent",
+    "mcp-client",
+    "mcp-server",
+    "mcp-servers",
+    "mcp-tools"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "synapseorch-ai",
+    "url": "https://github.com/synapseorch-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "synapseorch-ai/synapse-ai",
+    "huggingface": null,
+    "homepage": "https://synapseorch.com/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 344,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T08:33:07Z",
+    "first_commit_at": "2026-04-01T05:19:32Z",
+    "forks": 63,
+    "watchers": 1,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4326,
+  "rank_in_category": 139,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:47.239940Z",
+  "last_refreshed_at": "2026-12-12T07:34:47.239945Z",
+  "consecutive_refresh_failures": 0
+}

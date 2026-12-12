@@ -1,0 +1,60 @@
+{
+  "slug": "dyz-gongwen-skills",
+  "name": "dyz-gongwen-skills",
+  "tagline": "公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 22 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Claude Code / Codex / Cursor 等 7 种 Agent、网页",
+  "category": "content-writing",
+  "tags": [
+    "agent-skills",
+    "ai-writing",
+    "air-gapped",
+    "chinese-official-document",
+    "chinese-writing",
+    "claude-code-skill",
+    "claude-skills",
+    "codex",
+    "cursor",
+    "deepseek"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "duyunzhoudyz",
+    "url": "https://github.com/duyunzhoudyz"
+  },
+  "source": {
+    "primary": "github",
+    "github": "duyunzhoudyz/dyz-gongwen-skills",
+    "huggingface": null,
+    "homepage": "https://duyunzhoudyz.github.io/dyz-gongwen-skills/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 1052,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-03T12:01:01Z",
+    "first_commit_at": "2026-10-15T19:34:19Z",
+    "forks": 56,
+    "watchers": 22,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4712,
+  "rank_in_category": 21,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:18:19.644013Z",
+  "last_refreshed_at": "2026-12-12T07:18:19.644018Z",
+  "consecutive_refresh_failures": 0
+}

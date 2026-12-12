@@ -1,0 +1,60 @@
+{
+  "slug": "dataflow",
+  "name": "DataFlow",
+  "tagline": "[SIGMOD'27] Easy Data Preparation with latest LLMs-based Operators and Pipelines.",
+  "category": "data-engineering",
+  "tags": [
+    "data",
+    "data-agent",
+    "data-cleaning",
+    "data-pipelines",
+    "data-processing",
+    "data-science",
+    "data-synthesis",
+    "gradio-interface",
+    "llms",
+    "operators"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "OpenDCAI",
+    "url": "https://github.com/OpenDCAI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "OpenDCAI/DataFlow",
+    "huggingface": null,
+    "homepage": "https://opendcai.github.io/DataFlow-Doc/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 8708,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T13:41:47Z",
+    "first_commit_at": "2024-10-13T14:45:45Z",
+    "forks": 1213,
+    "watchers": 585,
+    "open_issues": 19,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.7216,
+  "rank_in_category": 24,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:08:54.645611Z",
+  "last_refreshed_at": "2026-12-12T07:08:54.645616Z",
+  "consecutive_refresh_failures": 0
+}

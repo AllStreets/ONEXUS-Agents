@@ -1,0 +1,53 @@
+{
+  "slug": "aks-azuredevops-agent",
+  "name": "aks-azuredevops-agent",
+  "tagline": "Self-hosted Azure DevOps Agent on Azure Kubernetes",
+  "category": "devops-sre",
+  "tags": [
+    "azure",
+    "devops",
+    "kubernetes"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "gambtho",
+    "url": "https://github.com/gambtho"
+  },
+  "source": {
+    "primary": "github",
+    "github": "gambtho/aks-azuredevops-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unlicense",
+  "metrics": {
+    "stars": 26,
+    "downloads_30d": null,
+    "last_commit_at": "2021-10-25T23:11:59Z",
+    "first_commit_at": "2019-08-02T03:40:56Z",
+    "forks": 11,
+    "watchers": 5,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2501,
+  "rank_in_category": 224,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:23.290444Z",
+  "last_refreshed_at": "2026-12-12T07:22:23.290448Z",
+  "consecutive_refresh_failures": 0
+}

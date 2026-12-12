@@ -1,0 +1,60 @@
+{
+  "slug": "fastp",
+  "name": "fastp",
+  "tagline": "An ultra-fast all-in-one FASTQ preprocessor (QC/adapters/trimming/filtering/splitting/merging...)",
+  "category": "bioinformatics",
+  "tags": [
+    "adapter",
+    "bioinformatics",
+    "duplication",
+    "fastq",
+    "filter",
+    "filtering",
+    "illumina",
+    "merging",
+    "ngs",
+    "overlap"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "OpenGene",
+    "url": "https://github.com/OpenGene"
+  },
+  "source": {
+    "primary": "github",
+    "github": "OpenGene/fastp",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2472,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-07T00:51:28Z",
+    "first_commit_at": "2017-10-31T04:36:58Z",
+    "forks": 393,
+    "watchers": 47,
+    "open_issues": 423,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5303,
+  "rank_in_category": 20,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:12.055072Z",
+  "last_refreshed_at": "2026-12-12T07:27:12.055076Z",
+  "consecutive_refresh_failures": 0
+}

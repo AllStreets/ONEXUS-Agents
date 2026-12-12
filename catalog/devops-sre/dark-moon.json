@@ -1,0 +1,62 @@
+{
+  "slug": "dark-moon",
+  "name": "Dark-Moon",
+  "tagline": "Open-source autonomous AI penetration testing. 50 specialist agents across web, API, cloud, Active Directory, Kubernetes, CI/CD and AI/LLM (OWASP LLM Top 10), with an evidence-checked attack-path grap",
+  "category": "devops-sre",
+  "tags": [
+    "active-directory",
+    "ai-penetration-testing",
+    "ai-red-team",
+    "ai-red-teaming",
+    "ai-security",
+    "ai-security-tool",
+    "autonomous-ai",
+    "cloud-security",
+    "kubernetes",
+    "llm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "ASCIT31",
+    "url": "https://github.com/ASCIT31"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ASCIT31/Dark-Moon",
+    "huggingface": null,
+    "homepage": "https://dark-moon.org/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 1510,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T14:47:32Z",
+    "first_commit_at": "2025-10-29T21:15:53Z",
+    "forks": 296,
+    "watchers": 16,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6392,
+  "rank_in_category": 10,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:23:47.470280Z",
+  "last_refreshed_at": "2026-12-12T07:23:47.470284Z",
+  "consecutive_refresh_failures": 0
+}

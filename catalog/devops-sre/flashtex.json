@@ -1,0 +1,57 @@
+{
+  "slug": "flashtex",
+  "name": "flashtex",
+  "tagline": "Blazing ⚡️ fast (La)TeX compiler + IDE written in Rust (HackCMU 2026 Winner)",
+  "category": "devops-sre",
+  "tags": [
+    "cmu",
+    "compiler",
+    "ide",
+    "latex",
+    "rust",
+    "swift",
+    "tex"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "flash-tex",
+    "url": "https://github.com/flash-tex"
+  },
+  "source": {
+    "primary": "github",
+    "github": "flash-tex/flashtex",
+    "huggingface": null,
+    "homepage": "https://flash-tex.github.io/flashtex/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 93,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T01:09:30Z",
+    "first_commit_at": "2026-09-12T01:40:08Z",
+    "forks": 3,
+    "watchers": 0,
+    "open_issues": 371,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4391,
+  "rank_in_category": 99,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:23:50.234952Z",
+  "last_refreshed_at": "2026-12-12T07:23:50.234957Z",
+  "consecutive_refresh_failures": 0
+}

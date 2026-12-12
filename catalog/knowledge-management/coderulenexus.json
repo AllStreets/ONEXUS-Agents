@@ -1,0 +1,49 @@
+{
+  "slug": "coderulenexus",
+  "name": "CodeRuleNexus",
+  "tagline": "这个项目最终形成了两个不同的知识系统，并用一个统一入口把它们连接起来：  1. 文档 RAG：处理制度、规范、说明和业务资料。 2. Code Wiki：处理项目源码、配置、符号、调用和架构事实。 3. Knowledge Agent：根据用户问题和当前权限，决定先查哪一类知识、是否换查询继续找、什么时候回答或拒答。  此外还完成了用户注册登录、工作空间、成员角色、邀请、离职数据交接、文档生命周期",
+  "category": "knowledge-management",
+  "tags": [],
+  "author": {
+    "type": "user",
+    "handle": "FindMyWay2Ting",
+    "url": "https://github.com/FindMyWay2Ting"
+  },
+  "source": {
+    "primary": "github",
+    "github": "FindMyWay2Ting/CodeRuleNexus",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 56,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-05T13:06:38Z",
+    "first_commit_at": "2026-08-28T14:12:47Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3747,
+  "rank_in_category": 205,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:57:00.431845Z",
+  "last_refreshed_at": "2026-12-12T07:57:00.431853Z",
+  "consecutive_refresh_failures": 0
+}

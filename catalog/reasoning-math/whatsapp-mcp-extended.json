@@ -1,0 +1,62 @@
+{
+  "slug": "whatsapp-mcp-extended",
+  "name": "whatsapp-mcp-extended",
+  "tagline": "Actively maintained WhatsApp MCP — 26 tools, webhooks, anti-ban, Docker, self-healing. Drop-in for abandoned lharries/whatsapp-mcp.",
+  "category": "reasoning-math",
+  "tags": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "automation",
+    "claude",
+    "docker",
+    "fastmcp",
+    "mcp",
+    "model-context-protocol",
+    "webhook"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "FelixIsaac",
+    "url": "https://github.com/FelixIsaac"
+  },
+  "source": {
+    "primary": "github",
+    "github": "FelixIsaac/whatsapp-mcp-extended",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 46,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T16:16:42Z",
+    "first_commit_at": "2025-03-30T00:30:44Z",
+    "forks": 33,
+    "watchers": 1,
+    "open_issues": 13,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4033,
+  "rank_in_category": 26,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:07.701501Z",
+  "last_refreshed_at": "2026-12-12T07:34:07.701506Z",
+  "consecutive_refresh_failures": 0
+}

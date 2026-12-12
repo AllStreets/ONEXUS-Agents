@@ -1,0 +1,62 @@
+{
+  "slug": "playwright-ai-agent-pom-mcp-server",
+  "name": "Playwright-AI-Agent-POM-MCP-Server",
+  "tagline": "Playwright AI Agent POM MCP ServerPlaywright AI Agent using Page Object Model (POM) architecture with MCP Server integration for automated web and mobile  testing",
+  "category": "browser-automation",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "api",
+    "automation",
+    "automation-framework",
+    "automation-testing",
+    "chatbot",
+    "chatmodes",
+    "devsecops",
+    "llm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "padmarajnidagundi",
+    "url": "https://github.com/padmarajnidagundi"
+  },
+  "source": {
+    "primary": "github",
+    "github": "padmarajnidagundi/Playwright-AI-Agent-POM-MCP-Server",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 40,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T17:54:31Z",
+    "first_commit_at": "2025-11-28T09:05:19Z",
+    "forks": 18,
+    "watchers": 0,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4243,
+  "rank_in_category": 68,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:36.289039Z",
+  "last_refreshed_at": "2026-12-12T07:13:36.289044Z",
+  "consecutive_refresh_failures": 0
+}

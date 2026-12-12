@@ -1,0 +1,63 @@
+{
+  "slug": "open-multi-agent",
+  "name": "open-multi-agent",
+  "tagline": "Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-framework",
+    "agent-orchestration",
+    "agentic-ai",
+    "ai-agents",
+    "ai-governance",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "deepseek",
+    "gemini"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "open-multi-agent",
+    "url": "https://github.com/open-multi-agent"
+  },
+  "source": {
+    "primary": "github",
+    "github": "open-multi-agent/open-multi-agent",
+    "huggingface": null,
+    "homepage": "https://open-multi-agent.com/go/repo"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 7107,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T01:39:13Z",
+    "first_commit_at": "2026-03-31T20:33:15Z",
+    "forks": 2443,
+    "watchers": 57,
+    "open_issues": 7,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5048,
+  "rank_in_category": 37,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:34.277398Z",
+  "last_refreshed_at": "2026-12-12T07:34:34.277402Z",
+  "consecutive_refresh_failures": 0
+}

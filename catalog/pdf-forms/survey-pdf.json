@@ -1,0 +1,60 @@
+{
+  "slug": "survey-pdf",
+  "name": "survey-pdf",
+  "tagline": "JavaScript library to generate editable and read-only PDF forms from SurveyJS JSON definitions and collected responses.",
+  "category": "pdf-forms",
+  "tags": [
+    "angular",
+    "fillable-pdf",
+    "form-generator",
+    "form-to-pdf",
+    "forms",
+    "javascript",
+    "json-forms",
+    "nodejs",
+    "pdf",
+    "pdf-forms"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "surveyjs",
+    "url": "https://github.com/surveyjs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "surveyjs/survey-pdf",
+    "huggingface": null,
+    "homepage": "https://surveyjs.io/pdf-generator"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 91,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T13:01:05Z",
+    "first_commit_at": "2019-04-08T11:33:20Z",
+    "forks": 40,
+    "watchers": 4,
+    "open_issues": 13,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6027,
+  "rank_in_category": 28,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:16.184156Z",
+  "last_refreshed_at": "2026-12-12T07:58:16.184160Z",
+  "consecutive_refresh_failures": 0
+}

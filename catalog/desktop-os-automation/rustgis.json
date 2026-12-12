@@ -1,0 +1,55 @@
+{
+  "slug": "rustgis",
+  "name": "RustGIS",
+  "tagline": "A fast, free and open-source GIS in pure Rust.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "geospatial",
+    "gis",
+    "remote-sensing",
+    "rust",
+    "rust-lang"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "opengeos",
+    "url": "https://github.com/opengeos"
+  },
+  "source": {
+    "primary": "github",
+    "github": "opengeos/RustGIS",
+    "huggingface": null,
+    "homepage": "https://rustgis.app/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 3311,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:03:01Z",
+    "first_commit_at": "2026-10-10T18:45:41Z",
+    "forks": 498,
+    "watchers": 28,
+    "open_issues": 243,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4196,
+  "rank_in_category": 44,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:34.684634Z",
+  "last_refreshed_at": "2026-12-12T07:14:34.684638Z",
+  "consecutive_refresh_failures": 0
+}

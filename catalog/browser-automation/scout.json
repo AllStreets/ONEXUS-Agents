@@ -1,0 +1,57 @@
+{
+  "slug": "scout",
+  "name": "scout",
+  "tagline": "Scout: the open-source browser agent, by Outcrawl. Mirrored automatically from Outcrawl's own repository.",
+  "category": "browser-automation",
+  "tags": [
+    "ai-agent",
+    "browser-agent",
+    "browser-automation",
+    "cdp",
+    "llm",
+    "typescript",
+    "web-automation"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "outcrawlai",
+    "url": "https://github.com/outcrawlai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "outcrawlai/scout",
+    "huggingface": null,
+    "homepage": "https://outcrawl.ai/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 668,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-03T01:07:27Z",
+    "first_commit_at": "2026-10-13T09:18:55Z",
+    "forks": 11,
+    "watchers": 5,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3353,
+  "rank_in_category": 121,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:10:56.767232Z",
+  "last_refreshed_at": "2026-12-12T07:10:56.767237Z",
+  "consecutive_refresh_failures": 0
+}

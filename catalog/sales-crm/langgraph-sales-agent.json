@@ -1,0 +1,59 @@
+{
+  "slug": "langgraph-sales-agent",
+  "name": "langgraph-sales-agent",
+  "tagline": "Multi-tenant LangGraph runtime that isolates each business's agent, catalog, tools and LLM across Telegram, Instagram, WhatsApp and web.",
+  "category": "sales-crm",
+  "tags": [
+    "langchain",
+    "langgraph",
+    "langgraph-agents",
+    "langgraph-template",
+    "sales-agent",
+    "sales-automation",
+    "starter-kit"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "yerdaulet-damir",
+    "url": "https://github.com/yerdaulet-damir"
+  },
+  "source": {
+    "primary": "github",
+    "github": "yerdaulet-damir/langgraph-sales-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 51,
+    "downloads_30d": null,
+    "last_commit_at": "2026-03-02T21:01:01Z",
+    "first_commit_at": "2026-02-17T22:14:40Z",
+    "forks": 6,
+    "watchers": 1,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3954,
+  "rank_in_category": 85,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:42:00.612921Z",
+  "last_refreshed_at": "2026-12-12T07:42:00.612924Z",
+  "consecutive_refresh_failures": 0
+}

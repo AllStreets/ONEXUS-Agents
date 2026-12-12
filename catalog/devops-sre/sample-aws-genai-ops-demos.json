@@ -1,0 +1,58 @@
+{
+  "slug": "sample-aws-genai-ops-demos",
+  "name": "sample-aws-genai-ops-demos",
+  "tagline": "Deployable code samples demonstrating how generative AI transforms cloud operations. Deploy as-is with one click, or adapt to your specific environment with minimal customization effort.",
+  "category": "devops-sre",
+  "tags": [
+    "agentcore",
+    "amazon-bedrock",
+    "aws",
+    "cloudops-automation",
+    "cloudops-engineer",
+    "devops-agent",
+    "durable-functions",
+    "genai-usecase"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "aws-samples",
+    "url": "https://github.com/aws-samples"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aws-samples/sample-aws-genai-ops-demos",
+    "huggingface": null,
+    "homepage": "https://aws-samples.github.io/sample-aws-genai-ops-demos/"
+  },
+  "license": "MIT-0",
+  "metrics": {
+    "stars": 68,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T16:16:56Z",
+    "first_commit_at": "2025-12-10T15:57:01Z",
+    "forks": 34,
+    "watchers": 2,
+    "open_issues": 26,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4736,
+  "rank_in_category": 79,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:45.477783Z",
+  "last_refreshed_at": "2026-12-12T07:21:45.477786Z",
+  "consecutive_refresh_failures": 0
+}

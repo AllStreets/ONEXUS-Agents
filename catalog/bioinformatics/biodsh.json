@@ -1,0 +1,59 @@
+{
+  "slug": "biodsh",
+  "name": "BioDSH",
+  "tagline": "The bioinformatics agent desktop for clinicians and wet-lab scientists — built on DeepSeek Harness. One-click installers, a skill store, offline mode.",
+  "category": "bioinformatics",
+  "tags": [
+    "ai-agent",
+    "bioinformatics",
+    "deepseek",
+    "deepseek-harness",
+    "desktop-app",
+    "dsh-plugin",
+    "llm-agent",
+    "single-cell",
+    "tauri"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "sagirimo",
+    "url": "https://github.com/sagirimo"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sagirimo/BioDSH",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 70,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-18T06:37:35Z",
+    "first_commit_at": "2026-08-31T04:21:07Z",
+    "forks": 3,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3733,
+  "rank_in_category": 29,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:26.105811Z",
+  "last_refreshed_at": "2026-12-12T07:27:26.105815Z",
+  "consecutive_refresh_failures": 0
+}

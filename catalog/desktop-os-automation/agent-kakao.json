@@ -1,0 +1,58 @@
+{
+  "slug": "agent-kakao",
+  "name": "agent-kakao",
+  "tagline": "KakaoTalk for AI agents: read and send KakaoTalk messages through the Windows or macOS desktop app, as a CLI and MCP server with allowlisted rooms and send limits",
+  "category": "desktop-os-automation",
+  "tags": [
+    "ai-agents",
+    "cli",
+    "kakaotalk",
+    "macos",
+    "mcp",
+    "windows"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "seunggabi",
+    "url": "https://github.com/seunggabi"
+  },
+  "source": {
+    "primary": "github",
+    "github": "seunggabi/agent-kakao",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 32,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T00:54:10Z",
+    "first_commit_at": "2026-11-28T15:23:56Z",
+    "forks": 3,
+    "watchers": 1,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3649,
+  "rank_in_category": 85,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:27.006056Z",
+  "last_refreshed_at": "2026-12-12T07:17:27.006060Z",
+  "consecutive_refresh_failures": 0
+}

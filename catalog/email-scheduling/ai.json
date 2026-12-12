@@ -1,0 +1,62 @@
+{
+  "slug": "ai",
+  "name": "ai",
+  "tagline": "Official one-stop shop for AI Agents and developers building with Telnyx.",
+  "category": "email-scheduling",
+  "tags": [
+    "agent-cli",
+    "agentic-payments",
+    "ai-agent-skills",
+    "ai-call-assistant",
+    "ai-phone-agent",
+    "ai-receptionist",
+    "ai-text-to-speech",
+    "ai-voice-agent",
+    "ai-voice-assistant",
+    "ai-voice-generator"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "team-telnyx",
+    "url": "https://github.com/team-telnyx"
+  },
+  "source": {
+    "primary": "github",
+    "github": "team-telnyx/ai",
+    "huggingface": null,
+    "homepage": "https://telnyx.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 235,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T06:16:39Z",
+    "first_commit_at": "2026-02-06T12:02:17Z",
+    "forks": 22,
+    "watchers": 2,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6314,
+  "rank_in_category": 16,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:40.986250Z",
+  "last_refreshed_at": "2026-12-12T07:21:40.986254Z",
+  "consecutive_refresh_failures": 0
+}

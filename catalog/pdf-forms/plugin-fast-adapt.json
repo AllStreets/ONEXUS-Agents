@@ -1,0 +1,60 @@
+{
+  "slug": "plugin-fast-adapt",
+  "name": "plugin-fast-adapt",
+  "tagline": "Keep DSH plugins working across host upgrades: reads official upgrade guides directly, scans plugin code for breaking changes, smoke-tests in memory, scaffolds five plugin forms. Agent-native skill, z",
+  "category": "pdf-forms",
+  "tags": [
+    "agent-skills",
+    "ai-agent-skills",
+    "breaking-changes",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "nodejs"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "taxueseek",
+    "url": "https://github.com/taxueseek"
+  },
+  "source": {
+    "primary": "github",
+    "github": "taxueseek/plugin-fast-adapt",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 50,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-04T05:56:20Z",
+    "first_commit_at": "2026-10-24T14:33:43Z",
+    "forks": 3,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4784,
+  "rank_in_category": 63,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:24.731537Z",
+  "last_refreshed_at": "2026-12-12T07:58:24.731541Z",
+  "consecutive_refresh_failures": 0
+}

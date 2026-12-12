@@ -1,0 +1,49 @@
+{
+  "slug": "lean-beam",
+  "name": "lean-beam",
+  "tagline": "Claude/Codex skill and local workflow layer for efficient interaction with Lean 4 and Monte-Carlo Tree Search.",
+  "category": "reasoning-math",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "leanprover",
+    "url": "https://github.com/leanprover"
+  },
+  "source": {
+    "primary": "github",
+    "github": "leanprover/lean-beam",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 70,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T22:46:38Z",
+    "first_commit_at": "2026-03-13T06:26:42Z",
+    "forks": 11,
+    "watchers": 1,
+    "open_issues": 42,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3118,
+  "rank_in_category": 75,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:05.188913Z",
+  "last_refreshed_at": "2026-12-12T07:34:05.188917Z",
+  "consecutive_refresh_failures": 0
+}

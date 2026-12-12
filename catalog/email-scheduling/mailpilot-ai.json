@@ -1,0 +1,62 @@
+{
+  "slug": "mailpilot-ai",
+  "name": "mailpilot-ai",
+  "tagline": "Agentic AI email assistant for analyzing, prioritizing, summarizing, and responding to emails using OpenAI, Anthropic Claude, and Google Gemini with multi-model routing and fallback.",
+  "category": "email-scheduling",
+  "tags": [
+    "ai",
+    "anthropic",
+    "apikeys",
+    "automation",
+    "claude-code",
+    "css",
+    "email-agent",
+    "html",
+    "javascript",
+    "multi-model"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "OlehDatsyk",
+    "url": "https://github.com/OlehDatsyk"
+  },
+  "source": {
+    "primary": "github",
+    "github": "OlehDatsyk/mailpilot-ai",
+    "huggingface": null,
+    "homepage": "https://mailpilot-ai-xsk4.onrender.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-23T08:55:49Z",
+    "first_commit_at": "2026-08-16T12:38:19Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3062,
+  "rank_in_category": 100,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:18:58.808095Z",
+  "last_refreshed_at": "2026-12-12T07:18:58.808099Z",
+  "consecutive_refresh_failures": 0
+}

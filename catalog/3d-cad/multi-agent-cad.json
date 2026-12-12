@@ -1,0 +1,62 @@
+{
+  "slug": "multi-agent-cad",
+  "name": "Multi-Agent-CAD",
+  "tagline": "MAC (Multi-Agent CAD): A decoupled multi-agent framework for text-to-CAD generation via constrained test-time compute",
+  "category": "3d-cad",
+  "tags": [
+    "3d-modeling",
+    "3d-printing",
+    "agent-pipeline",
+    "aider",
+    "assembly",
+    "build123d",
+    "cad",
+    "generative-design",
+    "langgraph",
+    "llm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Pan-Chera",
+    "url": "https://github.com/Pan-Chera"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Pan-Chera/Multi-Agent-CAD",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1113,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-04T10:11:30Z",
+    "first_commit_at": "2026-07-30T17:19:26Z",
+    "forks": 106,
+    "watchers": 10,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6212,
+  "rank_in_category": 12,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:01:26.639874Z",
+  "last_refreshed_at": "2026-12-12T08:01:26.639878Z",
+  "consecutive_refresh_failures": 0
+}

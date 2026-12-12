@@ -1,0 +1,60 @@
+{
+  "slug": "surf",
+  "name": "surf",
+  "tagline": "Personal AI Notebooks. Organize files & webpages and generate notes from them. Open source, local & open data, open model choice (incl. local).",
+  "category": "knowledge-management",
+  "tags": [
+    "claude",
+    "deepseek",
+    "gemma",
+    "knowledge-base",
+    "knowledge-management",
+    "llm",
+    "local",
+    "local-llm",
+    "ollama",
+    "openai"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "deta",
+    "url": "https://github.com/deta"
+  },
+  "source": {
+    "primary": "github",
+    "github": "deta/surf",
+    "huggingface": null,
+    "homepage": "https://deta.surf/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 3672,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-24T17:05:49Z",
+    "first_commit_at": "2025-10-20T15:09:57Z",
+    "forks": 254,
+    "watchers": 13,
+    "open_issues": 37,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5359,
+  "rank_in_category": 108,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:56:54.076478Z",
+  "last_refreshed_at": "2026-12-12T07:56:54.076481Z",
+  "consecutive_refresh_failures": 0
+}

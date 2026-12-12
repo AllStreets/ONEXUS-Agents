@@ -1,0 +1,59 @@
+{
+  "slug": "agent-charm",
+  "name": "agent-charm",
+  "tagline": "A pocket ESP32-S3 AMOLED charm with a living character on it: hold to talk to your AI agent (Hermes or any OpenAI-compatible model), glance at what's waiting, hold to say yes.",
+  "category": "cooking",
+  "tags": [
+    "ai-agent",
+    "amoled",
+    "esp32",
+    "esp32-s3",
+    "hardware",
+    "hermes-agent",
+    "lvgl",
+    "openai-compatible",
+    "voice-assistant"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "garavitgabriel",
+    "url": "https://github.com/garavitgabriel"
+  },
+  "source": {
+    "primary": "github",
+    "github": "garavitgabriel/agent-charm",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 22,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-05T01:14:59Z",
+    "first_commit_at": "2026-10-03T18:29:33Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3867,
+  "rank_in_category": 44,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:28.966781Z",
+  "last_refreshed_at": "2026-12-12T07:52:28.966786Z",
+  "consecutive_refresh_failures": 0
+}

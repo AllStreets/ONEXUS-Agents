@@ -1,0 +1,61 @@
+{
+  "slug": "f1-spec-rag-agent",
+  "name": "F1_Spec_RAG_Agent",
+  "tagline": "Ask questions about the 2026 and 2027 FIA Formula 1 Technical Regulations with article and source citations.",
+  "category": "search-rag",
+  "tags": [
+    "ai-assistant",
+    "chromadb",
+    "engineering",
+    "formula1",
+    "gemini-api",
+    "langchain",
+    "python",
+    "rag",
+    "rag-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "vijaysai1102",
+    "url": "https://github.com/vijaysai1102"
+  },
+  "source": {
+    "primary": "github",
+    "github": "vijaysai1102/F1_Spec_RAG_Agent",
+    "huggingface": null,
+    "homepage": "https://f1-spec-rag-agent.streamlit.app/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T02:42:18Z",
+    "first_commit_at": "2026-04-23T06:48:16Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2328,
+  "rank_in_category": 156,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:08:26.468638Z",
+  "last_refreshed_at": "2026-12-12T07:08:26.468642Z",
+  "consecutive_refresh_failures": 0
+}

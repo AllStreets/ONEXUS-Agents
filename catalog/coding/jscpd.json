@@ -1,0 +1,62 @@
+{
+  "slug": "jscpd",
+  "name": "jscpd",
+  "tagline": "Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents.",
+  "category": "coding",
+  "tags": [
+    "ai",
+    "cli",
+    "clones-detection",
+    "code-duplication",
+    "code-quality",
+    "coding-agents",
+    "copy-paste",
+    "copy-paste-detection",
+    "cpd",
+    "developer-tools"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "kucherenko",
+    "url": "https://github.com/kucherenko"
+  },
+  "source": {
+    "primary": "github",
+    "github": "kucherenko/jscpd",
+    "huggingface": null,
+    "homepage": "https://jscpd.dev/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 6689,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T16:23:26Z",
+    "first_commit_at": "2013-05-29T06:19:20Z",
+    "forks": 284,
+    "watchers": 26,
+    "open_issues": 76,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4756,
+  "rank_in_category": 21,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:18:39.934600Z",
+  "last_refreshed_at": "2026-12-12T07:18:39.934606Z",
+  "consecutive_refresh_failures": 0
+}

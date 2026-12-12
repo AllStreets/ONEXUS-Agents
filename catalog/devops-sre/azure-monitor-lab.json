@@ -1,0 +1,51 @@
+{
+  "slug": "azure-monitor-lab",
+  "name": "azure-monitor-lab",
+  "tagline": "A hands-on Azure Monitor lab with 81 ready-to-run scenarios covering observability, Azure Copilot Observability Agent, Azure SRE Agent, GitHub Copilot CLI, troubleshooting, and incident response. Depl",
+  "category": "devops-sre",
+  "tags": [
+    "azure-monitor"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Azure-Samples",
+    "url": "https://github.com/Azure-Samples"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Azure-Samples/azure-monitor-lab",
+    "huggingface": null,
+    "homepage": "https://azure-samples.github.io/azure-monitor-lab/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 48,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T21:54:31Z",
+    "first_commit_at": "2026-06-23T22:50:34Z",
+    "forks": 24,
+    "watchers": 4,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4276,
+  "rank_in_category": 110,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:38.019984Z",
+  "last_refreshed_at": "2026-12-12T07:22:38.019988Z",
+  "consecutive_refresh_failures": 0
+}

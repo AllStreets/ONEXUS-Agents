@@ -1,0 +1,62 @@
+{
+  "slug": "zeroentry",
+  "name": "zeroentry",
+  "tagline": "Open source CRM that Claude fills in. Built for B2B teams that sell on LinkedIn. Runs on your own Cloudflare account. Preview, code coming soon.",
+  "category": "sales-crm",
+  "tags": [
+    "ai-crm",
+    "claude",
+    "claude-skills",
+    "cloudflare-d1",
+    "cloudflare-workers",
+    "crm",
+    "hubspot-alternative",
+    "lead-scoring",
+    "linkedin",
+    "mcp"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "aryzh",
+    "url": "https://github.com/aryzh"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aryzh/zeroentry",
+    "huggingface": null,
+    "homepage": "https://medium.com/@andrii.ryzhenko/we-replaced-pipedrive-with-our-own-crm-then-i-timed-both-fac7d963c2cd"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-21T23:22:04Z",
+    "first_commit_at": "2026-11-20T14:29:43Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4585,
+  "rank_in_category": 64,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:42:39.041030Z",
+  "last_refreshed_at": "2026-12-12T07:42:39.041035Z",
+  "consecutive_refresh_failures": 0
+}

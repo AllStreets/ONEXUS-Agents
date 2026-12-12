@@ -1,0 +1,63 @@
+{
+  "slug": "flight-hotel-mcp-a2a-agents",
+  "name": "flight-hotel-mcp-a2a-agents",
+  "tagline": "Flight & Hotel MCP Servers + A2A Agents",
+  "category": "travel-planning",
+  "tags": [
+    "a2a-protocol",
+    "docker",
+    "flight-mcp",
+    "google-adk",
+    "hotel-mcp",
+    "langgraph",
+    "litellm",
+    "mcp-server",
+    "mock-data",
+    "model-context-protocol"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "shashikanth-gs",
+    "url": "https://github.com/shashikanth-gs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "shashikanth-gs/flight-hotel-mcp-a2a-agents",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-06T17:32:41Z",
+    "first_commit_at": "2026-09-20T13:02:51Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 10,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4832,
+  "rank_in_category": 40,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:40:17.976341Z",
+  "last_refreshed_at": "2026-12-12T07:40:17.976346Z",
+  "consecutive_refresh_failures": 0
+}

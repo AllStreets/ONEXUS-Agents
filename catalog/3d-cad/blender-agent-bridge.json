@@ -1,0 +1,59 @@
+{
+  "slug": "blender-agent-bridge",
+  "name": "blender-agent-bridge",
+  "tagline": "Safe, scene-aware MCP bridge for Blender with reversible editing and visual evidence.",
+  "category": "3d-cad",
+  "tags": [
+    "3d",
+    "ai-agents",
+    "blender",
+    "blender-addon",
+    "mcp",
+    "model-context-protocol",
+    "python"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "CallMeJones",
+    "url": "https://github.com/CallMeJones"
+  },
+  "source": {
+    "primary": "github",
+    "github": "CallMeJones/blender-agent-bridge",
+    "huggingface": null,
+    "homepage": "https://callmejones.github.io/blender-agent-bridge/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 26,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-11T16:14:27Z",
+    "first_commit_at": "2026-06-12T21:30:08Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5125,
+  "rank_in_category": 40,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:01:36.453589Z",
+  "last_refreshed_at": "2026-12-12T08:01:36.453594Z",
+  "consecutive_refresh_failures": 0
+}

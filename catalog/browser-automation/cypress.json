@@ -1,0 +1,60 @@
+{
+  "slug": "cypress",
+  "name": "cypress",
+  "tagline": "Fast, easy and reliable testing for anything that runs in a browser.",
+  "category": "browser-automation",
+  "tags": [
+    "ai-testing",
+    "automated-testing",
+    "automation",
+    "browser-automation",
+    "component-testing",
+    "cypress",
+    "e2e",
+    "e2e-testing",
+    "end-to-end-testing",
+    "integration-testing"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "cypress-io",
+    "url": "https://github.com/cypress-io"
+  },
+  "source": {
+    "primary": "github",
+    "github": "cypress-io/cypress",
+    "huggingface": null,
+    "homepage": "https://cypress.io/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 51057,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T03:45:13Z",
+    "first_commit_at": "2015-03-04T00:46:28Z",
+    "forks": 3577,
+    "watchers": 602,
+    "open_issues": 815,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5131,
+  "rank_in_category": 15,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:11.660666Z",
+  "last_refreshed_at": "2026-12-12T07:11:11.660670Z",
+  "consecutive_refresh_failures": 0
+}

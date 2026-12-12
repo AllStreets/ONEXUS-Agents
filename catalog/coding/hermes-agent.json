@@ -1,0 +1,62 @@
+{
+  "slug": "hermes-agent",
+  "name": "hermes-agent",
+  "tagline": "The agent that grows with you",
+  "category": "coding",
+  "tags": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "hermes",
+    "hermes-agent"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "NousResearch",
+    "url": "https://github.com/NousResearch"
+  },
+  "source": {
+    "primary": "github",
+    "github": "NousResearch/hermes-agent",
+    "huggingface": null,
+    "homepage": "https://hermesagent.com/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 270775,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:12:32Z",
+    "first_commit_at": "2025-07-22T22:22:28Z",
+    "forks": 61875,
+    "watchers": 1035,
+    "open_issues": 55415,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4852,
+  "rank_in_category": 14,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:12:48.945877Z",
+  "last_refreshed_at": "2026-12-12T07:12:48.945881Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "cache-augmented-generation-cag-system",
+  "name": "Cache-Augmented-Generation-CAG-System",
+  "tagline": "RAG-less document QA that loads an entire document into the LLM KV cache once, saves it to disk, and restores it before every query. No embeddings, no vector DB, no chunking. Drastic latency cut on st",
+  "category": "search-rag",
+  "tags": [
+    "ai",
+    "embeddings",
+    "kv-cache",
+    "llm",
+    "optimization",
+    "python",
+    "rag",
+    "vector-search"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "dakshjain-1616",
+    "url": "https://github.com/dakshjain-1616"
+  },
+  "source": {
+    "primary": "github",
+    "github": "dakshjain-1616/Cache-Augmented-Generation-CAG-System",
+    "huggingface": null,
+    "homepage": "https://heyneo.com/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 7,
+    "downloads_30d": null,
+    "last_commit_at": "2026-04-15T12:12:10Z",
+    "first_commit_at": "2026-04-15T07:04:12Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1363,
+  "rank_in_category": 222,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:10:30.759903Z",
+  "last_refreshed_at": "2026-12-12T07:10:30.759908Z",
+  "consecutive_refresh_failures": 0
+}

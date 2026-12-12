@@ -1,0 +1,62 @@
+{
+  "slug": "seekstone",
+  "name": "seekstone",
+  "tagline": "The Obsidian MCP server that needs no plugin, no running Obsidian app — and doesn't blow your context window. Filesystem-direct: single-digit-ms keyword search, ~26 ms local semantic search, ~2 KB pay",
+  "category": "knowledge-management",
+  "tags": [
+    "ai",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "cursor",
+    "knowledge-management",
+    "llm",
+    "markdown",
+    "mcp",
+    "mcp-server"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "shaqmughal",
+    "url": "https://github.com/shaqmughal"
+  },
+  "source": {
+    "primary": "github",
+    "github": "shaqmughal/seekstone",
+    "huggingface": null,
+    "homepage": "https://seekstone.dev/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 41,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T20:45:52Z",
+    "first_commit_at": "2026-05-29T01:30:23Z",
+    "forks": 3,
+    "watchers": 0,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5678,
+  "rank_in_category": 88,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:56:43.981704Z",
+  "last_refreshed_at": "2026-12-12T07:56:43.981709Z",
+  "consecutive_refresh_failures": 0
+}

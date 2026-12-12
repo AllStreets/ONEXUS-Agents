@@ -1,0 +1,56 @@
+{
+  "slug": "format-agent-workbench",
+  "name": "format-agent-workbench",
+  "tagline": "Local-first Word formatting workbench with editable DOCX output and visual QA",
+  "category": "pdf-forms",
+  "tags": [
+    "document-formatting",
+    "docx",
+    "multimodal",
+    "python",
+    "streamlit",
+    "word"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "KaguraNanaga",
+    "url": "https://github.com/KaguraNanaga"
+  },
+  "source": {
+    "primary": "github",
+    "github": "KaguraNanaga/format-agent-workbench",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 9,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-03T22:59:36Z",
+    "first_commit_at": "2026-09-03T10:41:33Z",
+    "forks": 1,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3367,
+  "rank_in_category": 102,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:36.632190Z",
+  "last_refreshed_at": "2026-12-12T07:58:36.632219Z",
+  "consecutive_refresh_failures": 0
+}

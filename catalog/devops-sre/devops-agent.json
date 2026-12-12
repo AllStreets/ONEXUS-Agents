@@ -1,0 +1,62 @@
+{
+  "slug": "devops-agent",
+  "name": "DEVOPS-AGENT",
+  "tagline": "Autonomous DevOps agent that automates deployments, infrastructure management, and troubleshooting across cloud environments using LLMs.",
+  "category": "devops-sre",
+  "tags": [
+    "agentic-ai",
+    "aws",
+    "azure",
+    "deepagents-langgraph",
+    "devops",
+    "devops-agent",
+    "gcp",
+    "langchain",
+    "langgraph",
+    "langsmith"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "abhishekkapoorx",
+    "url": "https://github.com/abhishekkapoorx"
+  },
+  "source": {
+    "primary": "github",
+    "github": "abhishekkapoorx/DEVOPS-AGENT",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-06T11:58:13Z",
+    "first_commit_at": "2025-08-27T13:14:32Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 37,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3845,
+  "rank_in_category": 133,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:56.106752Z",
+  "last_refreshed_at": "2026-12-12T07:21:56.106757Z",
+  "consecutive_refresh_failures": 0
+}

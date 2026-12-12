@@ -1,0 +1,64 @@
+{
+  "slug": "flexible-graphrag",
+  "name": "flexible-graphrag",
+  "tagline": "GraphRAG, RAG, LlamaIndex, LangChain, 15 Prop Graph, 4 RDF, 10 Vector, 3 Search DBs. 14 data srcs, auto sync, Alfresco,  Nuxeo, SharePoint, Box, CMIS, S3,GCS,Azure, web. KG auto-bld, Ontologies, 13 LL",
+  "category": "document-processing",
+  "tags": [
+    "ai-context-management",
+    "alfresco",
+    "arcadedb",
+    "docling",
+    "document-processing",
+    "falkordb",
+    "graphrag",
+    "hybrid-search",
+    "knowledge-graph",
+    "ladybugdb"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "stevereiner",
+    "url": "https://github.com/stevereiner"
+  },
+  "source": {
+    "primary": "github",
+    "github": "stevereiner/flexible-graphrag",
+    "huggingface": null,
+    "homepage": "https://stevereiner.github.io/flexible-graphrag/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 207,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-21T01:31:16Z",
+    "first_commit_at": "2025-08-05T23:49:36Z",
+    "forks": 37,
+    "watchers": 3,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "llamaindex",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6305,
+  "rank_in_category": 27,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:24.843187Z",
+  "last_refreshed_at": "2026-12-12T07:16:24.843191Z",
+  "consecutive_refresh_failures": 0
+}

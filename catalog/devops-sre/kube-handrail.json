@@ -1,0 +1,62 @@
+{
+  "slug": "kube-handrail",
+  "name": "kube-handrail",
+  "tagline": "Safe, auditable Kubernetes actions for AI agents: plan, policy-check, approve, apply.",
+  "category": "devops-sre",
+  "tags": [
+    "ai-agents",
+    "aws",
+    "devops-agent",
+    "eks",
+    "guardrails",
+    "kubernetes",
+    "mcp",
+    "model-context-protocol",
+    "remediation",
+    "sre"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "bcfmtolgahan",
+    "url": "https://github.com/bcfmtolgahan"
+  },
+  "source": {
+    "primary": "github",
+    "github": "bcfmtolgahan/kube-handrail",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-17T13:25:13Z",
+    "first_commit_at": "2026-10-27T11:26:05Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3794,
+  "rank_in_category": 135,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:53.880742Z",
+  "last_refreshed_at": "2026-12-12T07:21:53.880747Z",
+  "consecutive_refresh_failures": 0
+}

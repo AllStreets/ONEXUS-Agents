@@ -1,0 +1,49 @@
+{
+  "slug": "astrbot-plugin-twitter",
+  "name": "astrbot_plugin_twitter",
+  "tagline": "基于 Nitter / FxTwitter 镜像站的 Twitter  推文转发插件，支持多会话独立订阅、定时推送、链接识别、合并转发与推文翻译。",
+  "category": "social-media",
+  "tags": [],
+  "author": {
+    "type": "user",
+    "handle": "Ars1027",
+    "url": "https://github.com/Ars1027"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Ars1027/astrbot_plugin_twitter",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 50,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T05:13:10Z",
+    "first_commit_at": "2026-04-24T12:32:34Z",
+    "forks": 23,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5414,
+  "rank_in_category": 39,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:47:32.881149Z",
+  "last_refreshed_at": "2026-12-12T07:47:32.881154Z",
+  "consecutive_refresh_failures": 0
+}

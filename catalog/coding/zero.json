@@ -1,0 +1,63 @@
+{
+  "slug": "zero",
+  "name": "zero",
+  "tagline": "The coding agent that answers to you, your model, your machine, your rules.",
+  "category": "coding",
+  "tags": [
+    "ai",
+    "ai-agent",
+    "anthropic",
+    "cli",
+    "code-assistant",
+    "coding-agent",
+    "developer-tools",
+    "gemini",
+    "llm",
+    "mcp"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Twigpine",
+    "url": "https://github.com/Twigpine"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Twigpine/zero",
+    "huggingface": null,
+    "homepage": "https://zero.twigpine.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1793,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-04T12:38:37Z",
+    "first_commit_at": "2026-05-28T14:11:35Z",
+    "forks": 216,
+    "watchers": 7,
+    "open_issues": 70,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4081,
+  "rank_in_category": 130,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:20:39.163749Z",
+  "last_refreshed_at": "2026-12-12T07:20:39.163754Z",
+  "consecutive_refresh_failures": 0
+}

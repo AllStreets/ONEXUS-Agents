@@ -1,0 +1,56 @@
+{
+  "slug": "parsel",
+  "name": "parsel",
+  "tagline": "Self-hosted expense tracker: bank statement parsers, budget dashboard, and an LLM agent that answers questions with read-only SQL scoped to your own data.",
+  "category": "sql-analytics",
+  "tags": [
+    "ai-agent",
+    "finance-tracker",
+    "local-first",
+    "personal-finance",
+    "sql-agent",
+    "txt-to-sql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "reddybharat",
+    "url": "https://github.com/reddybharat"
+  },
+  "source": {
+    "primary": "github",
+    "github": "reddybharat/parsel",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 3,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T11:06:31Z",
+    "first_commit_at": "2026-03-01T17:34:45Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2372,
+  "rank_in_category": 121,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:34.115713Z",
+  "last_refreshed_at": "2026-12-12T07:59:34.115716Z",
+  "consecutive_refresh_failures": 0
+}

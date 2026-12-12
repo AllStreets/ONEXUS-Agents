@@ -1,0 +1,56 @@
+{
+  "slug": "tabularsemanticparsing",
+  "name": "TabularSemanticParsing",
+  "tagline": "Translating natural language questions to structured query language (SQL)",
+  "category": "sql-analytics",
+  "tags": [
+    "database",
+    "natural-language-interface",
+    "natural-language-processing",
+    "pytorch",
+    "semantic-parsing",
+    "text-to-sql"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "salesforce",
+    "url": "https://github.com/salesforce"
+  },
+  "source": {
+    "primary": "github",
+    "github": "salesforce/TabularSemanticParsing",
+    "huggingface": null,
+    "homepage": "https://arxiv.org/abs/2012.12627"
+  },
+  "license": "BSD-3-Clause",
+  "metrics": {
+    "stars": 239,
+    "downloads_30d": null,
+    "last_commit_at": "2026-06-02T18:08:48Z",
+    "first_commit_at": "2020-12-01T00:15:32Z",
+    "forks": 53,
+    "watchers": 8,
+    "open_issues": 24,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2806,
+  "rank_in_category": 79,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:24.234827Z",
+  "last_refreshed_at": "2026-12-12T07:59:24.234832Z",
+  "consecutive_refresh_failures": 0
+}

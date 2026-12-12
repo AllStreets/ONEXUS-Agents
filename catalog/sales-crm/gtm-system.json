@@ -1,0 +1,62 @@
+{
+  "slug": "gtm-system",
+  "name": "gtm-system",
+  "tagline": "Open-source Claude skills and an MCP server for Sales and GTM teams: build Sales Navigator searches, write multichannel campaigns, and handle every reply from Claude.",
+  "category": "sales-crm",
+  "tags": [
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "cold-email",
+    "gtm",
+    "linkedin",
+    "mcp",
+    "prospecting",
+    "revops",
+    "sales"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "LaGrowthMachine",
+    "url": "https://github.com/LaGrowthMachine"
+  },
+  "source": {
+    "primary": "github",
+    "github": "LaGrowthMachine/gtm-system",
+    "huggingface": null,
+    "homepage": "https://lagrowthmachine.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 53,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T19:39:07Z",
+    "first_commit_at": "2026-05-22T07:01:57Z",
+    "forks": 7,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5927,
+  "rank_in_category": 16,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:44:06.653363Z",
+  "last_refreshed_at": "2026-12-12T07:44:06.653368Z",
+  "consecutive_refresh_failures": 0
+}

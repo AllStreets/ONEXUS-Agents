@@ -1,0 +1,49 @@
+{
+  "slug": "mathrag",
+  "name": "MathRAG",
+  "tagline": "MathRAG 是一个面向高等数学教材的本地优先 RAG 问答系统。项目覆盖 PDF 教材解析、结构化切分、混合检索、二阶段重排、低置信度拒答、DeepSeek 生成、来源引用、多知识库管理和自动化评测，并提供带教材检索与安全符号计算工具的受控 Math Agent，适合作为 RAG/Agent 工程实践、课程项目和面试展示项目。",
+  "category": "reasoning-math",
+  "tags": [],
+  "author": {
+    "type": "user",
+    "handle": "xiaopangF",
+    "url": "https://github.com/xiaopangF"
+  },
+  "source": {
+    "primary": "github",
+    "github": "xiaopangF/MathRAG",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-27T23:14:24Z",
+    "first_commit_at": "2026-06-30T16:43:22Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1554,
+  "rank_in_category": 198,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:32:59.623317Z",
+  "last_refreshed_at": "2026-12-12T07:32:59.623321Z",
+  "consecutive_refresh_failures": 0
+}

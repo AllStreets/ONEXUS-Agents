@@ -1,0 +1,62 @@
+{
+  "slug": "tricorderkit",
+  "name": "TricorderKit",
+  "tagline": "The local-first second brain for your AI agents - measured, self-improving, and gated so it can't leak what you keep private. 13 Claude Code plugins, 21 skills, Ollama, Neo4j, Qdrant.",
+  "category": "knowledge-management",
+  "tags": [
+    "agent-framework",
+    "agent-skills",
+    "agentic",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "cli",
+    "context-engineering",
+    "graphrag"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "GeekFamilyCorp",
+    "url": "https://github.com/GeekFamilyCorp"
+  },
+  "source": {
+    "primary": "github",
+    "github": "GeekFamilyCorp/TricorderKit",
+    "huggingface": null,
+    "homepage": "https://geekfamilycorp.com/tricorderkit/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 33,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-02T16:21:43Z",
+    "first_commit_at": "2026-03-25T06:47:35Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5269,
+  "rank_in_category": 114,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:57:39.624883Z",
+  "last_refreshed_at": "2026-12-12T07:57:39.624887Z",
+  "consecutive_refresh_failures": 0
+}

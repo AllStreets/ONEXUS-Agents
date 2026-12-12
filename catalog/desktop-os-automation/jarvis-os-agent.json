@@ -1,0 +1,62 @@
+{
+  "slug": "jarvis-os-agent",
+  "name": "Jarvis-OS-Agent",
+  "tagline": "Open-source autonomous AI OS agent for Windows. Voice-native, MCP-ready, 5-tier local memory + hybrid RAG, live mid-run correction & Android control.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "ai-assistant",
+    "android-automation",
+    "autonomous-agent",
+    "computer-use",
+    "desktop-automation",
+    "human-in-the-loop",
+    "hybrid-search",
+    "jarvis-ai"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "thekaifansari01",
+    "url": "https://github.com/thekaifansari01"
+  },
+  "source": {
+    "primary": "github",
+    "github": "thekaifansari01/Jarvis-OS-Agent",
+    "huggingface": null,
+    "homepage": "https://jarvis-os-agent.vercel.app/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 17,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T12:46:16Z",
+    "first_commit_at": "2026-03-25T18:28:02Z",
+    "forks": 7,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3612,
+  "rank_in_category": 87,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:39.642303Z",
+  "last_refreshed_at": "2026-12-12T07:14:39.642308Z",
+  "consecutive_refresh_failures": 0
+}

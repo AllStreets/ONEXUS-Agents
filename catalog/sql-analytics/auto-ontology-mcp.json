@@ -1,0 +1,61 @@
+{
+  "slug": "auto-ontology-mcp",
+  "name": "auto-ontology-mcp",
+  "tagline": "NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed.",
+  "category": "sql-analytics",
+  "tags": [
+    "chatgpt",
+    "claude",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ontology",
+    "semantic-layer",
+    "text-to-sql",
+    "yuniverse"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "gogoymh",
+    "url": "https://github.com/gogoymh"
+  },
+  "source": {
+    "primary": "github",
+    "github": "gogoymh/auto-ontology-mcp",
+    "huggingface": null,
+    "homepage": "https://goyodrive.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 587,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T03:24:42Z",
+    "first_commit_at": "2026-11-06T12:09:07Z",
+    "forks": 77,
+    "watchers": 5,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3993,
+  "rank_in_category": 26,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:21.156094Z",
+  "last_refreshed_at": "2026-12-12T07:59:21.156099Z",
+  "consecutive_refresh_failures": 0
+}

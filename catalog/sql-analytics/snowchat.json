@@ -1,0 +1,61 @@
+{
+  "slug": "snowchat",
+  "name": "snowChat",
+  "tagline": "Chat snowflake - Text to SQL",
+  "category": "sql-analytics",
+  "tags": [
+    "agents",
+    "chatgpt",
+    "langchain",
+    "langgraph",
+    "llama",
+    "snowflake",
+    "snowpark",
+    "streamlit",
+    "supabase"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "kaarthik108",
+    "url": "https://github.com/kaarthik108"
+  },
+  "source": {
+    "primary": "github",
+    "github": "kaarthik108/snowChat",
+    "huggingface": null,
+    "homepage": "https://snowchat.streamlit.app/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 552,
+    "downloads_30d": null,
+    "last_commit_at": "2025-02-16T19:23:23Z",
+    "first_commit_at": "2023-04-10T23:31:01Z",
+    "forks": 274,
+    "watchers": 13,
+    "open_issues": 9,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3002,
+  "rank_in_category": 64,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:01.543724Z",
+  "last_refreshed_at": "2026-12-12T08:00:01.543730Z",
+  "consecutive_refresh_failures": 0
+}

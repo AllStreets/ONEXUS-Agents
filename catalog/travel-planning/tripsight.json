@@ -1,0 +1,62 @@
+{
+  "slug": "tripsight",
+  "name": "TripSight",
+  "tagline": "旅行规划与足迹恢复personal agent：LLM 只理解意图，确定性 MCP 工具做事；从相册照片和视频恢复行程，导出手册、路线动画和旅行短片",
+  "category": "travel-planning",
+  "tags": [
+    "agent-skills",
+    "ai-agent",
+    "amap",
+    "itinerary",
+    "mcp",
+    "mcp-serve",
+    "photo-timeline",
+    "python",
+    "travel",
+    "travel-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "lvshangke",
+    "url": "https://github.com/lvshangke"
+  },
+  "source": {
+    "primary": "github",
+    "github": "lvshangke/TripSight",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 2,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-14T14:41:02Z",
+    "first_commit_at": "2026-10-16T14:43:27Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4456,
+  "rank_in_category": 59,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:40:11.421927Z",
+  "last_refreshed_at": "2026-12-12T07:40:11.421931Z",
+  "consecutive_refresh_failures": 0
+}

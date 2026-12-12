@@ -1,0 +1,49 @@
+{
+  "slug": "commerce-agents",
+  "name": "commerce-agents",
+  "tagline": "Reference blueprint for building shopping and merchant agents with Claude. Examples in retail, commerce, telecom, and entertainment included.",
+  "category": "e-commerce",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "source": {
+    "primary": "github",
+    "github": "anthropics/commerce-agents",
+    "huggingface": null,
+    "homepage": "https://claude.com/solutions/commerce"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 3588,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T21:07:17Z",
+    "first_commit_at": "2026-08-31T22:48:58Z",
+    "forks": 745,
+    "watchers": 27,
+    "open_issues": 28,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6012,
+  "rank_in_category": 22,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:49:34.222095Z",
+  "last_refreshed_at": "2026-12-12T07:49:34.222099Z",
+  "consecutive_refresh_failures": 0
+}

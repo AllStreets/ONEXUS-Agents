@@ -1,0 +1,51 @@
+{
+  "slug": "tutor-agent",
+  "name": "tutor-agent",
+  "tagline": "A multi-agent AI tutor built with LangGraph and OpenAI that assesses learning needs and routes users between teacher, Feynman, and quiz agents for personalized explanations, active recall, and topic r",
+  "category": "education-tutoring",
+  "tags": [],
+  "author": {
+    "type": "user",
+    "handle": "ghdkim",
+    "url": "https://github.com/ghdkim"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ghdkim/tutor-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-14T10:27:45Z",
+    "first_commit_at": "2026-07-14T10:27:22Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2406,
+  "rank_in_category": 148,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:30:10.487927Z",
+  "last_refreshed_at": "2026-12-12T07:30:10.487932Z",
+  "consecutive_refresh_failures": 0
+}

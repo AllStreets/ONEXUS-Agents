@@ -1,0 +1,57 @@
+{
+  "slug": "texada-the-math-agent",
+  "name": "TeXada-the-Math-Agent",
+  "tagline": "Recognize, transcribe and typeset math formulas locally: natural language / image / broken TeX → valid LaTeX with preview",
+  "category": "reasoning-math",
+  "tags": [
+    "ai-agent",
+    "desktop-app",
+    "formula-recognition",
+    "latex",
+    "local-first",
+    "math",
+    "ocr"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "CacinieP",
+    "url": "https://github.com/CacinieP"
+  },
+  "source": {
+    "primary": "github",
+    "github": "CacinieP/TeXada-the-Math-Agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 85,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T12:32:02Z",
+    "first_commit_at": "2026-06-04T14:38:32Z",
+    "forks": 2,
+    "watchers": 1,
+    "open_issues": 15,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2971,
+  "rank_in_category": 85,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:32:33.437247Z",
+  "last_refreshed_at": "2026-12-12T07:32:33.437251Z",
+  "consecutive_refresh_failures": 0
+}

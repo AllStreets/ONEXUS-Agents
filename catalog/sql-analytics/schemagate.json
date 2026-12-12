@@ -1,0 +1,63 @@
+{
+  "slug": "schemagate",
+  "name": "schemagate",
+  "tagline": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangChain, MCP and any SQL agent. Postgres, Or",
+  "category": "sql-analytics",
+  "tags": [
+    "access-control",
+    "ai-agents",
+    "data-engineering",
+    "database",
+    "gemini-cli-extension",
+    "langchain",
+    "llm",
+    "mcp",
+    "mcp-server",
+    "mysql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ashishsinha1602",
+    "url": "https://github.com/ashishsinha1602"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ashishsinha1602/schemagate",
+    "huggingface": null,
+    "homepage": "https://ashishsinha1602.github.io/schemagate/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 139,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:01:51Z",
+    "first_commit_at": "2026-09-06T15:28:25Z",
+    "forks": 4,
+    "watchers": 1,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3731,
+  "rank_in_category": 34,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:50.909615Z",
+  "last_refreshed_at": "2026-12-12T07:59:50.909618Z",
+  "consecutive_refresh_failures": 0
+}

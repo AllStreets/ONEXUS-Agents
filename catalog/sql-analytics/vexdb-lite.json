@@ -1,0 +1,49 @@
+{
+  "slug": "vexdb-lite",
+  "name": "VexDB-Lite",
+  "tagline": "A cross-platform vector database, which can be integrated into existing databases as a plugin.",
+  "category": "sql-analytics",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "VexDB-THU",
+    "url": "https://github.com/VexDB-THU"
+  },
+  "source": {
+    "primary": "github",
+    "github": "VexDB-THU/VexDB-Lite",
+    "huggingface": null,
+    "homepage": "https://vexdb.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2316,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-06T09:25:16Z",
+    "first_commit_at": "2026-03-16T08:26:56Z",
+    "forks": 360,
+    "watchers": 184,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3741,
+  "rank_in_category": 32,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:12.211941Z",
+  "last_refreshed_at": "2026-12-12T08:00:12.211945Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "meilisearch",
+  "name": "meilisearch",
+  "tagline": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
+  "category": "search-rag",
+  "tags": [
+    "ai",
+    "api",
+    "app-search",
+    "database",
+    "enterprise-search",
+    "faceting",
+    "full-text-search",
+    "fuzzy-search",
+    "geosearch",
+    "hybrid-search"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "meilisearch",
+    "url": "https://github.com/meilisearch"
+  },
+  "source": {
+    "primary": "github",
+    "github": "meilisearch/meilisearch",
+    "huggingface": null,
+    "homepage": "https://www.meilisearch.com/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 60195,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T15:57:15Z",
+    "first_commit_at": "2018-04-23T11:45:28Z",
+    "forks": 2821,
+    "watchers": 290,
+    "open_issues": 312,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.47,
+  "rank_in_category": 14,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:09:39.136561Z",
+  "last_refreshed_at": "2026-12-12T07:09:39.136565Z",
+  "consecutive_refresh_failures": 0
+}

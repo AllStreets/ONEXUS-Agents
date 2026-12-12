@@ -1,0 +1,62 @@
+{
+  "slug": "travel-agent",
+  "name": "travel-agent",
+  "tagline": "An open-source travel agent that works on real websites: plan trips, book in a browser beside the chat, stop at the payment page. Desktop app for macOS, Windows and Linux.",
+  "category": "travel-planning",
+  "tags": [
+    "agentic-ai",
+    "ai-agent",
+    "anthropic",
+    "browser-automation",
+    "chrome-extension",
+    "deepseek",
+    "desktop-app",
+    "electron",
+    "llm",
+    "playwright"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Prism-Shadow",
+    "url": "https://github.com/Prism-Shadow"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Prism-Shadow/travel-agent",
+    "huggingface": null,
+    "homepage": "https://opentravelagent.vercel.app/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 53,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-08T04:10:50Z",
+    "first_commit_at": "2026-07-19T03:15:22Z",
+    "forks": 7,
+    "watchers": 0,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4654,
+  "rank_in_category": 49,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:40:06.516322Z",
+  "last_refreshed_at": "2026-12-12T07:40:06.516326Z",
+  "consecutive_refresh_failures": 0
+}

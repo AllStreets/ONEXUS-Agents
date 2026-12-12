@@ -1,0 +1,53 @@
+{
+  "slug": "fpdm",
+  "name": "fpdm",
+  "tagline": "PDF form filling using FPDM Class written by FPDF author Olivier (+multifile-filling-fix, +checkboxes)",
+  "category": "pdf-forms",
+  "tags": [
+    "form-filling",
+    "fpdf",
+    "pdf-forms"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "codeshell",
+    "url": "https://github.com/codeshell"
+  },
+  "source": {
+    "primary": "github",
+    "github": "codeshell/fpdm",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 130,
+    "downloads_30d": null,
+    "last_commit_at": "2023-12-15T08:29:14Z",
+    "first_commit_at": "2017-11-09T12:17:39Z",
+    "forks": 75,
+    "watchers": 5,
+    "open_issues": 54,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4209,
+  "rank_in_category": 82,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:14.883608Z",
+  "last_refreshed_at": "2026-12-12T07:58:14.883612Z",
+  "consecutive_refresh_failures": 0
+}

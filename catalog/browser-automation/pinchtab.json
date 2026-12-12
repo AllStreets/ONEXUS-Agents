@@ -1,0 +1,57 @@
+{
+  "slug": "pinchtab",
+  "name": "pinchtab",
+  "tagline": "High-performance browser automation bridge and multi-instance orchestrator with advanced stealth injection and real-time dashboard.",
+  "category": "browser-automation",
+  "tags": [
+    "browser-automation",
+    "cdp",
+    "golang",
+    "headless-chrome",
+    "orchestrator",
+    "stealth",
+    "web-scraping"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "pinchtab",
+    "url": "https://github.com/pinchtab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "pinchtab/pinchtab",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 10648,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T18:05:10Z",
+    "first_commit_at": "2026-02-15T11:12:33Z",
+    "forks": 787,
+    "watchers": 38,
+    "open_issues": 24,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4542,
+  "rank_in_category": 47,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:17.667184Z",
+  "last_refreshed_at": "2026-12-12T07:11:17.667189Z",
+  "consecutive_refresh_failures": 0
+}

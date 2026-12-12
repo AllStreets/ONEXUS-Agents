@@ -1,0 +1,60 @@
+{
+  "slug": "pi-my-last-email",
+  "name": "pi-my-last-email",
+  "tagline": "Your own Pi coding agent on a Linux server that you talk to by email. One-command install, any mailbox (IMAP/SMTP, Resend, SendGrid), any model Pi supports, /connect by email.",
+  "category": "email-scheduling",
+  "tags": [
+    "agent-skills",
+    "ai-agent",
+    "chatgpt",
+    "claude",
+    "codex",
+    "coding-agent",
+    "dkim",
+    "email",
+    "email-agent",
+    "imap"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "getbeton",
+    "url": "https://github.com/getbeton"
+  },
+  "source": {
+    "primary": "github",
+    "github": "getbeton/pi-my-last-email",
+    "huggingface": null,
+    "homepage": "https://www.npmjs.com/package/pi-my-last-email"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T16:28:00Z",
+    "first_commit_at": "2026-12-10T12:42:12Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3876,
+  "rank_in_category": 57,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:18:59.143955Z",
+  "last_refreshed_at": "2026-12-12T07:18:59.143960Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "agentx",
+  "name": "AgentX",
+  "tagline": "Finalist @ Softserve Agent X Hackathon - Autonomous SRE agent that ingests incident reports for an e-commerce platform, performs AI-powered triage by analyzing the actual source code, and routes issue",
+  "category": "devops-sre",
+  "tags": [
+    "agentic-workflow",
+    "incident-management",
+    "sre-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "jsurrea",
+    "url": "https://github.com/jsurrea"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jsurrea/AgentX",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-06-04T02:30:31Z",
+    "first_commit_at": "2026-04-10T03:04:51Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2007,
+  "rank_in_category": 245,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:06.046858Z",
+  "last_refreshed_at": "2026-12-12T07:22:06.046863Z",
+  "consecutive_refresh_failures": 0
+}

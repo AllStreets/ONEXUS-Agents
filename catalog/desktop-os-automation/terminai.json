@@ -1,0 +1,60 @@
+{
+  "slug": "terminai",
+  "name": "terminaI",
+  "tagline": "Open-source, local-first alternative to Cowork-style computer assistants: real PTY terminal ops, explicit approvals, JSONL audit logs. Windows + Linux + macOS. Model agnostic.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "ai-agent",
+    "claude-cowork",
+    "cowork",
+    "cowork-alternative",
+    "cursor-for-pc",
+    "desktop-agent",
+    "devops",
+    "goose-alternative",
+    "linux",
+    "local-first"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Prof-Harita",
+    "url": "https://github.com/Prof-Harita"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Prof-Harita/terminaI",
+    "huggingface": null,
+    "homepage": "https://terminai.org/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 428,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T19:11:14Z",
+    "first_commit_at": "2025-12-23T20:25:17Z",
+    "forks": 36,
+    "watchers": 2,
+    "open_issues": 78,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3779,
+  "rank_in_category": 75,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:55.302058Z",
+  "last_refreshed_at": "2026-12-12T07:13:55.302062Z",
+  "consecutive_refresh_failures": 0
+}

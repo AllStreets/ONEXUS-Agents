@@ -1,0 +1,56 @@
+{
+  "slug": "jido-ai",
+  "name": "jido_ai",
+  "tagline": "AI integration layer for Jido agents with LLM orchestration and reasoning strategies.",
+  "category": "reasoning-math",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "elixir",
+    "elixir-package",
+    "jido",
+    "llm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "agentjido",
+    "url": "https://github.com/agentjido"
+  },
+  "source": {
+    "primary": "github",
+    "github": "agentjido/jido_ai",
+    "huggingface": null,
+    "homepage": "https://jido.run/ecosystem/jido_ai"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 211,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T15:33:28Z",
+    "first_commit_at": "2024-12-17T16:47:55Z",
+    "forks": 70,
+    "watchers": 8,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3555,
+  "rank_in_category": 51,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:33:10.602794Z",
+  "last_refreshed_at": "2026-12-12T07:33:10.602798Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "atta",
+  "name": "Atta",
+  "tagline": "Parametric CAD kernel for LLMs: spec-driven geometry, measured facts, three-state verification, Blender-backed delivery",
+  "category": "cooking",
+  "tags": [
+    "3d-printing",
+    "blender",
+    "cad",
+    "dsh",
+    "llm",
+    "mcp",
+    "parametric",
+    "python"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "laszapens",
+    "url": "https://github.com/laszapens"
+  },
+  "source": {
+    "primary": "github",
+    "github": "laszapens/Atta",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 71,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T15:32:00Z",
+    "first_commit_at": "2026-11-03T10:22:36Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": true,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4197,
+  "rank_in_category": 37,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:37.922683Z",
+  "last_refreshed_at": "2026-12-12T07:52:37.922688Z",
+  "consecutive_refresh_failures": 0
+}

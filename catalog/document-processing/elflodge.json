@@ -1,0 +1,60 @@
+{
+  "slug": "elflodge",
+  "name": "elflodge",
+  "tagline": "Hundreds of agents working unattended. One job API. Run sandboxed agents in parallel on your own machine, without a costly fleet of hosted sandboxes. Send a task or a whole batch; get structured resul",
+  "category": "document-processing",
+  "tags": [
+    "agent-batch",
+    "ai-agents",
+    "automation",
+    "batch-processing",
+    "cli",
+    "data-extraction",
+    "document-extraction",
+    "json-schema",
+    "llm",
+    "parallel-agents"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "elflodge",
+    "url": "https://github.com/elflodge"
+  },
+  "source": {
+    "primary": "github",
+    "github": "elflodge/elflodge",
+    "huggingface": null,
+    "homepage": "https://elflodge.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 12,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T09:59:37Z",
+    "first_commit_at": "2026-10-24T20:52:05Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.464,
+  "rank_in_category": 80,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:13.069954Z",
+  "last_refreshed_at": "2026-12-12T07:16:13.069958Z",
+  "consecutive_refresh_failures": 0
+}

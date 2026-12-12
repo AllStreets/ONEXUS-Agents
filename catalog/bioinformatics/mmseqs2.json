@@ -1,0 +1,60 @@
+{
+  "slug": "mmseqs2",
+  "name": "MMseqs2",
+  "tagline": "MMseqs2: ultra fast and sensitive search and clustering suite",
+  "category": "bioinformatics",
+  "tags": [
+    "alignment",
+    "bioinformatics",
+    "blast",
+    "linclust",
+    "metagenomics",
+    "mmseqs",
+    "profile-search",
+    "sequence-clustering",
+    "sequence-search",
+    "taxonomy"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "soedinglab",
+    "url": "https://github.com/soedinglab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "soedinglab/MMseqs2",
+    "huggingface": null,
+    "homepage": "https://mmseqs.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2193,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-02T07:30:37Z",
+    "first_commit_at": "2012-12-17T09:07:30Z",
+    "forks": 323,
+    "watchers": 26,
+    "open_issues": 267,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5908,
+  "rank_in_category": 13,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:13.439639Z",
+  "last_refreshed_at": "2026-12-12T07:27:13.439644Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "mira",
+  "name": "mira",
+  "tagline": "Multi-source Indication & Report Analytics",
+  "category": "healthcare",
+  "tags": [
+    "clinical-ai",
+    "clinical-informatics",
+    "clinical-nlp",
+    "clinical-trials",
+    "drug-discovery",
+    "drug-repurposing"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "opentargets",
+    "url": "https://github.com/opentargets"
+  },
+  "source": {
+    "primary": "github",
+    "github": "opentargets/mira",
+    "huggingface": null,
+    "homepage": "http://opentargets.org/mira/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 12,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-19T09:52:54Z",
+    "first_commit_at": "2025-04-22T11:35:15Z",
+    "forks": 3,
+    "watchers": 1,
+    "open_issues": 7,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3739,
+  "rank_in_category": 83,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:37:20.221613Z",
+  "last_refreshed_at": "2026-12-12T07:37:20.221618Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "yue2-studio",
+  "name": "YuE2-Studio",
+  "tagline": "Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Windows app, no Python, installer with auto-update.",
+  "category": "music",
+  "tags": [
+    "abc-notation",
+    "ai-music",
+    "covers",
+    "cuda",
+    "ggml",
+    "local-ai",
+    "music-generation",
+    "offline",
+    "rust",
+    "sheet-music"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "timoncool",
+    "url": "https://github.com/timoncool"
+  },
+  "source": {
+    "primary": "github",
+    "github": "timoncool/YuE2-Studio",
+    "huggingface": null,
+    "homepage": "https://timoncool.github.io/YuE2-Studio/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2943,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T19:32:47Z",
+    "first_commit_at": "2026-09-22T23:06:11Z",
+    "forks": 347,
+    "watchers": 31,
+    "open_issues": 85,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5854,
+  "rank_in_category": 27,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:07.396375Z",
+  "last_refreshed_at": "2026-12-12T07:53:07.396379Z",
+  "consecutive_refresh_failures": 0
+}

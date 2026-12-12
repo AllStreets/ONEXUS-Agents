@@ -1,0 +1,60 @@
+{
+  "slug": "llm-asm",
+  "name": "llm.asm",
+  "tagline": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-re",
+  "category": "coding",
+  "tags": [
+    "assembly",
+    "avx2",
+    "bare-metal",
+    "gpu",
+    "llm",
+    "machine-learning",
+    "nasm",
+    "nvidia",
+    "osdev",
+    "qwen"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "alesha-pro",
+    "url": "https://github.com/alesha-pro"
+  },
+  "source": {
+    "primary": "github",
+    "github": "alesha-pro/llm.asm",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 7073,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T06:34:40Z",
+    "first_commit_at": "2026-11-25T07:28:51Z",
+    "forks": 1044,
+    "watchers": 56,
+    "open_issues": 39,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3708,
+  "rank_in_category": 209,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:48.703655Z",
+  "last_refreshed_at": "2026-12-12T07:14:48.703660Z",
+  "consecutive_refresh_failures": 0
+}

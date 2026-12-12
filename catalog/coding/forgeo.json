@@ -1,0 +1,60 @@
+{
+  "slug": "forgeo",
+  "name": "forgeo",
+  "tagline": "A scheduled, agent-driven software factory. Keep a plain JSON backlog; Forgeo runs your coding agent (Claude Code, Codex, opencode) on each task and commits to main. Refactors when idle. No branches, ",
+  "category": "coding",
+  "tags": [
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "ai-coding",
+    "ai-tools",
+    "automation",
+    "autonomous-coding",
+    "cli",
+    "coding-agent",
+    "developer-tools"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "lucaGazzola",
+    "url": "https://github.com/lucaGazzola"
+  },
+  "source": {
+    "primary": "github",
+    "github": "lucaGazzola/forgeo",
+    "huggingface": null,
+    "homepage": "https://forgeo.org/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 37,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-01T16:44:15Z",
+    "first_commit_at": "2026-07-31T14:16:26Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2285,
+  "rank_in_category": 510,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:20:18.487769Z",
+  "last_refreshed_at": "2026-12-12T07:20:18.487774Z",
+  "consecutive_refresh_failures": 0
+}

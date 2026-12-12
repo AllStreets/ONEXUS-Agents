@@ -1,0 +1,60 @@
+{
+  "slug": "laya",
+  "name": "laya",
+  "tagline": "Laya is an open-source, local-first AI notification command center that aggregates Slack, Gmail, GitHub, Jira, Notion, Outlook,  Calendar (and more) notifications using local LLMs via Ollama and LM St",
+  "category": "pdf-forms",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "automation",
+    "byok",
+    "lmstudio",
+    "local-first",
+    "local-first-ai",
+    "localai",
+    "notification-aggregation",
+    "notifications"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "aayushch",
+    "url": "https://github.com/aayushch"
+  },
+  "source": {
+    "primary": "github",
+    "github": "aayushch/laya",
+    "huggingface": null,
+    "homepage": "https://laya.aay.sh/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 852,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-29T16:03:25Z",
+    "first_commit_at": "2026-05-10T07:49:41Z",
+    "forks": 132,
+    "watchers": 10,
+    "open_issues": 15,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6257,
+  "rank_in_category": 20,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:39.763263Z",
+  "last_refreshed_at": "2026-12-12T07:58:39.763268Z",
+  "consecutive_refresh_failures": 0
+}

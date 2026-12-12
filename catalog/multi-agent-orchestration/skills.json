@@ -1,37 +1,31 @@
 {
   "slug": "skills",
   "name": "skills",
-  "tagline": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents",
+  "tagline": "Repository for skills to assist AI coding agents with .NET and C#",
   "category": "multi-agent-orchestration",
   "tags": [
-    "agent-skills",
-    "agents",
-    "azure",
-    "foundry",
-    "mcp",
-    "sdk",
-    "skills"
+    "agent-skills"
   ],
   "author": {
     "type": "org",
-    "handle": "microsoft",
-    "url": "https://github.com/microsoft"
+    "handle": "dotnet",
+    "url": "https://github.com/dotnet"
   },
   "source": {
     "primary": "github",
-    "github": "microsoft/skills",
+    "github": "dotnet/skills",
     "huggingface": null,
-    "homepage": "https://microsoft.github.io/skills/"
+    "homepage": null
   },
   "license": "MIT",
   "metrics": {
-    "stars": 3317,
+    "stars": 6551,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-04T15:35:06Z",
-    "first_commit_at": "2026-01-16T18:34:20Z",
-    "forks": 386,
-    "watchers": 18,
-    "open_issues": 93,
+    "last_commit_at": "2026-12-11T22:07:28Z",
+    "first_commit_at": "2026-02-03T22:51:10Z",
+    "forks": 530,
+    "watchers": 41,
+    "open_issues": 84,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -43,17 +37,15 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": [
-      "mcp"
-    ]
+    "frameworks": []
   },
   "benchmarks": [],
-  "runnable": true,
-  "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4819,
-  "rank_in_category": 22,
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4331,
+  "rank_in_category": 138,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-06T21:17:07.054176Z",
-  "last_refreshed_at": "2026-12-06T21:17:07.054178Z",
-  "consecutive_refresh_failures": 4
+  "first_seen_at": "2026-12-12T07:36:06.879775Z",
+  "last_refreshed_at": "2026-12-12T07:36:06.879779Z",
+  "consecutive_refresh_failures": 0
 }

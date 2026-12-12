@@ -1,0 +1,59 @@
+{
+  "slug": "insse-data-warehouse",
+  "name": "insse-data-warehouse",
+  "tagline": "PostgreSQL dimensional data warehouse modeling Romanian national economy across 42 administrative divisions.",
+  "category": "sql-analytics",
+  "tags": [
+    "common-table-expression",
+    "data-warehouse",
+    "etl-pipeline",
+    "explain-analyze",
+    "postgresql",
+    "query-optimization",
+    "sql-analytics",
+    "star-schema",
+    "window-functions"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "vxqzn",
+    "url": "https://github.com/vxqzn"
+  },
+  "source": {
+    "primary": "github",
+    "github": "vxqzn/insse-data-warehouse",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-28T21:55:13Z",
+    "first_commit_at": "2026-04-11T08:55:13Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1651,
+  "rank_in_category": 177,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:47.149475Z",
+  "last_refreshed_at": "2026-12-12T07:59:47.149480Z",
+  "consecutive_refresh_failures": 0
+}

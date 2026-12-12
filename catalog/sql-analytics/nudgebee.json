@@ -1,0 +1,60 @@
+{
+  "slug": "nudgebee",
+  "name": "nudgebee",
+  "tagline": "Open-source agentic ops platform for cloud, SRE, DevOps, support and FinOps teams. AI agents investigate incidents, cut cloud and Kubernetes waste and run approval-gated runbooks across Kubernetes, AW",
+  "category": "sql-analytics",
+  "tags": [
+    "agentic",
+    "agentic-ops",
+    "ai-agents",
+    "aiops",
+    "aws",
+    "azure",
+    "cloudops",
+    "cost-optimization",
+    "database",
+    "devops"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "nudgebee",
+    "url": "https://github.com/nudgebee"
+  },
+  "source": {
+    "primary": "github",
+    "github": "nudgebee/nudgebee",
+    "huggingface": null,
+    "homepage": "https://nudgebee.com/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 521,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:41:49Z",
+    "first_commit_at": "2026-05-07T17:58:43Z",
+    "forks": 373,
+    "watchers": 5,
+    "open_issues": 81,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3737,
+  "rank_in_category": 33,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:44.506870Z",
+  "last_refreshed_at": "2026-12-12T08:00:44.506875Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "bytebase",
+  "name": "bytebase",
+  "tagline": "Database governance built for humans and agents — controlling changes and access across every major database.",
+  "category": "sql-analytics",
+  "tags": [
+    "cicd",
+    "data-governance",
+    "data-masking",
+    "data-security",
+    "database-access",
+    "database-governance",
+    "devops",
+    "devsecops",
+    "flyway",
+    "gitops"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "bytebase",
+    "url": "https://github.com/bytebase"
+  },
+  "source": {
+    "primary": "github",
+    "github": "bytebase/bytebase",
+    "huggingface": null,
+    "homepage": "https://www.bytebase.com/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 14784,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T21:20:40Z",
+    "first_commit_at": "2021-01-27T04:33:50Z",
+    "forks": 1031,
+    "watchers": 89,
+    "open_issues": 179,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4717,
+  "rank_in_category": 9,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:17.513796Z",
+  "last_refreshed_at": "2026-12-12T08:00:17.513801Z",
+  "consecutive_refresh_failures": 0
+}

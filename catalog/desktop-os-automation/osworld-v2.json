@@ -1,0 +1,60 @@
+{
+  "slug": "osworld-v2",
+  "name": "OSWorld-V2",
+  "tagline": "OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agent",
+    "artificial-intelligence",
+    "benchmark",
+    "computer-use-agent",
+    "cua",
+    "gui",
+    "language-model",
+    "large-action-model",
+    "llm",
+    "multimodal"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "xlang-ai",
+    "url": "https://github.com/xlang-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "xlang-ai/OSWorld-V2",
+    "huggingface": null,
+    "homepage": "https://osworld-v2.xlang.ai/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 454,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T05:04:17Z",
+    "first_commit_at": "2025-10-09T06:49:22Z",
+    "forks": 67,
+    "watchers": 7,
+    "open_issues": 70,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.39,
+  "rank_in_category": 60,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:46.677350Z",
+  "last_refreshed_at": "2026-12-12T07:13:46.677355Z",
+  "consecutive_refresh_failures": 0
+}

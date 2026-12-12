@@ -1,0 +1,62 @@
+{
+  "slug": "mobilerun",
+  "name": "mobilerun",
+  "tagline": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test ap",
+  "category": "desktop-os-automation",
+  "tags": [
+    "ai-agent",
+    "ai-agents",
+    "android",
+    "android-automation",
+    "benchmarking",
+    "benchmarking-framework",
+    "gui-agent",
+    "ios",
+    "ios-automation",
+    "llm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "droidrun",
+    "url": "https://github.com/droidrun"
+  },
+  "source": {
+    "primary": "github",
+    "github": "droidrun/mobilerun",
+    "huggingface": null,
+    "homepage": "https://mobilerun.ai/framework"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 10260,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T21:16:23Z",
+    "first_commit_at": "2025-04-12T22:03:47Z",
+    "forks": 1122,
+    "watchers": 55,
+    "open_issues": 38,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5448,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:15:19.044536Z",
+  "last_refreshed_at": "2026-12-12T07:15:19.044541Z",
+  "consecutive_refresh_failures": 0
+}

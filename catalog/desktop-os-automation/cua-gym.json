@@ -1,0 +1,60 @@
+{
+  "slug": "cua-gym",
+  "name": "CUA-Gym",
+  "tagline": "Scalable pipeline for synthesizing verifiable RLVR training data for computer-use agents",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agent",
+    "computer-use-agent",
+    "data-synthesis",
+    "llm",
+    "osworld",
+    "python",
+    "qwen",
+    "reinforcement-learning",
+    "reward-model",
+    "rlvr"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "xlang-ai",
+    "url": "https://github.com/xlang-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "xlang-ai/CUA-Gym",
+    "huggingface": null,
+    "homepage": "https://cua-gym.xlang.ai/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 233,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-13T04:41:23Z",
+    "first_commit_at": "2026-01-06T10:37:52Z",
+    "forks": 22,
+    "watchers": 2,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2887,
+  "rank_in_category": 152,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:49.040978Z",
+  "last_refreshed_at": "2026-12-12T07:13:49.040983Z",
+  "consecutive_refresh_failures": 0
+}

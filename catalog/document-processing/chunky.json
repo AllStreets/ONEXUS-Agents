@@ -1,0 +1,62 @@
+{
+  "slug": "chunky",
+  "name": "chunky",
+  "tagline": "A local, open-source visual workspace for RAG document preparation: inspect PDF conversion, refine Markdown, compare chunking strategies, and enrich chunks before indexing.",
+  "category": "document-processing",
+  "tags": [
+    "chonkie",
+    "chunk-validation",
+    "chunking",
+    "chunking-algorithm",
+    "docling",
+    "document-chunking",
+    "document-extraction",
+    "document-processing",
+    "langchain",
+    "llms"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "GiovanniPasq",
+    "url": "https://github.com/GiovanniPasq"
+  },
+  "source": {
+    "primary": "github",
+    "github": "GiovanniPasq/chunky",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 236,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-09T07:07:31Z",
+    "first_commit_at": "2026-03-06T21:54:16Z",
+    "forks": 22,
+    "watchers": 3,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5252,
+  "rank_in_category": 53,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:07.257906Z",
+  "last_refreshed_at": "2026-12-12T07:16:07.257910Z",
+  "consecutive_refresh_failures": 0
+}

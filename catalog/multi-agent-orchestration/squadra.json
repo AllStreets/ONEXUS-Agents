@@ -1,0 +1,62 @@
+{
+  "slug": "squadra",
+  "name": "squadra",
+  "tagline": "Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code an",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-orchestration",
+    "agent-skills",
+    "agentic-coding",
+    "ai-agents",
+    "ai-coding",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "code-review",
+    "codex"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "dagoSte",
+    "url": "https://github.com/dagoSte"
+  },
+  "source": {
+    "primary": "github",
+    "github": "dagoSte/squadra",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1180,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-29T12:52:57Z",
+    "first_commit_at": "2026-09-28T04:44:21Z",
+    "forks": 96,
+    "watchers": 46,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4361,
+  "rank_in_category": 130,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:19:56.583421Z",
+  "last_refreshed_at": "2026-12-12T07:19:56.583426Z",
+  "consecutive_refresh_failures": 0
+}

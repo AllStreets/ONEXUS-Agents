@@ -1,0 +1,60 @@
+{
+  "slug": "better-trip-planner",
+  "name": "better-trip-planner",
+  "tagline": "中国境内旅行规划 Agent Skill：逐小时行程、高德静态路线图、12306/携程深链、七套渲染主题、内容门禁，附杭州到青岛 5 天实战示例",
+  "category": "travel-planning",
+  "tags": [
+    "agent-skills",
+    "ai-agent",
+    "amap",
+    "china-travel",
+    "claude-code",
+    "claude-skills",
+    "dsh-plugin",
+    "html",
+    "html-generator",
+    "itinerary"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ChenYiming-aaa",
+    "url": "https://github.com/ChenYiming-aaa"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ChenYiming-aaa/better-trip-planner",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 9,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-19T02:57:07Z",
+    "first_commit_at": "2026-10-04T08:44:20Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3809,
+  "rank_in_category": 82,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:40:42.459440Z",
+  "last_refreshed_at": "2026-12-12T07:40:42.459444Z",
+  "consecutive_refresh_failures": 0
+}

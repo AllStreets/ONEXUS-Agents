@@ -1,0 +1,62 @@
+{
+  "slug": "turbo-flow",
+  "name": "turbo-flow",
+  "tagline": "The rules layer for AI-written code — rig-lite: a fail-closed cross-model review gate, a written constitution, git-versioned memory. Any harness, any repo. v1-4 were the agentic dev environment.",
+  "category": "coding",
+  "tags": [
+    "agentic-ai",
+    "agentic-engineering",
+    "agentic-workflow",
+    "agents-md",
+    "ai-governance",
+    "ai-tools",
+    "anthropic-claude",
+    "autonomous-agents",
+    "bash",
+    "claude-code"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "marcuspat",
+    "url": "https://github.com/marcuspat"
+  },
+  "source": {
+    "primary": "github",
+    "github": "marcuspat/turbo-flow",
+    "huggingface": null,
+    "homepage": "https://www.turboflow.online/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 186,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T05:48:42Z",
+    "first_commit_at": "2025-08-22T05:34:09Z",
+    "forks": 48,
+    "watchers": 3,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3811,
+  "rank_in_category": 184,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:20:13.640492Z",
+  "last_refreshed_at": "2026-12-12T07:20:13.640497Z",
+  "consecutive_refresh_failures": 0
+}

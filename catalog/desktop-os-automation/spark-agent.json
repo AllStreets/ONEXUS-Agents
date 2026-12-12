@@ -1,0 +1,62 @@
+{
+  "slug": "spark-agent",
+  "name": "spark-agent",
+  "tagline": "SparkWork is a local-first desktop Agent workbench for professional development and complex work. Orchestrate workflows, collaborate across Agent sessions, route tasks to the right models, and extend ",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agent-workflow",
+    "ai-agent",
+    "ai-assistant",
+    "ai-workbench",
+    "claude",
+    "claude-code",
+    "codex",
+    "desktop-app",
+    "developer-tools",
+    "electron"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "alexanderizh",
+    "url": "https://github.com/alexanderizh"
+  },
+  "source": {
+    "primary": "github",
+    "github": "alexanderizh/spark-agent",
+    "huggingface": null,
+    "homepage": "https://www.yiqibyte.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 122,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-28T12:18:34Z",
+    "first_commit_at": "2026-05-26T06:22:56Z",
+    "forks": 6,
+    "watchers": 0,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3903,
+  "rank_in_category": 59,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:06.483866Z",
+  "last_refreshed_at": "2026-12-12T07:14:06.483871Z",
+  "consecutive_refresh_failures": 0
+}

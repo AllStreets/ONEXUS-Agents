@@ -1,0 +1,62 @@
+{
+  "slug": "goodable",
+  "name": "goodable",
+  "tagline": "Goodable is a local-first Desktop AI Workspace (Desktop Agent Runtime) powered by Claude Agent SDK, combining OS/file control, browser automation, and coding into composable Skills (tool + app modes) ",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agent",
+    "base44",
+    "claudeagentsdk",
+    "claudecode",
+    "claudecowork",
+    "clawdbot",
+    "codeagent",
+    "cowork",
+    "desktop",
+    "desktop-ai"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ImGoodBai",
+    "url": "https://github.com/ImGoodBai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ImGoodBai/goodable",
+    "huggingface": null,
+    "homepage": "https://goodable.cn/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 198,
+    "downloads_30d": null,
+    "last_commit_at": "2026-01-29T09:23:17Z",
+    "first_commit_at": "2026-01-08T09:01:51Z",
+    "forks": 43,
+    "watchers": 1,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2663,
+  "rank_in_category": 167,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:14:05.559884Z",
+  "last_refreshed_at": "2026-12-12T07:14:05.559888Z",
+  "consecutive_refresh_failures": 0
+}

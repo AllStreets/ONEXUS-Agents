@@ -1,0 +1,57 @@
+{
+  "slug": "macos-harness",
+  "name": "macos-harness",
+  "tagline": "The simplest, thinnest harness that gives an LLM complete freedom to control a Mac.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "accessibility",
+    "agent",
+    "automation",
+    "cdp",
+    "computer-use",
+    "macos",
+    "python"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "browser-use",
+    "url": "https://github.com/browser-use"
+  },
+  "source": {
+    "primary": "github",
+    "github": "browser-use/macos-harness",
+    "huggingface": null,
+    "homepage": "https://github.com/browser-use/macos-harness"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1030,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T17:39:34Z",
+    "first_commit_at": "2026-08-17T00:22:20Z",
+    "forks": 63,
+    "watchers": 1,
+    "open_issues": 12,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3821,
+  "rank_in_category": 70,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:12:41.013600Z",
+  "last_refreshed_at": "2026-12-12T07:12:41.013606Z",
+  "consecutive_refresh_failures": 0
+}

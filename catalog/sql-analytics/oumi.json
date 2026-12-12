@@ -1,0 +1,60 @@
+{
+  "slug": "oumi",
+  "name": "oumi",
+  "tagline": "Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any open agentic LLM/VLM!",
+  "category": "sql-analytics",
+  "tags": [
+    "agentic-ai",
+    "dpo",
+    "fine-tuning",
+    "gemma",
+    "gpt-oss",
+    "grpo",
+    "inference",
+    "llama",
+    "llm",
+    "llm-as-a-judge"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "oumi-ai",
+    "url": "https://github.com/oumi-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "oumi-ai/oumi",
+    "huggingface": null,
+    "homepage": "https://oumi.ai/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 9443,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T01:29:44Z",
+    "first_commit_at": "2024-05-07T17:45:15Z",
+    "forks": 807,
+    "watchers": 62,
+    "open_issues": 26,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4635,
+  "rank_in_category": 11,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:18.188147Z",
+  "last_refreshed_at": "2026-12-12T08:00:18.188151Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "pdfflattener",
+  "name": "pdfFlattener",
+  "tagline": "PDF Flattener - Secure PDF documents by making floating redactions and form entries permanent.",
+  "category": "pdf-forms",
+  "tags": [
+    "flatten",
+    "java",
+    "pdf",
+    "pdf-flattener",
+    "pdf-forms",
+    "pdfbox",
+    "redaction",
+    "security"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "cityssm",
+    "url": "https://github.com/cityssm"
+  },
+  "source": {
+    "primary": "github",
+    "github": "cityssm/pdfFlattener",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 14,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-31T14:55:13Z",
+    "first_commit_at": "2018-12-13T15:04:35Z",
+    "forks": 3,
+    "watchers": 1,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4044,
+  "rank_in_category": 87,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:19.489883Z",
+  "last_refreshed_at": "2026-12-12T07:58:19.489888Z",
+  "consecutive_refresh_failures": 0
+}

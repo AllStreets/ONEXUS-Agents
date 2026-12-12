@@ -1,0 +1,62 @@
+{
+  "slug": "lightagent",
+  "name": "LightAgent",
+  "tagline": "LightAgent: Lightweight Python framework for OpenAI-compatible agents with tools, memory, guardrails, tracing, lifecycle hooks, multi-agent collaboration, and workflows.",
+  "category": "pdf-forms",
+  "tags": [
+    "agent-framework",
+    "agent-hooks",
+    "agents",
+    "ai-agent",
+    "lifecycle-hooks",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "openai",
+    "openai-api"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "wanxingai",
+    "url": "https://github.com/wanxingai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "wanxingai/LightAgent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 1258,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-15T13:39:49Z",
+    "first_commit_at": "2025-01-20T12:31:57Z",
+    "forks": 185,
+    "watchers": 50,
+    "open_issues": 9,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.7251,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:38.934114Z",
+  "last_refreshed_at": "2026-12-12T07:58:38.934118Z",
+  "consecutive_refresh_failures": 0
+}

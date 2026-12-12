@@ -1,0 +1,61 @@
+{
+  "slug": "anvilcad",
+  "name": "anvilcad",
+  "tagline": "Free and open source parametric 3D CAD in Rust, with an exact B-rep kernel and SOLIDWORKS-style workflow",
+  "category": "3d-cad",
+  "tags": [
+    "3d-cad",
+    "b-rep",
+    "cad",
+    "cam",
+    "mcp",
+    "open-source",
+    "parametric-cad",
+    "rust",
+    "solidworks-alternative"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "swperb",
+    "url": "https://github.com/swperb"
+  },
+  "source": {
+    "primary": "github",
+    "github": "swperb/anvilcad",
+    "huggingface": null,
+    "homepage": "https://swperb.github.io/anvilcad/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 25,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T02:21:37Z",
+    "first_commit_at": "2026-10-12T21:23:33Z",
+    "forks": 1,
+    "watchers": 1,
+    "open_issues": 44,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5572,
+  "rank_in_category": 27,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:55.674778Z",
+  "last_refreshed_at": "2026-12-12T08:00:55.674782Z",
+  "consecutive_refresh_failures": 0
+}

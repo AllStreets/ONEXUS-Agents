@@ -1,0 +1,60 @@
+{
+  "slug": "gamer",
+  "name": "Gamer",
+  "tagline": "Official Implementation of Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agents",
+  "category": "game-playing",
+  "tags": [
+    "continual-pretraining",
+    "embodied-agent",
+    "foundation-model",
+    "game-agent",
+    "game-ai",
+    "inference-engine",
+    "mihoyo",
+    "real-time",
+    "reinforcement-learning",
+    "scaling-laws"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "RainBowLuoCS",
+    "url": "https://github.com/RainBowLuoCS"
+  },
+  "source": {
+    "primary": "github",
+    "github": "RainBowLuoCS/Gamer",
+    "huggingface": null,
+    "homepage": "https://mihoyo-gamer.github.io/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 1750,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-16T05:39:21Z",
+    "first_commit_at": "2026-10-30T07:10:02Z",
+    "forks": 31,
+    "watchers": 24,
+    "open_issues": 7,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.59,
+  "rank_in_category": 23,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:44.471597Z",
+  "last_refreshed_at": "2026-12-12T07:53:44.471602Z",
+  "consecutive_refresh_failures": 0
+}

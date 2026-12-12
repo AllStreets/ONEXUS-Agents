@@ -1,0 +1,60 @@
+{
+  "slug": "llm-wiki-agent-workflow-demo",
+  "name": "LLM-Wiki-Agent-Workflow-Demo",
+  "tagline": "Karpathy-inspired LLM Wiki demo: AI agents compile raw sources into a persistent, self-linking Markdown knowledge base. The Agent writes. The Wiki remembers. Live interactive walkthrough + local Strea",
+  "category": "knowledge-management",
+  "tags": [
+    "ai-agents",
+    "gemini-api",
+    "karpathy",
+    "knowledge-base",
+    "knowledge-graph",
+    "llm",
+    "llm-wiki",
+    "llm-wiki-karpathy",
+    "markdown",
+    "obsidian"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "WayneChou-bot",
+    "url": "https://github.com/WayneChou-bot"
+  },
+  "source": {
+    "primary": "github",
+    "github": "WayneChou-bot/LLM-Wiki-Agent-Workflow-Demo",
+    "huggingface": null,
+    "homepage": "https://llm-wiki-agent-workflow-demo.vercel.app/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 19,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-13T16:00:34Z",
+    "first_commit_at": "2026-05-17T02:55:56Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3341,
+  "rank_in_category": 234,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:57:49.132618Z",
+  "last_refreshed_at": "2026-12-12T07:57:49.132622Z",
+  "consecutive_refresh_failures": 0
+}

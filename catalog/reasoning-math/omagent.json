@@ -1,0 +1,62 @@
+{
+  "slug": "omagent",
+  "name": "OmAgent",
+  "tagline": "[EMNLP-2024] Build multimodal language agents for fast prototype and production",
+  "category": "reasoning-math",
+  "tags": [
+    "agent",
+    "chatbot",
+    "gemini",
+    "gpt",
+    "gpt4",
+    "gradio",
+    "language-agent",
+    "large-language-models",
+    "llama",
+    "llava"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "om-ai-lab",
+    "url": "https://github.com/om-ai-lab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "om-ai-lab/OmAgent",
+    "huggingface": null,
+    "homepage": "https://om-agent.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 2671,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-16T15:37:42Z",
+    "first_commit_at": "2024-07-04T18:07:00Z",
+    "forks": 290,
+    "watchers": 130,
+    "open_issues": 26,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "gradio"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.396,
+  "rank_in_category": 30,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:32:54.137787Z",
+  "last_refreshed_at": "2026-12-12T07:32:54.137791Z",
+  "consecutive_refresh_failures": 0
+}

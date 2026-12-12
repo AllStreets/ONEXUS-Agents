@@ -1,0 +1,57 @@
+{
+  "slug": "agentar-scale-sql",
+  "name": "Agentar-Scale-SQL",
+  "tagline": "Agentar-Scale-SQL is a novel framework that leverages scalable computation to significantly improve Text-to-SQL performance.",
+  "category": "sql-analytics",
+  "tags": [
+    "agentic-ai",
+    "ai4db",
+    "llm",
+    "nl-to-code",
+    "nl-to-sql",
+    "nl2sql",
+    "text2sql"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "antgroup",
+    "url": "https://github.com/antgroup"
+  },
+  "source": {
+    "primary": "github",
+    "github": "antgroup/Agentar-Scale-SQL",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 483,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-24T09:20:09Z",
+    "first_commit_at": "2025-09-29T03:10:23Z",
+    "forks": 47,
+    "watchers": 13,
+    "open_issues": 28,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3608,
+  "rank_in_category": 41,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T08:00:02.008557Z",
+  "last_refreshed_at": "2026-12-12T08:00:02.008561Z",
+  "consecutive_refresh_failures": 0
+}

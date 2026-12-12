@@ -1,7 +1,7 @@
 {
   "slug": "official-mcp-servers",
   "name": "official-mcp-servers",
-  "tagline": "A curated directory of 390+ official MCP servers from the companies behind the products. No unofficial forks, no abandoned projects.",
+  "tagline": "A curated directory of 460+ official MCP servers from the companies behind the products. No unofficial forks, no abandoned projects.",
   "category": "knowledge-management",
   "tags": [
     "ai-tools",
@@ -28,24 +28,24 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 424,
+    "stars": 440,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-19T07:36:27Z",
+    "last_commit_at": "2026-12-08T15:59:56Z",
     "first_commit_at": "2026-10-01T08:45:22Z",
-    "forks": 143,
+    "forks": 232,
     "watchers": 2,
-    "open_issues": 21,
+    "open_issues": 35,
     "archived": false,
     "is_fork": false,
     "is_template": false,
     "library_name": null,
     "pipeline_tag": null,
-    "contributors_count": 91,
-    "releases_total": 0,
+    "contributors_count": null,
+    "releases_total": null,
     "latest_release_at": null,
-    "commits_90d": 188,
-    "has_ci": false,
-    "readme_length": 70373,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
     "frameworks": [
       "mcp"
     ]
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5887,
-  "rank_in_category": 26,
+  "composite_score": 0.6446,
+  "rank_in_category": 58,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T20:40:11.446985Z",
-  "last_refreshed_at": "2026-12-06T23:27:39.971326Z",
-  "consecutive_refresh_failures": 19
+  "last_refreshed_at": "2026-12-12T06:48:34.190041Z",
+  "consecutive_refresh_failures": 0
 }

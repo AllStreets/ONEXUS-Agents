@@ -1,0 +1,60 @@
+{
+  "slug": "spotube",
+  "name": "spotube",
+  "tagline": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+  "category": "music",
+  "tags": [
+    "android",
+    "android-client",
+    "android-music-player",
+    "desktop-client",
+    "fdroid",
+    "flutter",
+    "flutter-desktop",
+    "linux",
+    "macos",
+    "music"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "team-spotube",
+    "url": "https://github.com/team-spotube"
+  },
+  "source": {
+    "primary": "github",
+    "github": "team-spotube/spotube",
+    "huggingface": null,
+    "homepage": "https://spotube.org/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 51312,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T13:10:24Z",
+    "first_commit_at": "2021-02-14T03:17:58Z",
+    "forks": 2461,
+    "watchers": 289,
+    "open_issues": 448,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.7107,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:46.810772Z",
+  "last_refreshed_at": "2026-12-12T07:52:46.810777Z",
+  "consecutive_refresh_failures": 0
+}

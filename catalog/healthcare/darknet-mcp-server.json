@@ -1,0 +1,62 @@
+{
+  "slug": "darknet-mcp-server",
+  "name": "darknet-mcp-server",
+  "tagline": "66-tool MCP server for dark web intelligence — breach data, ransomware tracking, Tor .onion access, malware analysis, blockchain intel, exploit search, stealer logs",
+  "category": "healthcare",
+  "tags": [
+    "ai-agent",
+    "breach",
+    "claude",
+    "cybersecurity",
+    "dark-web",
+    "darknet",
+    "exploit",
+    "malware",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "badchars",
+    "url": "https://github.com/badchars"
+  },
+  "source": {
+    "primary": "github",
+    "github": "badchars/darknet-mcp-server",
+    "huggingface": null,
+    "homepage": "https://www.npmjs.com/package/darknet-mcp-server"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 562,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-22T21:54:34Z",
+    "first_commit_at": "2026-06-23T18:45:33Z",
+    "forks": 76,
+    "watchers": 4,
+    "open_issues": 10,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5067,
+  "rank_in_category": 28,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:38:57.330814Z",
+  "last_refreshed_at": "2026-12-12T07:38:57.330819Z",
+  "consecutive_refresh_failures": 0
+}

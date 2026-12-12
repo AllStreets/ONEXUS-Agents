@@ -1,0 +1,53 @@
+{
+  "slug": "wgmeeting-github-ircbot",
+  "name": "wgmeeting-github-ircbot",
+  "tagline": "IRC bot to make github comments with relevant sections of Working Group Meeting IRC minutes.  Running as @css-meeting-bot.",
+  "category": "email-scheduling",
+  "tags": [
+    "github",
+    "irc-bot",
+    "rust"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "dbaron",
+    "url": "https://github.com/dbaron"
+  },
+  "source": {
+    "primary": "github",
+    "github": "dbaron/wgmeeting-github-ircbot",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 17,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-18T02:42:39Z",
+    "first_commit_at": "2017-04-12T14:25:27Z",
+    "forks": 21,
+    "watchers": 5,
+    "open_issues": 12,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5075,
+  "rank_in_category": 38,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:21:20.219489Z",
+  "last_refreshed_at": "2026-12-12T07:21:20.219494Z",
+  "consecutive_refresh_failures": 0
+}

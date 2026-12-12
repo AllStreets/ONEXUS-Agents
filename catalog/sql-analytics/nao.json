@@ -1,0 +1,60 @@
+{
+  "slug": "nao",
+  "name": "nao",
+  "tagline": "👾 nao is the #1 open source agentic BI. (1) Create context with nao-core cli, (2) deploy nao chat interface for everyone",
+  "category": "sql-analytics",
+  "tags": [
+    "agentic-analytics",
+    "analytics",
+    "analytics-engineering",
+    "bigquery",
+    "business-intelligence",
+    "chat-with-your-data",
+    "context-engineering",
+    "data",
+    "data-analysis",
+    "data-analyst"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "getnao",
+    "url": "https://github.com/getnao"
+  },
+  "source": {
+    "primary": "github",
+    "github": "getnao/nao",
+    "huggingface": null,
+    "homepage": "https://docs.getnao.io/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 2066,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T17:25:42Z",
+    "first_commit_at": "2025-12-30T18:33:25Z",
+    "forks": 325,
+    "watchers": 13,
+    "open_issues": 329,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4077,
+  "rank_in_category": 21,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:18.822648Z",
+  "last_refreshed_at": "2026-12-12T07:59:18.822653Z",
+  "consecutive_refresh_failures": 0
+}

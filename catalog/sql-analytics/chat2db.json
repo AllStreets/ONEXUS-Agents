@@ -1,0 +1,62 @@
+{
+  "slug": "chat2db",
+  "name": "Chat2DB",
+  "tagline": "Chat2DB is a free, cross-platform, local-first database client and SQL workspace for developers, DBAs, analysts, and data teams. Connect to 40+ databases, manage data, edit and run SQL, and use your o",
+  "category": "sql-analytics",
+  "tags": [
+    "ai",
+    "clickhouse",
+    "database",
+    "database-client",
+    "database-gui",
+    "database-management",
+    "jdbc",
+    "llm",
+    "mcp",
+    "mongodb"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "OtterMind",
+    "url": "https://github.com/OtterMind"
+  },
+  "source": {
+    "primary": "github",
+    "github": "OtterMind/Chat2DB",
+    "huggingface": null,
+    "homepage": "https://chat2db.ai/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 28389,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T13:35:50Z",
+    "first_commit_at": "2023-06-20T14:05:26Z",
+    "forks": 3044,
+    "watchers": 160,
+    "open_issues": 176,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5518,
+  "rank_in_category": 1,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:15.376185Z",
+  "last_refreshed_at": "2026-12-12T07:59:15.376189Z",
+  "consecutive_refresh_failures": 0
+}

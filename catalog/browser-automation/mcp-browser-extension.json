@@ -1,0 +1,62 @@
+{
+  "slug": "mcp-browser-extension",
+  "name": "mcp-browser-extension",
+  "tagline": "MCP browser extension and server for your signed-in Chrome. Real sessions, deny-all site allowlist, 43 tools.",
+  "category": "browser-automation",
+  "tags": [
+    "ai-agent",
+    "ai-browser-automation",
+    "authenticated-browsing",
+    "browser-automation",
+    "browser-extension",
+    "browser-mcp",
+    "chrome",
+    "chrome-extension",
+    "chrome-mcp",
+    "claude"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Mehmoodqureshi",
+    "url": "https://github.com/Mehmoodqureshi"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Mehmoodqureshi/mcp-browser-extension",
+    "huggingface": null,
+    "homepage": "https://mcp-browser-extension.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-05T17:43:11Z",
+    "first_commit_at": "2026-06-11T00:34:55Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3226,
+  "rank_in_category": 127,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:24.315847Z",
+  "last_refreshed_at": "2026-12-12T07:11:24.315851Z",
+  "consecutive_refresh_failures": 0
+}

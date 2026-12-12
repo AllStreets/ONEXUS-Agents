@@ -1,0 +1,60 @@
+{
+  "slug": "agent-browser-cli",
+  "name": "agent-browser-cli",
+  "tagline": "使用 agent-browser-cli 进行浏览器感知与控制。适用于标签页扫描/切换、页面 JS 执行、Cookie、CDP、contentSettings、截图、文件上传、下拉框点击、tmwd_cdp_bridge 初始化和 Web 工具排障",
+  "category": "pdf-forms",
+  "tags": [
+    "agent",
+    "ai-agent",
+    "browser-automation",
+    "cdp",
+    "chrome-extension",
+    "claude-code",
+    "cli",
+    "codex",
+    "llm-tools",
+    "opencode"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "sleepinginsummer",
+    "url": "https://github.com/sleepinginsummer"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sleepinginsummer/agent-browser-cli",
+    "huggingface": null,
+    "homepage": "https://www.npmjs.com/package/@sleepinsummer/agent-browser-cli"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 650,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T04:56:47Z",
+    "first_commit_at": "2026-05-09T03:43:48Z",
+    "forks": 74,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5936,
+  "rank_in_category": 31,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:58:30.776087Z",
+  "last_refreshed_at": "2026-12-12T07:58:30.776091Z",
+  "consecutive_refresh_failures": 0
+}

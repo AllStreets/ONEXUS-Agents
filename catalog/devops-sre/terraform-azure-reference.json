@@ -1,0 +1,56 @@
+{
+  "slug": "terraform-azure-reference",
+  "name": "terraform-azure-reference",
+  "tagline": "This repository helps you to implement Infrastructure as Code best practices using Terraform and Microsoft Azure.",
+  "category": "devops-sre",
+  "tags": [
+    "azure",
+    "azure-devops",
+    "azure-kubernetes-service",
+    "devops",
+    "kubernetes",
+    "terraform"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "jcorioland",
+    "url": "https://github.com/jcorioland"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jcorioland/terraform-azure-reference",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 91,
+    "downloads_30d": null,
+    "last_commit_at": "2019-12-19T13:14:55Z",
+    "first_commit_at": "2019-06-28T15:08:50Z",
+    "forks": 91,
+    "watchers": 9,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3182,
+  "rank_in_category": 179,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:23:50.861053Z",
+  "last_refreshed_at": "2026-12-12T07:23:50.861056Z",
+  "consecutive_refresh_failures": 0
+}

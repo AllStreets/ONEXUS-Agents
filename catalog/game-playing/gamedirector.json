@@ -1,0 +1,55 @@
+{
+  "slug": "gamedirector",
+  "name": "GameDirector",
+  "tagline": "[arXiv 2026] GameDirector: Decoupling Gameplay Logic from Rendering for Player-Configurable Game World Models",
+  "category": "game-playing",
+  "tags": [
+    "diffusion-models",
+    "game-agent",
+    "game-generation",
+    "video-generation",
+    "world-model"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "YeyingLab",
+    "url": "https://github.com/YeyingLab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "YeyingLab/GameDirector",
+    "huggingface": null,
+    "homepage": "https://jimntu.github.io/gamedirector/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 9,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-11T09:00:51Z",
+    "first_commit_at": "2026-10-11T07:39:03Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3654,
+  "rank_in_category": 121,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:48.451546Z",
+  "last_refreshed_at": "2026-12-12T07:53:48.451551Z",
+  "consecutive_refresh_failures": 0
+}

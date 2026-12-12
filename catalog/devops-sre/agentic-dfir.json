@@ -1,0 +1,63 @@
+{
+  "slug": "agentic-dfir",
+  "name": "agentic-dfir",
+  "tagline": "Agentic-DFIR — autonomous digital forensics & incident response agent. Architecture-first, not prompt-first: typed read-only MCP tool surface, SHA-256 audit chain, senior-analyst playbook.",
+  "category": "devops-sre",
+  "tags": [
+    "agentic-ai",
+    "anthropic",
+    "autonomous-agent",
+    "claude",
+    "detection-engineering",
+    "dfir",
+    "forensics",
+    "incident-response",
+    "mcp",
+    "mitre-attack"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Juwon1405",
+    "url": "https://github.com/Juwon1405"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Juwon1405/agentic-dfir",
+    "huggingface": null,
+    "homepage": "https://juwon1405.github.io/#agentic-dfir"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 16,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-06T23:17:23Z",
+    "first_commit_at": "2026-04-20T09:55:43Z",
+    "forks": 5,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3673,
+  "rank_in_category": 147,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:23:24.604342Z",
+  "last_refreshed_at": "2026-12-12T07:23:24.604348Z",
+  "consecutive_refresh_failures": 0
+}

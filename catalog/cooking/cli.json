@@ -1,0 +1,54 @@
+{
+  "slug": "cli",
+  "name": "cli",
+  "tagline": "Taskless CLI and Agent Skills",
+  "category": "cooking",
+  "tags": [
+    "coding-agent",
+    "devtools",
+    "rules-engine",
+    "syntax-tree"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "taskless",
+    "url": "https://github.com/taskless"
+  },
+  "source": {
+    "primary": "github",
+    "github": "taskless/cli",
+    "huggingface": null,
+    "homepage": "https://www.taskless.io/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 118,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T19:19:38Z",
+    "first_commit_at": "2026-03-01T08:01:50Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5084,
+  "rank_in_category": 27,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:35.518366Z",
+  "last_refreshed_at": "2026-12-12T07:52:35.518370Z",
+  "consecutive_refresh_failures": 0
+}

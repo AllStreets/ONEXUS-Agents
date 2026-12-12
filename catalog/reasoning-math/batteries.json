@@ -1,0 +1,52 @@
+{
+  "slug": "batteries",
+  "name": "batteries",
+  "tagline": "The \"batteries included\" extended library for the Lean programming language and theorem prover",
+  "category": "reasoning-math",
+  "tags": [
+    "lean",
+    "lean4"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "leanprover-community",
+    "url": "https://github.com/leanprover-community"
+  },
+  "source": {
+    "primary": "github",
+    "github": "leanprover-community/batteries",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 449,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T19:55:43Z",
+    "first_commit_at": "2022-08-28T15:23:46Z",
+    "forks": 182,
+    "watchers": 9,
+    "open_issues": 81,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3915,
+  "rank_in_category": 34,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:33:23.385443Z",
+  "last_refreshed_at": "2026-12-12T07:33:23.385447Z",
+  "consecutive_refresh_failures": 0
+}

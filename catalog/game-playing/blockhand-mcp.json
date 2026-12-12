@@ -1,0 +1,62 @@
+{
+  "slug": "blockhand-mcp",
+  "name": "blockhand-mcp",
+  "tagline": "BlockHand: MCP server for Minecraft Education Edition over the official /connect (/wsserver) WebSocket. No add-on or behavior pack needed. 44 tools: control the Agent robot, build 24 shapes merged int",
+  "category": "game-playing",
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "code-builder",
+    "codex",
+    "edtech",
+    "education",
+    "gemini-cli",
+    "mcp",
+    "mcp-server",
+    "minecraft"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "gjlmotea",
+    "url": "https://github.com/gjlmotea"
+  },
+  "source": {
+    "primary": "github",
+    "github": "gjlmotea/blockhand-mcp",
+    "huggingface": null,
+    "homepage": "https://www.npmjs.com/package/@gjlmotea/blockhand-mcp"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-02T02:35:17Z",
+    "first_commit_at": "2026-08-25T07:25:48Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4555,
+  "rank_in_category": 69,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:55.209929Z",
+  "last_refreshed_at": "2026-12-12T07:53:55.209933Z",
+  "consecutive_refresh_failures": 0
+}

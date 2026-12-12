@@ -1,0 +1,49 @@
+{
+  "slug": "pyneuphonic",
+  "name": "pyneuphonic",
+  "tagline": "Python SDK for the Neuphonic TTS engine.",
+  "category": "audio-speech",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "neuphonic",
+    "url": "https://github.com/neuphonic"
+  },
+  "source": {
+    "primary": "github",
+    "github": "neuphonic/pyneuphonic",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 12,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-04T15:12:14Z",
+    "first_commit_at": "2024-07-02T13:24:01Z",
+    "forks": 3,
+    "watchers": 1,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4345,
+  "rank_in_category": 74,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:08:15.013623Z",
+  "last_refreshed_at": "2026-12-12T07:08:15.013627Z",
+  "consecutive_refresh_failures": 0
+}

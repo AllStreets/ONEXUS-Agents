@@ -1,0 +1,54 @@
+{
+  "slug": "bwa",
+  "name": "bwa",
+  "tagline": "Burrow-Wheeler Aligner for short-read alignment (see minimap2 for long-read alignment)",
+  "category": "bioinformatics",
+  "tags": [
+    "bioinformatics",
+    "fm-index",
+    "genomics",
+    "sequence-alignment"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "lh3",
+    "url": "https://github.com/lh3"
+  },
+  "source": {
+    "primary": "github",
+    "github": "lh3/bwa",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 1781,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-07T13:43:25Z",
+    "first_commit_at": "2011-01-14T01:42:51Z",
+    "forks": 585,
+    "watchers": 105,
+    "open_issues": 105,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4831,
+  "rank_in_category": 21,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:27:18.165886Z",
+  "last_refreshed_at": "2026-12-12T07:27:18.165891Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "mrdoc",
+  "name": "MrDoc",
+  "tagline": "mrdoc,online document system developed based on python. It is suitable for individuals and small teams to manage documents, wiki, knowledge and notes. 觅思文档，适合于个人和中小型团队的在线文档、知识库系统，支持知识库管理、文档发布和AI问答。",
+  "category": "knowledge-management",
+  "tags": [
+    "ai-knowledge-base",
+    "document-management",
+    "knowledge-management",
+    "markdown",
+    "wiki"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "zmister2016",
+    "url": "https://github.com/zmister2016"
+  },
+  "source": {
+    "primary": "github",
+    "github": "zmister2016/MrDoc",
+    "huggingface": null,
+    "homepage": "https://mrdoc.io/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 3249,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T02:48:59Z",
+    "first_commit_at": "2020-04-10T03:37:11Z",
+    "forks": 591,
+    "watchers": 46,
+    "open_issues": 42,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6697,
+  "rank_in_category": 44,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:56:54.686992Z",
+  "last_refreshed_at": "2026-12-12T07:56:54.686996Z",
+  "consecutive_refresh_failures": 0
+}

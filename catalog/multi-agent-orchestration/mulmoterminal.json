@@ -1,0 +1,60 @@
+{
+  "slug": "mulmoterminal",
+  "name": "mulmoterminal",
+  "tagline": "Run multiple Claude Code and Codex sessions in parallel — a browser terminal grid that shows which agent needs you. Local, tmux-backed, MIT.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-orchestration",
+    "agentic-coding",
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "git-worktree",
+    "grok",
+    "local-first"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "receptron",
+    "url": "https://github.com/receptron"
+  },
+  "source": {
+    "primary": "github",
+    "github": "receptron/mulmoterminal",
+    "huggingface": null,
+    "homepage": "https://www.mulmoterminal.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 293,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:03:24Z",
+    "first_commit_at": "2026-06-14T12:39:37Z",
+    "forks": 34,
+    "watchers": 1,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3575,
+  "rank_in_category": 245,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:15:56.624410Z",
+  "last_refreshed_at": "2026-12-12T07:15:56.624415Z",
+  "consecutive_refresh_failures": 0
+}

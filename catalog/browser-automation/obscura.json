@@ -1,0 +1,59 @@
+{
+  "slug": "obscura",
+  "name": "obscura",
+  "tagline": "The headless browser for AI agents and web scraping",
+  "category": "browser-automation",
+  "tags": [
+    "antidetect",
+    "antidetect-browser",
+    "browser",
+    "browser-automation",
+    "cdp",
+    "headless",
+    "playwright",
+    "puppeteer",
+    "rust"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "h4ckf0r0day",
+    "url": "https://github.com/h4ckf0r0day"
+  },
+  "source": {
+    "primary": "github",
+    "github": "h4ckf0r0day/obscura",
+    "huggingface": null,
+    "homepage": "https://obscura.sh/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 40216,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-10T16:15:53Z",
+    "first_commit_at": "2026-04-13T10:31:41Z",
+    "forks": 3255,
+    "watchers": 114,
+    "open_issues": 341,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4748,
+  "rank_in_category": 33,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:11:12.371281Z",
+  "last_refreshed_at": "2026-12-12T07:11:12.371287Z",
+  "consecutive_refresh_failures": 0
+}

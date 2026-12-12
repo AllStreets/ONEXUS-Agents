@@ -1,0 +1,60 @@
+{
+  "slug": "spotifast",
+  "name": "spotifast",
+  "tagline": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
+  "category": "music",
+  "tags": [
+    "audio",
+    "cross-platform",
+    "desktop-app",
+    "egui",
+    "gui",
+    "librespot",
+    "linux",
+    "macos",
+    "mpris",
+    "music"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "crmne",
+    "url": "https://github.com/crmne"
+  },
+  "source": {
+    "primary": "github",
+    "github": "crmne/spotifast",
+    "huggingface": null,
+    "homepage": "https://spotifast.rocks/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 11736,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T03:32:49Z",
+    "first_commit_at": "2026-08-27T12:46:32Z",
+    "forks": 738,
+    "watchers": 30,
+    "open_issues": 317,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6247,
+  "rank_in_category": 23,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:52:52.015732Z",
+  "last_refreshed_at": "2026-12-12T07:52:52.015735Z",
+  "consecutive_refresh_failures": 0
+}

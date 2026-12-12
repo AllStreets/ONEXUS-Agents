@@ -1,0 +1,62 @@
+{
+  "slug": "agent-safe-pipeline",
+  "name": "agent-safe-pipeline",
+  "tagline": "Open-source gateway that puts authorization in front of every action your AI agents, workflows and pipelines take, before it commits: payments, trades, price changes, deployments and API calls run onc",
+  "category": "e-commerce",
+  "tags": [
+    "agent-security",
+    "ai-agents",
+    "ai-governance",
+    "api-gateway",
+    "audit-trail",
+    "authorization",
+    "aws",
+    "azure",
+    "docker",
+    "execution-authority"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "decionis",
+    "url": "https://github.com/decionis"
+  },
+  "source": {
+    "primary": "github",
+    "github": "decionis/agent-safe-pipeline",
+    "huggingface": null,
+    "homepage": "https://decionis.com/docs?utm_source=github&utm_medium=org_readme&utm_campaign=dev_discovery"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 650,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T22:36:46Z",
+    "first_commit_at": "2026-08-13T23:42:52Z",
+    "forks": 56,
+    "watchers": 4,
+    "open_issues": 18,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.599,
+  "rank_in_category": 23,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:49:39.446183Z",
+  "last_refreshed_at": "2026-12-12T07:49:39.446187Z",
+  "consecutive_refresh_failures": 0
+}

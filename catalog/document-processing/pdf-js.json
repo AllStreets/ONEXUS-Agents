@@ -1,0 +1,49 @@
+{
+  "slug": "pdf-js",
+  "name": "pdf.js",
+  "tagline": "PDF Reader in JavaScript",
+  "category": "document-processing",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "mozilla",
+    "url": "https://github.com/mozilla"
+  },
+  "source": {
+    "primary": "github",
+    "github": "mozilla/pdf.js",
+    "huggingface": null,
+    "homepage": "https://mozilla.github.io/pdf.js/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 54279,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T17:44:44Z",
+    "first_commit_at": "2011-04-26T06:32:03Z",
+    "forks": 10764,
+    "watchers": 1090,
+    "open_issues": 450,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.782,
+  "rank_in_category": 3,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:12:57.925146Z",
+  "last_refreshed_at": "2026-12-12T07:12:57.925152Z",
+  "consecutive_refresh_failures": 0
+}

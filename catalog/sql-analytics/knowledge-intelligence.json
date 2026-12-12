@@ -1,0 +1,58 @@
+{
+  "slug": "knowledge-intelligence",
+  "name": "knowledge-intelligence",
+  "tagline": "Knowledge Intelligence: a multi-tenant, permission-aware enterprise RAG platform. Grounded answers with citations over documents, databases and SaaS sources, plus Text-to-SQL, agents and a live connec",
+  "category": "sql-analytics",
+  "tags": [
+    "ai",
+    "chatbot",
+    "csv-files",
+    "langchain",
+    "openai",
+    "streamlit"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Safiullah-Rahu",
+    "url": "https://github.com/Safiullah-Rahu"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Safiullah-Rahu/knowledge-intelligence",
+    "huggingface": null,
+    "homepage": "https://csv-ai.streamlit.app/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 339,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-02T02:24:27Z",
+    "first_commit_at": "2023-05-27T17:11:30Z",
+    "forks": 44,
+    "watchers": 2,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3648,
+  "rank_in_category": 38,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:50.295922Z",
+  "last_refreshed_at": "2026-12-12T07:59:50.295926Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "obsidian-copilot",
+  "name": "obsidian-copilot",
+  "tagline": "Run agents in Obsidian - OpenCode, Codex, Claude Code etc.",
+  "category": "knowledge-management",
+  "tags": [
+    "ai",
+    "aiagent",
+    "chatgpt",
+    "copilot",
+    "obsidian-plugin"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "logancyang",
+    "url": "https://github.com/logancyang"
+  },
+  "source": {
+    "primary": "github",
+    "github": "logancyang/obsidian-copilot",
+    "huggingface": null,
+    "homepage": "https://www.obsidiancopilot.com/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 8112,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T04:28:40Z",
+    "first_commit_at": "2023-03-31T00:15:29Z",
+    "forks": 795,
+    "watchers": 37,
+    "open_issues": 345,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6961,
+  "rank_in_category": 29,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:57:34.095332Z",
+  "last_refreshed_at": "2026-12-12T07:57:34.095337Z",
+  "consecutive_refresh_failures": 0
+}

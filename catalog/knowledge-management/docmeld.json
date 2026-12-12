@@ -1,0 +1,60 @@
+{
+  "slug": "docmeld",
+  "name": "DocMeld",
+  "tagline": "Lightweight Doc-to-agent-ready knowledge pipeline. Three-stage Bronze→Silver→Gold architecture extracts structured elements, page content, and   AI-enriched metadata from research papers and books. Ge",
+  "category": "knowledge-management",
+  "tags": [
+    "agent-use-ready",
+    "ai-agents",
+    "claude-code",
+    "claude-skills",
+    "doc-converter",
+    "docling",
+    "document-ai",
+    "document-processing",
+    "harness-engineering",
+    "knowledge-pipeline"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "agentii-ai",
+    "url": "https://github.com/agentii-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "agentii-ai/DocMeld",
+    "huggingface": null,
+    "homepage": "https://www.agentii.ai/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 101,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-15T05:14:42Z",
+    "first_commit_at": "2026-03-12T10:27:11Z",
+    "forks": 9,
+    "watchers": 8,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4348,
+  "rank_in_category": 174,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:17:18.085108Z",
+  "last_refreshed_at": "2026-12-12T07:17:18.085113Z",
+  "consecutive_refresh_failures": 0
+}

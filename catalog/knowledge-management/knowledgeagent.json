@@ -1,0 +1,55 @@
+{
+  "slug": "knowledgeagent",
+  "name": "KnowledgeAgent",
+  "tagline": "Lightweight, self-hosted Agentic RAG. Import Markdown, PDF, and DOCX; ",
+  "category": "knowledge-management",
+  "tags": [
+    "ai-agent",
+    "knowledge-base",
+    "llm",
+    "rag",
+    "self-hosted"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "lds051332",
+    "url": "https://github.com/lds051332"
+  },
+  "source": {
+    "primary": "github",
+    "github": "lds051332/KnowledgeAgent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 11,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-27T13:34:40Z",
+    "first_commit_at": "2026-08-27T08:55:36Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3266,
+  "rank_in_category": 237,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:57:06.387842Z",
+  "last_refreshed_at": "2026-12-12T07:57:06.387847Z",
+  "consecutive_refresh_failures": 0
+}

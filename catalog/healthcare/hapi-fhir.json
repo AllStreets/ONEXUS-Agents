@@ -1,0 +1,58 @@
+{
+  "slug": "hapi-fhir",
+  "name": "hapi-fhir",
+  "tagline": "🔥 HAPI FHIR - Java API for HL7 FHIR Clients and Servers",
+  "category": "healthcare",
+  "tags": [
+    "apps",
+    "fhir",
+    "hapi-fhir",
+    "healthcare",
+    "hl7",
+    "java",
+    "java-api",
+    "mhealth"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "hapifhir",
+    "url": "https://github.com/hapifhir"
+  },
+  "source": {
+    "primary": "github",
+    "github": "hapifhir/hapi-fhir",
+    "huggingface": null,
+    "homepage": "http://hapifhir.io/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 2467,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T21:54:25Z",
+    "first_commit_at": "2014-02-17T22:58:32Z",
+    "forks": 1529,
+    "watchers": 135,
+    "open_issues": 1763,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6372,
+  "rank_in_category": 4,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:37:38.632787Z",
+  "last_refreshed_at": "2026-12-12T07:37:38.632791Z",
+  "consecutive_refresh_failures": 0
+}

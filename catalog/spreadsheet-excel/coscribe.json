@@ -1,0 +1,61 @@
+{
+  "slug": "coscribe",
+  "name": "Coscribe",
+  "tagline": "Coscribe is a local, user-friendly, highly agentic working assistant.",
+  "category": "spreadsheet-excel",
+  "tags": [
+    "agentic-ai",
+    "agentic-workflow",
+    "ai",
+    "assisstant",
+    "langgraph",
+    "local-first",
+    "office",
+    "own-your-data",
+    "personal"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "OICWS",
+    "url": "https://github.com/OICWS"
+  },
+  "source": {
+    "primary": "github",
+    "github": "OICWS/Coscribe",
+    "huggingface": null,
+    "homepage": "https://oicws.github.io/Coscribe/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 108,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T04:25:45Z",
+    "first_commit_at": "2026-09-11T01:32:38Z",
+    "forks": 6,
+    "watchers": 5,
+    "open_issues": 32,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.326,
+  "rank_in_category": 13,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:59:12.455332Z",
+  "last_refreshed_at": "2026-12-12T07:59:12.455337Z",
+  "consecutive_refresh_failures": 0
+}

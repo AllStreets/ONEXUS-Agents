@@ -1,0 +1,58 @@
+{
+  "slug": "motoros2",
+  "name": "motoros2",
+  "tagline": "ROS 2 (rcl, rclc & micro-ROS) node for MotoPlus-compatible Yaskawa Motoman robot controllers",
+  "category": "robotics",
+  "tags": [
+    "dx200",
+    "motoman",
+    "motoplus",
+    "motoros2",
+    "ros2",
+    "yaskawa",
+    "yrc1000",
+    "yrc1000u"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Yaskawa-Global",
+    "url": "https://github.com/Yaskawa-Global"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Yaskawa-Global/motoros2",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 175,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-02T21:34:05Z",
+    "first_commit_at": "2023-05-25T09:18:11Z",
+    "forks": 38,
+    "watchers": 10,
+    "open_issues": 78,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5995,
+  "rank_in_category": 40,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:56:36.654644Z",
+  "last_refreshed_at": "2026-12-12T07:56:36.654649Z",
+  "consecutive_refresh_failures": 0
+}

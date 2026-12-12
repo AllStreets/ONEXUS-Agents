@@ -1,0 +1,62 @@
+{
+  "slug": "music-to-midi",
+  "name": "music-to-midi",
+  "tagline": "音乐转MIDI转换器 - Convert audio to multi-track MIDI with lyrics embedding",
+  "category": "music",
+  "tags": [
+    "ai-music",
+    "audio-to-midi",
+    "automatic-music-transcription",
+    "colab",
+    "gradio",
+    "midi",
+    "music-transcription",
+    "pyqt6",
+    "python",
+    "source-separation"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "mason369",
+    "url": "https://github.com/mason369"
+  },
+  "source": {
+    "primary": "github",
+    "github": "mason369/music-to-midi",
+    "huggingface": null,
+    "homepage": "https://telknet.cc/solutions/audio-to-midi"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 434,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-03T15:00:14Z",
+    "first_commit_at": "2026-01-24T07:52:17Z",
+    "forks": 36,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "gradio"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5127,
+  "rank_in_category": 37,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:53:09.418341Z",
+  "last_refreshed_at": "2026-12-12T07:53:09.418345Z",
+  "consecutive_refresh_failures": 0
+}

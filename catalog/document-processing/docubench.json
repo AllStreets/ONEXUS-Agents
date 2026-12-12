@@ -1,0 +1,60 @@
+{
+  "slug": "docubench",
+  "name": "DocuBench",
+  "tagline": "Public benchmark for document data extraction - hand-verified labels, schemas, a standalone scorer, and per-document results across 72 hard public documents.",
+  "category": "document-processing",
+  "tags": [
+    "benchmark",
+    "dataset",
+    "document-ai",
+    "document-extraction",
+    "document-understanding",
+    "information-extraction",
+    "key-information-extraction",
+    "llm-evaluation",
+    "ocr",
+    "structured-data"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "DocuPipe",
+    "url": "https://github.com/DocuPipe"
+  },
+  "source": {
+    "primary": "github",
+    "github": "DocuPipe/DocuBench",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 11,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-06T13:13:19Z",
+    "first_commit_at": "2026-06-22T19:14:20Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3675,
+  "rank_in_category": 136,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:16:13.396788Z",
+  "last_refreshed_at": "2026-12-12T07:16:13.396793Z",
+  "consecutive_refresh_failures": 0
+}

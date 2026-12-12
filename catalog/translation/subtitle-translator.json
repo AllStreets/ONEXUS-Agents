@@ -1,0 +1,60 @@
+{
+  "slug": "subtitle-translator",
+  "name": "subtitle-translator",
+  "tagline": "Translate a whole season of subtitles in one pass — .srt/.ass/.vtt/.lrc, 130+ languages, 28 LLM providers, timing untouched ｜ 整季字幕一次译完，时轴不动，支持 130+ 语言",
+  "category": "translation",
+  "tags": [
+    "ai-translation",
+    "ass",
+    "batch-translation",
+    "bilingual",
+    "bilingual-subtitles",
+    "captions",
+    "cli",
+    "deepl",
+    "desktop-app",
+    "llm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "rockbenben",
+    "url": "https://github.com/rockbenben"
+  },
+  "source": {
+    "primary": "github",
+    "github": "rockbenben/subtitle-translator",
+    "huggingface": null,
+    "homepage": "https://tools.newzone.top/en/subtitle-translator"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1227,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T23:41:24Z",
+    "first_commit_at": "2025-03-23T10:13:20Z",
+    "forks": 175,
+    "watchers": 4,
+    "open_issues": 11,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5818,
+  "rank_in_category": 25,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:06:15.064854Z",
+  "last_refreshed_at": "2026-12-12T07:06:15.064857Z",
+  "consecutive_refresh_failures": 0
+}

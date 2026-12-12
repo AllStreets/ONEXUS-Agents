@@ -1,0 +1,55 @@
+{
+  "slug": "lanshu-create-ai-presenter-video",
+  "name": "lanshu-create-ai-presenter-video",
+  "tagline": "Provider-neutral Codex Skill for producing verified AI presenter videos from a script and an authorized presenter image.",
+  "category": "video-generation",
+  "tags": [
+    "ai-video",
+    "codex",
+    "codex-skill",
+    "digital-human",
+    "video-generation"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "cclank",
+    "url": "https://github.com/cclank"
+  },
+  "source": {
+    "primary": "github",
+    "github": "cclank/lanshu-create-ai-presenter-video",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 3126,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-26T23:54:41Z",
+    "first_commit_at": "2026-08-20T13:40:06Z",
+    "forks": 463,
+    "watchers": 10,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4147,
+  "rank_in_category": 39,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:10:35.586723Z",
+  "last_refreshed_at": "2026-12-12T07:10:35.586728Z",
+  "consecutive_refresh_failures": 0
+}

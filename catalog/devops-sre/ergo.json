@@ -1,0 +1,60 @@
+{
+  "slug": "ergo",
+  "name": "ergo",
+  "tagline": "An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies. ",
+  "category": "devops-sre",
+  "tags": [
+    "actor-model",
+    "actors",
+    "distributed",
+    "distributed-systems",
+    "elixir",
+    "ergo-framework",
+    "erlang",
+    "event-driven",
+    "event-driven-microservices",
+    "framework"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "ergo-services",
+    "url": "https://github.com/ergo-services"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ergo-services/ergo",
+    "huggingface": null,
+    "homepage": "https://ergo.services/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 4716,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-28T08:11:46Z",
+    "first_commit_at": "2013-01-17T10:42:27Z",
+    "forks": 199,
+    "watchers": 57,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5674,
+  "rank_in_category": 35,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:22:52.608839Z",
+  "last_refreshed_at": "2026-12-12T07:22:52.608843Z",
+  "consecutive_refresh_failures": 0
+}

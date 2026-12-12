@@ -1,0 +1,62 @@
+{
+  "slug": "soduwork",
+  "name": "SoduWork",
+  "tagline": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-harness",
+    "agent-orchestration",
+    "agent-workflows",
+    "ai-agents",
+    "ai-workflows",
+    "anti-slop",
+    "claude-code",
+    "codex",
+    "deepseek",
+    "electron"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "mdiri-ai",
+    "url": "https://github.com/mdiri-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "mdiri-ai/SoduWork",
+    "huggingface": null,
+    "homepage": "https://www.soduwork.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 10488,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:33:27Z",
+    "first_commit_at": "2026-10-29T03:23:46Z",
+    "forks": 1048,
+    "watchers": 21,
+    "open_issues": 102,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4908,
+  "rank_in_category": 49,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:34:27.080768Z",
+  "last_refreshed_at": "2026-12-12T07:34:27.080773Z",
+  "consecutive_refresh_failures": 0
+}

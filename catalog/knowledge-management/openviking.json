@@ -1,0 +1,60 @@
+{
+  "slug": "openviking",
+  "name": "OpenViking",
+  "tagline": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+  "category": "knowledge-management",
+  "tags": [
+    "agent-context",
+    "agent-memory",
+    "agent-plugins",
+    "agentic-rag",
+    "context-database",
+    "dsh-plugin",
+    "knowledge-base",
+    "memory",
+    "memory-management",
+    "self-evolving"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "volcengine",
+    "url": "https://github.com/volcengine"
+  },
+  "source": {
+    "primary": "github",
+    "github": "volcengine/OpenViking",
+    "huggingface": null,
+    "homepage": "https://openviking.ai/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 43568,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T15:31:12Z",
+    "first_commit_at": "2026-01-05T07:11:17Z",
+    "forks": 3676,
+    "watchers": 115,
+    "open_issues": 1864,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.7129,
+  "rank_in_category": 25,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:09:01.757939Z",
+  "last_refreshed_at": "2026-12-12T07:09:01.757943Z",
+  "consecutive_refresh_failures": 0
+}

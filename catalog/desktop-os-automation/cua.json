@@ -1,0 +1,60 @@
+{
+  "slug": "cua",
+  "name": "cua",
+  "tagline": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "agent",
+    "ai-agent",
+    "apple",
+    "computer-use",
+    "computer-use-agent",
+    "containerization",
+    "cua",
+    "desktop-automation",
+    "hacktoberfest",
+    "lume"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "trycua",
+    "url": "https://github.com/trycua"
+  },
+  "source": {
+    "primary": "github",
+    "github": "trycua/cua",
+    "huggingface": null,
+    "homepage": "https://cua.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 35529,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T07:11:32Z",
+    "first_commit_at": "2025-01-31T15:02:49Z",
+    "forks": 2663,
+    "watchers": 101,
+    "open_issues": 1690,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5104,
+  "rank_in_category": 8,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-12T07:13:42.961520Z",
+  "last_refreshed_at": "2026-12-12T07:13:42.961525Z",
+  "consecutive_refresh_failures": 0
+}
