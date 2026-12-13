@@ -1,0 +1,62 @@
+{
+  "slug": "mcp-github-project-manager",
+  "name": "mcp-github-project-manager",
+  "tagline": "MCP server for AI-powered GitHub project management — 20 tools, 169 actions, agent swarm orchestration, GitHub Actions/Releases/Branches, MCP Resources & Prompts, PRD-to-issues pipeline",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-orchestration",
+    "ai",
+    "ai-agents",
+    "branch-protection",
+    "claude",
+    "codex",
+    "cursor",
+    "github-actions",
+    "github-projects",
+    "github-releases"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "kunwarVivek",
+    "url": "https://github.com/kunwarVivek"
+  },
+  "source": {
+    "primary": "github",
+    "github": "kunwarVivek/mcp-github-project-manager",
+    "huggingface": null,
+    "homepage": "https://github.com/kunwarVivek/mcp-github-project-manager#readme"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 107,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-11T12:07:42Z",
+    "first_commit_at": "2024-12-13T19:44:37Z",
+    "forks": 28,
+    "watchers": 1,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4432,
+  "rank_in_category": 120,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-13T06:25:22.212987Z",
+  "last_refreshed_at": "2026-12-13T06:25:22.212991Z",
+  "consecutive_refresh_failures": 0
+}

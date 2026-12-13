@@ -1,0 +1,53 @@
+{
+  "slug": "os-omni",
+  "name": "OS-Omni",
+  "tagline": "[NeurIPS 2026] OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+  "category": "desktop-os-automation",
+  "tags": [
+    "benchmark",
+    "computer-using",
+    "evaluation"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "OS-Copilot",
+    "url": "https://github.com/OS-Copilot"
+  },
+  "source": {
+    "primary": "github",
+    "github": "OS-Copilot/OS-Omni",
+    "huggingface": null,
+    "homepage": "https://os-copilot.github.io/OS-Omni-Home/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 135,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-28T20:30:56Z",
+    "first_commit_at": "2026-05-07T17:13:12Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3141,
+  "rank_in_category": 137,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-13T05:59:38.441695Z",
+  "last_refreshed_at": "2026-12-13T05:59:38.441700Z",
+  "consecutive_refresh_failures": 0
+}

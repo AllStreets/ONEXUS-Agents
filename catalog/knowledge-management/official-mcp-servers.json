@@ -4,6 +4,7 @@
   "tagline": "A curated directory of 460+ official MCP servers from the companies behind the products. No unofficial forks, no abandoned projects.",
   "category": "knowledge-management",
   "tags": [
+    "ai-agents",
     "ai-tools",
     "awesome-list",
     "claude",
@@ -12,8 +13,7 @@
     "cursor",
     "mcp",
     "mcp-server",
-    "mcp-servers",
-    "model-context-protocol"
+    "mcp-servers"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 440,
+    "stars": 441,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-08T15:59:56Z",
+    "last_commit_at": "2026-12-13T04:57:54Z",
     "first_commit_at": "2026-10-01T08:45:22Z",
-    "forks": 232,
+    "forks": 236,
     "watchers": 2,
-    "open_issues": 35,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.6446,
-  "rank_in_category": 58,
+  "composite_score": 0.6274,
+  "rank_in_category": 66,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T20:40:11.446985Z",
-  "last_refreshed_at": "2026-12-12T06:48:34.190041Z",
+  "last_refreshed_at": "2026-12-13T05:32:01.788153Z",
   "consecutive_refresh_failures": 0
 }

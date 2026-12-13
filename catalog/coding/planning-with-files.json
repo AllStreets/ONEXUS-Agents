@@ -1,7 +1,7 @@
 {
   "slug": "planning-with-files",
   "name": "planning-with-files",
-  "tagline": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, determi",
+  "tagline": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, ",
   "category": "coding",
   "tags": [
     "agent-skills",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 28513,
+    "stars": 28538,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-11T22:01:40Z",
+    "last_commit_at": "2026-12-12T10:24:09Z",
     "first_commit_at": "2026-01-03T07:34:43Z",
-    "forks": 2356,
+    "forks": 2353,
     "watchers": 114,
-    "open_issues": 14,
+    "open_issues": 10,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4135,
-  "rank_in_category": 118,
+  "composite_score": 0.4131,
+  "rank_in_category": 120,
   "discovered_via": "auto",
   "first_seen_at": "2026-06-13T15:00:02.851986Z",
-  "last_refreshed_at": "2026-12-12T06:22:21.107306Z",
+  "last_refreshed_at": "2026-12-13T05:03:29.025311Z",
   "consecutive_refresh_failures": 0
 }

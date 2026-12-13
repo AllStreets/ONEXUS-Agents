@@ -1,7 +1,7 @@
 {
   "slug": "papersgpt-for-zotero",
   "name": "papersgpt-for-zotero",
-  "tagline": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. 30+ LLMs or fully local. MCP server built in.",
+  "tagline": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Minimax M4, 30+ LLMs or fully local. MCP server built in.",
   "category": "scientific-research",
   "tags": [
     "academic-writing",
@@ -30,7 +30,7 @@
   "metrics": {
     "stars": 2732,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-12T02:17:01Z",
+    "last_commit_at": "2026-12-12T12:46:15Z",
     "first_commit_at": "2024-11-22T04:39:49Z",
     "forks": 97,
     "watchers": 13,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.7382,
+  "composite_score": 0.7374,
   "rank_in_category": 7,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:28:44.011006Z",
-  "last_refreshed_at": "2026-12-12T07:28:44.011010Z",
+  "last_refreshed_at": "2026-12-13T06:16:41.867987Z",
   "consecutive_refresh_failures": 0
 }

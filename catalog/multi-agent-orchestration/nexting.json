@@ -1,0 +1,62 @@
+{
+  "slug": "nexting",
+  "name": "nexting",
+  "tagline": "Not static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, guard file scope, cross-review diffs, and a",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-orchestration",
+    "agent-skills",
+    "ai-agents",
+    "android",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "cursor",
+    "device-sdk",
+    "grok"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Nexting-ai",
+    "url": "https://github.com/Nexting-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Nexting-ai/nexting",
+    "huggingface": null,
+    "homepage": "https://nexting.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2472,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-13T05:32:44Z",
+    "first_commit_at": "2026-05-05T08:06:58Z",
+    "forks": 75,
+    "watchers": 6,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4595,
+  "rank_in_category": 93,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-13T06:07:25.534772Z",
+  "last_refreshed_at": "2026-12-13T06:07:25.534777Z",
+  "consecutive_refresh_failures": 0
+}

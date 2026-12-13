@@ -1,0 +1,60 @@
+{
+  "slug": "qwen4-35b-a3b-coder-uncensored-abliterated-mlx-4bit",
+  "name": "Qwen4-35B-A3B-Coder-Uncensored-Abliterated-MLX-4bit",
+  "tagline": "master-is-six/Qwen4-35B-A3B-Coder-Uncensored-Abliterated-MLX-4bit — image-text-to-text",
+  "category": "coding",
+  "tags": [
+    "mlx",
+    "safetensors",
+    "qwen4_moe",
+    "apple-silicon",
+    "4-bit",
+    "qwen4",
+    "qwen4-35b-a3b",
+    "moe",
+    "multimodal",
+    "vlm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "master-is-six",
+    "url": "https://huggingface.co/master-is-six"
+  },
+  "source": {
+    "primary": "huggingface",
+    "github": null,
+    "huggingface": "master-is-six/Qwen4-35B-A3B-Coder-Uncensored-Abliterated-MLX-4bit",
+    "homepage": null
+  },
+  "license": "apache-2.0",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": 274,
+    "last_commit_at": "2026-12-12T16:05:09Z",
+    "first_commit_at": "2026-12-11T09:16:02Z",
+    "forks": null,
+    "watchers": null,
+    "open_issues": null,
+    "archived": null,
+    "is_fork": null,
+    "is_template": null,
+    "library_name": "mlx",
+    "pipeline_tag": "image-text-to-text",
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2735,
+  "rank_in_category": 430,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-13T05:11:51.172004Z",
+  "last_refreshed_at": "2026-12-13T05:11:51.172007Z",
+  "consecutive_refresh_failures": 0
+}

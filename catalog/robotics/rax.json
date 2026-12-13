@@ -1,9 +1,20 @@
 {
   "slug": "rax",
   "name": "rax",
-  "tagline": "RAX harness: coding agents that learn robot tasks by online exploration",
+  "tagline": "RAX: open-source harness where coding agents act as robot-use agents (RUA) and self-improve through online exploration.",
   "category": "robotics",
-  "tags": [],
+  "tags": [
+    "agentic-robotics",
+    "coding-agent",
+    "coding-agents",
+    "embodied-agent",
+    "embodied-ai",
+    "llm-agent",
+    "llm-agents",
+    "robot-learning",
+    "robot-use-agent",
+    "robot-use-agents"
+  ],
   "author": {
     "type": "org",
     "handle": "robot-agent-exploration",
@@ -13,11 +24,11 @@
     "primary": "github",
     "github": "robot-agent-exploration/rax",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://robot-agent-exploration.com/"
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 441,
+    "stars": 443,
     "downloads_30d": null,
     "last_commit_at": "2026-10-24T15:24:05Z",
     "first_commit_at": "2026-10-13T23:24:12Z",
@@ -40,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5111,
-  "rank_in_category": 78,
+  "composite_score": 0.5102,
+  "rank_in_category": 79,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:55:53.359812Z",
-  "last_refreshed_at": "2026-12-12T07:55:53.359817Z",
+  "last_refreshed_at": "2026-12-13T06:44:33.274846Z",
   "consecutive_refresh_failures": 0
 }

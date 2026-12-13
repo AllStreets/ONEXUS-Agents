@@ -1,0 +1,60 @@
+{
+  "slug": "rsigames-play",
+  "name": "RSIGames-Play",
+  "tagline": "Open-source framework for game-playing agents that improve across episodes. A learning layer turns game receipts into conditional, evidence-backed rules and feeds them back into the harness — the mode",
+  "category": "game-playing",
+  "tags": [
+    "agent-harness",
+    "ai-agents",
+    "benchmark",
+    "game-agents",
+    "game-ai",
+    "llm-agents",
+    "llm-evaluation",
+    "python",
+    "recursive-self-improvement",
+    "self-improving-ai"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Coolnextai",
+    "url": "https://github.com/Coolnextai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Coolnextai/RSIGames-Play",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-09T16:43:15Z",
+    "first_commit_at": "2026-11-30T06:35:35Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4547,
+  "rank_in_category": 70,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-13T06:43:31.758614Z",
+  "last_refreshed_at": "2026-12-13T06:43:31.758618Z",
+  "consecutive_refresh_failures": 0
+}

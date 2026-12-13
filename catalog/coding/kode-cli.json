@@ -17,7 +17,7 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 5239,
+    "stars": 5240,
     "downloads_30d": null,
     "last_commit_at": "2026-11-02T18:04:25Z",
     "first_commit_at": "2025-07-12T14:21:51Z",
@@ -38,12 +38,12 @@
     "frameworks": []
   },
   "benchmarks": [],
-  "runnable": true,
-  "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4158,
-  "rank_in_category": 112,
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3652,
+  "rank_in_category": 229,
   "discovered_via": "auto",
-  "first_seen_at": "2026-11-09T23:09:13.630583Z",
-  "last_refreshed_at": "2026-12-12T06:35:14.768441Z",
+  "first_seen_at": "2026-12-13T05:17:20.444804Z",
+  "last_refreshed_at": "2026-12-13T05:17:20.444808Z",
   "consecutive_refresh_failures": 0
 }

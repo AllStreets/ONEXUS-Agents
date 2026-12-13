@@ -1,9 +1,18 @@
 {
   "slug": "skills-lib",
   "name": "skills-lib",
-  "tagline": "Task skills robot agents learned on real robots, one library per embodiment",
+  "tagline": "Task skills RAX robot-use agents learned on real robots, one library per embodiment",
   "category": "robotics",
-  "tags": [],
+  "tags": [
+    "agent-skills",
+    "agentic-robotics",
+    "agentic-robots",
+    "llm-agent",
+    "llm-agents",
+    "robot-use-agent",
+    "robot-use-agents",
+    "robotics"
+  ],
   "author": {
     "type": "org",
     "handle": "robot-agent-exploration",
@@ -13,7 +22,7 @@
     "primary": "github",
     "github": "robot-agent-exploration/skills-lib",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://robot-agent-exploration.com/"
   },
   "license": "Unknown",
   "metrics": {
@@ -40,10 +49,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4048,
-  "rank_in_category": 136,
+  "composite_score": 0.4039,
+  "rank_in_category": 137,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:55:50.312747Z",
-  "last_refreshed_at": "2026-12-12T07:55:50.312751Z",
+  "last_refreshed_at": "2026-12-13T06:45:16.477096Z",
   "consecutive_refresh_failures": 0
 }
