@@ -1,0 +1,62 @@
+{
+  "slug": "omnigraph",
+  "name": "omnigraph",
+  "tagline": "Object-storage native graph database with branching and typed ontology",
+  "category": "knowledge-management",
+  "tags": [
+    "apache-arrow",
+    "context-graph",
+    "datafusion",
+    "graph-database",
+    "knowledge-graph",
+    "lakehouse",
+    "lance",
+    "mcp",
+    "rust",
+    "s3"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "ModernRelay",
+    "url": "https://github.com/ModernRelay"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ModernRelay/omnigraph",
+    "huggingface": null,
+    "homepage": "https://omnigraph.dev/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 3486,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-13T05:28:17Z",
+    "first_commit_at": "2026-04-10T17:50:30Z",
+    "forks": 350,
+    "watchers": 22,
+    "open_issues": 185,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.7134,
+  "rank_in_category": 26,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-13T05:53:29.026742Z",
+  "last_refreshed_at": "2026-12-13T05:53:29.026747Z",
+  "consecutive_refresh_failures": 0
+}

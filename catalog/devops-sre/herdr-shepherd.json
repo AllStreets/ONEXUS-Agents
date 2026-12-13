@@ -1,0 +1,57 @@
+{
+  "slug": "herdr-shepherd",
+  "name": "herdr-shepherd",
+  "tagline": "Scheduled agent sessions for herdr: heartbeats, cron routines, and scripts, launched as visible herdr workspaces.",
+  "category": "devops-sre",
+  "tags": [
+    "coding-agents",
+    "cron",
+    "go",
+    "herdr",
+    "herdr-plugin",
+    "scheduler",
+    "tui"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "mikedclarke",
+    "url": "https://github.com/mikedclarke"
+  },
+  "source": {
+    "primary": "github",
+    "github": "mikedclarke/herdr-shepherd",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 8,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-30T10:17:32Z",
+    "first_commit_at": "2026-07-26T14:20:35Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3442,
+  "rank_in_category": 160,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-13T06:07:10.673875Z",
+  "last_refreshed_at": "2026-12-13T06:07:10.673880Z",
+  "consecutive_refresh_failures": 0
+}

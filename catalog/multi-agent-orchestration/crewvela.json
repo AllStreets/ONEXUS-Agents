@@ -1,7 +1,7 @@
 {
   "slug": "crewvela",
   "name": "CrewVela",
-  "tagline": "桌面多 Agent 工作台，支持 Claude Code、Codex 等。可在同一聊天中组织多个 Agent，用 Bots 保存常用角色，在飞书群里提问并接收流式回复。另有 CLI 连接器、独立终端和项目交接。",
+  "tagline": "桌面多 Agent 工作台，支持 Claude Code、Codex 等。组建 Bot 群聊，搜索历史消息、复用任务模板、查看日报和共享任务。支持飞书群、独立终端和项目交接。",
   "category": "multi-agent-orchestration",
   "tags": [
     "agent-collaboration",
@@ -28,9 +28,9 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 28,
+    "stars": 29,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-06T22:15:37Z",
+    "last_commit_at": "2026-12-13T02:29:31Z",
     "first_commit_at": "2026-11-09T13:44:15Z",
     "forks": 2,
     "watchers": 0,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2774,
-  "rank_in_category": 361,
+  "composite_score": 0.2831,
+  "rank_in_category": 359,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-11T07:06:04.806117Z",
-  "last_refreshed_at": "2026-12-11T07:06:04.806120Z",
-  "consecutive_refresh_failures": 1
+  "first_seen_at": "2026-12-13T05:44:56.107167Z",
+  "last_refreshed_at": "2026-12-13T05:44:56.107172Z",
+  "consecutive_refresh_failures": 0
 }

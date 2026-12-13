@@ -1,0 +1,60 @@
+{
+  "slug": "p2pstream",
+  "name": "p2pstream",
+  "tagline": "p2pstream is a self-hosted public reverse proxy with a web management UI. It routes public traffic to services the server can reach directly, or to services on private networks through outbound agent ",
+  "category": "sales-crm",
+  "tags": [
+    "docker",
+    "golang",
+    "homelab",
+    "management-ui",
+    "proxy-server",
+    "remote-agents",
+    "reverse-proxy",
+    "self-hosted",
+    "tunnel",
+    "vue"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Kirari04",
+    "url": "https://github.com/Kirari04"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Kirari04/p2pstream",
+    "huggingface": null,
+    "homepage": "https://kirari04.github.io/p2pstream/"
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 10,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-13T01:27:48Z",
+    "first_commit_at": "2026-03-14T12:19:07Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 35,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4859,
+  "rank_in_category": 55,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-13T06:33:41.880899Z",
+  "last_refreshed_at": "2026-12-13T06:33:41.880903Z",
+  "consecutive_refresh_failures": 0
+}

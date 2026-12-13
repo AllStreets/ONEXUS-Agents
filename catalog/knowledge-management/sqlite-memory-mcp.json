@@ -1,7 +1,7 @@
 {
   "slug": "sqlite-memory-mcp",
   "name": "sqlite-memory-mcp",
-  "tagline": "SQLite-backed MCP Memory Server with WAL concurrent safety, FTS5 search, session tracking, task management, and cross-machine bridge sync",
+  "tagline": "Local-first MCP memory for coding agents. SQLite WAL, FTS5 and hybrid search, task and session tracking, cross-machine bridge sync, and verified gzip backups with offline restore.",
   "category": "knowledge-management",
   "tags": [
     "ai-memory",
@@ -10,10 +10,10 @@
     "concurrent",
     "fts5",
     "full-text-search",
+    "gzip",
     "knowledge-graph",
     "llm",
-    "llm-memory",
-    "mcp"
+    "llm-memory"
   ],
   "author": {
     "type": "user",
@@ -30,7 +30,7 @@
   "metrics": {
     "stars": 18,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-06T14:47:32Z",
+    "last_commit_at": "2026-12-12T18:32:41Z",
     "first_commit_at": "2026-03-01T15:21:25Z",
     "forks": 4,
     "watchers": 1,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5376,
-  "rank_in_category": 106,
+  "composite_score": 0.5455,
+  "rank_in_category": 105,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-12T07:10:03.540606Z",
-  "last_refreshed_at": "2026-12-12T07:10:03.540610Z",
+  "first_seen_at": "2026-12-13T05:54:20.717425Z",
+  "last_refreshed_at": "2026-12-13T05:54:20.717430Z",
   "consecutive_refresh_failures": 0
 }

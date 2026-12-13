@@ -1,7 +1,7 @@
 {
   "slug": "writing-agent",
   "name": "writing-agent",
-  "tagline": "🚀 Writing Agent：开源多智能体对话写作助手。独立 Windows 客户端，无需 Claude Code，配置模型 API 即可使用。写作导演协同主笔、读者审校及“去 AI 味”等专家，从选题到成稿逐步共创，通过自然对话确认与修改。工程化 Harness 管理阶段确认、版本保存与中断恢复。内置 99 项模型连接预设，支持 DeepSeek、智谱 GLM、MiniMax 等及自定义接口；",
+  "tagline": "🚀 Writing Agent｜给每一个写作者的私人 AI 编辑部。你负责想法和判断，AI 团队陪你把文章写好。从选题、调研、起草、审稿到去 AI 味、标题设计和事实核查，全程对话式共创。它能读懂你过去的文章，学习你的写作风格，还能请来三位性格各异的 AI 读者，在发布前告诉你哪段精彩、哪段无聊、哪里想划走。开源免费，独立 Windows 客户端，支持多种大模型和自定义 API，稿件本地保存。",
   "category": "content-writing",
   "tags": [
     "ai-writing",
@@ -26,9 +26,9 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 475,
+    "stars": 477,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-12T05:20:46Z",
+    "last_commit_at": "2026-12-12T15:30:04Z",
     "first_commit_at": "2025-12-20T16:36:38Z",
     "forks": 76,
     "watchers": 4,
@@ -49,10 +49,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5058,
-  "rank_in_category": 13,
+  "composite_score": 0.5051,
+  "rank_in_category": 15,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-25T14:21:23.870497Z",
-  "last_refreshed_at": "2026-12-12T06:53:06.549568Z",
+  "last_refreshed_at": "2026-12-13T05:36:58.867293Z",
   "consecutive_refresh_failures": 0
 }

@@ -1,0 +1,59 @@
+{
+  "slug": "nist-csf-evidence-gap-analysis-tool",
+  "name": "nist-csf-evidence-gap-analysis-tool",
+  "tagline": "Free, open-source tool to build a NIST CSF 2.0 Current Profile and gap analysis from an organization's documents (AI-assisted, human-validated, runs offline).",
+  "category": "document-processing",
+  "tags": [
+    "cli",
+    "compliance",
+    "csf",
+    "current-profile",
+    "cybersecurity",
+    "gap-analysis",
+    "nist",
+    "nist-csf",
+    "security"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "MarianoFacundoArch",
+    "url": "https://github.com/MarianoFacundoArch"
+  },
+  "source": {
+    "primary": "github",
+    "github": "MarianoFacundoArch/nist-csf-evidence-gap-analysis-tool",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 67,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-13T21:09:34Z",
+    "first_commit_at": "2026-06-03T19:34:59Z",
+    "forks": 17,
+    "watchers": 1,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4966,
+  "rank_in_category": 68,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-13T06:04:00.847077Z",
+  "last_refreshed_at": "2026-12-13T06:04:00.847081Z",
+  "consecutive_refresh_failures": 0
+}
