@@ -1,0 +1,58 @@
+{
+  "slug": "openbot",
+  "name": "openbot",
+  "tagline": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "ai-agents",
+    "bun",
+    "codex",
+    "electron",
+    "local-first",
+    "macos",
+    "solidjs",
+    "typescript"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "nightly-labs",
+    "url": "https://github.com/nightly-labs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "nightly-labs/openbot",
+    "huggingface": null,
+    "homepage": "https://openbot.run/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 16749,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-14T04:54:31Z",
+    "first_commit_at": "2026-08-12T21:32:03Z",
+    "forks": 1648,
+    "watchers": 38,
+    "open_issues": 11435,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4572,
+  "rank_in_category": 28,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-14T04:58:09.406350Z",
+  "last_refreshed_at": "2026-12-14T04:58:09.406354Z",
+  "consecutive_refresh_failures": 0
+}

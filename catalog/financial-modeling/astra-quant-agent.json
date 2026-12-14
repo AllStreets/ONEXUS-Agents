@@ -1,19 +1,19 @@
 {
   "slug": "astra-quant-agent",
   "name": "astra-quant-agent",
-  "tagline": "AstraQuant | Autonomous crypto trading system with multi-LLM council, deterministic Python risk gates & OKX execution · 多大模型与确定性代码风控量化交易系统",
+  "tagline": "Self-hosted OKX V5 perpetuals AI quant terminal (v1.0.2 GA): V3 multi-playbook, 62 fail-closed risk gates, backtest workbench & Diff rollback.",
   "category": "financial-modeling",
   "tags": [
-    "ai-agents",
-    "ai-trading",
+    "ai-agent",
     "algorithmic-trading",
-    "crypto-trading",
+    "backtesting",
+    "crypto-trading-bot",
+    "docker",
     "fastapi",
     "llm",
-    "llm-agent",
-    "market-microstructure",
-    "multi-agent",
-    "okx"
+    "okx",
+    "perpetual-futures",
+    "quant-terminal"
   ],
   "author": {
     "type": "user",
@@ -24,17 +24,17 @@
     "primary": "github",
     "github": "0xethanq/astra-quant-agent",
     "huggingface": null,
-    "homepage": "https://astraquant.top/"
+    "homepage": "https://okx.astraquant.top/"
   },
   "license": "NOASSERTION",
   "metrics": {
-    "stars": 432,
+    "stars": 433,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-12T06:56:18Z",
+    "last_commit_at": "2026-12-13T14:49:44Z",
     "first_commit_at": "2026-08-30T14:38:52Z",
     "forks": 121,
     "watchers": 2,
-    "open_issues": 2,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5048,
-  "rank_in_category": 38,
+  "composite_score": 0.4825,
+  "rank_in_category": 49,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-20T04:37:31.161455Z",
-  "last_refreshed_at": "2026-12-13T05:26:45.695529Z",
+  "last_refreshed_at": "2026-12-14T04:30:07.769202Z",
   "consecutive_refresh_failures": 0
 }

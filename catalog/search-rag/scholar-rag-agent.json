@@ -1,7 +1,7 @@
 {
   "slug": "scholar-rag-agent",
   "name": "scholar-rag-agent",
-  "tagline": "Local-first agentic RAG for scientific literature: import RIS, PubMed, CSL-JSON and CSV search exports with dedup previews, blind dual-reviewer screening with Cohen's kappa, active-learning prioritiza",
+  "tagline": "Local-first agentic RAG & systematic review workbench: RIS/PubMed/CSL-JSON/CSV import, blind dual screening (Cohen's kappa), active learning + SAFE/buscar stopping rules, quote-verified extraction, Co",
   "category": "search-rag",
   "tags": [
     "active-learning",
@@ -30,7 +30,7 @@
   "metrics": {
     "stars": 150,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-07T09:26:23Z",
+    "last_commit_at": "2026-12-13T20:47:24Z",
     "first_commit_at": "2026-06-21T05:49:47Z",
     "forks": 18,
     "watchers": 12,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.317,
-  "rank_in_category": 81,
+  "composite_score": 0.3225,
+  "rank_in_category": 84,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:08:36.125011Z",
-  "last_refreshed_at": "2026-12-13T05:52:54.922168Z",
+  "last_refreshed_at": "2026-12-14T04:55:11.242922Z",
   "consecutive_refresh_failures": 0
 }

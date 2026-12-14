@@ -3,7 +3,13 @@
   "name": "ai-ecommerce-agent-skills",
   "tagline": "AI 电商 Agent Skills - OpenClaw 技能包：生图、电商设计、竞品分析、审美记忆系统",
   "category": "e-commerce",
-  "tags": [],
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "aigc",
+    "ecommerce",
+    "openclaw"
+  ],
   "author": {
     "type": "user",
     "handle": "BENZEMA216",
@@ -20,7 +26,7 @@
     "stars": 93,
     "downloads_30d": null,
     "last_commit_at": "2026-04-11T14:04:07Z",
-    "first_commit_at": "2026-03-19T18:57:38Z",
+    "first_commit_at": "2026-03-19T18:57:22Z",
     "forks": 12,
     "watchers": 0,
     "open_issues": 0,
@@ -40,10 +46,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.286,
-  "rank_in_category": 117,
+  "composite_score": 0.2858,
+  "rank_in_category": 120,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:48:53.754852Z",
-  "last_refreshed_at": "2026-12-13T06:39:01.898654Z",
+  "last_refreshed_at": "2026-12-14T05:37:32.452574Z",
   "consecutive_refresh_failures": 0
 }
