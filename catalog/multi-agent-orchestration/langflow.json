@@ -1,36 +1,29 @@
 {
   "slug": "langflow",
   "name": "langflow",
-  "tagline": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+  "tagline": "LangFlow is a TypeScript library for building powerful language-based apps. Easily combine large language models with other sources to create chatbots, agents, and question-answering systems. ",
   "category": "multi-agent-orchestration",
-  "tags": [
-    "agents",
-    "chatgpt",
-    "generative-ai",
-    "large-language-models",
-    "multiagent",
-    "react-flow"
-  ],
+  "tags": [],
   "author": {
-    "type": "org",
-    "handle": "langflow-ai",
-    "url": "https://github.com/langflow-ai"
+    "type": "user",
+    "handle": "Necmttn",
+    "url": "https://github.com/Necmttn"
   },
   "source": {
     "primary": "github",
-    "github": "langflow-ai/langflow",
+    "github": "Necmttn/langflow",
     "huggingface": null,
-    "homepage": "http://www.langflow.org/"
+    "homepage": null
   },
-  "license": "MIT",
+  "license": "GPL-3.0",
   "metrics": {
-    "stars": 157245,
+    "stars": 8,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-13T01:59:44Z",
-    "first_commit_at": "2023-02-08T22:28:04Z",
-    "forks": 10508,
-    "watchers": 506,
-    "open_issues": 1492,
+    "last_commit_at": "2023-02-19T23:50:10Z",
+    "first_commit_at": "2023-02-15T00:29:46Z",
+    "forks": 0,
+    "watchers": 1,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -47,10 +40,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.524,
-  "rank_in_category": 21,
+  "composite_score": 0.179,
+  "rank_in_category": 486,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-12T07:35:29.953481Z",
-  "last_refreshed_at": "2026-12-13T06:24:18.592171Z",
+  "first_seen_at": "2026-11-21T20:27:32.780813Z",
+  "last_refreshed_at": "2026-12-14T04:38:10.278776Z",
   "consecutive_refresh_failures": 0
 }

@@ -5,11 +5,15 @@
   "category": "desktop-os-automation",
   "tags": [
     "ai-agents",
+    "claude",
     "cli",
+    "kakao",
     "kakaotalk",
+    "kakaotalk-bot",
+    "kakaotalk-cli",
     "macos",
     "mcp",
-    "windows"
+    "mcp-server"
   ],
   "author": {
     "type": "user",
@@ -20,17 +24,17 @@
     "primary": "github",
     "github": "seunggabi/agent-kakao",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://seunggabi.github.io/agent-kakao/"
   },
   "license": "MIT",
   "metrics": {
     "stars": 32,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-13T00:14:26Z",
-    "first_commit_at": "2026-11-28T15:15:14Z",
+    "last_commit_at": "2026-12-14T01:38:18Z",
+    "first_commit_at": "2026-11-28T15:23:56Z",
     "forks": 3,
     "watchers": 1,
-    "open_issues": 2,
+    "open_issues": 1,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -49,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.365,
-  "rank_in_category": 89,
+  "composite_score": 0.3651,
+  "rank_in_category": 90,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-13T06:02:13.938008Z",
-  "last_refreshed_at": "2026-12-13T06:02:13.938013Z",
+  "first_seen_at": "2026-12-14T05:03:57.420424Z",
+  "last_refreshed_at": "2026-12-14T05:03:57.420428Z",
   "consecutive_refresh_failures": 0
 }

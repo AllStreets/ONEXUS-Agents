@@ -1,7 +1,7 @@
 {
   "slug": "ai-surface",
   "name": "AI-Surface",
-  "tagline": "Find and govern AI attack surfaces in application code, at PR time and inside your AI coding tool (MCP server, Claude Code hook). Free, OSS, runs offline.",
+  "tagline": "npm audit for your AI agents and MCP servers. Runs inside Claude Code, Cursor and CI; flags agents that can move money or delete data with no human in the loop; confirms the fix; shares the report as ",
   "category": "e-commerce",
   "tags": [
     "ai-agents",
@@ -30,8 +30,8 @@
   "metrics": {
     "stars": 146,
     "downloads_30d": null,
-    "last_commit_at": "2026-10-08T17:59:44Z",
-    "first_commit_at": "2026-05-12T00:55:06Z",
+    "last_commit_at": "2026-12-14T02:02:38Z",
+    "first_commit_at": "2026-05-10T16:53:07Z",
     "forks": 26,
     "watchers": 2,
     "open_issues": 3,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4871,
-  "rank_in_category": 46,
+  "composite_score": 0.5663,
+  "rank_in_category": 30,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:50:36.408284Z",
-  "last_refreshed_at": "2026-12-13T06:40:01.887450Z",
+  "last_refreshed_at": "2026-12-14T05:39:19.698080Z",
   "consecutive_refresh_failures": 0
 }

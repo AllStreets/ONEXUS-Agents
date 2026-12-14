@@ -1,0 +1,60 @@
+{
+  "slug": "bernstein",
+  "name": "bernstein",
+  "tagline": "Open-source AI agent governance. Write the rules declaratively, Bernstein enforces them and produces the verifiable, replayable record. Free, Apache-2.0. See live: https://demo.bernstein.run",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-governance",
+    "agent-infrastructure",
+    "agent-orchestration",
+    "ai-agents",
+    "ai-coding-agents",
+    "ai-governance",
+    "ai-orchestration",
+    "air-gap",
+    "attestation",
+    "audit-log"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "sipyourdrink-ltd",
+    "url": "https://github.com/sipyourdrink-ltd"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sipyourdrink-ltd/bernstein",
+    "huggingface": null,
+    "homepage": "https://bernstein.run/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 1220,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-13T19:40:08Z",
+    "first_commit_at": "2026-03-29T16:54:46Z",
+    "forks": 185,
+    "watchers": 14,
+    "open_issues": 177,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3999,
+  "rank_in_category": 189,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-14T05:22:39.363134Z",
+  "last_refreshed_at": "2026-12-14T05:22:39.363138Z",
+  "consecutive_refresh_failures": 0
+}

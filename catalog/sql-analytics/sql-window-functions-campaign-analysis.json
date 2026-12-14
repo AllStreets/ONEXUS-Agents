@@ -1,0 +1,60 @@
+{
+  "slug": "sql-window-functions-campaign-analysis",
+  "name": "sql-window-functions-campaign-analysis",
+  "tagline": "SQL analysis of monthly marketing campaign performance using date functions, CTEs, window functions, and LAG() to calculate month-over-month metric changes.",
+  "category": "sql-analytics",
+  "tags": [
+    "campaign-analysis",
+    "cte",
+    "data-analysis",
+    "data-analytics",
+    "date-functions",
+    "lag",
+    "marketing-analytics",
+    "postgresql",
+    "sql",
+    "sql-analytics"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "seymanursayit",
+    "url": "https://github.com/seymanursayit"
+  },
+  "source": {
+    "primary": "github",
+    "github": "seymanursayit/sql-window-functions-campaign-analysis",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-02T09:45:52Z",
+    "first_commit_at": "2026-11-02T09:44:14Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1721,
+  "rank_in_category": 169,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-14T05:48:33.723478Z",
+  "last_refreshed_at": "2026-12-14T05:48:33.723482Z",
+  "consecutive_refresh_failures": 0
+}

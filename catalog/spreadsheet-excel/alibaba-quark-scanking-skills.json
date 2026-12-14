@@ -1,0 +1,60 @@
+{
+  "slug": "alibaba-quark-scanking-skills",
+  "name": "alibaba-quark-scanking-skills",
+  "tagline": "夸克扫描王 OpenClaw Skills 合集仓库。专为 OpenClaw Agent 打造的三大文档 AI 技能包：OCR 文字识别（17 场景）、文件扫描增强（13 模式）、图片转 Office（Word/Excel/PDF），一个 API Key 解锁全部 30+ 能力，`openclaw skills install` 即可使用",
+  "category": "spreadsheet-excel",
+  "tags": [
+    "agent-skill",
+    "clawhub",
+    "document-ai",
+    "document-scan",
+    "formula-ocr",
+    "handwriting-recognition",
+    "id-card-ocr",
+    "image-enhancement",
+    "image-to-excel",
+    "image-to-pdf"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "alibaba-quark-scanking",
+    "url": "https://github.com/alibaba-quark-scanking"
+  },
+  "source": {
+    "primary": "github",
+    "github": "alibaba-quark-scanking/alibaba-quark-scanking-skills",
+    "huggingface": null,
+    "homepage": "https://scan.quark.cn/business"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 11,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-09T08:41:36Z",
+    "first_commit_at": "2026-06-10T08:43:06Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.162,
+  "rank_in_category": 56,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-14T05:47:52.403223Z",
+  "last_refreshed_at": "2026-12-14T05:47:52.403227Z",
+  "consecutive_refresh_failures": 0
+}

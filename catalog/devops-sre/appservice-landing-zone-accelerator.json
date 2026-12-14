@@ -1,0 +1,60 @@
+{
+  "slug": "appservice-landing-zone-accelerator",
+  "name": "appservice-landing-zone-accelerator",
+  "tagline": "The Azure App Service landing zone accelerator is an open-source collection of architectural guidance and reference implementation to accelerate deployment of Azure App Service at scale.",
+  "category": "devops-sre",
+  "tags": [
+    "app-service",
+    "app-service-environment",
+    "architecture",
+    "azure",
+    "bicep",
+    "iac",
+    "landing-zone",
+    "landing-zone-accelerator",
+    "lza",
+    "terraform"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Azure",
+    "url": "https://github.com/Azure"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Azure/appservice-landing-zone-accelerator",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 238,
+    "downloads_30d": null,
+    "last_commit_at": "2026-03-24T18:43:28Z",
+    "first_commit_at": "2021-06-24T21:17:59Z",
+    "forks": 120,
+    "watchers": 16,
+    "open_issues": 29,
+    "archived": true,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.1134,
+  "rank_in_category": 264,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-14T05:10:02.065289Z",
+  "last_refreshed_at": "2026-12-14T05:10:02.065293Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,60 +1,62 @@
 {
   "slug": "qwen4-35b-a3b-coder-uncensored-abliterated-gguf",
   "name": "Qwen4-35B-A3B-Coder-Uncensored-Abliterated-GGUF",
-  "tagline": "master-is-six/Qwen4-35B-A3B-Coder-Uncensored-Abliterated-GGUF — image-text-to-text",
+  "tagline": "mradermacher/Qwen4-35B-A3B-Coder-Uncensored-Abliterated-GGUF — None",
   "category": "coding",
   "tags": [
+    "transformers",
     "gguf",
     "qwen4",
     "qwen4-35b-a3b",
     "qwen4_moe",
     "moe",
-    "multimodal",
-    "vlm",
     "coding",
     "coder",
-    "code"
+    "code",
+    "agent"
   ],
   "author": {
     "type": "org",
-    "handle": "master-is-six",
-    "url": "https://huggingface.co/master-is-six"
+    "handle": "mradermacher",
+    "url": "https://huggingface.co/mradermacher"
   },
   "source": {
     "primary": "huggingface",
     "github": null,
-    "huggingface": "master-is-six/Qwen4-35B-A3B-Coder-Uncensored-Abliterated-GGUF",
+    "huggingface": "mradermacher/Qwen4-35B-A3B-Coder-Uncensored-Abliterated-GGUF",
     "homepage": null
   },
   "license": "apache-2.0",
   "metrics": {
-    "stars": 2,
-    "downloads_30d": 4530,
-    "last_commit_at": "2026-12-12T16:04:58Z",
-    "first_commit_at": "2026-12-11T08:20:59Z",
+    "stars": 0,
+    "downloads_30d": 27168,
+    "last_commit_at": "2026-12-12T10:47:21Z",
+    "first_commit_at": "2026-12-12T08:26:25Z",
     "forks": null,
     "watchers": null,
     "open_issues": null,
     "archived": null,
     "is_fork": null,
     "is_template": null,
-    "library_name": "gguf",
-    "pipeline_tag": "image-text-to-text",
+    "library_name": "transformers",
+    "pipeline_tag": null,
     "contributors_count": null,
     "releases_total": null,
     "latest_release_at": null,
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "transformers"
+    ]
   },
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3046,
-  "rank_in_category": 360,
+  "composite_score": 0.3258,
+  "rank_in_category": 322,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-13T05:11:49.197719Z",
-  "last_refreshed_at": "2026-12-13T05:11:49.197722Z",
+  "first_seen_at": "2026-12-14T04:16:04.990983Z",
+  "last_refreshed_at": "2026-12-14T04:16:04.990986Z",
   "consecutive_refresh_failures": 0
 }

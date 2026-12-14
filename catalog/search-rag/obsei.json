@@ -1,0 +1,62 @@
+{
+  "slug": "obsei",
+  "name": "obsei",
+  "tagline": "Open source, privacy-first Voice of Customer analytics. A self-hosted alternative to Enterpret and Unwrap that strips PII from feedback before any LLM sees it.",
+  "category": "search-rag",
+  "tags": [
+    "app-reviews",
+    "customer-experience",
+    "customer-feedback",
+    "customer-intelligence",
+    "feedback-analysis",
+    "gemini-cli-extension",
+    "llm",
+    "local-llm",
+    "mcp",
+    "mcp-server"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "obsei",
+    "url": "https://github.com/obsei"
+  },
+  "source": {
+    "primary": "github",
+    "github": "obsei/obsei",
+    "huggingface": null,
+    "homepage": "https://obsei.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 1459,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-07T22:24:12Z",
+    "first_commit_at": "2020-10-25T21:00:49Z",
+    "forks": 184,
+    "watchers": 26,
+    "open_issues": 14,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4646,
+  "rank_in_category": 17,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-05-01T14:27:33.008998Z",
+  "last_refreshed_at": "2026-12-14T04:38:57.931257Z",
+  "consecutive_refresh_failures": 0
+}

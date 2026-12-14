@@ -1,0 +1,60 @@
+{
+  "slug": "docsmind",
+  "name": "docsmind",
+  "tagline": "Open-source document agent with an efficient harness and full cost transparency. Plans, picks the right tools, manages memory, cites every page, and compares versions via subagents. Postgres/pgvector,",
+  "category": "document-processing",
+  "tags": [
+    "agent-harnesses",
+    "agent-memory",
+    "agentic-ai",
+    "change-detection",
+    "document-analysis",
+    "document-processing",
+    "embeddings",
+    "hybrid-search",
+    "pgvector",
+    "postgresql"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "yauheniya-ai",
+    "url": "https://github.com/yauheniya-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "yauheniya-ai/docsmind",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-13T19:37:57Z",
+    "first_commit_at": "2026-10-03T19:05:11Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4287,
+  "rank_in_category": 103,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-14T05:03:18.939465Z",
+  "last_refreshed_at": "2026-12-14T05:03:18.939469Z",
+  "consecutive_refresh_failures": 0
+}

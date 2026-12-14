@@ -5,15 +5,15 @@
   "category": "desktop-os-automation",
   "tags": [
     "a2a",
-    "agent-commerce",
     "agent-framework",
-    "agent-os",
+    "agent-skills",
     "agentic-ai",
     "ai-agents",
     "autogen",
     "base",
+    "claude-code",
     "claude-code-plugin",
-    "crewai"
+    "codex"
   ],
   "author": {
     "type": "org",
@@ -30,7 +30,7 @@
   "metrics": {
     "stars": 48,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-13T00:37:32Z",
+    "last_commit_at": "2026-12-14T04:44:00Z",
     "first_commit_at": "2026-02-27T21:04:11Z",
     "forks": 11,
     "watchers": 0,
@@ -50,17 +50,16 @@
       "autogen",
       "crewai",
       "langchain",
-      "mcp",
-      "openai-agents-sdk"
+      "mcp"
     ]
   },
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3996,
+  "composite_score": 0.3999,
   "rank_in_category": 56,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:14:14.941316Z",
-  "last_refreshed_at": "2026-12-13T05:58:38.988758Z",
+  "last_refreshed_at": "2026-12-14T05:00:31.744089Z",
   "consecutive_refresh_failures": 0
 }

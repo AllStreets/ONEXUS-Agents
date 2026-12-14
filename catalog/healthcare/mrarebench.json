@@ -1,0 +1,60 @@
+{
+  "slug": "mrarebench",
+  "name": "MRareBench",
+  "tagline": "MRareBench is a multimodal benchmark for evaluating rare-disease diagnosis and patient-specific visual evidence grounding across diverse medical imaging modalities.",
+  "category": "healthcare",
+  "tags": [
+    "benchmark",
+    "clinical-ai",
+    "evidence-grounding",
+    "healthcare-ai",
+    "huggingface",
+    "huggingface-datasets",
+    "large-language-models",
+    "long-tail-learning",
+    "medical-ai",
+    "medical-diagnosis"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "junzhin",
+    "url": "https://github.com/junzhin"
+  },
+  "source": {
+    "primary": "github",
+    "github": "junzhin/MRareBench",
+    "huggingface": null,
+    "homepage": "https://huggingface.co/datasets/junzhin/MRareBench"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-08-31T12:51:58Z",
+    "first_commit_at": "2026-08-31T12:23:01Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2485,
+  "rank_in_category": 156,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-14T05:25:33.515761Z",
+  "last_refreshed_at": "2026-12-14T05:25:33.515765Z",
+  "consecutive_refresh_failures": 0
+}

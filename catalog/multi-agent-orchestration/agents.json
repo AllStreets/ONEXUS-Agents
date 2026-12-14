@@ -1,35 +1,40 @@
 {
   "slug": "agents",
   "name": "agents",
-  "tagline": "Build and deploy AI Agents on Cloudflare ",
+  "tagline": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with valida",
   "category": "multi-agent-orchestration",
   "tags": [
-    "agents",
-    "ai",
-    "cloudflare",
-    "durable-objects",
-    "workflows"
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "anthropic",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "claude-code-marketplace",
+    "claude-code-plugin",
+    "claude-skills"
   ],
   "author": {
-    "type": "org",
-    "handle": "cloudflare",
-    "url": "https://github.com/cloudflare"
+    "type": "user",
+    "handle": "wshobson",
+    "url": "https://github.com/wshobson"
   },
   "source": {
     "primary": "github",
-    "github": "cloudflare/agents",
+    "github": "wshobson/agents",
     "huggingface": null,
-    "homepage": "https://developers.cloudflare.com/agents/"
+    "homepage": "https://sethhobson.com/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 6261,
+    "stars": 43561,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-13T02:32:04Z",
-    "first_commit_at": "2025-01-29T18:11:37Z",
-    "forks": 906,
-    "watchers": 33,
-    "open_issues": 235,
+    "last_commit_at": "2026-12-14T01:07:13Z",
+    "first_commit_at": "2025-07-24T23:29:24Z",
+    "forks": 4612,
+    "watchers": 312,
+    "open_issues": 13,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -41,15 +46,18 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.4614,
-  "rank_in_category": 89,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.551,
+  "rank_in_category": 10,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-13T06:05:53.866707Z",
-  "last_refreshed_at": "2026-12-13T06:05:53.866712Z",
+  "first_seen_at": "2026-12-14T05:22:11.233676Z",
+  "last_refreshed_at": "2026-12-14T05:22:11.233681Z",
   "consecutive_refresh_failures": 0
 }
