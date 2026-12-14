@@ -1,0 +1,53 @@
+{
+  "slug": "3d-agent-mcp",
+  "recipe_version": 1,
+  "source": {
+    "repo": "nirholas/3d-agent-mcp",
+    "commit": "74e8ed0753f24ab6ced5a633025700fc2d56076a"
+  },
+  "derived_from": "server.json",
+  "install": {
+    "kind": "npm",
+    "package": "@three-ws/mcp-server",
+    "version": "1.2.3"
+  },
+  "command": [
+    "3d-agent-mcp"
+  ],
+  "args": [],
+  "transport": "stdio",
+  "env": [
+    {
+      "name": "MCP_SVM_PAYMENT_ADDRESS",
+      "required": false,
+      "secret": false,
+      "description": "Solana address that receives USDC when a client pays for a tool call (falls back to X402_PAY_TO_SOLANA / X402_PAY_TO). Required to settle paid tools."
+    },
+    {
+      "name": "SOLANA_RPC_URL",
+      "required": false,
+      "secret": false,
+      "description": "Solana mainnet RPC endpoint. Defaults to the public cluster — bring your own (Helius / Quicknode / Triton) for production traffic."
+    },
+    {
+      "name": "HELIUS_API_KEY",
+      "required": false,
+      "secret": true,
+      "description": "Optional Helius API key — enables exact supply and richer DAS data in pump.fun snapshots."
+    }
+  ],
+  "hosts": {
+    "proposed": [],
+    "evidence": {}
+  },
+  "license": "Apache-2.0",
+  "verified": {
+    "at": "2026-12-14T07:22:40.665405Z",
+    "ok": false,
+    "stage": "build",
+    "reason": "#5 38.78 npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-14T07_22_43_804Z-debug-0.log\n#5 ERROR: process \"/bin/sh -c npm install -g --omit=dev --no-fund --no-audit @three-ws/mcp-server@1.2.3 && npm cache clean --force\" did not complete successfully: exit code: 254\n38.78 npm error errno -2\n38.78 npm error enoent An unknown git error occurred\n38.78 npm error enoent This is related to npm not being able to find a file.\n38.78 npm error enoent\n38.78 npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-14T07_22_43_804Z-debug-0.log\nERROR: failed to build: failed to solve: process \"/bin/sh -c npm install -g --omit=dev --no-fund --no-audit @three-ws/mcp-server@1.2.3 && npm cache clean --force\" did not complete successfully: exit code: 254",
+    "tools": [],
+    "server_name": "",
+    "server_version": ""
+  }
+}

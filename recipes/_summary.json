@@ -1,17 +1,17 @@
 {
-  "entries_read": 561,
-  "recipes": 91,
+  "entries_read": 1126,
+  "recipes": 93,
   "by_kind": {
-    "npm": 55,
+    "npm": 57,
     "pypi": 34,
     "oci": 2
   },
-  "verified_installable": 53,
+  "verified_installable": 54,
   "verification_failed": {
+    "build": 2,
     "start": 34,
-    "handshake": 3,
-    "build": 1
+    "handshake": 3
   },
   "not_verified_yet": 0,
-  "without_recipe": 470
+  "without_recipe": 1033
 }
