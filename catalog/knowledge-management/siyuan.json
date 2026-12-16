@@ -4,7 +4,6 @@
   "tagline": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
   "category": "knowledge-management",
   "tags": [
-    "agentic-ai",
     "ai-agent",
     "knowledge-base",
     "local-first",
@@ -13,7 +12,8 @@
     "mindmap",
     "note-taking",
     "self-hosted",
-    "siyuan"
+    "siyuan",
+    "workspace"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "AGPL-3.0",
   "metrics": {
-    "stars": 47684,
+    "stars": 47711,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-14T04:39:24Z",
+    "last_commit_at": "2026-12-16T05:58:51Z",
     "first_commit_at": "2020-08-30T09:21:35Z",
-    "forks": 3156,
+    "forks": 3163,
     "watchers": 173,
-    "open_issues": 6,
+    "open_issues": 5,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -54,9 +54,9 @@
   "runnable": true,
   "adapter_ref": "mcp/stdio",
   "composite_score": 0.8135,
-  "rank_in_category": 1,
+  "rank_in_category": 2,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-14T04:59:20.706598Z",
-  "last_refreshed_at": "2026-12-14T04:59:20.706602Z",
+  "first_seen_at": "2026-12-16T07:18:24.909968Z",
+  "last_refreshed_at": "2026-12-16T07:18:24.909972Z",
   "consecutive_refresh_failures": 0
 }

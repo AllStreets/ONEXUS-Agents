@@ -1,0 +1,60 @@
+{
+  "slug": "langbot",
+  "name": "LangBot",
+  "tagline": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int",
+  "category": "customer-support",
+  "tags": [
+    "agent",
+    "coze",
+    "deepseek",
+    "dify",
+    "dingtalk",
+    "discord",
+    "feishu",
+    "kook",
+    "langbot",
+    "lark"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "langbot-app",
+    "url": "https://github.com/langbot-app"
+  },
+  "source": {
+    "primary": "github",
+    "github": "langbot-app/LangBot",
+    "huggingface": null,
+    "homepage": "https://space.langbot.app/cloud"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 25134,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T06:54:59Z",
+    "first_commit_at": "2022-12-07T08:48:32Z",
+    "forks": 2358,
+    "watchers": 268,
+    "open_issues": 90,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.715,
+  "rank_in_category": 9,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T06:56:02.154502Z",
+  "last_refreshed_at": "2026-12-16T06:56:02.154506Z",
+  "consecutive_refresh_failures": 0
+}

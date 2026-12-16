@@ -1,9 +1,20 @@
 {
   "slug": "agentcut",
   "name": "agentcut",
-  "tagline": "Multi-Agent AI Video Production Pipeline - 6 specialized agents collaborate to produce videos from a single prompt",
+  "tagline": "Six-agent AI video generator and FFmpeg video pipeline turning one text prompt into a narrated, subtitled MP4 with FastAPI SSE streaming. Built by Calder (Lin Luo, @calderbuild).",
   "category": "music",
-  "tags": [],
+  "tags": [
+    "ai-agent",
+    "ai-video-generator",
+    "automation",
+    "calder",
+    "calderbuild",
+    "fastapi",
+    "ffmpeg",
+    "multi-agent",
+    "python",
+    "sse"
+  ],
   "author": {
     "type": "user",
     "handle": "calderbuild",
@@ -13,13 +24,13 @@
     "primary": "github",
     "github": "calderbuild/agentcut",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://calderbuild.github.io/projects/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 70,
+    "stars": 71,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-04T11:53:13Z",
+    "last_commit_at": "2026-12-14T16:00:19Z",
     "first_commit_at": "2026-02-19T08:00:46Z",
     "forks": 8,
     "watchers": 2,
@@ -40,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4547,
-  "rank_in_category": 54,
+  "composite_score": 0.467,
+  "rank_in_category": 52,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:53:20.943731Z",
-  "last_refreshed_at": "2026-12-14T05:41:57.799750Z",
+  "last_refreshed_at": "2026-12-16T08:06:41.578753Z",
   "consecutive_refresh_failures": 0
 }

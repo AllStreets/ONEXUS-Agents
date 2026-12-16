@@ -1,0 +1,60 @@
+{
+  "slug": "orbitscan-studio",
+  "name": "orbitscan-studio",
+  "tagline": "Open-source single-iPhone millimeter 3D scanner, CAD-verified motorized AutoRig hardware (WIP), universal Mesh-to-CAD MCP tools, and multi-provider AI/CAD connector.",
+  "category": "3d-cad",
+  "tags": [
+    "3d-printing",
+    "3d-scanning",
+    "ai-agents",
+    "cad",
+    "esp32",
+    "mcp",
+    "open-hardware",
+    "photogrammetry"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "hone1er",
+    "url": "https://github.com/hone1er"
+  },
+  "source": {
+    "primary": "github",
+    "github": "hone1er/orbitscan-studio",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "AGPL-3.0",
+  "metrics": {
+    "stars": 32,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T06:22:17Z",
+    "first_commit_at": "2026-12-14T01:15:38Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5801,
+  "rank_in_category": 23,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T08:16:30.999085Z",
+  "last_refreshed_at": "2026-12-16T08:16:30.999089Z",
+  "consecutive_refresh_failures": 0
+}

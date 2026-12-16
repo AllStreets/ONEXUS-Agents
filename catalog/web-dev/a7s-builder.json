@@ -1,0 +1,62 @@
+{
+  "slug": "a7s-builder",
+  "name": "a7s-builder",
+  "tagline": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)",
+  "category": "web-dev",
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "cloudflare-d1",
+    "cloudflare-workers",
+    "codex",
+    "mcp",
+    "saas-starter",
+    "tanstack-start",
+    "typescript",
+    "vibe-coding"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "A7s-AI",
+    "url": "https://github.com/A7s-AI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "A7s-AI/a7s-builder",
+    "huggingface": null,
+    "homepage": "https://builder.a7s.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 141,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T06:56:29Z",
+    "first_commit_at": "2026-12-14T15:33:41Z",
+    "forks": 65,
+    "watchers": 0,
+    "open_issues": 9,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5445,
+  "rank_in_category": 67,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T07:10:32.599064Z",
+  "last_refreshed_at": "2026-12-16T07:10:32.599068Z",
+  "consecutive_refresh_failures": 0
+}

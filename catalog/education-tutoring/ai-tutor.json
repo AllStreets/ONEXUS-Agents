@@ -1,0 +1,60 @@
+{
+  "slug": "ai-tutor",
+  "name": "ai-tutor",
+  "tagline": "A study agent that asks before it acts. An Agent Skill whose permissions are a table, and a benchmark of what 19 models do when a student asks them to move an exam, wipe a history, or just give the an",
+  "category": "education-tutoring",
+  "tags": [
+    "agent-safety",
+    "agent-skills",
+    "ai-agents",
+    "ai-notes",
+    "ai-tutor",
+    "benchmark",
+    "claude-code",
+    "claude-skills",
+    "edtech",
+    "education"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "lynote-ai",
+    "url": "https://github.com/lynote-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "lynote-ai/ai-tutor",
+    "huggingface": null,
+    "homepage": "https://lynote.ai/ai-notes"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 285,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-14T09:48:38Z",
+    "first_commit_at": "2026-11-16T06:51:44Z",
+    "forks": 8,
+    "watchers": 11,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4615,
+  "rank_in_category": 47,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T07:44:08.438822Z",
+  "last_refreshed_at": "2026-12-16T07:44:08.438826Z",
+  "consecutive_refresh_failures": 0
+}

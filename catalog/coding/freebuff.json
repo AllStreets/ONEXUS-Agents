@@ -1,0 +1,62 @@
+{
+  "slug": "freebuff",
+  "name": "freebuff",
+  "tagline": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+  "category": "coding",
+  "tags": [
+    "ai-agent",
+    "ai-coding-agent",
+    "app-builder",
+    "autonomous-agents",
+    "cli",
+    "code-generation",
+    "coding-agent",
+    "deepseek",
+    "desktop-app",
+    "developer-tools"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "CodebuffAI",
+    "url": "https://github.com/CodebuffAI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "CodebuffAI/freebuff",
+    "huggingface": null,
+    "homepage": "https://freebuff.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 14741,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T06:08:46Z",
+    "first_commit_at": "2024-07-09T21:21:56Z",
+    "forks": 1613,
+    "watchers": 87,
+    "open_issues": 363,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4955,
+  "rank_in_category": 12,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T06:21:26.276665Z",
+  "last_refreshed_at": "2026-12-16T06:21:26.276669Z",
+  "consecutive_refresh_failures": 0
+}

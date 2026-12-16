@@ -1,0 +1,64 @@
+{
+  "slug": "switch",
+  "name": "switch",
+  "tagline": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to G",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-orchestration",
+    "ai-agents",
+    "anthropic",
+    "chatops",
+    "claude-code",
+    "codex",
+    "cursor",
+    "discord",
+    "gemini",
+    "github-copilot"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "sandbox-quantum",
+    "url": "https://github.com/sandbox-quantum"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sandbox-quantum/switch",
+    "huggingface": null,
+    "homepage": "https://www.switchagents.ai/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 5370,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T07:46:05Z",
+    "first_commit_at": "2026-07-16T10:04:00Z",
+    "forks": 436,
+    "watchers": 9,
+    "open_issues": 561,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "langchain",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4762,
+  "rank_in_category": 74,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T07:48:19.228903Z",
+  "last_refreshed_at": "2026-12-16T07:48:19.228907Z",
+  "consecutive_refresh_failures": 0
+}

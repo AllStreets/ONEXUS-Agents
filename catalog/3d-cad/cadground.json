@@ -1,0 +1,61 @@
+{
+  "slug": "cadground",
+  "name": "cadground",
+  "tagline": "Open-source 3D agent harness for real-world scans. Give AI agents a virtual drone and tools to inspect, measure, and reconstruct editable CAD.",
+  "category": "3d-cad",
+  "tags": [
+    "3d",
+    "3d-reconstruction",
+    "agent-harness",
+    "ai-agents",
+    "cad",
+    "mcp",
+    "point-cloud",
+    "scan-to-cad",
+    "spatial-ai"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "flatlogic",
+    "url": "https://github.com/flatlogic"
+  },
+  "source": {
+    "primary": "github",
+    "github": "flatlogic/cadground",
+    "huggingface": null,
+    "homepage": "https://cadground.ai/"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 51,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-15T16:25:08Z",
+    "first_commit_at": "2026-11-07T11:42:32Z",
+    "forks": 4,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5689,
+  "rank_in_category": 27,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T08:16:01.355080Z",
+  "last_refreshed_at": "2026-12-16T08:16:01.355084Z",
+  "consecutive_refresh_failures": 0
+}
