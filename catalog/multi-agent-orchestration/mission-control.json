@@ -1,33 +1,40 @@
 {
   "slug": "mission-control",
   "name": "mission-control",
-  "tagline": "The world's first Autonomous Product Engine (APE): AI agents research your market, generate features, and ship code as PRs. Convoy mode, crash recovery, cost tracking, 80+ API endpoints. Self-hosted v",
+  "tagline": "Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runtimes.",
   "category": "multi-agent-orchestration",
   "tags": [
-    "aiagent",
-    "automation",
-    "openclaw"
+    "agent-observability",
+    "agent-operations",
+    "agent-orchestration",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "mcp",
+    "nextjs",
+    "open-source"
   ],
   "author": {
-    "type": "user",
-    "handle": "crshdn",
-    "url": "https://github.com/crshdn"
+    "type": "org",
+    "handle": "builderz-labs",
+    "url": "https://github.com/builderz-labs"
   },
   "source": {
     "primary": "github",
-    "github": "crshdn/mission-control",
+    "github": "builderz-labs/mission-control",
     "huggingface": null,
-    "homepage": "https://autensa.com/"
+    "homepage": "https://mc.builderz.dev/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 2164,
+    "stars": 6579,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-01T04:29:35Z",
-    "first_commit_at": "2026-01-31T01:05:10Z",
-    "forks": 434,
-    "watchers": 15,
-    "open_issues": 20,
+    "last_commit_at": "2026-12-14T00:32:46Z",
+    "first_commit_at": "2026-02-22T19:00:44Z",
+    "forks": 155,
+    "watchers": 31,
+    "open_issues": 31,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -39,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.4032,
-  "rank_in_category": 195,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4872,
+  "rank_in_category": 61,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-16T07:30:57.140750Z",
-  "last_refreshed_at": "2026-12-16T07:30:57.140754Z",
+  "first_seen_at": "2026-12-16T23:01:48.642033Z",
+  "last_refreshed_at": "2026-12-16T23:01:48.642037Z",
   "consecutive_refresh_failures": 0
 }

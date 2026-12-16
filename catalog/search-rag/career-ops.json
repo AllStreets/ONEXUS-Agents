@@ -1,19 +1,19 @@
 {
   "slug": "career-ops",
   "name": "career-ops",
-  "tagline": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat",
+  "tagline": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-frie",
   "category": "search-rag",
   "tags": [
     "agent-skills",
     "ai-agent",
     "ai-job-search",
     "ats",
-    "career",
     "career-ops",
     "claude-code",
     "claude-code-plugin",
     "claude-plugin",
-    "cover-letter"
+    "cover-letter",
+    "gemini-cli-extension"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 88826,
+    "stars": 88993,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T07:13:01Z",
+    "last_commit_at": "2026-12-16T22:17:48Z",
     "first_commit_at": "2026-04-04T18:21:18Z",
-    "forks": 16125,
+    "forks": 16149,
     "watchers": 245,
-    "open_issues": 744,
+    "open_issues": 763,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.0,
-  "rank_in_category": 291,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5213,
+  "rank_in_category": 4,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:09:26.356552Z",
-  "last_refreshed_at": "2026-12-16T07:14:39.271953Z",
+  "last_refreshed_at": "2026-12-16T22:27:16.605778Z",
   "consecutive_refresh_failures": 0
 }

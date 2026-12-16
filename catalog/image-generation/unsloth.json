@@ -1,7 +1,7 @@
 {
   "slug": "unsloth",
   "name": "unsloth",
-  "tagline": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "tagline": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
   "category": "image-generation",
   "tags": [
     "agent",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 84266,
+    "stars": 84374,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T06:55:17Z",
+    "last_commit_at": "2026-12-16T22:15:16Z",
     "first_commit_at": "2023-11-29T16:50:09Z",
-    "forks": 7948,
-    "watchers": 398,
-    "open_issues": 925,
+    "forks": 7961,
+    "watchers": 397,
+    "open_issues": 926,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -55,6 +55,6 @@
   "rank_in_category": 3,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-25T14:25:52.152557Z",
-  "last_refreshed_at": "2026-12-16T07:02:01.530235Z",
+  "last_refreshed_at": "2026-12-16T22:15:20.383045Z",
   "consecutive_refresh_failures": 0
 }

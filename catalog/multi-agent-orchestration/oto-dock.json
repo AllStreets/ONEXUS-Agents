@@ -1,0 +1,62 @@
+{
+  "slug": "oto-dock",
+  "name": "oto-dock",
+  "tagline": "The self-hosted platform for your company's AI agents. Your team builds them on Claude Code, Codex or local models, and they work in chats, on schedules, on the phone and on your own machines.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-platform",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "fair-source",
+    "llm",
+    "local-llm",
+    "mcp",
+    "multi-agent",
+    "self-hosted"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "OtoDock",
+    "url": "https://github.com/OtoDock"
+  },
+  "source": {
+    "primary": "github",
+    "github": "OtoDock/oto-dock",
+    "huggingface": null,
+    "homepage": "https://otodock.io/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 209,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-21T10:34:38Z",
+    "first_commit_at": "2026-07-09T18:10:33Z",
+    "forks": 19,
+    "watchers": 1,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3897,
+  "rank_in_category": 220,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T22:22:08.073890Z",
+  "last_refreshed_at": "2026-12-16T22:22:08.073894Z",
+  "consecutive_refresh_failures": 0
+}

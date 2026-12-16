@@ -1,28 +1,28 @@
 {
   "slug": "translator-agent",
-  "name": "translator_agent",
-  "tagline": "GPT prepping certificates of translation",
+  "name": "Translator-Agent",
+  "tagline": "A Translator Ai Agent that translates one language into another",
   "category": "translation",
   "tags": [],
   "author": {
     "type": "user",
-    "handle": "crimeacs",
-    "url": "https://github.com/crimeacs"
+    "handle": "TALHAdevelops",
+    "url": "https://github.com/TALHAdevelops"
   },
   "source": {
     "primary": "github",
-    "github": "crimeacs/translator_agent",
+    "github": "TALHAdevelops/Translator-Agent",
     "huggingface": null,
     "homepage": null
   },
-  "license": "Apache-2.0",
+  "license": "Unknown",
   "metrics": {
-    "stars": 11,
+    "stars": 6,
     "downloads_30d": null,
-    "last_commit_at": "2024-01-27T00:54:03Z",
-    "first_commit_at": "2024-01-27T00:32:33Z",
-    "forks": 3,
-    "watchers": 1,
+    "last_commit_at": "2025-08-18T02:29:49Z",
+    "first_commit_at": "2025-08-18T02:28:51Z",
+    "forks": 0,
+    "watchers": 0,
     "open_issues": 0,
     "archived": false,
     "is_fork": false,
@@ -40,10 +40,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2268,
-  "rank_in_category": 112,
+  "composite_score": 0.1901,
+  "rank_in_category": 144,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-14T04:53:36.492620Z",
-  "last_refreshed_at": "2026-12-16T07:12:07.695383Z",
+  "first_seen_at": "2026-12-16T22:24:48.259791Z",
+  "last_refreshed_at": "2026-12-16T22:24:48.259795Z",
   "consecutive_refresh_failures": 0
 }

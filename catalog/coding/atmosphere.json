@@ -1,0 +1,64 @@
+{
+  "slug": "atmosphere",
+  "name": "atmosphere",
+  "tagline": "Portable AI agent runtime for the JVM. One @Agent class runs on Spring AI, LangChain4j, Anthropic, or 9 more behind one SPI. Token streaming, tool calls, human approvals, and governance over WebSocket",
+  "category": "coding",
+  "tags": [
+    "a2a",
+    "acp",
+    "agentic-ai",
+    "ai-agents",
+    "anthropic",
+    "crewai",
+    "embabel",
+    "event-driven",
+    "java",
+    "koog"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Atmosphere",
+    "url": "https://github.com/Atmosphere"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Atmosphere/atmosphere",
+    "huggingface": null,
+    "homepage": "https://async-io.live/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 3843,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T22:40:50Z",
+    "first_commit_at": "2010-04-27T15:19:19Z",
+    "forks": 766,
+    "watchers": 224,
+    "open_issues": 17,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "crewai",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4758,
+  "rank_in_category": 24,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T22:42:33.135353Z",
+  "last_refreshed_at": "2026-12-16T22:42:33.135357Z",
+  "consecutive_refresh_failures": 0
+}

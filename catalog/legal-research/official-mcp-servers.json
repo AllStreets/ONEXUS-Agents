@@ -4,6 +4,7 @@
   "tagline": "A curated directory of 460+ official MCP servers from the companies behind the products. No unofficial forks, no abandoned projects.",
   "category": "legal-research",
   "tags": [
+    "ai-agents",
     "ai-tools",
     "awesome-list",
     "claude",
@@ -12,8 +13,7 @@
     "cursor",
     "mcp",
     "mcp-server",
-    "mcp-servers",
-    "model-context-protocol"
+    "mcp-servers"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 439,
+    "stars": 449,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-08T15:59:56Z",
+    "last_commit_at": "2026-12-13T04:57:54Z",
     "first_commit_at": "2026-10-01T08:45:22Z",
-    "forks": 226,
+    "forks": 262,
     "watchers": 2,
-    "open_issues": 29,
+    "open_issues": 30,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4226,
-  "rank_in_category": 5,
+  "composite_score": 0.4281,
+  "rank_in_category": 4,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T20:40:11.446985Z",
-  "last_refreshed_at": "2026-12-11T06:52:10.193373Z",
-  "consecutive_refresh_failures": 4
+  "last_refreshed_at": "2026-12-16T22:04:07.428423Z",
+  "consecutive_refresh_failures": 0
 }

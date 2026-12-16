@@ -1,0 +1,60 @@
+{
+  "slug": "nova-ax16-20l-pcb",
+  "name": "nova-ax16-20l-pcb",
+  "tagline": "Open-source 20-layer PCIe Gen5 x16 + DDR5 + 2x100G QSFP28 accelerator reference PCB (Rev 0.6): KiCad 10, zero-waiver DRC/ERC, open-source SI/PI/DFM & 3-way red-team audit, full mechanical CAD & 3D web",
+  "category": "3d-cad",
+  "tags": [
+    "3d-cad",
+    "cern-ohl",
+    "ddr5",
+    "kicad",
+    "open-source-hardware",
+    "pcb",
+    "pcie-gen5",
+    "power-integrity",
+    "qsfp28",
+    "signal-integrity"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "seteiro",
+    "url": "https://github.com/seteiro"
+  },
+  "source": {
+    "primary": "github",
+    "github": "seteiro/nova-ax16-20l-pcb",
+    "huggingface": null,
+    "homepage": "https://seteiro.github.io/nova-ax16-20l-pcb/"
+  },
+  "license": "CERN-OHL-S-2.0",
+  "metrics": {
+    "stars": 5,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T08:50:28Z",
+    "first_commit_at": "2026-12-16T08:47:54Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4243,
+  "rank_in_category": 69,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T23:27:46.009831Z",
+  "last_refreshed_at": "2026-12-16T23:27:46.009834Z",
+  "consecutive_refresh_failures": 0
+}

@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 24515,
+    "stars": 25285,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-14T04:36:59Z",
+    "last_commit_at": "2026-12-16T19:11:19Z",
     "first_commit_at": "2022-12-07T08:48:32Z",
-    "forks": 2547,
-    "watchers": 256,
-    "open_issues": 83,
+    "forks": 2376,
+    "watchers": 271,
+    "open_issues": 86,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -49,12 +49,12 @@
     "frameworks": []
   },
   "benchmarks": [],
-  "runnable": true,
-  "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5378,
-  "rank_in_category": 14,
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4898,
+  "rank_in_category": 58,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-14T04:39:24.343143Z",
-  "last_refreshed_at": "2026-12-14T07:19:28.165644Z",
-  "consecutive_refresh_failures": 1
+  "first_seen_at": "2026-12-16T06:56:02.154502Z",
+  "last_refreshed_at": "2026-12-16T22:09:30.939325Z",
+  "consecutive_refresh_failures": 0
 }
