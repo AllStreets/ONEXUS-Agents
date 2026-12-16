@@ -1,0 +1,62 @@
+{
+  "slug": "andesine",
+  "name": "andesine",
+  "tagline": "Versatile content workspace - knowledge base, headless CMS, and documentation platform in one. Self-host or use in the cloud.",
+  "category": "knowledge-management",
+  "tags": [
+    "cms",
+    "collaboration",
+    "content-management",
+    "documentation",
+    "gitbook",
+    "gitbook-alternative",
+    "headless",
+    "headless-cms",
+    "knowledge-base",
+    "knowledge-management"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "vriteio",
+    "url": "https://github.com/vriteio"
+  },
+  "source": {
+    "primary": "github",
+    "github": "vriteio/andesine",
+    "huggingface": null,
+    "homepage": "https://andesine.app/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 2130,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-15T22:53:43Z",
+    "first_commit_at": "2023-05-15T12:34:16Z",
+    "forks": 92,
+    "watchers": 11,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.7012,
+  "rank_in_category": 33,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T08:11:11.087512Z",
+  "last_refreshed_at": "2026-12-16T08:11:11.087516Z",
+  "consecutive_refresh_failures": 0
+}

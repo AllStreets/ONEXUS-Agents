@@ -1,19 +1,19 @@
 {
   "slug": "ailoy",
   "name": "ailoy",
-  "tagline": "The open-source agent SDK that gives every agent its own VM. Each VM is a microVM sandbox where the agent installs software, runs code and uses the GPU. Python, Node.js and Rust.",
+  "tagline": "Open-source, model-agnostic agent SDK for Python, Node.js and Rust with the sandbox built in: every agent gets its own Linux microVM, on your machine, with no Docker. An alternative to the Claude Agen",
   "category": "desktop-os-automation",
   "tags": [
     "agent",
     "agent-builder",
+    "agent-sdk",
     "agentic-ai",
     "ai-agents",
+    "claude",
     "computer-use-agent",
+    "gemini",
     "gpu",
-    "gpu-acceleration",
-    "gpu-passthrough",
-    "javascript",
-    "llm"
+    "gpu-acceleration"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 307,
+    "stars": 324,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-14T03:53:48Z",
+    "last_commit_at": "2026-12-16T06:48:31Z",
     "first_commit_at": "2025-05-12T10:22:42Z",
-    "forks": 30,
+    "forks": 31,
     "watchers": 6,
-    "open_issues": 37,
+    "open_issues": 30,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,15 +46,19 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp",
+      "openai-agents-sdk"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.3904,
-  "rank_in_category": 64,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4566,
+  "rank_in_category": 31,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:13:48.005999Z",
-  "last_refreshed_at": "2026-12-14T05:00:03.752864Z",
+  "last_refreshed_at": "2026-12-16T07:19:11.044468Z",
   "consecutive_refresh_failures": 0
 }

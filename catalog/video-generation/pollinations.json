@@ -1,0 +1,62 @@
+{
+  "slug": "pollinations",
+  "name": "pollinations",
+  "tagline": "Your Friendly Open-Source Gen-AI Platform",
+  "category": "video-generation",
+  "tags": [
+    "ai-agents",
+    "ai-api",
+    "generative-ai",
+    "image-generation",
+    "javascript",
+    "llm",
+    "mcp",
+    "open-source",
+    "openai-compatible",
+    "python"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "pollinations",
+    "url": "https://github.com/pollinations"
+  },
+  "source": {
+    "primary": "github",
+    "github": "pollinations/pollinations",
+    "huggingface": null,
+    "homepage": "https://pollinations.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 5376,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T07:03:12Z",
+    "first_commit_at": "2021-04-15T10:57:49Z",
+    "forks": 1272,
+    "watchers": 50,
+    "open_issues": 791,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5502,
+  "rank_in_category": 2,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T07:06:43.301695Z",
+  "last_refreshed_at": "2026-12-16T07:06:43.301698Z",
+  "consecutive_refresh_failures": 0
+}

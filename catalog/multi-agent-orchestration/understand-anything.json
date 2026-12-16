@@ -17,24 +17,24 @@
   ],
   "author": {
     "type": "org",
-    "handle": "Egonex-AI",
-    "url": "https://github.com/Egonex-AI"
+    "handle": "KnowifyLab",
+    "url": "https://github.com/KnowifyLab"
   },
   "source": {
     "primary": "github",
-    "github": "Egonex-AI/Understand-Anything",
+    "github": "KnowifyLab/Understand-Anything",
     "huggingface": null,
     "homepage": "https://understand-anything.com/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 96347,
+    "stars": 96620,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-13T19:53:50Z",
+    "last_commit_at": "2026-12-16T07:41:41Z",
     "first_commit_at": "2026-03-14T09:15:51Z",
-    "forks": 8198,
+    "forks": 8210,
     "watchers": 299,
-    "open_issues": 390,
+    "open_issues": 379,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -49,12 +49,12 @@
     "frameworks": []
   },
   "benchmarks": [],
-  "runnable": true,
-  "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4843,
-  "rank_in_category": 59,
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4849,
+  "rank_in_category": 65,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-12T07:35:31.432608Z",
-  "last_refreshed_at": "2026-12-14T07:20:09.419589Z",
+  "first_seen_at": "2026-12-16T07:49:15.106438Z",
+  "last_refreshed_at": "2026-12-16T07:49:15.106442Z",
   "consecutive_refresh_failures": 0
 }

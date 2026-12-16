@@ -1,0 +1,60 @@
+{
+  "slug": "musicdl",
+  "name": "musicdl",
+  "tagline": "Musicdl: A lightweight music downloader written in pure python. (轻量级无损音乐下载器，支持数十个音乐/有声读物平台，例如网易云音乐，QQ音乐，酷狗音乐，酷我音乐，咪咕音乐，千千静听，汽水音乐，Bilibili，街声，喜马拉雅，懒人听书，荔枝FM，蜻蜓FM，JOOX，TIDAL，YouTube，Apple Music，Spotify，",
+  "category": "music",
+  "tags": [
+    "apple-music",
+    "bilibili",
+    "deezer",
+    "deezer-api",
+    "downloader",
+    "joox",
+    "kugou-music",
+    "kuwo",
+    "music",
+    "music-downloader"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "CharlesPikachu",
+    "url": "https://github.com/CharlesPikachu"
+  },
+  "source": {
+    "primary": "github",
+    "github": "CharlesPikachu/musicdl",
+    "huggingface": null,
+    "homepage": "https://musicdl.readthedocs.io/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 9508,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-19T18:27:28Z",
+    "first_commit_at": "2018-06-26T21:38:42Z",
+    "forks": 1126,
+    "watchers": 49,
+    "open_issues": 27,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.6314,
+  "rank_in_category": 22,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T08:06:08.328534Z",
+  "last_refreshed_at": "2026-12-16T08:06:08.328538Z",
+  "consecutive_refresh_failures": 0
+}

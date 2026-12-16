@@ -1,0 +1,62 @@
+{
+  "slug": "after-effects-mcp",
+  "name": "after-effects-mcp",
+  "tagline": "Control Adobe After Effects with AI — describe the animation you want and it gets built: layers, keyframes, effects, expressions and text, all editable afterwards.",
+  "category": "cooking",
+  "tags": [
+    "adobe",
+    "after-effects",
+    "ai",
+    "animation",
+    "claude",
+    "extendscript",
+    "mcp",
+    "model-context-protocol",
+    "motion-graphics",
+    "video"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Engine-Room-Games",
+    "url": "https://github.com/Engine-Room-Games"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Engine-Room-Games/after-effects-mcp",
+    "huggingface": null,
+    "homepage": "https://www.npmjs.com/package/@engine-room/after-effects-mcp"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 64,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-15T07:44:28Z",
+    "first_commit_at": "2026-07-27T11:25:07Z",
+    "forks": 3,
+    "watchers": 1,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5851,
+  "rank_in_category": 17,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T08:05:45.371230Z",
+  "last_refreshed_at": "2026-12-16T08:05:45.371233Z",
+  "consecutive_refresh_failures": 0
+}

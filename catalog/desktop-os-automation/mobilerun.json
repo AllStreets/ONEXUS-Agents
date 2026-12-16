@@ -1,10 +1,11 @@
 {
   "slug": "mobilerun",
   "name": "mobilerun",
-  "tagline": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test ap",
+  "tagline": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate workflows across cloud phone fleets. Run mobile tests and ph",
   "category": "desktop-os-automation",
   "tags": [
     "agent-testing",
+    "ai",
     "ai-agent",
     "ai-framework",
     "android",
@@ -12,8 +13,7 @@
     "benchmarking-framework",
     "ios",
     "ios-automation",
-    "mcp",
-    "mobile"
+    "mcp"
   ],
   "author": {
     "type": "org",
@@ -28,11 +28,11 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 10270,
+    "stars": 10323,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-12T15:28:23Z",
-    "first_commit_at": "2025-04-12T22:03:47Z",
-    "forks": 1122,
+    "last_commit_at": "2026-12-15T17:57:27Z",
+    "first_commit_at": "2025-04-08T16:46:40Z",
+    "forks": 1131,
     "watchers": 55,
     "open_issues": 38,
     "archived": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5438,
-  "rank_in_category": 4,
+  "composite_score": 0.5452,
+  "rank_in_category": 3,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:15:19.044536Z",
-  "last_refreshed_at": "2026-12-14T05:01:46.347789Z",
+  "last_refreshed_at": "2026-12-16T07:21:26.961968Z",
   "consecutive_refresh_failures": 0
 }

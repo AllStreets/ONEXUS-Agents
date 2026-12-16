@@ -1,7 +1,7 @@
 {
   "slug": "tabularis",
   "name": "tabularis",
-  "tagline": "Open-source desktop SQL workspace with 3 built-in database drivers and 30 installable driver plugins, including SQL Server, DuckDB, ClickHouse and Redis. Built-in MCP server for Claude, Cursor and Dev",
+  "tagline": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP server lets AI agents explore schemas and run queries",
   "category": "sql-analytics",
   "tags": [
     "ai-agent",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 5733,
+    "stars": 5770,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-13T21:59:09Z",
+    "last_commit_at": "2026-12-16T08:13:19Z",
     "first_commit_at": "2026-01-26T21:48:07Z",
-    "forks": 466,
+    "forks": 478,
     "watchers": 17,
-    "open_issues": 138,
+    "open_issues": 131,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4887,
+  "composite_score": 0.4895,
   "rank_in_category": 6,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T08:00:19.433802Z",
-  "last_refreshed_at": "2026-12-14T05:49:01.613030Z",
+  "last_refreshed_at": "2026-12-16T08:15:09.999469Z",
   "consecutive_refresh_failures": 0
 }

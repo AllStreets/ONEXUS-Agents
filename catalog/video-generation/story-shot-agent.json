@@ -1,7 +1,7 @@
 {
   "slug": "story-shot-agent",
   "name": "story-shot-agent",
-  "tagline": "剧本分镜智能体（PenShot）：电影/动漫/短剧/小说→分镜片段→视频提示词。基于 LLM 通过 LangGraph+LlamaIndex实现任意格式剧本的自动解析，生成 Sora/Veo/Runway 等模型可用的连贯text-to-video提示词。保持角色/剧情跨片段一致，支持 MCP/REST API/Function Calls/A2A 集成。（LLM-powered text-to-",
+  "tagline": "剧本分镜智能体（PenShot）：电影/动漫/短剧/小说→分镜片段→视频提示词。基于 LLM 通过 LangGraph实现任意格式剧本的自动解析，生成 Sora/Veo/Runway 等模型可用的连贯text-to-video提示词。保持角色/剧情跨片段一致，支持 MCP/REST API/Function Calls/A2A 集成。（LLM-powered text-to-video-promp",
   "category": "video-generation",
   "tags": [
     "agent-to-agent",
@@ -30,9 +30,9 @@
   "metrics": {
     "stars": 259,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-13T15:30:38Z",
+    "last_commit_at": "2026-12-15T13:40:00Z",
     "first_commit_at": "2025-10-23T08:41:36Z",
-    "forks": 51,
+    "forks": 50,
     "watchers": 3,
     "open_issues": 0,
     "archived": false,
@@ -46,17 +46,15 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": [
-      "langchain"
-    ]
+    "frameworks": []
   },
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2982,
-  "rank_in_category": 92,
+  "composite_score": 0.286,
+  "rank_in_category": 104,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-25T14:29:41.246617Z",
-  "last_refreshed_at": "2026-12-14T04:48:47.443908Z",
+  "last_refreshed_at": "2026-12-16T07:06:59.548765Z",
   "consecutive_refresh_failures": 0
 }

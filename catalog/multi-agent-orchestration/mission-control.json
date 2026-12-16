@@ -1,40 +1,33 @@
 {
   "slug": "mission-control",
   "name": "mission-control",
-  "tagline": "Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runtimes.",
+  "tagline": "The world's first Autonomous Product Engine (APE): AI agents research your market, generate features, and ship code as PRs. Convoy mode, crash recovery, cost tracking, 80+ API endpoints. Self-hosted v",
   "category": "multi-agent-orchestration",
   "tags": [
-    "agent-observability",
-    "agent-operations",
-    "agent-orchestration",
-    "ai-agents",
-    "claude-code",
-    "codex",
-    "developer-tools",
-    "mcp",
-    "nextjs",
-    "open-source"
+    "aiagent",
+    "automation",
+    "openclaw"
   ],
   "author": {
-    "type": "org",
-    "handle": "builderz-labs",
-    "url": "https://github.com/builderz-labs"
+    "type": "user",
+    "handle": "crshdn",
+    "url": "https://github.com/crshdn"
   },
   "source": {
     "primary": "github",
-    "github": "builderz-labs/mission-control",
+    "github": "crshdn/mission-control",
     "huggingface": null,
-    "homepage": "https://mc.builderz.dev/"
+    "homepage": "https://autensa.com/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 6572,
+    "stars": 2164,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-14T00:32:46Z",
-    "first_commit_at": "2026-02-22T19:00:44Z",
-    "forks": 155,
-    "watchers": 31,
-    "open_issues": 31,
+    "last_commit_at": "2026-12-01T04:29:35Z",
+    "first_commit_at": "2026-01-31T01:05:10Z",
+    "forks": 434,
+    "watchers": 15,
+    "open_issues": 20,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,17 +39,15 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": [
-      "mcp"
-    ]
+    "frameworks": []
   },
   "benchmarks": [],
-  "runnable": true,
-  "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4898,
-  "rank_in_category": 52,
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4032,
+  "rank_in_category": 195,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-12T07:34:44.433120Z",
-  "last_refreshed_at": "2026-12-14T05:22:37.019585Z",
+  "first_seen_at": "2026-12-16T07:30:57.140750Z",
+  "last_refreshed_at": "2026-12-16T07:30:57.140754Z",
   "consecutive_refresh_failures": 0
 }

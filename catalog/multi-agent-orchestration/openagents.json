@@ -1,40 +1,35 @@
 {
   "slug": "openagents",
-  "name": "OpenAgents",
-  "tagline": "[COLM 2024] OpenAgents: An Open Platform for Language Agents in the Wild",
+  "name": "openagents",
+  "tagline": "OpenAgents - The collaboration OS for AI agents",
   "category": "multi-agent-orchestration",
   "tags": [
-    "agent",
-    "assistant-chat-bots",
-    "code-generation",
-    "executable-langauge-grounding",
-    "gpt",
-    "hacktoberfest",
-    "language-model",
-    "language-model-agent",
+    "agents",
+    "ai",
+    "collaboration",
     "llm",
-    "semantic-parsing"
+    "network"
   ],
   "author": {
     "type": "org",
-    "handle": "xlang-ai",
-    "url": "https://github.com/xlang-ai"
+    "handle": "openagents-org",
+    "url": "https://github.com/openagents-org"
   },
   "source": {
     "primary": "github",
-    "github": "xlang-ai/OpenAgents",
+    "github": "openagents-org/openagents",
     "huggingface": null,
-    "homepage": "https://arxiv.org/abs/2310.10634"
+    "homepage": "https://openagents.org/"
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 4867,
+    "stars": 4559,
     "downloads_30d": null,
-    "last_commit_at": "2026-10-27T16:19:29Z",
-    "first_commit_at": "2023-08-08T09:15:28Z",
-    "forks": 528,
-    "watchers": 40,
-    "open_issues": 16,
+    "last_commit_at": "2026-12-16T07:36:20Z",
+    "first_commit_at": "2025-03-10T22:27:52Z",
+    "forks": 496,
+    "watchers": 50,
+    "open_issues": 92,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +46,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4182,
-  "rank_in_category": 162,
+  "composite_score": 0.451,
+  "rank_in_category": 113,
   "discovered_via": "auto",
-  "first_seen_at": "2026-10-20T04:23:47.216327Z",
-  "last_refreshed_at": "2026-12-14T04:18:00.245094Z",
+  "first_seen_at": "2026-12-16T07:51:07.110905Z",
+  "last_refreshed_at": "2026-12-16T07:51:07.110909Z",
   "consecutive_refresh_failures": 0
 }

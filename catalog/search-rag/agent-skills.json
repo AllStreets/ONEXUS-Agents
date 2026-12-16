@@ -1,0 +1,62 @@
+{
+  "slug": "agent-skills",
+  "name": "agent-skills",
+  "tagline": "Agent skills that give AI agents live web data — search, scrape, and extract structured data with Extraction Templates and Web Search Agents, plus one-command business intelligence workflows. Plugin a",
+  "category": "search-rag",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "data-extraction",
+    "grok",
+    "mcp",
+    "mcp-server",
+    "nimble"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "Nimbleway",
+    "url": "https://github.com/Nimbleway"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Nimbleway/agent-skills",
+    "huggingface": null,
+    "homepage": "https://www.nimbleway.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 82,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-15T13:28:46Z",
+    "first_commit_at": "2026-01-29T12:02:49Z",
+    "forks": 23,
+    "watchers": 2,
+    "open_issues": 20,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3836,
+  "rank_in_category": 51,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T07:14:51.311848Z",
+  "last_refreshed_at": "2026-12-16T07:14:51.311852Z",
+  "consecutive_refresh_failures": 0
+}

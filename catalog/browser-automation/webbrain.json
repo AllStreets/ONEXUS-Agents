@@ -4,16 +4,16 @@
   "tagline": "Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠 ",
   "category": "browser-automation",
   "tags": [
-    "ai-agent",
     "ai-agents",
-    "ai-tools",
+    "browser-agent",
     "browser-ai",
     "browser-automation",
     "browser-extension",
     "chrome-ai",
-    "chrome-devtools",
     "chrome-extension",
-    "chrome-extensions"
+    "chrome-extensions",
+    "firefox-addon",
+    "firefox-addons"
   ],
   "author": {
     "type": "user",
@@ -28,13 +28,13 @@
   },
   "license": "NOASSERTION",
   "metrics": {
-    "stars": 1889,
+    "stars": 1898,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-14T03:28:49Z",
+    "last_commit_at": "2026-12-16T06:58:32Z",
     "first_commit_at": "2026-04-06T15:17:01Z",
-    "forks": 262,
+    "forks": 264,
     "watchers": 11,
-    "open_issues": 8,
+    "open_issues": 5,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.4231,
-  "rank_in_category": 71,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4884,
+  "rank_in_category": 29,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:11:31.464930Z",
-  "last_refreshed_at": "2026-12-14T04:57:54.223938Z",
+  "last_refreshed_at": "2026-12-16T07:16:10.075925Z",
   "consecutive_refresh_failures": 0
 }

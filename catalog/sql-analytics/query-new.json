@@ -1,0 +1,55 @@
+{
+  "slug": "query-new",
+  "name": "query-new",
+  "tagline": "query: open source analytics agent",
+  "category": "sql-analytics",
+  "tags": [
+    "agent",
+    "analytics",
+    "data-warehouse",
+    "llm",
+    "sql"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "stackblitz",
+    "url": "https://github.com/stackblitz"
+  },
+  "source": {
+    "primary": "github",
+    "github": "stackblitz/query-new",
+    "huggingface": null,
+    "homepage": "https://bolt.new/query"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 37,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-15T19:52:13Z",
+    "first_commit_at": "2026-12-11T19:24:27Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2558,
+  "rank_in_category": 104,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T08:15:26.893624Z",
+  "last_refreshed_at": "2026-12-16T08:15:26.893627Z",
+  "consecutive_refresh_failures": 0
+}

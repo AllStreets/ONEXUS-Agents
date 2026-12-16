@@ -1,0 +1,60 @@
+{
+  "slug": "open-agent-hub",
+  "name": "open-agent-hub",
+  "tagline": "A lightweight, zero-dependency CLI tool to manage and activate capabilities for AI coding assistants (such as Claude Code, Cursor, Trae, etc.).",
+  "category": "coding",
+  "tags": [
+    "agents",
+    "ai-agents",
+    "ai-skills",
+    "anthropic-skills",
+    "claude-code",
+    "cli-tool",
+    "context-engineering",
+    "full-stack",
+    "planning",
+    "skills"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "guanyang",
+    "url": "https://github.com/guanyang"
+  },
+  "source": {
+    "primary": "github",
+    "github": "guanyang/open-agent-hub",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1019,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-15T18:59:07Z",
+    "first_commit_at": "2026-01-13T06:05:00Z",
+    "forks": 167,
+    "watchers": 10,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3592,
+  "rank_in_category": 252,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T06:26:13.056682Z",
+  "last_refreshed_at": "2026-12-16T06:26:13.056686Z",
+  "consecutive_refresh_failures": 0
+}

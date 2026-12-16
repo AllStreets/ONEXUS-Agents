@@ -1,7 +1,7 @@
 {
   "slug": "denkocut",
   "name": "denkocut",
-  "tagline": "AI-native video editor for human-led content.  Agents edit through a CLI and MCP while people review.",
+  "tagline": "AI-native video editor for human-led content.  Agents edit directly in the editor or via a CLI/MCP while people review. Compatible with local AI models, Claude Code and Codex.",
   "category": "video-generation",
   "tags": [
     "agent-skills",
@@ -28,7 +28,7 @@
   },
   "license": "AGPL-3.0",
   "metrics": {
-    "stars": 9,
+    "stars": 14,
     "downloads_30d": null,
     "last_commit_at": "2026-12-12T06:26:58Z",
     "first_commit_at": "2026-12-09T08:22:38Z",
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.346,
-  "rank_in_category": 68,
+  "composite_score": 0.3497,
+  "rank_in_category": 69,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-14T04:41:42.682797Z",
-  "last_refreshed_at": "2026-12-14T04:41:42.682801Z",
+  "first_seen_at": "2026-12-16T06:58:27.733758Z",
+  "last_refreshed_at": "2026-12-16T06:58:27.733762Z",
   "consecutive_refresh_failures": 0
 }

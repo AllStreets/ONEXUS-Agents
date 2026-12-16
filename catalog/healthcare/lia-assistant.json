@@ -1,19 +1,19 @@
 {
   "slug": "lia-assistant",
   "name": "LIA-Assistant",
-  "tagline": "Smart multi-agent conversational assistant with LangGraph orchestration, Human-in-the-Loop, enterprise-grade observability, and full i18n support (6 languages)",
+  "tagline": "Not another agent. Sovereign, self-hosted, anti-black-box AI assistant with emotional memory, complex evolutive personality, proactive routines, manual interfaces with AI on demand, and LIA-to-LIA com",
   "category": "healthcare",
   "tags": [
     "ai-agents",
-    "ai-assistant",
-    "chatbot",
-    "claude",
     "docker",
-    "google",
     "healthcare-ai",
     "langchain",
     "langgraph",
-    "mcp"
+    "mcp",
+    "ollama",
+    "plugins",
+    "privacy-first",
+    "rag"
   ],
   "author": {
     "type": "user",
@@ -28,9 +28,9 @@
   },
   "license": "AGPL-3.0",
   "metrics": {
-    "stars": 83,
+    "stars": 85,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-13T22:02:45Z",
+    "last_commit_at": "2026-12-14T13:53:29Z",
     "first_commit_at": "2026-03-13T23:20:41Z",
     "forks": 11,
     "watchers": 2,
@@ -54,10 +54,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5458,
+  "composite_score": 0.5442,
   "rank_in_category": 21,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:37:58.536117Z",
-  "last_refreshed_at": "2026-12-14T05:26:03.988704Z",
+  "last_refreshed_at": "2026-12-16T07:52:18.488706Z",
   "consecutive_refresh_failures": 0
 }

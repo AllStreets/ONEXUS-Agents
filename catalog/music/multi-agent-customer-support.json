@@ -1,18 +1,19 @@
 {
   "slug": "multi-agent-customer-support",
   "name": "Multi-Agent-Customer-Support",
-  "tagline": "Multi-agent AI customer support system for a digital music store. Built with LangGraph, Gradio, and the Chinook database. Features supervisor   routing, music catalog & invoice agents, human-in-the-lo",
+  "tagline": "Support assistant for a music store built with LangGraph: a supervisor routes to catalog and invoice agents, answers come only from SQL tools, and customers are verified before account data.",
   "category": "music",
   "tags": [
+    "ai-agents",
+    "customer-support",
     "gradio",
     "huggingface",
     "langgraph",
     "memory-management",
+    "multi-agent-system",
     "openai",
     "orchestration",
-    "pydantic-v2",
-    "python",
-    "sqlalchemy"
+    "pydantic-v2"
   ],
   "author": {
     "type": "user",
@@ -53,10 +54,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.305,
-  "rank_in_category": 112,
+  "composite_score": 0.3045,
+  "rank_in_category": 113,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:53:23.461010Z",
-  "last_refreshed_at": "2026-12-14T05:42:00.666044Z",
+  "last_refreshed_at": "2026-12-16T08:06:45.334515Z",
   "consecutive_refresh_failures": 0
 }

@@ -3,7 +3,14 @@
   "name": "ansi",
   "tagline": "A place for agents to live.",
   "category": "music",
-  "tags": [],
+  "tags": [
+    "9p",
+    "agent-orchestration",
+    "agent-runtime",
+    "ai-agents",
+    "coding-agents",
+    "mcp"
+  ],
   "author": {
     "type": "user",
     "handle": "rlouf",
@@ -13,17 +20,17 @@
     "primary": "github",
     "github": "rlouf/ansi",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://rlouf.github.io/ansi/"
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 43,
+    "stars": 45,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-14T00:01:10Z",
+    "last_commit_at": "2026-12-15T10:26:06Z",
     "first_commit_at": "2026-09-08T06:05:20Z",
-    "forks": 2,
+    "forks": 3,
     "watchers": 0,
-    "open_issues": 3,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -35,15 +42,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.4288,
-  "rank_in_category": 59,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4836,
+  "rank_in_category": 45,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:53:33.079616Z",
-  "last_refreshed_at": "2026-12-14T05:42:10.642781Z",
+  "last_refreshed_at": "2026-12-16T08:06:56.766215Z",
   "consecutive_refresh_failures": 0
 }

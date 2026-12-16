@@ -1,0 +1,62 @@
+{
+  "slug": "claude-adaptive-orchestration",
+  "name": "claude-adaptive-orchestration",
+  "tagline": "Claude Code setup from real trading work: one chat that runs several orchestrators on a live board, 16 hooks with guards, lean agents, a reviewer graded on real incidents, a self-improving loop, and b",
+  "category": "reasoning-math",
+  "tags": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "claude-code-hooks",
+    "developer-tools",
+    "hooks",
+    "llm",
+    "multi-agent",
+    "orchestration"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "byigorduvanov",
+    "url": "https://github.com/byigorduvanov"
+  },
+  "source": {
+    "primary": "github",
+    "github": "byigorduvanov/claude-adaptive-orchestration",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 20,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T07:18:07Z",
+    "first_commit_at": "2026-10-30T22:40:48Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2632,
+  "rank_in_category": 124,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T07:47:10.823545Z",
+  "last_refreshed_at": "2026-12-16T07:47:10.823549Z",
+  "consecutive_refresh_failures": 0
+}

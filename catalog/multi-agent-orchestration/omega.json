@@ -1,0 +1,60 @@
+{
+  "slug": "omega",
+  "name": "omega",
+  "tagline": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-framework",
+    "ai-agents",
+    "autonomous-agents",
+    "mcp",
+    "multi-agent",
+    "open-source",
+    "python",
+    "typescript"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "future-agi",
+    "url": "https://github.com/future-agi"
+  },
+  "source": {
+    "primary": "github",
+    "github": "future-agi/omega",
+    "huggingface": null,
+    "homepage": "https://futureagi.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 989,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T06:52:10Z",
+    "first_commit_at": "2026-12-10T07:22:55Z",
+    "forks": 37,
+    "watchers": 3,
+    "open_issues": 121,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4278,
+  "rank_in_category": 160,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T06:55:37.484518Z",
+  "last_refreshed_at": "2026-12-16T06:55:37.484522Z",
+  "consecutive_refresh_failures": 0
+}

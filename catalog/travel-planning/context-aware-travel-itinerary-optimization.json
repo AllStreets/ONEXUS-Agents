@@ -1,7 +1,7 @@
 {
   "slug": "context-aware-travel-itinerary-optimization",
   "name": "context-aware-travel-itinerary-optimization",
-  "tagline": "A data-driven itinerary recommendation system that integrates machine learning and operations research to maximize attraction utility under time, travel, and congestion constraints.",
+  "tagline": "Plan a California road trip, preview weather detours and swap stops. Compare driving time and overnight stays with HiGHS optimization and verified road routes.",
   "category": "travel-planning",
   "tags": [
     "ai-copilot",
@@ -24,17 +24,17 @@
     "primary": "github",
     "github": "Ztang-Yit-Xiaang/context-aware-travel-itinerary-optimization",
     "huggingface": null,
-    "homepage": "https://ztang-yit-xiaang.github.io/context-aware-travel-itinerary-optimization/"
+    "homepage": "https://ztang-yit-xiaang.github.io/context-aware-travel-itinerary-optimization/demo/"
   },
   "license": "MIT",
   "metrics": {
     "stars": 6,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-14T04:36:45Z",
+    "last_commit_at": "2026-12-16T06:32:19Z",
     "first_commit_at": "2026-03-27T17:14:41Z",
     "forks": 1,
     "watchers": 0,
-    "open_issues": 1,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4003,
-  "rank_in_category": 46,
+  "composite_score": 0.3774,
+  "rank_in_category": 54,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:41:01.744558Z",
-  "last_refreshed_at": "2026-12-14T05:29:15.031480Z",
+  "last_refreshed_at": "2026-12-16T07:55:59.667943Z",
   "consecutive_refresh_failures": 0
 }

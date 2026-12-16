@@ -1,0 +1,60 @@
+{
+  "slug": "praisonai",
+  "name": "PraisonAI",
+  "tagline": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agents",
+    "ai",
+    "ai-agent-framework",
+    "ai-agent-sdk",
+    "ai-agents",
+    "ai-agents-sdk",
+    "aiagents",
+    "air-gapped",
+    "framework",
+    "llm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "MervinPraison",
+    "url": "https://github.com/MervinPraison"
+  },
+  "source": {
+    "primary": "github",
+    "github": "MervinPraison/PraisonAI",
+    "huggingface": null,
+    "homepage": "https://praison.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 10505,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-15T20:13:38Z",
+    "first_commit_at": "2024-03-19T17:52:15Z",
+    "forks": 1892,
+    "watchers": 76,
+    "open_issues": 209,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5259,
+  "rank_in_category": 23,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-11-29T21:23:14.245309Z",
+  "last_refreshed_at": "2026-12-16T06:35:58.445925Z",
+  "consecutive_refresh_failures": 0
+}

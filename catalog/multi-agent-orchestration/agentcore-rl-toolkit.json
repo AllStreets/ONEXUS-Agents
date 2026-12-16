@@ -1,0 +1,56 @@
+{
+  "slug": "agentcore-rl-toolkit",
+  "name": "agentcore-rl-toolkit",
+  "tagline": "Scalable, Composable Reinforcement Learning for Real-World Agents with Bedrock AgentCore.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agentcore",
+    "agentic-ai",
+    "agentic-rl",
+    "microvm",
+    "rl",
+    "sandbox"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "awslabs",
+    "url": "https://github.com/awslabs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "awslabs/agentcore-rl-toolkit",
+    "huggingface": null,
+    "homepage": "https://awslabs.github.io/agentcore-rl-toolkit/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 131,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T05:22:56Z",
+    "first_commit_at": "2025-12-09T22:42:44Z",
+    "forks": 28,
+    "watchers": 2,
+    "open_issues": 21,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3581,
+  "rank_in_category": 259,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T06:59:53.365630Z",
+  "last_refreshed_at": "2026-12-16T06:59:53.365634Z",
+  "consecutive_refresh_failures": 0
+}

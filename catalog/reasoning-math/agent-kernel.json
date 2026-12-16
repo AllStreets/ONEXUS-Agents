@@ -17,24 +17,24 @@
   ],
   "author": {
     "type": "org",
-    "handle": "yaalalabs",
-    "url": "https://github.com/yaalalabs"
+    "handle": "open-agent-kernel",
+    "url": "https://github.com/open-agent-kernel"
   },
   "source": {
     "primary": "github",
-    "github": "yaalalabs/agent-kernel",
+    "github": "open-agent-kernel/agent-kernel",
     "huggingface": null,
-    "homepage": "https://kernel.yaala.ai/"
+    "homepage": "https://openagentkernel.ai/"
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 196,
+    "stars": 198,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-14T03:44:45Z",
+    "last_commit_at": "2026-12-16T06:45:39Z",
     "first_commit_at": "2025-07-24T05:47:37Z",
     "forks": 92,
     "watchers": 4,
-    "open_issues": 148,
+    "open_issues": 154,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -56,10 +56,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4253,
-  "rank_in_category": 19,
+  "composite_score": 0.4256,
+  "rank_in_category": 20,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-12T07:33:11.269663Z",
-  "last_refreshed_at": "2026-12-14T05:20:54.779077Z",
+  "first_seen_at": "2026-12-16T07:46:19.586242Z",
+  "last_refreshed_at": "2026-12-16T07:46:19.586245Z",
   "consecutive_refresh_failures": 0
 }
