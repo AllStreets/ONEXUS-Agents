@@ -1,0 +1,62 @@
+{
+  "slug": "enterprise-ai-support-gateway",
+  "name": "enterprise-ai-support-gateway",
+  "tagline": "Reference hybrid architecture for an enterprise AI support assistant: Go AI gateway (PII masking, RBAC, rate limits, SSE, FinOps audit) in front of a Python LangGraph agent (RAG with access control, t",
+  "category": "customer-support",
+  "tags": [
+    "ai-gateway",
+    "banking",
+    "docker-compose",
+    "embeddings",
+    "enterprise-ai",
+    "finops",
+    "golang",
+    "human-in-the-loop",
+    "langgraph",
+    "llm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "logvik",
+    "url": "https://github.com/logvik"
+  },
+  "source": {
+    "primary": "github",
+    "github": "logvik/enterprise-ai-support-gateway",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T17:53:07Z",
+    "first_commit_at": "2026-12-16T14:56:31Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4127,
+  "rank_in_category": 106,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T22:04:16.187302Z",
+  "last_refreshed_at": "2026-12-16T22:04:16.187305Z",
+  "consecutive_refresh_failures": 0
+}

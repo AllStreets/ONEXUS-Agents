@@ -1,7 +1,7 @@
 {
   "slug": "pi-herdsman",
   "name": "pi-herdsman",
-  "tagline": "AI coding agent swarms, asynchronous subagents and multi-agent fleet orchestration for Pi. Run parallel coding agents and coordinate entire projects with herdr.",
+  "tagline": "Asynchronous subagents and multi-agent orchestration for the Pi coding agent. Delegate background tasks, coordinate AI agent swarms and manage parallel development across Git worktrees with Herdr. 🐏",
   "category": "multi-agent-orchestration",
   "tags": [
     "agent-fleet",
@@ -9,11 +9,11 @@
     "agent-swarm",
     "agent-teams",
     "agentic-coding",
+    "agentic-engineering",
     "ai-agents",
-    "ai-swarm",
     "background-agents",
-    "coding-agent-swarm",
-    "coding-agents"
+    "coding-agents",
+    "git-worktrees"
   ],
   "author": {
     "type": "user",
@@ -30,11 +30,11 @@
   "metrics": {
     "stars": 258,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T00:10:39Z",
+    "last_commit_at": "2026-12-16T09:52:18Z",
     "first_commit_at": "2026-09-07T10:28:01Z",
     "forks": 27,
     "watchers": 3,
-    "open_issues": 32,
+    "open_issues": 33,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3485,
-  "rank_in_category": 282,
+  "composite_score": 0.3483,
+  "rank_in_category": 283,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T07:50:15.868274Z",
-  "last_refreshed_at": "2026-12-16T07:50:15.868277Z",
+  "last_refreshed_at": "2026-12-16T23:04:07.341390Z",
   "consecutive_refresh_failures": 0
 }

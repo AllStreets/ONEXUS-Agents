@@ -1,0 +1,49 @@
+{
+  "slug": "gitlab-plugin",
+  "name": "gitlab-plugin",
+  "tagline": "A Jenkins plugin for interfacing with GitLab",
+  "category": "devops-sre",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "jenkinsci",
+    "url": "https://github.com/jenkinsci"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jenkinsci/gitlab-plugin",
+    "huggingface": null,
+    "homepage": "https://plugins.jenkins.io/gitlab-plugin/"
+  },
+  "license": "GPL-2.0",
+  "metrics": {
+    "stars": 1442,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-14T22:41:50Z",
+    "first_commit_at": "2014-05-20T16:50:12Z",
+    "forks": 625,
+    "watchers": 54,
+    "open_issues": 282,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5976,
+  "rank_in_category": 29,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T21:50:07.320292Z",
+  "last_refreshed_at": "2026-12-16T21:50:07.320296Z",
+  "consecutive_refresh_failures": 0
+}

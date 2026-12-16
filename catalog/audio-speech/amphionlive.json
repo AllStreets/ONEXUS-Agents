@@ -1,10 +1,11 @@
 {
   "slug": "amphionlive",
   "name": "AmphionLive",
-  "tagline": "AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness.",
+  "tagline": "AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness. Research preview for full-duplex voice features in OpenAI Skydive.",
   "category": "audio-speech",
   "tags": [
     "agent",
+    "computer-use",
     "full-duplex",
     "harness",
     "speech",
@@ -23,9 +24,9 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 326,
+    "stars": 335,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-15T15:39:03Z",
+    "last_commit_at": "2026-12-16T17:48:44Z",
     "first_commit_at": "2026-11-12T12:28:13Z",
     "forks": 26,
     "watchers": 5,
@@ -46,10 +47,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4815,
-  "rank_in_category": 55,
+  "composite_score": 0.4827,
+  "rank_in_category": 54,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-11T07:10:15.376146Z",
-  "last_refreshed_at": "2026-12-16T07:08:49.846237Z",
+  "last_refreshed_at": "2026-12-16T22:21:36.631056Z",
   "consecutive_refresh_failures": 0
 }

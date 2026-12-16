@@ -1,0 +1,62 @@
+{
+  "slug": "harness9",
+  "name": "harness9",
+  "tagline": "Local-first, lightweight, production-ready Go Agent Harness — native Sandbox, MCP, OpenTelemetry, and 88.7% SWE-bench Lite",
+  "category": "coding",
+  "tags": [
+    "agent-harness",
+    "agent-runtime",
+    "ai-agent",
+    "golang",
+    "llm",
+    "local-first",
+    "mcp",
+    "opentelemetry",
+    "sandbox",
+    "swebench"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ZhangShenao",
+    "url": "https://github.com/ZhangShenao"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ZhangShenao/harness9",
+    "huggingface": null,
+    "homepage": "https://zhangshenao.github.io/harness9/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 158,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T11:03:17Z",
+    "first_commit_at": "2026-04-20T08:27:11Z",
+    "forks": 16,
+    "watchers": 1,
+    "open_issues": 16,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.375,
+  "rank_in_category": 223,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T21:35:33.311239Z",
+  "last_refreshed_at": "2026-12-16T21:35:33.311243Z",
+  "consecutive_refresh_failures": 0
+}

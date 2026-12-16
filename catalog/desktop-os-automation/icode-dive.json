@@ -1,10 +1,11 @@
 {
   "slug": "icode-dive",
   "name": "icode-dive",
-  "tagline": "Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime.",
+  "tagline": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, G",
   "category": "desktop-os-automation",
   "tags": [
     "chatgpt",
+    "claude-code",
     "codex",
     "computer-use",
     "desktop-agent",
@@ -12,8 +13,7 @@
     "electron",
     "gemini-live",
     "hyprland",
-    "linux",
-    "macos"
+    "linux"
   ],
   "author": {
     "type": "org",
@@ -28,12 +28,12 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 427,
+    "stars": 505,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T06:04:22Z",
-    "first_commit_at": "2026-12-15T07:17:07Z",
-    "forks": 14,
-    "watchers": 3,
+    "last_commit_at": "2026-12-16T19:11:46Z",
+    "first_commit_at": "2026-12-15T05:44:00Z",
+    "forks": 17,
+    "watchers": 5,
     "open_issues": 2,
     "archived": false,
     "is_fork": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3499,
-  "rank_in_category": 108,
+  "composite_score": 0.3539,
+  "rank_in_category": 103,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T07:19:20.278375Z",
-  "last_refreshed_at": "2026-12-16T07:19:20.278378Z",
+  "last_refreshed_at": "2026-12-16T22:32:30.980358Z",
   "consecutive_refresh_failures": 0
 }

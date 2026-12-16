@@ -1,7 +1,7 @@
 {
   "slug": "blender-pro",
   "name": "blender-pro",
-  "tagline": "Blender Pro 3.4 pre-configured environment for professional desktop software utility, ready for automated deployment pipeline in isolated...",
+  "tagline": "Blender Pro 3.5 pre-configured environment for professional desktop software utility configuration, ready for local workstation deployment...",
   "category": "3d-cad",
   "tags": [
     "3d-modeling-software-blender",
@@ -17,12 +17,12 @@
   ],
   "author": {
     "type": "user",
-    "handle": "portionfinchfringe75",
-    "url": "https://github.com/portionfinchfringe75"
+    "handle": "BoardMaharajaSnare",
+    "url": "https://github.com/BoardMaharajaSnare"
   },
   "source": {
     "primary": "github",
-    "github": "portionfinchfringe75/blender-pro",
+    "github": "BoardMaharajaSnare/blender-pro",
     "huggingface": null,
     "homepage": null
   },
@@ -30,8 +30,8 @@
   "metrics": {
     "stars": 0,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-08T07:59:55Z",
-    "first_commit_at": "2026-06-23T01:18:41Z",
+    "last_commit_at": "2026-12-16T11:27:50Z",
+    "first_commit_at": "2026-06-10T12:17:22Z",
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3901,
-  "rank_in_category": 79,
+  "composite_score": 0.4022,
+  "rank_in_category": 77,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-12T08:00:50.525293Z",
-  "last_refreshed_at": "2026-12-14T05:49:31.404503Z",
-  "consecutive_refresh_failures": 1
+  "first_seen_at": "2026-12-16T23:27:38.704729Z",
+  "last_refreshed_at": "2026-12-16T23:27:38.704732Z",
+  "consecutive_refresh_failures": 0
 }

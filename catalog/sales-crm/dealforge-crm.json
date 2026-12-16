@@ -1,0 +1,60 @@
+{
+  "slug": "dealforge-crm",
+  "name": "DealForge-CRM",
+  "tagline": "Open-source AI-powered sales CRM with deal pipeline, proposals, RBAC, recurring/milestone billing, invoicing, payments, and email reminders. Built with Next.js, Prisma, MongoDB Atlas, and NextAuth.",
+  "category": "sales-crm",
+  "tags": [
+    "ai-crm",
+    "billing",
+    "crm",
+    "invoicing",
+    "lead-management",
+    "mongodb",
+    "nextauth",
+    "nextjs",
+    "open-source",
+    "prisma"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "CiphersLab",
+    "url": "https://github.com/CiphersLab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "CiphersLab/DealForge-CRM",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T11:08:31Z",
+    "first_commit_at": "2026-12-16T10:47:42Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3892,
+  "rank_in_category": 92,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-16T23:12:05.710296Z",
+  "last_refreshed_at": "2026-12-16T23:12:05.710300Z",
+  "consecutive_refresh_failures": 0
+}
