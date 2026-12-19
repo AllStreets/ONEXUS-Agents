@@ -1,7 +1,7 @@
 {
   "slug": "deskdive",
   "name": "DeskDive",
-  "tagline": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+  "tagline": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
   "category": "desktop-os-automation",
   "tags": [
     "codex",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 1056,
+    "stars": 3893,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T18:11:00Z",
-    "first_commit_at": "2026-12-15T09:44:01Z",
-    "forks": 115,
-    "watchers": 4,
-    "open_issues": 21,
+    "last_commit_at": "2026-12-19T18:09:03Z",
+    "first_commit_at": "2026-12-15T09:45:49Z",
+    "forks": 423,
+    "watchers": 17,
+    "open_issues": 68,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4443,
-  "rank_in_category": 39,
+  "composite_score": 0.4816,
+  "rank_in_category": 21,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T07:19:21.307695Z",
-  "last_refreshed_at": "2026-12-16T22:32:08.866101Z",
+  "last_refreshed_at": "2026-12-19T18:36:05.933047Z",
   "consecutive_refresh_failures": 0
 }

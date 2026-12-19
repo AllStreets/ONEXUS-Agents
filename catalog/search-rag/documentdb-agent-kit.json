@@ -1,0 +1,49 @@
+{
+  "slug": "documentdb-agent-kit",
+  "name": "documentdb-agent-kit",
+  "tagline": "Agent Skills pack for Azure DocumentDB (MongoDB compatibility) - vector search, full-text search, query optimization, connection tuning, local deployment, security, HA, and MCP setup.",
+  "category": "search-rag",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "Azure",
+    "url": "https://github.com/Azure"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Azure/documentdb-agent-kit",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 7,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-12T14:53:14Z",
+    "first_commit_at": "2026-05-04T18:21:10Z",
+    "forks": 14,
+    "watchers": 0,
+    "open_issues": 25,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3217,
+  "rank_in_category": 92,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-13T06:01:14.515669Z",
+  "last_refreshed_at": "2026-12-19T18:40:37.526201Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "sellable",
+  "name": "SELLABLE",
+  "tagline": "Test AI shopping agents against signed budgets before checkout. Open-source MCP server with human approvals, Shopify dev and WooCommerce catalog imports, Python and TypeScript clients. Simulated order",
+  "category": "e-commerce",
+  "tags": [
+    "agentic-commerce",
+    "agentic-workflows",
+    "ai-agents",
+    "ai-safety",
+    "ecommerce-ai",
+    "fastapi",
+    "guardrails",
+    "human-in-the-loop",
+    "llm-evaluation",
+    "llm-security"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "HarshDubey23",
+    "url": "https://github.com/HarshDubey23"
+  },
+  "source": {
+    "primary": "github",
+    "github": "HarshDubey23/SELLABLE",
+    "huggingface": null,
+    "homepage": "https://sellable-mcp.vercel.app/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-19T15:09:14Z",
+    "first_commit_at": "2026-10-15T21:03:45Z",
+    "forks": 29,
+    "watchers": 0,
+    "open_issues": 97,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4909,
+  "rank_in_category": 45,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T19:14:48.834997Z",
+  "last_refreshed_at": "2026-12-19T19:14:48.835001Z",
+  "consecutive_refresh_failures": 0
+}

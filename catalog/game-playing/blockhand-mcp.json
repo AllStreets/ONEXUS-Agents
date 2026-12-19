@@ -1,7 +1,7 @@
 {
   "slug": "blockhand-mcp",
   "name": "blockhand-mcp",
-  "tagline": "BlockHand: MCP server for Minecraft Education Edition over the official /connect (/wsserver) WebSocket. No add-on or behavior pack needed. 44 tools: control the Agent robot, build 24 shapes merged int",
+  "tagline": "BlockHand: MCP server for Minecraft Education over the official /connect (/wsserver) WebSocket. No add-on needed. 46 tools: drive the Agent, build 24 shapes as minimal /fill commands, read blocks, com",
   "category": "game-playing",
   "tags": [
     "ai-agents",
@@ -30,7 +30,7 @@
   "metrics": {
     "stars": 6,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-02T02:35:17Z",
+    "last_commit_at": "2026-12-19T06:59:28Z",
     "first_commit_at": "2026-08-25T07:25:48Z",
     "forks": 0,
     "watchers": 0,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4507,
-  "rank_in_category": 73,
+  "composite_score": 0.5085,
+  "rank_in_category": 55,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:53:55.209929Z",
-  "last_refreshed_at": "2026-12-16T23:19:52.704860Z",
+  "last_refreshed_at": "2026-12-19T19:17:54.306036Z",
   "consecutive_refresh_failures": 0
 }

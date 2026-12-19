@@ -1,10 +1,13 @@
 {
   "slug": "spreadsheet-rl",
   "name": "Spreadsheet-RL",
-  "tagline": "Official Repo for Spreadsheet-RL",
+  "tagline": "[ICLR 2027] Official Repo for Spreadsheet-RL: Advancing Large Language Model Agents on Realistic Spreadsheet Tasks via Reinforcement Learning",
   "category": "spreadsheet-excel",
   "tags": [
     "agents",
+    "excel",
+    "iclr-2027",
+    "llm-agents",
     "reinforcement-learning",
     "spreadsheets"
   ],
@@ -17,13 +20,13 @@
     "primary": "github",
     "github": "Spreadsheet-RL/Spreadsheet-RL",
     "huggingface": null,
-    "homepage": "https://arxiv.org/abs/2605.22642"
+    "homepage": "https://spreadsheet-rl.github.io/"
   },
   "license": "CC-BY-SA-4.0",
   "metrics": {
-    "stars": 58,
+    "stars": 59,
     "downloads_30d": null,
-    "last_commit_at": "2026-07-30T10:47:20Z",
+    "last_commit_at": "2026-12-17T20:24:36Z",
     "first_commit_at": "2026-05-17T02:44:13Z",
     "forks": 5,
     "watchers": 2,
@@ -44,10 +47,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2231,
-  "rank_in_category": 40,
+  "composite_score": 0.3072,
+  "rank_in_category": 17,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:58:56.354753Z",
-  "last_refreshed_at": "2026-12-16T23:25:36.806566Z",
+  "last_refreshed_at": "2026-12-19T19:22:59.652909Z",
   "consecutive_refresh_failures": 0
 }

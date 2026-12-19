@@ -1,0 +1,60 @@
+{
+  "slug": "kerallm",
+  "name": "KeraLLM",
+  "tagline": "A Malayalam-first multimodal LLM + dedicated voice agent. 7B parameters, custom BPE tokenizer, FLUX 3 image gen, HunyuanVideo, Maya 2 Native TTS, Pipecat voice pipeline with barge-in. Built in Kerala ",
+  "category": "video-generation",
+  "tags": [
+    "fine-tuning-llm",
+    "fine-tuning-nlp",
+    "indic-nlp",
+    "indic-nlp-library",
+    "kerala",
+    "kerala-model",
+    "malayalam",
+    "malayalam-ai",
+    "malayalam-english",
+    "malayalam-language"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "CodesbyFebin",
+    "url": "https://github.com/CodesbyFebin"
+  },
+  "source": {
+    "primary": "github",
+    "github": "CodesbyFebin/KeraLLM",
+    "huggingface": null,
+    "homepage": "https://codesbyfebin.github.io/KeraLLM/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-19T13:52:44Z",
+    "first_commit_at": "2026-12-19T00:52:44Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2548,
+  "rank_in_category": 120,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T18:18:07.958919Z",
+  "last_refreshed_at": "2026-12-19T18:18:07.958923Z",
+  "consecutive_refresh_failures": 0
+}

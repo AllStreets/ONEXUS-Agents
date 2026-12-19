@@ -1,0 +1,62 @@
+{
+  "slug": "awesome-selfhosted-ai",
+  "name": "awesome-selfhosted-ai",
+  "tagline": "Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. Health-checked weekly, dead projects removed automatically.",
+  "category": "knowledge-management",
+  "tags": [
+    "ai-agents",
+    "awesome",
+    "awesome-list",
+    "homelab",
+    "llm",
+    "local-ai",
+    "local-llm",
+    "mcp-server",
+    "ollama",
+    "open-source"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "glincker",
+    "url": "https://github.com/glincker"
+  },
+  "source": {
+    "primary": "github",
+    "github": "glincker/awesome-selfhosted-ai",
+    "huggingface": null,
+    "homepage": "https://github.com/glincker/awesome-selfhosted-ai/blob/main/LIVE.md"
+  },
+  "license": "CC0-1.0",
+  "metrics": {
+    "stars": 333,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-16T18:49:46Z",
+    "first_commit_at": "2026-10-31T05:50:40Z",
+    "forks": 63,
+    "watchers": 2,
+    "open_issues": 9,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.0,
+  "rank_in_category": 330,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T19:21:21.377036Z",
+  "last_refreshed_at": "2026-12-19T19:21:21.377039Z",
+  "consecutive_refresh_failures": 0
+}

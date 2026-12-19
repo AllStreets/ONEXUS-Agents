@@ -1,9 +1,18 @@
 {
   "slug": "openskydive",
   "name": "OpenSkydive",
-  "tagline": "Intent-level background computer use for any AI agent (independent, not affiliated with OpenAI)",
+  "tagline": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
   "category": "sales-crm",
-  "tags": [],
+  "tags": [
+    "ai-agents",
+    "automation",
+    "claude-code",
+    "computer-use",
+    "macos",
+    "mcp",
+    "mcp-server",
+    "windows"
+  ],
   "author": {
     "type": "org",
     "handle": "Mars-CRM-Agent",
@@ -17,13 +26,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 27,
+    "stars": 133,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T22:47:48Z",
+    "last_commit_at": "2026-12-19T19:10:06Z",
     "first_commit_at": "2026-12-15T12:05:44Z",
-    "forks": 3,
-    "watchers": 0,
-    "open_issues": 2,
+    "forks": 22,
+    "watchers": 1,
+    "open_issues": 1,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -35,15 +44,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.5047,
-  "rank_in_category": 48,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6407,
+  "rank_in_category": 8,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T07:58:47.190139Z",
-  "last_refreshed_at": "2026-12-16T23:12:24.987515Z",
+  "last_refreshed_at": "2026-12-19T19:10:31.679484Z",
   "consecutive_refresh_failures": 0
 }

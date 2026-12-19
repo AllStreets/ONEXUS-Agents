@@ -1,0 +1,49 @@
+{
+  "slug": "noca",
+  "name": "NOCA",
+  "tagline": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+  "category": "desktop-os-automation",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "NVIDIA",
+    "url": "https://github.com/NVIDIA"
+  },
+  "source": {
+    "primary": "github",
+    "github": "NVIDIA/NOCA",
+    "huggingface": null,
+    "homepage": "https://docs.nvidia.com/noca/docs/overview"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 652,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-18T20:24:06Z",
+    "first_commit_at": "2026-07-21T22:04:13Z",
+    "forks": 72,
+    "watchers": 6,
+    "open_issues": 13,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3779,
+  "rank_in_category": 87,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T18:37:56.824206Z",
+  "last_refreshed_at": "2026-12-19T18:37:56.824210Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "agent-slack",
+  "name": "agent-slack",
+  "tagline": "Slack automation CLI for AI agents",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent",
+    "automation",
+    "cli",
+    "slack"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "stablyai",
+    "url": "https://github.com/stablyai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "stablyai/agent-slack",
+    "huggingface": null,
+    "homepage": "https://onorca.dev/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 598,
+    "downloads_30d": null,
+    "last_commit_at": "2026-09-07T09:27:45Z",
+    "first_commit_at": "2026-02-04T00:33:03Z",
+    "forks": 95,
+    "watchers": 5,
+    "open_issues": 67,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3116,
+  "rank_in_category": 345,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-11T06:59:44.479304Z",
+  "last_refreshed_at": "2026-12-19T18:10:36.429094Z",
+  "consecutive_refresh_failures": 0
+}

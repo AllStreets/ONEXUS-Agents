@@ -1,0 +1,62 @@
+{
+  "slug": "divemakeup",
+  "name": "divemakeup",
+  "tagline": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
+  "category": "desktop-os-automation",
+  "tags": [
+    "ai-agent",
+    "byok",
+    "computer-use",
+    "computer-use-agent",
+    "desktop-agent",
+    "desktop-automation",
+    "gemini-live",
+    "linux",
+    "macos",
+    "mcp"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "web-casa",
+    "url": "https://github.com/web-casa"
+  },
+  "source": {
+    "primary": "github",
+    "github": "web-casa/divemakeup",
+    "huggingface": null,
+    "homepage": "https://dive.makeup/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 988,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-19T17:20:27Z",
+    "first_commit_at": "2026-12-17T04:27:51Z",
+    "forks": 62,
+    "watchers": 17,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4463,
+  "rank_in_category": 43,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T18:36:06.928006Z",
+  "last_refreshed_at": "2026-12-19T18:36:06.928009Z",
+  "consecutive_refresh_failures": 0
+}

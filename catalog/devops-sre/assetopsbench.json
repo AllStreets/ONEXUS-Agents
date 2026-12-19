@@ -15,24 +15,24 @@
   ],
   "author": {
     "type": "org",
-    "handle": "ibm-opensource",
-    "url": "https://github.com/ibm-opensource"
+    "handle": "ibm-foundation",
+    "url": "https://github.com/ibm-foundation"
   },
   "source": {
     "primary": "github",
-    "github": "ibm-opensource/AssetOpsBench",
+    "github": "ibm-foundation/AssetOpsBench",
     "huggingface": null,
     "homepage": null
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 2594,
+    "stars": 2617,
     "downloads_30d": null,
     "last_commit_at": "2026-12-15T13:20:55Z",
     "first_commit_at": "2025-05-01T20:48:50Z",
-    "forks": 400,
+    "forks": 403,
     "watchers": 16,
-    "open_issues": 184,
+    "open_issues": 202,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.6684,
+  "composite_score": 0.6646,
   "rank_in_category": 6,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-16T22:37:54.747736Z",
-  "last_refreshed_at": "2026-12-16T22:37:54.747740Z",
+  "first_seen_at": "2026-12-19T18:41:06.248417Z",
+  "last_refreshed_at": "2026-12-19T18:41:06.248421Z",
   "consecutive_refresh_failures": 0
 }

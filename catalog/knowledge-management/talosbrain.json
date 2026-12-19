@@ -1,0 +1,62 @@
+{
+  "slug": "talosbrain",
+  "name": "talosbrain",
+  "tagline": "TalosBrain · 个人第二外脑全量部署包（Obsidian + 本地 MCP + 跨 AI 协议 + 仿生引擎，macOS/Windows/Linux 一行安装）| Local-first Personal Second Brain & AI Context OS",
+  "category": "knowledge-management",
+  "tags": [
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "cursor",
+    "knowledge-base",
+    "local-first",
+    "markdown",
+    "mcp",
+    "obsidian",
+    "personal-knowledge-management"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Hanhan758",
+    "url": "https://github.com/Hanhan758"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Hanhan758/talosbrain",
+    "huggingface": null,
+    "homepage": "https://hanhan758.github.io/haaper-starlink-portal/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 7,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-18T16:53:34Z",
+    "first_commit_at": "2026-12-06T11:00:32Z",
+    "forks": 2,
+    "watchers": 0,
+    "open_issues": 7,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5257,
+  "rank_in_category": 130,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T19:21:48.319960Z",
+  "last_refreshed_at": "2026-12-19T19:21:48.319963Z",
+  "consecutive_refresh_failures": 0
+}

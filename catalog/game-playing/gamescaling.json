@@ -1,7 +1,7 @@
 {
   "slug": "gamescaling",
   "name": "GameScaling",
-  "tagline": "Scaling in Games: Continued Pre-Training for Embodied Agents in Diverse Virtual Worlds. Weights on Hugging Face.",
+  "tagline": "[ICLR 2027] Scaling in Games: Continued Pre-Training for Embodied Agents in Diverse Virtual Worlds. Weights on Hugging Face.",
   "category": "game-playing",
   "tags": [
     "embodied-agent",
@@ -27,9 +27,9 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 645,
+    "stars": 648,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-08T08:27:23Z",
+    "last_commit_at": "2026-12-18T04:32:26Z",
     "first_commit_at": "2026-10-10T16:05:12Z",
     "forks": 40,
     "watchers": 4,
@@ -50,10 +50,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5853,
-  "rank_in_category": 23,
+  "composite_score": 0.5959,
+  "rank_in_category": 22,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:53:44.817610Z",
-  "last_refreshed_at": "2026-12-16T23:19:40.808750Z",
+  "last_refreshed_at": "2026-12-19T19:17:43.859046Z",
   "consecutive_refresh_failures": 0
 }

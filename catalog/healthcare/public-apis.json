@@ -1,29 +1,39 @@
 {
   "slug": "public-apis",
   "name": "public-apis",
-  "tagline": "public-apis",
+  "tagline": "A collaborative list of public APIs for developers",
   "category": "healthcare",
-  "tags": [],
+  "tags": [
+    "apis",
+    "awesome",
+    "awesome-list",
+    "hacktoberfest",
+    "lists",
+    "open-source",
+    "public-api",
+    "public-apis",
+    "resources"
+  ],
   "author": {
     "type": "user",
-    "handle": "public-apisgit",
-    "url": "https://github.com/public-apisgit"
+    "handle": "marcelscruz",
+    "url": "https://github.com/marcelscruz"
   },
   "source": {
     "primary": "github",
-    "github": "public-apisgit/public-apis",
+    "github": "marcelscruz/public-apis",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://publicapis.dev/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 61,
+    "stars": 9855,
     "downloads_30d": null,
-    "last_commit_at": "2024-10-21T19:30:19Z",
+    "last_commit_at": "2026-12-19T15:29:47Z",
     "first_commit_at": "2016-03-20T23:49:43Z",
-    "forks": 7,
-    "watchers": 2,
-    "open_issues": 0,
+    "forks": 1953,
+    "watchers": 59,
+    "open_issues": 97,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -40,10 +50,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2708,
-  "rank_in_category": 145,
+  "composite_score": 0.6686,
+  "rank_in_category": 2,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-12T07:39:51.507342Z",
-  "last_refreshed_at": "2026-12-16T23:08:35.939490Z",
+  "first_seen_at": "2026-12-19T19:07:16.956280Z",
+  "last_refreshed_at": "2026-12-19T19:07:16.956284Z",
   "consecutive_refresh_failures": 0
 }

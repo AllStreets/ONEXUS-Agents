@@ -1,0 +1,60 @@
+{
+  "slug": "agent-hive",
+  "name": "agent-hive",
+  "tagline": "🐝 Agent-Hive is a lightweight multi-model AI agent orchestrator built with Python 3.11+. Create, manage, and coordinate AI worker agents using DeepSeek, OpenAI-compatible APIs, or local Ollama models.",
+  "category": "email-scheduling",
+  "tags": [
+    "agents",
+    "docker",
+    "dynamic-agent-swarms",
+    "email-agent",
+    "email-aggregator",
+    "email-automation",
+    "local-fallback",
+    "orchestrator",
+    "self-hosted",
+    "tool-creation"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "neutr0nslayer",
+    "url": "https://github.com/neutr0nslayer"
+  },
+  "source": {
+    "primary": "github",
+    "github": "neutr0nslayer/agent-hive",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-08T15:59:49Z",
+    "first_commit_at": "2026-11-06T15:04:49Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3765,
+  "rank_in_category": 74,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T18:44:40.638905Z",
+  "last_refreshed_at": "2026-12-19T18:44:40.638908Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,19 +1,19 @@
 {
   "slug": "law7",
   "name": "law7",
-  "tagline": "Law7 MCP Server and Core Engine -- Open up-to-date legal database for AI assistants",
+  "tagline": "Verifiable legal texts for AI assistants over MCP, anchored to official sources, country by country. Russia is the first jurisdiction (Phase 1 proof of concept, frozen snapshot). Source hashes, a sign",
   "category": "legal-research",
   "tags": [
     "ai-assistants",
-    "amendment-tracking",
+    "civic-tech",
     "law",
-    "legal-assistance",
     "legal-documents",
     "legal-research",
     "legal-tech",
+    "legislation",
     "mcp",
-    "russian-law",
-    "semantic-search"
+    "mcp-server",
+    "model-context-protocol"
   ],
   "author": {
     "type": "user",
@@ -28,13 +28,13 @@
   },
   "license": "AGPL-3.0",
   "metrics": {
-    "stars": 23,
+    "stars": 24,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T18:54:02Z",
+    "last_commit_at": "2026-12-19T15:48:00Z",
     "first_commit_at": "2026-01-18T16:44:58Z",
-    "forks": 6,
+    "forks": 13,
     "watchers": 0,
-    "open_issues": 9,
+    "open_issues": 42,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3705,
-  "rank_in_category": 16,
+  "composite_score": 0.3784,
+  "rank_in_category": 14,
   "discovered_via": "auto",
   "first_seen_at": "2026-05-01T14:26:47.938415Z",
-  "last_refreshed_at": "2026-12-16T22:00:38.161063Z",
+  "last_refreshed_at": "2026-12-19T17:56:54.319461Z",
   "consecutive_refresh_failures": 0
 }

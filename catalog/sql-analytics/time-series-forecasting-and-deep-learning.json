@@ -1,7 +1,7 @@
 {
   "slug": "time-series-forecasting-and-deep-learning",
   "name": "Time-Series-Forecasting-and-Deep-Learning",
-  "tagline": "Resources about time series forecasting and deep learning.",
+  "tagline": "A curated, searchable list of deep learning papers and resources for time series forecasting.",
   "category": "sql-analytics",
   "tags": [
     "data-science",
@@ -22,17 +22,17 @@
     "primary": "github",
     "github": "DaoSword/Time-Series-Forecasting-and-Deep-Learning",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/"
   },
-  "license": "Unknown",
+  "license": "CC-BY-4.0",
   "metrics": {
     "stars": 815,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-15T03:10:20Z",
+    "last_commit_at": "2026-12-18T04:19:02Z",
     "first_commit_at": "2022-07-25T05:32:22Z",
     "forks": 69,
-    "watchers": 34,
-    "open_issues": 0,
+    "watchers": 31,
+    "open_issues": 1,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -49,10 +49,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3914,
-  "rank_in_category": 28,
+  "composite_score": 0.4066,
+  "rank_in_category": 24,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T08:00:42.562272Z",
-  "last_refreshed_at": "2026-12-16T23:27:29.536983Z",
+  "last_refreshed_at": "2026-12-19T19:24:40.200156Z",
   "consecutive_refresh_failures": 0
 }

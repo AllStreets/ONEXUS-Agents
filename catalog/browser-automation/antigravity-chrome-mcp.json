@@ -1,0 +1,62 @@
+{
+  "slug": "antigravity-chrome-mcp",
+  "name": "antigravity-chrome-mcp",
+  "tagline": "Open-source Chrome extension and local MCP server for AI browser automation in your live Chrome browser.",
+  "category": "browser-automation",
+  "tags": [
+    "ai-browser-automation",
+    "browser-automation",
+    "chrome-extension",
+    "claude-desktop",
+    "cursor",
+    "google-antigravity",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "nodejs"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "isurusajith68",
+    "url": "https://github.com/isurusajith68"
+  },
+  "source": {
+    "primary": "github",
+    "github": "isurusajith68/antigravity-chrome-mcp",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-18T11:17:59Z",
+    "first_commit_at": "2026-12-18T08:56:25Z",
+    "forks": 0,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3188,
+  "rank_in_category": 144,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T18:33:20.448928Z",
+  "last_refreshed_at": "2026-12-19T18:33:20.448932Z",
+  "consecutive_refresh_failures": 0
+}

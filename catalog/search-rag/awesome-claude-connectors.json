@@ -1,0 +1,62 @@
+{
+  "slug": "awesome-claude-connectors",
+  "name": "awesome-claude-connectors",
+  "tagline": "A comprehensive directory of Anthropic's Claude Connectors catalog: 23,725 MCP integrations across both catalog surfaces (curated web directory + in-app catalog incl. community and desktop-extension c",
+  "category": "search-rag",
+  "tags": [
+    "anthropic",
+    "awesome",
+    "awesome-list",
+    "claude",
+    "claude-code",
+    "connectors",
+    "mcp",
+    "mcp-servers",
+    "model-context-protocol"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "rdmgator12",
+    "url": "https://github.com/rdmgator12"
+  },
+  "source": {
+    "primary": "github",
+    "github": "rdmgator12/awesome-claude-connectors",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "CC0-1.0",
+  "metrics": {
+    "stars": 189,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-18T20:20:17Z",
+    "first_commit_at": "2026-04-13T22:04:28Z",
+    "forks": 59,
+    "watchers": 2,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.0,
+  "rank_in_category": 283,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T17:58:30.420464Z",
+  "last_refreshed_at": "2026-12-19T17:58:30.420468Z",
+  "consecutive_refresh_failures": 0
+}
