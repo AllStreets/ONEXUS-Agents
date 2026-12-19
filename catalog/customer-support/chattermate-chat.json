@@ -1,0 +1,62 @@
+{
+  "slug": "chattermate-chat",
+  "name": "chattermate.chat",
+  "tagline": "Open-source AI customer support chatbot with human handoff — omnichannel inbox (web, WhatsApp, Instagram, Messenger, Slack, email), AI lead capture, AI-generated help center, MCP tools and bring-your-",
+  "category": "customer-support",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "chatbase-alternative",
+    "chatbot",
+    "customer-service",
+    "customer-support",
+    "fastapi",
+    "help-desk",
+    "human-handoff",
+    "intercom-alternative"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "chattermate",
+    "url": "https://github.com/chattermate"
+  },
+  "source": {
+    "primary": "github",
+    "github": "chattermate/chattermate.chat",
+    "huggingface": null,
+    "homepage": "https://chattermate.chat/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 204,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-19T15:24:38Z",
+    "first_commit_at": "2025-02-01T15:04:32Z",
+    "forks": 81,
+    "watchers": 3,
+    "open_issues": 9,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6619,
+  "rank_in_category": 23,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T18:03:20.996029Z",
+  "last_refreshed_at": "2026-12-19T18:03:20.996032Z",
+  "consecutive_refresh_failures": 0
+}

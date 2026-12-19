@@ -1,0 +1,60 @@
+{
+  "slug": "pulsar",
+  "name": "pulsar",
+  "tagline": "Pulsar (formerly fastkernel): the fastest inference engine for Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.6-35B-A3B and Inkling 2 Mini on Apple Silicon. Glimmer edits code at 150 tok/s and Qw",
+  "category": "coding",
+  "tags": [
+    "apple-silicon",
+    "glimmer",
+    "gpu-kernels",
+    "inference-engine",
+    "inkling",
+    "inkling-2-mini",
+    "llm",
+    "llm-inference",
+    "local-llm",
+    "macos"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "loopai-hq",
+    "url": "https://github.com/loopai-hq"
+  },
+  "source": {
+    "primary": "github",
+    "github": "loopai-hq/pulsar",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 22,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-19T12:21:42Z",
+    "first_commit_at": "2026-09-29T16:47:03Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2603,
+  "rank_in_category": 483,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T17:34:14.379669Z",
+  "last_refreshed_at": "2026-12-19T17:34:14.379673Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "openclicky",
+  "name": "openclicky",
+  "tagline": "Free, open-source voice and screen assistant for Mac, Windows and Linux: ask out loud and a pointer shows you where, it clicks and scrolls when told, dictates anywhere (offline by default) and draws t",
+  "category": "desktop-os-automation",
+  "tags": [
+    "accessibility",
+    "ai-agent",
+    "ai-assistant",
+    "anthropic",
+    "codex",
+    "computer-use",
+    "desktop-agent",
+    "dictation",
+    "gemini",
+    "linux"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "prasanthsasikumar",
+    "url": "https://github.com/prasanthsasikumar"
+  },
+  "source": {
+    "primary": "github",
+    "github": "prasanthsasikumar/openclicky",
+    "huggingface": null,
+    "homepage": "https://openclicky.org/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 78,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-18T15:04:16Z",
+    "first_commit_at": "2026-09-03T05:57:49Z",
+    "forks": 26,
+    "watchers": 1,
+    "open_issues": 12,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.35,
+  "rank_in_category": 120,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T18:36:19.746080Z",
+  "last_refreshed_at": "2026-12-19T18:36:19.746084Z",
+  "consecutive_refresh_failures": 0
+}

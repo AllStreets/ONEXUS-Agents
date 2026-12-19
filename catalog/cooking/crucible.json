@@ -1,19 +1,19 @@
 {
   "slug": "crucible",
   "name": "crucible",
-  "tagline": "3D engine that AI agents drive",
+  "tagline": "An open optimized 3D engine you run in your own pages, with an MCP server so AI agents can build scenes.",
   "category": "cooking",
   "tags": [
     "3d",
     "3d-engine",
     "agentic-ai",
     "ai-agents",
-    "blender",
     "claude-code",
-    "game-engine",
     "gaussian-splatting",
     "gltf",
-    "javascript"
+    "javascript",
+    "mcp",
+    "mcp-server"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 1193,
+    "stars": 1226,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T17:23:30Z",
+    "last_commit_at": "2026-12-19T15:20:18Z",
     "first_commit_at": "2026-10-08T20:06:27Z",
-    "forks": 122,
+    "forks": 126,
     "watchers": 1,
-    "open_issues": 23,
+    "open_issues": 28,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.6767,
+  "composite_score": 0.6778,
   "rank_in_category": 4,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:52:31.268284Z",
-  "last_refreshed_at": "2026-12-16T23:18:13.723111Z",
+  "last_refreshed_at": "2026-12-19T19:16:25.179061Z",
   "consecutive_refresh_failures": 0
 }

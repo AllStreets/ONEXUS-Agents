@@ -8,12 +8,12 @@
     "benchmark",
     "computer-use",
     "gguf",
+    "good-first-issue",
     "gui-agent",
     "gui-grounding",
+    "help-wanted",
     "huggingface",
-    "llama-cpp",
-    "multilingual",
-    "on-device"
+    "llama-cpp"
   ],
   "author": {
     "type": "org",
@@ -28,9 +28,9 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 35,
+    "stars": 37,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T11:23:59Z",
+    "last_commit_at": "2026-12-19T16:46:38Z",
     "first_commit_at": "2026-12-07T18:10:10Z",
     "forks": 4,
     "watchers": 0,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4172,
-  "rank_in_category": 151,
+  "composite_score": 0.419,
+  "rank_in_category": 155,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T06:30:32.188451Z",
-  "last_refreshed_at": "2026-12-16T21:41:46.117117Z",
+  "last_refreshed_at": "2026-12-19T17:38:14.398722Z",
   "consecutive_refresh_failures": 0
 }

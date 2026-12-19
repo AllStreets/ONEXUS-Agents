@@ -28,13 +28,13 @@
   },
   "license": "NOASSERTION",
   "metrics": {
-    "stars": 179715,
+    "stars": 180376,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-09T15:54:56Z",
+    "last_commit_at": "2026-12-19T07:05:37Z",
     "first_commit_at": "2022-12-05T13:54:13Z",
-    "forks": 22833,
-    "watchers": 1685,
-    "open_issues": 105,
+    "forks": 22884,
+    "watchers": 1683,
+    "open_issues": 111,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -49,12 +49,12 @@
     "frameworks": []
   },
   "benchmarks": [],
-  "runnable": true,
-  "adapter_ref": "mcp/stdio",
-  "composite_score": 0.8223,
-  "rank_in_category": 1,
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.7825,
+  "rank_in_category": 2,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-10T04:00:31.753284Z",
-  "last_refreshed_at": "2026-12-14T07:16:56.468710Z",
-  "consecutive_refresh_failures": 6
+  "first_seen_at": "2026-12-19T17:31:59.312264Z",
+  "last_refreshed_at": "2026-12-19T17:31:59.312267Z",
+  "consecutive_refresh_failures": 0
 }

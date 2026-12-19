@@ -1,9 +1,20 @@
 {
   "slug": "kubemg",
   "name": "kubemg",
-  "tagline": "Kubernetes Management",
+  "tagline": "Open source, self-hosted access gateway and console for Kubernetes fleets. One small agent dials out, so no inbound ports. The cluster's own RBAC decides, and every kubectl call and shell session is o",
   "category": "sales-crm",
-  "tags": [],
+  "tags": [
+    "access-control",
+    "audit-log",
+    "bastion",
+    "devops",
+    "golang",
+    "k8s",
+    "kubectl",
+    "kubernetes",
+    "kubernetes-dashboard",
+    "kubernetes-security"
+  ],
   "author": {
     "type": "org",
     "handle": "kubemg",
@@ -13,17 +24,17 @@
     "primary": "github",
     "github": "kubemg/kubemg",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://kubemg.github.io/"
   },
   "license": "AGPL-3.0",
   "metrics": {
-    "stars": 35,
+    "stars": 36,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-15T17:59:09Z",
-    "first_commit_at": "2026-07-27T16:01:46Z",
+    "last_commit_at": "2026-12-19T12:17:08Z",
+    "first_commit_at": "2026-07-27T16:33:37Z",
     "forks": 10,
     "watchers": 0,
-    "open_issues": 28,
+    "open_issues": 23,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -40,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5342,
-  "rank_in_category": 36,
+  "composite_score": 0.5361,
+  "rank_in_category": 38,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:44:08.146276Z",
-  "last_refreshed_at": "2026-12-16T23:13:13.749284Z",
+  "last_refreshed_at": "2026-12-19T19:11:42.948513Z",
   "consecutive_refresh_failures": 0
 }

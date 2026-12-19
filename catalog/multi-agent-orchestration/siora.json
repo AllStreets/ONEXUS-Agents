@@ -1,0 +1,58 @@
+{
+  "slug": "siora",
+  "name": "siora",
+  "tagline": "Siora AI — AI chat workspace with persistent agents, BYOK models, MCP connectors, sandbox, and scheduled agents. Single Cloudflare Worker.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agents",
+    "ai",
+    "chat",
+    "cloudflare-workers",
+    "mcp",
+    "typescript"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "glitchoff",
+    "url": "https://github.com/glitchoff"
+  },
+  "source": {
+    "primary": "github",
+    "github": "glitchoff/siora",
+    "huggingface": null,
+    "homepage": "https://sioralabs.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-18T20:14:05Z",
+    "first_commit_at": "2026-09-24T12:06:26Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3249,
+  "rank_in_category": 322,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T18:47:02.036566Z",
+  "last_refreshed_at": "2026-12-19T18:47:02.036570Z",
+  "consecutive_refresh_failures": 0
+}

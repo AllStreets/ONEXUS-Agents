@@ -1,7 +1,7 @@
 {
   "slug": "qwen-code",
   "name": "qwen-code",
-  "tagline": "An open-source AI coding agent that lives in your terminal.",
+  "tagline": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
   "category": "coding",
   "tags": [
     "agentic",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 31416,
+    "stars": 31480,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T21:31:02Z",
+    "last_commit_at": "2026-12-19T17:28:23Z",
     "first_commit_at": "2025-04-17T17:19:55Z",
-    "forks": 3644,
+    "forks": 3665,
     "watchers": 152,
-    "open_issues": 2648,
+    "open_issues": 2664,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5006,
-  "rank_in_category": 4,
+  "composite_score": 0.5008,
+  "rank_in_category": 5,
   "discovered_via": "auto",
   "first_seen_at": "2026-06-01T18:40:49.599006Z",
-  "last_refreshed_at": "2026-12-16T21:32:22.473437Z",
+  "last_refreshed_at": "2026-12-19T17:28:57.422372Z",
   "consecutive_refresh_failures": 0
 }

@@ -1,9 +1,16 @@
 {
   "slug": "jarvis",
   "name": "jarvis",
-  "tagline": "jarvis",
+  "tagline": "Evidence-backed AI research workspace for discovering and qualifying podcast and creator leads.",
   "category": "sales-crm",
-  "tags": [],
+  "tags": [
+    "ai-agents",
+    "fastapi",
+    "lead-generation",
+    "nextjs",
+    "postgresql",
+    "research-automation"
+  ],
   "author": {
     "type": "user",
     "handle": "sameershaik22",
@@ -17,11 +24,11 @@
   },
   "license": "Unknown",
   "metrics": {
-    "stars": 14,
+    "stars": 13,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T07:53:17Z",
-    "first_commit_at": "2026-11-20T05:04:07Z",
-    "forks": 1,
+    "last_commit_at": "2026-12-18T06:54:06Z",
+    "first_commit_at": "2026-11-20T05:11:20Z",
+    "forks": 2,
     "watchers": 0,
     "open_issues": 4,
     "archived": false,
@@ -40,10 +47,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4759,
-  "rank_in_category": 59,
+  "composite_score": 0.4818,
+  "rank_in_category": 57,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T07:59:21.040918Z",
-  "last_refreshed_at": "2026-12-16T23:13:02.677471Z",
+  "last_refreshed_at": "2026-12-19T19:11:23.591065Z",
   "consecutive_refresh_failures": 0
 }

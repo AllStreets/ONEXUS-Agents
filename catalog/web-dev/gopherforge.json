@@ -1,0 +1,60 @@
+{
+  "slug": "gopherforge",
+  "name": "gopherforge",
+  "tagline": "GopherForge（曾用名 go-admin-kit）：企业级 Go 微服务后台脚手架 · Gin + React 19 + Ant Design 6 · Traefik 网关 + 7 基础服务 · RBAC / 监控 / 代码生成器 开箱即用",
+  "category": "web-dev",
+  "tags": [
+    "admin-dashboard",
+    "ant-design",
+    "code-generator",
+    "docker-compose",
+    "gin",
+    "go",
+    "golang",
+    "jwt",
+    "microservices",
+    "multi-tenant"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "SuperiorChuo",
+    "url": "https://github.com/SuperiorChuo"
+  },
+  "source": {
+    "primary": "github",
+    "github": "SuperiorChuo/gopherforge",
+    "huggingface": null,
+    "homepage": "https://superiorchuo.github.io/gopherforge/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 47,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-18T17:57:37Z",
+    "first_commit_at": "2026-07-19T10:42:00Z",
+    "forks": 11,
+    "watchers": 1,
+    "open_issues": 11,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4419,
+  "rank_in_category": 137,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-19T18:41:47.437156Z",
+  "last_refreshed_at": "2026-12-19T18:41:47.437160Z",
+  "consecutive_refresh_failures": 0
+}

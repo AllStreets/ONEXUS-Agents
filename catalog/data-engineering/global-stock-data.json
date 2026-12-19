@@ -1,7 +1,7 @@
 {
   "slug": "global-stock-data",
   "name": "global-stock-data",
-  "tagline": "美股与全球市场数据工具包（给 AI 编程助手用）：官方源优先、零鉴权、标注合规级别 | US & global market data for AI coding assistants — zero-auth, official sources. CBOE options + 0DTE, VIX term structure, FINRA short data, SEC Form 4/13F, c",
+  "tagline": "美股与全球市场数据工具包（给 AI 编程助手用）：官方源优先、零鉴权、标注合规级别 | US & global market data for AI coding assistants — zero-auth, official sources. CBOE options, FINRA shorts, SEC filings & 13F, central-bank rates & FX, repo",
   "category": "data-engineering",
   "tags": [
     "0dte",
@@ -28,11 +28,11 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 2006,
+    "stars": 2090,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-02T09:31:44Z",
+    "last_commit_at": "2026-12-14T12:24:16Z",
     "first_commit_at": "2026-05-20T10:12:23Z",
-    "forks": 303,
+    "forks": 307,
     "watchers": 10,
     "open_issues": 0,
     "archived": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5647,
-  "rank_in_category": 45,
+  "composite_score": 0.616,
+  "rank_in_category": 43,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-21T18:00:13.920855Z",
-  "last_refreshed_at": "2026-12-14T07:26:54.140771Z",
-  "consecutive_refresh_failures": 6
+  "last_refreshed_at": "2026-12-19T17:33:03.522988Z",
+  "consecutive_refresh_failures": 0
 }
