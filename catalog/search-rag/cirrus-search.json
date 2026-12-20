@@ -1,0 +1,54 @@
+{
+  "slug": "cirrus-search",
+  "name": "cirrus-search",
+  "tagline": "[Preprint 2026] Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+  "category": "search-rag",
+  "tags": [
+    "data-synthesis",
+    "llm-agents",
+    "reinforcement-learning",
+    "search-agents"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "cirrus-agents",
+    "url": "https://github.com/cirrus-agents"
+  },
+  "source": {
+    "primary": "github",
+    "github": "cirrus-agents/cirrus-search",
+    "huggingface": null,
+    "homepage": "https://cirrus-agents.github.io/cirrus-search/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 96,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-18T07:18:35Z",
+    "first_commit_at": "2026-12-17T06:51:08Z",
+    "forks": 25,
+    "watchers": 3,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2904,
+  "rank_in_category": 109,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-20T18:33:56.512887Z",
+  "last_refreshed_at": "2026-12-20T18:33:56.512891Z",
+  "consecutive_refresh_failures": 0
+}

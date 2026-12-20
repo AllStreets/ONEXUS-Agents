@@ -10,10 +10,10 @@
     "api-gateway",
     "audit-trail",
     "authorization",
-    "aws",
-    "azure",
     "docker",
-    "execution-authority"
+    "execution-authority",
+    "helm-chart",
+    "human-in-the-loop"
   ],
   "author": {
     "type": "org",
@@ -30,11 +30,11 @@
   "metrics": {
     "stars": 650,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-19T18:51:50Z",
-    "first_commit_at": "2026-08-13T21:36:19Z",
-    "forks": 59,
+    "last_commit_at": "2026-12-20T18:24:40Z",
+    "first_commit_at": "2026-08-13T23:42:52Z",
+    "forks": 70,
     "watchers": 4,
-    "open_issues": 22,
+    "open_issues": 25,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.6007,
-  "rank_in_category": 23,
+  "composite_score": 0.6027,
+  "rank_in_category": 22,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:49:39.446183Z",
-  "last_refreshed_at": "2026-12-19T19:14:53.901034Z",
+  "last_refreshed_at": "2026-12-20T19:08:18.370022Z",
   "consecutive_refresh_failures": 0
 }

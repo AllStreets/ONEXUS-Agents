@@ -15,24 +15,24 @@
   ],
   "author": {
     "type": "org",
-    "handle": "nightly-labs",
-    "url": "https://github.com/nightly-labs"
+    "handle": "openbot-hub",
+    "url": "https://github.com/openbot-hub"
   },
   "source": {
     "primary": "github",
-    "github": "nightly-labs/openbot",
+    "github": "openbot-hub/openbot",
     "huggingface": null,
-    "homepage": "https://openbot.run/"
+    "homepage": "https://status.openbot.run/"
   },
   "license": "NOASSERTION",
   "metrics": {
-    "stars": 16749,
+    "stars": 18338,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-14T04:54:31Z",
-    "first_commit_at": "2026-08-12T21:32:03Z",
-    "forks": 1648,
-    "watchers": 38,
-    "open_issues": 11435,
+    "last_commit_at": "2026-12-20T18:37:19Z",
+    "first_commit_at": "2026-08-12T14:47:45Z",
+    "forks": 1834,
+    "watchers": 43,
+    "open_issues": 13580,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -49,10 +49,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4519,
-  "rank_in_category": 36,
+  "composite_score": 0.46,
+  "rank_in_category": 29,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-14T04:58:09.406350Z",
-  "last_refreshed_at": "2026-12-14T04:58:09.406354Z",
-  "consecutive_refresh_failures": 3
+  "first_seen_at": "2026-12-20T18:37:23.360950Z",
+  "last_refreshed_at": "2026-12-20T18:37:23.360954Z",
+  "consecutive_refresh_failures": 0
 }

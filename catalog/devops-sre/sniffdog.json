@@ -1,0 +1,62 @@
+{
+  "slug": "sniffdog",
+  "name": "SniffDog",
+  "tagline": "AI SRE agent for Kubernetes: investigates incidents, proves fixes against a control copy before promotion",
+  "category": "devops-sre",
+  "tags": [
+    "ai-agents",
+    "ai-sre",
+    "aiops",
+    "claude-code",
+    "claude-code-plugin",
+    "devops",
+    "gitops",
+    "incident-management",
+    "incident-response",
+    "kubectl"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "sniffdog-dev",
+    "url": "https://github.com/sniffdog-dev"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sniffdog-dev/SniffDog",
+    "huggingface": null,
+    "homepage": "https://sniffdog.dev/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-20T08:46:33Z",
+    "first_commit_at": "2026-12-05T12:33:28Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3884,
+  "rank_in_category": 143,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-20T18:53:11.981603Z",
+  "last_refreshed_at": "2026-12-20T18:53:11.981607Z",
+  "consecutive_refresh_failures": 0
+}

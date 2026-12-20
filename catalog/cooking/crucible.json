@@ -1,7 +1,7 @@
 {
   "slug": "crucible",
   "name": "crucible",
-  "tagline": "An open optimized 3D engine you run in your own pages, with an MCP server so AI agents can build scenes.",
+  "tagline": "Open WebGL2/WebGPU 3D engine and MCP server for AI agents",
   "category": "cooking",
   "tags": [
     "3d",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 1226,
+    "stars": 1230,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-19T15:20:18Z",
-    "first_commit_at": "2026-10-08T20:06:27Z",
-    "forks": 126,
+    "last_commit_at": "2026-12-20T19:04:07Z",
+    "first_commit_at": "2026-10-08T19:51:57Z",
+    "forks": 127,
     "watchers": 1,
-    "open_issues": 28,
+    "open_issues": 14,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.6778,
+  "composite_score": 0.6783,
   "rank_in_category": 4,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:52:31.268284Z",
-  "last_refreshed_at": "2026-12-19T19:16:25.179061Z",
+  "last_refreshed_at": "2026-12-20T19:11:18.365437Z",
   "consecutive_refresh_failures": 0
 }

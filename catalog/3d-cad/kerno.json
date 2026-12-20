@@ -1,0 +1,52 @@
+{
+  "slug": "kerno",
+  "name": "kerno",
+  "tagline": "Fast, open-source, browser-first parametric 3D CAD built for Fusion 360 muscle memory. Powered by Kernos (NVIDIA SMLib WASM), PlaneGCS, Rapier3D, and Three.js.",
+  "category": "3d-cad",
+  "tags": [
+    "cad",
+    "parametric-design"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "jessegyger",
+    "url": "https://github.com/jessegyger"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jessegyger/kerno",
+    "huggingface": null,
+    "homepage": "https://mycad.space/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 41,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-20T15:03:48Z",
+    "first_commit_at": "2026-12-01T14:19:54Z",
+    "forks": 4,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4905,
+  "rank_in_category": 52,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-20T19:28:49.685971Z",
+  "last_refreshed_at": "2026-12-20T19:28:49.685974Z",
+  "consecutive_refresh_failures": 0
+}

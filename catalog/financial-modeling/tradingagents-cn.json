@@ -1,29 +1,40 @@
 {
   "slug": "tradingagents-cn",
   "name": "TradingAgents-CN",
-  "tagline": "基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版",
+  "tagline": "面向中文市场的多智能体 AI 股票投研平台（A股/港股/美股）：自研无 LangGraph 双协议编排引擎、可视化工作流、预测验证反思闭环、MCP & Agent Skills | Multi-Agent AI Stock Research Platform",
   "category": "financial-modeling",
-  "tags": [],
+  "tags": [
+    "a-share",
+    "agent-skills",
+    "ai-agents",
+    "deepseek",
+    "docker",
+    "fastapi",
+    "financial-ai",
+    "llm",
+    "mcp",
+    "multi-agent"
+  ],
   "author": {
     "type": "user",
-    "handle": "hsliuping",
-    "url": "https://github.com/hsliuping"
+    "handle": "BG8CFB",
+    "url": "https://github.com/BG8CFB"
   },
   "source": {
     "primary": "github",
-    "github": "hsliuping/TradingAgents-CN",
+    "github": "BG8CFB/TradingAgents-CN",
     "huggingface": null,
-    "homepage": null
+    "homepage": "http://nas.aonas.cn:3000/dashboard"
   },
   "license": "NOASSERTION",
   "metrics": {
-    "stars": 33360,
+    "stars": 78,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-02T09:54:25Z",
+    "last_commit_at": "2026-12-20T09:51:53Z",
     "first_commit_at": "2024-12-28T03:32:06Z",
-    "forks": 6914,
-    "watchers": 249,
-    "open_issues": 139,
+    "forks": 21,
+    "watchers": 3,
+    "open_issues": 2,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -35,15 +46,18 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "langchain",
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.6564,
-  "rank_in_category": 7,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5716,
+  "rank_in_category": 18,
   "discovered_via": "auto",
-  "first_seen_at": "2026-05-01T14:25:50.804597Z",
-  "last_refreshed_at": "2026-12-19T17:52:06.592807Z",
+  "first_seen_at": "2026-12-20T17:59:24.703184Z",
+  "last_refreshed_at": "2026-12-20T17:59:24.703187Z",
   "consecutive_refresh_failures": 0
 }

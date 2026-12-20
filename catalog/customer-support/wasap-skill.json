@@ -1,0 +1,60 @@
+{
+  "slug": "wasap-skill",
+  "name": "wasap-skill",
+  "tagline": "OS-level WhatsApp Web agent for Windows: read chats, capture leads by label, and reply as a sales or support agent - no DOM, CDP, or Playwright. Local JSON storage by default, optional Firestore CRM d",
+  "category": "customer-support",
+  "tags": [
+    "automation",
+    "claude-code",
+    "cli",
+    "crm",
+    "lead-management",
+    "llm-agents",
+    "local-llm",
+    "opencode",
+    "python",
+    "sales-agent"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "svnappsco",
+    "url": "https://github.com/svnappsco"
+  },
+  "source": {
+    "primary": "github",
+    "github": "svnappsco/wasap-skill",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-20T05:34:30Z",
+    "first_commit_at": "2026-12-20T05:18:31Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3891,
+  "rank_in_category": 122,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-20T18:07:51.456265Z",
+  "last_refreshed_at": "2026-12-20T18:07:51.456268Z",
+  "consecutive_refresh_failures": 0
+}

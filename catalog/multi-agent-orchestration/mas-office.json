@@ -1,0 +1,63 @@
+{
+  "slug": "mas-office",
+  "name": "mas-office",
+  "tagline": "See your multi-agent system work: a framework-agnostic protocol and live, animated office for AI agent teams.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agents",
+    "ai-agents",
+    "claude",
+    "langgraph",
+    "llm",
+    "multi-agent-systems",
+    "observability",
+    "openai-agents",
+    "protocol",
+    "visualization"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "weixijia",
+    "url": "https://github.com/weixijia"
+  },
+  "source": {
+    "primary": "github",
+    "github": "weixijia/mas-office",
+    "huggingface": null,
+    "homepage": "https://www.xijiawei.com/mas-office/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 153,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-11T00:51:20Z",
+    "first_commit_at": "2026-11-06T18:51:15Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 7,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "openai-agents-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2985,
+  "rank_in_category": 365,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-20T18:51:11.635787Z",
+  "last_refreshed_at": "2026-12-20T18:51:11.635791Z",
+  "consecutive_refresh_failures": 0
+}

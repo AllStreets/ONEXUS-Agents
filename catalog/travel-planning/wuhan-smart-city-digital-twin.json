@@ -1,0 +1,62 @@
+{
+  "slug": "wuhan-smart-city-digital-twin",
+  "name": "wuhan-smart-city-digital-twin",
+  "tagline": "武汉城市智能体：统一 Python Supervisor StateGraph（1+4+1 多智能体）、5 表时空混合 RAG（1,184 真实武汉实体）、Rubric 反思与接地护栏、Streamable HTTP MCP、OpenTelemetry 追踪与 Mapbox 3D 数字孪生。",
+  "category": "travel-planning",
+  "tags": [
+    "ai-agent",
+    "city-agent",
+    "digital-twin",
+    "fastapi",
+    "mapbox",
+    "mcp",
+    "multi-agent",
+    "opentelemetry",
+    "qwen",
+    "rag"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Xqqqskye",
+    "url": "https://github.com/Xqqqskye"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Xqqqskye/wuhan-smart-city-digital-twin",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 50,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-20T14:54:47Z",
+    "first_commit_at": "2026-09-18T09:48:00Z",
+    "forks": 0,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4911,
+  "rank_in_category": 20,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-20T19:03:33.007671Z",
+  "last_refreshed_at": "2026-12-20T19:03:33.007674Z",
+  "consecutive_refresh_failures": 0
+}
