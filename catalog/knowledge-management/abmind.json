@@ -45,12 +45,12 @@
     "frameworks": []
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
   "composite_score": 0.4553,
   "rank_in_category": 191,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T07:13:21.437231Z",
-  "last_refreshed_at": "2026-12-16T07:13:21.437235Z",
+  "last_refreshed_at": "2026-12-20T20:45:02.015625Z",
   "consecutive_refresh_failures": 3
 }
