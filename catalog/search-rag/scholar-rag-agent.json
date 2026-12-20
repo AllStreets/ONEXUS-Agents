@@ -1,7 +1,7 @@
 {
   "slug": "scholar-rag-agent",
   "name": "scholar-rag-agent",
-  "tagline": "Local-first agentic RAG & systematic review workbench: RIS/PubMed/CSL-JSON/CSV import, blind dual screening (Cohen's kappa), active learning + SAFE/buscar stopping rules, quote-verified extraction, Co",
+  "tagline": "Local-first RAG for systematic reviews. Screen studies independently, trace extracted data to exact quotes, assess risk of bias and export PRISMA 2020 diagrams. Run offline or route to GPT-6.3 Astra, ",
   "category": "search-rag",
   "tags": [
     "active-learning",
@@ -9,11 +9,11 @@
     "bibtex",
     "cohens-kappa",
     "evidence-provenance",
-    "fastapi",
     "graphrag",
     "human-in-the-loop",
     "hybrid-search",
-    "inter-rater-reliability"
+    "inter-rater-reliability",
+    "local-first"
   ],
   "author": {
     "type": "user",
@@ -30,8 +30,8 @@
   "metrics": {
     "stars": 150,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-13T20:47:24Z",
-    "first_commit_at": "2026-06-21T05:49:47Z",
+    "last_commit_at": "2026-12-20T02:18:07Z",
+    "first_commit_at": "2024-01-19T22:13:15Z",
     "forks": 18,
     "watchers": 12,
     "open_issues": 3,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3174,
-  "rank_in_category": 96,
+  "composite_score": 0.3525,
+  "rank_in_category": 69,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:08:36.125011Z",
-  "last_refreshed_at": "2026-12-19T18:29:19.480340Z",
+  "last_refreshed_at": "2026-12-20T18:32:18.598835Z",
   "consecutive_refresh_failures": 0
 }

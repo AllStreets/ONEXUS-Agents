@@ -1,7 +1,7 @@
 {
   "slug": "multi-agent-orchestration",
   "name": "Multi-Agent-Orchestration",
-  "tagline": "AgentForge  a multi-agent AI platform for evidence-backed RAG and verified coding workflows. Built with LangGraph, FastAPI and React, featuring multimodal document analysis, sandboxed coding agents, h",
+  "tagline": "CiteRight: a research assistant that checks every claim against your documents and cites the page. LangGraph, FastAPI, React, MCP server.",
   "category": "multi-agent-orchestration",
   "tags": [
     "agentic-ai",
@@ -30,11 +30,11 @@
   "metrics": {
     "stars": 24,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-19T17:49:19Z",
-    "first_commit_at": "2026-02-24T17:51:47Z",
+    "last_commit_at": "2026-12-19T19:46:14Z",
+    "first_commit_at": "2026-02-24T17:49:20Z",
     "forks": 5,
     "watchers": 0,
-    "open_issues": 1,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -54,10 +54,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3843,
-  "rank_in_category": 228,
+  "composite_score": 0.3684,
+  "rank_in_category": 245,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:34:56.054759Z",
-  "last_refreshed_at": "2026-12-19T19:02:12.518019Z",
+  "last_refreshed_at": "2026-12-20T18:59:59.510456Z",
   "consecutive_refresh_failures": 0
 }

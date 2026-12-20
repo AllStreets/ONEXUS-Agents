@@ -1,0 +1,55 @@
+{
+  "slug": "freefall",
+  "name": "freefall",
+  "tagline": "Install freefall - the #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "download-freefall",
+    "freefall",
+    "freefall-downloader",
+    "freefall-installer",
+    "install-freefall"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "freefall-desktop",
+    "url": "https://github.com/freefall-desktop"
+  },
+  "source": {
+    "primary": "github",
+    "github": "freefall-desktop/freefall",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 7,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-17T17:11:17Z",
+    "first_commit_at": "2026-12-17T16:59:43Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2521,
+  "rank_in_category": 220,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-20T18:43:40.872726Z",
+  "last_refreshed_at": "2026-12-20T18:43:40.872729Z",
+  "consecutive_refresh_failures": 0
+}

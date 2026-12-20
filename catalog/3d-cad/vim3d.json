@@ -1,29 +1,29 @@
 {
   "slug": "vim3d",
   "name": "vim3d",
-  "tagline": "Vim3D is a viewer/graphical interpreter for 3D scene descriptions using C++ and OpenGL.",
+  "tagline": "Text-based 3D scene language, procedural node graph, and asset toolkit",
   "category": "3d-cad",
   "tags": [],
   "author": {
-    "type": "user",
-    "handle": "pyramation",
-    "url": "https://github.com/pyramation"
+    "type": "org",
+    "handle": "vim3d",
+    "url": "https://github.com/vim3d"
   },
   "source": {
     "primary": "github",
-    "github": "pyramation/vim3d",
+    "github": "vim3d/vim3d",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://vim3d.com/"
   },
-  "license": "NOASSERTION",
+  "license": "BSD-3-Clause",
   "metrics": {
     "stars": 73,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T23:25:49Z",
-    "first_commit_at": "2013-12-12T03:03:26Z",
+    "last_commit_at": "2026-12-18T02:12:37Z",
+    "first_commit_at": "2010-09-19T18:13:20Z",
     "forks": 12,
     "watchers": 13,
-    "open_issues": 4,
+    "open_issues": 3,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -41,9 +41,9 @@
   "runnable": false,
   "adapter_ref": null,
   "composite_score": 0.5968,
-  "rank_in_category": 16,
+  "rank_in_category": 19,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-12T08:01:43.900382Z",
-  "last_refreshed_at": "2026-12-16T23:28:32.799863Z",
-  "consecutive_refresh_failures": 1
+  "first_seen_at": "2026-12-20T19:29:10.624015Z",
+  "last_refreshed_at": "2026-12-20T19:29:10.624018Z",
+  "consecutive_refresh_failures": 0
 }

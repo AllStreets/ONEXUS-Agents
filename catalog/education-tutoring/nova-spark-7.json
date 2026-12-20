@@ -1,0 +1,62 @@
+{
+  "slug": "nova-spark-7",
+  "name": "NOVA-Spark-7",
+  "tagline": "cortex-ai-nova/NOVA-Spark-7 — any-to-any",
+  "category": "education-tutoring",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "gemma4",
+    "image-text-to-text",
+    "nova",
+    "novaspark",
+    "novaspark7",
+    "cortex-ai-nova",
+    "gemma-4",
+    "fine-tuned"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "cortex-ai-nova",
+    "url": "https://huggingface.co/cortex-ai-nova"
+  },
+  "source": {
+    "primary": "huggingface",
+    "github": null,
+    "huggingface": "cortex-ai-nova/NOVA-Spark-7",
+    "homepage": null
+  },
+  "license": "apache-2.0",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": 18,
+    "last_commit_at": "2026-12-20T17:09:27Z",
+    "first_commit_at": "2026-12-19T11:30:26Z",
+    "forks": null,
+    "watchers": null,
+    "open_issues": null,
+    "archived": null,
+    "is_fork": null,
+    "is_template": null,
+    "library_name": "transformers",
+    "pipeline_tag": "any-to-any",
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "transformers"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4471,
+  "rank_in_category": 63,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-20T18:58:10.860005Z",
+  "last_refreshed_at": "2026-12-20T18:58:10.860008Z",
+  "consecutive_refresh_failures": 0
+}

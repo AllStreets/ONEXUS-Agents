@@ -1,7 +1,7 @@
 {
   "slug": "code2image-master",
   "name": "code2image-master",
-  "tagline": "A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into editable artwork. · 一套强大的创作工具包，以 Skill 的形式让 coding agent 把你的想法画成可编辑的作品。",
+  "tagline": "A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into hight-quality, editable artwork.",
   "category": "coding",
   "tags": [
     "agent-skills",
@@ -28,11 +28,11 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 49,
+    "stars": 159,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-14T03:21:02Z",
+    "last_commit_at": "2026-12-20T16:42:22Z",
     "first_commit_at": "2026-12-14T03:14:52Z",
-    "forks": 4,
+    "forks": 10,
     "watchers": 0,
     "open_issues": 0,
     "archived": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2523,
-  "rank_in_category": 502,
+  "composite_score": 0.2766,
+  "rank_in_category": 454,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T06:22:52.763628Z",
-  "last_refreshed_at": "2026-12-19T17:30:08.076517Z",
+  "last_refreshed_at": "2026-12-20T17:39:08.597072Z",
   "consecutive_refresh_failures": 0
 }

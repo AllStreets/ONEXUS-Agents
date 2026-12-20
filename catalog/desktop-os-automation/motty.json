@@ -1,0 +1,60 @@
+{
+  "slug": "motty",
+  "name": "motty",
+  "tagline": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "ai-assistant",
+    "golang",
+    "native",
+    "port-forwarding",
+    "rdp",
+    "sftp",
+    "ssh",
+    "ssh-client",
+    "terminal",
+    "viva"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "t8y2",
+    "url": "https://github.com/t8y2"
+  },
+  "source": {
+    "primary": "github",
+    "github": "t8y2/motty",
+    "huggingface": null,
+    "homepage": "https://motty.page/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 4942,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-20T17:26:19Z",
+    "first_commit_at": "2026-10-26T02:25:24Z",
+    "forks": 459,
+    "watchers": 11,
+    "open_issues": 606,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.425,
+  "rank_in_category": 54,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-20T18:41:49.200305Z",
+  "last_refreshed_at": "2026-12-20T18:41:49.200309Z",
+  "consecutive_refresh_failures": 0
+}
