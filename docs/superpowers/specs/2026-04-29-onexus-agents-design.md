@@ -1,8 +1,20 @@
 # ONEXUS-Agents — Design Spec
 
 **Date:** 2026-04-29
-**Status:** Approved by user, ready for implementation
+**Status:** Historical. This is the original design, and it no longer describes the shipped pipeline.
 **Owner:** AllStreets
+
+> **Historical document.** The text below is kept as it was written on 2026-04-29. Do not rely on it for current behaviour: read the code and the [README](../../../README.md). The main differences:
+>
+> | Topic | This spec says | The code does |
+> |---|---|---|
+> | Nightly cadence | 00:00 UTC | 13:00 UTC daily ([`nightly.yml`](../../../.github/workflows/nightly.yml)), plus a weekly rescan at 17:00 UTC on Sundays ([`weekly.yml`](../../../.github/workflows/weekly.yml)) |
+> | Cap per category | Top 100 kept, the rest deleted | The top 500 form the featured set. Entries ranked 501 to 1500 are kept if they score at least 0.20; the rest are dropped and logged in `catalog/_dropped/` ([`nightly.py`](../../../pipeline/nightly.py)) |
+> | Classifier fallback | Claude Haiku | OpenAI `gpt-5.4-mini`, when the keyword match is not enough ([`classifier.py`](../../../pipeline/classifier.py)) |
+> | Runnable fields | `runnable.mode`, `mcp_config`, `wrapper_path` | A boolean `runnable` and a string `adapter_ref` ([`schema.py`](../../../pipeline/schema.py)) |
+> | Composite score | 0–100, weights in §6.4 | 0–1, different weights ([`ranking.py`](../../../pipeline/ranking.py)) |
+>
+> This list is not exhaustive.
 
 ---
 
