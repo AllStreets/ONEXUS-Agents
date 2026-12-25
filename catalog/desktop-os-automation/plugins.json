@@ -1,0 +1,49 @@
+{
+  "slug": "plugins",
+  "name": "plugins",
+  "tagline": "Plugins magpie's maintainers look after. Yours doesn't need to come here: keep it in your own repo and tag it magpie-plugin. 插件不用提交到这里，给你自己的仓库打上 magpie-plugin topic 即可。",
+  "category": "desktop-os-automation",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "magpie-community",
+    "url": "https://github.com/magpie-community"
+  },
+  "source": {
+    "primary": "github",
+    "github": "magpie-community/plugins",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 546,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-25T20:01:12Z",
+    "first_commit_at": "2026-09-30T08:56:35Z",
+    "forks": 827,
+    "watchers": 0,
+    "open_issues": 931,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3924,
+  "rank_in_category": 84,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:08:20.939072Z",
+  "last_refreshed_at": "2026-12-25T20:08:20.939076Z",
+  "consecutive_refresh_failures": 0
+}

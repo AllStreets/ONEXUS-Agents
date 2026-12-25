@@ -1,0 +1,58 @@
+{
+  "slug": "laser-uav-system",
+  "name": "laser_uav_system",
+  "tagline": "The entry point to LUS - the LASER UAV System.",
+  "category": "robotics",
+  "tags": [
+    "control",
+    "drone",
+    "estimation",
+    "gazebo",
+    "ros",
+    "ros2",
+    "tracking",
+    "uav"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "LASER-Robotics",
+    "url": "https://github.com/LASER-Robotics"
+  },
+  "source": {
+    "primary": "github",
+    "github": "LASER-Robotics/laser_uav_system",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "BSD-3-Clause",
+  "metrics": {
+    "stars": 55,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-04T14:16:49Z",
+    "first_commit_at": "2023-10-26T18:03:44Z",
+    "forks": 5,
+    "watchers": 4,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5052,
+  "rank_in_category": 85,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:49:17.253157Z",
+  "last_refreshed_at": "2026-12-25T20:49:17.253160Z",
+  "consecutive_refresh_failures": 0
+}

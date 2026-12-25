@@ -1,0 +1,60 @@
+{
+  "slug": "databend",
+  "name": "databend",
+  "tagline": "Data Agent Ready Warehouse : One for  Analytics, Search, Agent.  — rebuilt from scratch. Unified architecture on your S3.",
+  "category": "data-engineering",
+  "tags": [
+    "ai",
+    "bigdata",
+    "cloud-native",
+    "database",
+    "elasticsearch",
+    "geospatial",
+    "lakehouse",
+    "olap",
+    "rust",
+    "serverless"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "databendlabs",
+    "url": "https://github.com/databendlabs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "databendlabs/databend",
+    "huggingface": null,
+    "homepage": "https://docs.databend.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 9543,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-25T19:47:50Z",
+    "first_commit_at": "2020-10-10T06:04:42Z",
+    "forks": 906,
+    "watchers": 92,
+    "open_issues": 443,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.723,
+  "rank_in_category": 18,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:01:46.239530Z",
+  "last_refreshed_at": "2026-12-25T20:01:46.239533Z",
+  "consecutive_refresh_failures": 0
+}

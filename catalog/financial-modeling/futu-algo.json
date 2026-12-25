@@ -1,0 +1,60 @@
+{
+  "slug": "futu-algo",
+  "name": "futu_algo",
+  "tagline": "富途 / moomoo 量化与 AI 交易工具：用富途 OpenAPI 回测、模拟盘和自动交易，再看你和你的 AI 赢不赢得过什么都不做。Algo and AI trading on Futu / moomoo OpenAPI: backtest, paper trade, automate, and score it against doing nothing.",
+  "category": "financial-modeling",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "algorithmic-trading",
+    "backtesting",
+    "claude-code",
+    "do-nothing",
+    "futu",
+    "futu-api",
+    "futu-openapi",
+    "hkex"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "billpwchan",
+    "url": "https://github.com/billpwchan"
+  },
+  "source": {
+    "primary": "github",
+    "github": "billpwchan/futu_algo",
+    "huggingface": null,
+    "homepage": "https://billpwchan.github.io/futu_algo/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 633,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-25T04:00:43Z",
+    "first_commit_at": "2020-12-22T18:24:48Z",
+    "forks": 193,
+    "watchers": 21,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5483,
+  "rank_in_category": 30,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T19:32:33.224492Z",
+  "last_refreshed_at": "2026-12-25T19:32:33.224495Z",
+  "consecutive_refresh_failures": 0
+}

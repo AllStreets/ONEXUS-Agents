@@ -1,19 +1,19 @@
 {
   "slug": "skills-for-architects",
   "name": "skills-for-architects",
-  "tagline": "Claude Code skills for architecture, real estate, and workplace strategy. Type /skill-name and go.",
+  "tagline": "Open source AI skills for architects and designers. 69 skills for Claude Code, Codex, Gemini CLI, and Antigravity.",
   "category": "real-estate",
   "tags": [
     "aec",
+    "agent-skills",
+    "ai-agents",
     "ai-tools",
+    "antigravity",
     "architecture",
     "claude-code",
     "claude-code-skills",
-    "construction",
-    "design-technology",
-    "ffe",
-    "interior-design",
-    "proptech"
+    "codex",
+    "construction"
   ],
   "author": {
     "type": "org",
@@ -28,11 +28,11 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 504,
+    "stars": 511,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-19T21:25:23Z",
-    "first_commit_at": "2026-03-02T08:48:54Z",
-    "forks": 105,
+    "last_commit_at": "2026-12-23T14:38:46Z",
+    "first_commit_at": "2026-03-02T08:45:27Z",
+    "forks": 106,
     "watchers": 9,
     "open_issues": 8,
     "archived": false,
@@ -46,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.7099,
-  "rank_in_category": 7,
+  "composite_score": 0.7317,
+  "rank_in_category": 4,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-21T14:43:07.149766Z",
-  "last_refreshed_at": "2026-12-20T19:09:54.411041Z",
+  "last_refreshed_at": "2026-12-25T20:44:29.177547Z",
   "consecutive_refresh_failures": 0
 }

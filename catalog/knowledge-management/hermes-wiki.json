@@ -1,9 +1,15 @@
 {
   "slug": "hermes-wiki",
   "name": "Hermes-Wiki",
-  "tagline": "Hermes agent + LLM Wiki + 源代码 完成 Hermes agent  wiki ",
+  "tagline": "Hermes Agent 中文架构笔记 · Agent Loop、系统提示词、工具调度与记忆机制。岚叔整理的非官方源码导读。",
   "category": "knowledge-management",
-  "tags": [],
+  "tags": [
+    "ai-agents",
+    "context-engineering",
+    "documentation",
+    "hermes-agent",
+    "llm-wiki"
+  ],
   "author": {
     "type": "user",
     "handle": "cclank",
@@ -13,13 +19,13 @@
     "primary": "github",
     "github": "cclank/Hermes-Wiki",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://lanshuagent.com/essays/x-2044235018567069697/"
   },
   "license": "Unknown",
   "metrics": {
     "stars": 663,
     "downloads_30d": null,
-    "last_commit_at": "2026-06-21T21:26:31Z",
+    "last_commit_at": "2026-12-23T10:31:55Z",
     "first_commit_at": "2026-04-08T00:15:38Z",
     "forks": 70,
     "watchers": 4,
@@ -40,10 +46,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4342,
-  "rank_in_category": 201,
+  "composite_score": 0.5815,
+  "rank_in_category": 96,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-25T14:27:36.050622Z",
-  "last_refreshed_at": "2026-12-16T22:17:20.920908Z",
-  "consecutive_refresh_failures": 2
+  "last_refreshed_at": "2026-12-25T19:51:42.218911Z",
+  "consecutive_refresh_failures": 0
 }

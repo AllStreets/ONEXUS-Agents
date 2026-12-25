@@ -1,0 +1,62 @@
+{
+  "slug": "uiux-agent",
+  "name": "uiux-agent",
+  "tagline": "OCULI Studio & UIUX-Agent — Open-source UI component hub, sandboxed live preview workbench, stateless MCP server & dual-plane anti-leak AI UI synthesis engine.",
+  "category": "web-dev",
+  "tags": [
+    "ai-agents",
+    "design-system",
+    "hono",
+    "mcp",
+    "mcp-server",
+    "react",
+    "sqlite",
+    "tailwindcss",
+    "typescript",
+    "ui-components"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "lozehq",
+    "url": "https://github.com/lozehq"
+  },
+  "source": {
+    "primary": "github",
+    "github": "lozehq/uiux-agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 59,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-19T16:38:03Z",
+    "first_commit_at": "2026-12-19T16:00:48Z",
+    "forks": 24,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.486,
+  "rank_in_category": 98,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T19:25:40.102358Z",
+  "last_refreshed_at": "2026-12-25T19:25:40.102361Z",
+  "consecutive_refresh_failures": 0
+}

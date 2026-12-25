@@ -1,7 +1,7 @@
 {
   "slug": "synthadoc",
   "name": "synthadoc",
-  "tagline": "Synthadoc: An open-source LLM knowledge compilation engine that turns raw documents into structured, local-first wikis. A transparent, human-readable alternative to traditional RAG, which can be self-",
+  "tagline": "Synthadoc: an open-source, self-hosted, self-improving LLM wiki and knowledge compiler. Turns PDFs, Office files, web pages and video into a Markdown wiki that cites exact source lines, flags and fixe",
   "category": "knowledge-management",
   "tags": [
     "agent-skills",
@@ -10,10 +10,10 @@
     "domain-adaptation",
     "enterprise",
     "enterprise-solutions",
+    "knowledge-base",
     "knowledge-graph",
-    "local-llm",
-    "obsidian-md",
-    "obsidian-plugin"
+    "llm-wiki",
+    "local-llm"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "AGPL-3.0",
   "metrics": {
-    "stars": 1967,
+    "stars": 2099,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T19:10:38Z",
-    "first_commit_at": "2026-04-11T03:55:47Z",
-    "forks": 186,
+    "last_commit_at": "2026-12-25T20:42:27Z",
+    "first_commit_at": "2026-04-11T03:50:12Z",
+    "forks": 189,
     "watchers": 18,
-    "open_issues": 4,
+    "open_issues": 7,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.6247,
-  "rank_in_category": 77,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6993,
+  "rank_in_category": 34,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:57:55.600167Z",
-  "last_refreshed_at": "2026-12-20T19:22:11.906724Z",
+  "last_refreshed_at": "2026-12-25T20:50:29.846696Z",
   "consecutive_refresh_failures": 0
 }

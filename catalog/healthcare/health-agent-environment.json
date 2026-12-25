@@ -1,19 +1,19 @@
 {
   "slug": "health-agent-environment",
   "name": "Health-Agent-Environment",
-  "tagline": "HAEnv — synthetic longitudinal patients with code-derived gold, for evaluating health agents over time",
+  "tagline": "Synthetic patients whose true state is known, 300 questions for health agents, and an open clinical graph with a source for every statement",
   "category": "healthcare",
   "tags": [
     "agent-evals",
     "benchmark",
     "clinical-decision-support",
+    "clinical-knowledge-graph",
     "evaluation-harness",
     "health",
     "healthcare-ai",
+    "knowledge-graph",
     "llm-benchmark",
-    "llm-evaluation",
-    "longitudinal-data",
-    "medical-ai"
+    "llm-evaluation"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 315,
+    "stars": 331,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-13T17:32:27Z",
-    "first_commit_at": "2026-09-24T02:36:58Z",
+    "last_commit_at": "2026-12-25T17:24:14Z",
+    "first_commit_at": "2026-09-30T08:33:53Z",
     "forks": 13,
     "watchers": 1,
-    "open_issues": 1,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.4791,
-  "rank_in_category": 34,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5404,
+  "rank_in_category": 23,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:37:55.232284Z",
-  "last_refreshed_at": "2026-12-20T19:01:37.607618Z",
+  "last_refreshed_at": "2026-12-25T20:31:41.873244Z",
   "consecutive_refresh_failures": 0
 }

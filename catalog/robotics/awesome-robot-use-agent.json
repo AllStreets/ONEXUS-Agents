@@ -1,29 +1,33 @@
 {
   "slug": "awesome-robot-use-agent",
   "name": "Awesome-Robot-Use-Agent",
-  "tagline": "News: We add many jev+robot in infrastructure. A curated collection of papers and resources on robot-use agents, tool-based robot control, embodied agent runtimes, and self-evolving robotic systems.",
+  "tagline": "A curated collection of papers, research blogs, open-source tools, benchmarks, and community demos for robot-use agents, including demos powered by GPT-6 Astra. —— Explore our searchable website.",
   "category": "robotics",
-  "tags": [],
+  "tags": [
+    "ai-agents",
+    "awesome-list",
+    "robot-use"
+  ],
   "author": {
     "type": "user",
-    "handle": "visitworld123",
-    "url": "https://github.com/visitworld123"
+    "handle": "kairunwen",
+    "url": "https://github.com/kairunwen"
   },
   "source": {
     "primary": "github",
-    "github": "visitworld123/Awesome-Robot-Use-Agent",
+    "github": "kairunwen/Awesome-Robot-Use-Agent",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://kairunwen.github.io/Awesome-Robot-Use-Agent/"
   },
-  "license": "Unknown",
+  "license": "MIT",
   "metrics": {
-    "stars": 117,
+    "stars": 425,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-17T14:17:14Z",
-    "first_commit_at": "2026-09-11T01:49:50Z",
-    "forks": 3,
-    "watchers": 2,
-    "open_issues": 2,
+    "last_commit_at": "2026-12-25T08:56:01Z",
+    "first_commit_at": "2026-09-11T03:55:42Z",
+    "forks": 24,
+    "watchers": 3,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -41,9 +45,9 @@
   "runnable": false,
   "adapter_ref": null,
   "composite_score": 0.0,
-  "rank_in_category": 234,
+  "rank_in_category": 217,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-12T07:56:15.866301Z",
-  "last_refreshed_at": "2026-12-20T19:18:56.044558Z",
+  "first_seen_at": "2026-12-25T20:08:25.360623Z",
+  "last_refreshed_at": "2026-12-25T20:08:25.360627Z",
   "consecutive_refresh_failures": 0
 }

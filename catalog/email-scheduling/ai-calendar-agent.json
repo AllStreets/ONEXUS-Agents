@@ -1,0 +1,49 @@
+{
+  "slug": "ai-calendar-agent",
+  "name": "AI-Calendar-Agent",
+  "tagline": "An n8n automation that connects Telegram with Google Calendar, allowing users to create, update, delete, and query calendar events using text or voice messages powered by AI.",
+  "category": "email-scheduling",
+  "tags": [],
+  "author": {
+    "type": "user",
+    "handle": "hastirostami",
+    "url": "https://github.com/hastirostami"
+  },
+  "source": {
+    "primary": "github",
+    "github": "hastirostami/AI-Calendar-Agent",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 9,
+    "downloads_30d": null,
+    "last_commit_at": "2026-02-07T18:17:37Z",
+    "first_commit_at": "2026-02-07T18:15:01Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2668,
+  "rank_in_category": 145,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:14:18.804404Z",
+  "last_refreshed_at": "2026-12-25T20:14:18.804408Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "devnors-data-python",
+  "name": "devnors-data-python",
+  "tagline": "Python SDK：一个 API Key 调用裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报等中国数据 API，为 AI Agent、RAG 与工具调用而建。Python SDK for Chinese legal data (laws, court judgments), company registry & risk, HS",
+  "category": "search-rag",
+  "tags": [
+    "ai-agents",
+    "api-client",
+    "case-law",
+    "china",
+    "chinese",
+    "company-data",
+    "data-api",
+    "due-diligence",
+    "gaokao",
+    "hs-code"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "DevnorsAI",
+    "url": "https://github.com/DevnorsAI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "DevnorsAI/devnors-data-python",
+    "huggingface": null,
+    "homepage": "https://data.devnors.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1070,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-22T06:51:48Z",
+    "first_commit_at": "2026-07-24T06:37:14Z",
+    "forks": 3,
+    "watchers": 1,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3787,
+  "rank_in_category": 53,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T19:40:29.368138Z",
+  "last_refreshed_at": "2026-12-25T19:40:29.368142Z",
+  "consecutive_refresh_failures": 0
+}

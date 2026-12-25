@@ -1,0 +1,57 @@
+{
+  "slug": "multi-branch-inventory-mysql",
+  "name": "multi-branch-inventory-mysql",
+  "tagline": "End-to-end MySQL 8.0 relational database project designed for multi-branch retail operations. Covers schema design with foreign keys and indexing, transactional stored procedures (sp_place_single_item",
+  "category": "sql-analytics",
+  "tags": [
+    "database",
+    "inventory-management",
+    "mysql",
+    "relational-databases",
+    "sql",
+    "sql-analytics",
+    "stored-procedures"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "garima-yor",
+    "url": "https://github.com/garima-yor"
+  },
+  "source": {
+    "primary": "github",
+    "github": "garima-yor/multi-branch-inventory-mysql",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-25T05:10:15Z",
+    "first_commit_at": "2026-12-25T03:49:40Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2044,
+  "rank_in_category": 152,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:52:11.944294Z",
+  "last_refreshed_at": "2026-12-25T20:52:11.944297Z",
+  "consecutive_refresh_failures": 0
+}

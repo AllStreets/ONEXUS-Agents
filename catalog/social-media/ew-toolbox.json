@@ -1,9 +1,20 @@
 {
   "slug": "ew-toolbox",
   "name": "ew_toolbox",
-  "tagline": "useful python electronic warfare/radar tools",
+  "tagline": "Python tools for electronic warfare and radar: emitter location, pulse deinterleaving, HF and OTH radar, SAR and jamming, with a live 3D demo",
   "category": "social-media",
-  "tags": [],
+  "tags": [
+    "electronic-warfare",
+    "elint",
+    "esm",
+    "geolocation",
+    "hf-radar",
+    "ionosphere",
+    "jamming",
+    "over-the-horizon-radar",
+    "pulse-deinterleaving",
+    "python"
+  ],
   "author": {
     "type": "user",
     "handle": "hongselectronics",
@@ -13,17 +24,17 @@
     "primary": "github",
     "github": "hongselectronics/ew_toolbox",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://hongselectronics.github.io/ew_toolbox/demo/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 25,
+    "stars": 45,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T18:18:07Z",
-    "first_commit_at": "2026-04-07T04:47:35Z",
-    "forks": 4,
+    "last_commit_at": "2026-12-25T20:23:55Z",
+    "first_commit_at": "2026-04-07T04:49:41Z",
+    "forks": 7,
     "watchers": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -40,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4898,
-  "rank_in_category": 50,
+  "composite_score": 0.5318,
+  "rank_in_category": 44,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-20T19:06:36.868309Z",
-  "last_refreshed_at": "2026-12-20T19:06:36.868313Z",
+  "last_refreshed_at": "2026-12-25T20:41:29.507369Z",
   "consecutive_refresh_failures": 0
 }

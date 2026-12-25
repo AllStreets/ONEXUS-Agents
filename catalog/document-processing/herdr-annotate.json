@@ -1,0 +1,54 @@
+{
+  "slug": "herdr-annotate",
+  "name": "herdr-annotate",
+  "tagline": "Annotate terminal text, review documents and agent replies in Herdr, and send the feedback straight back to the agent.",
+  "category": "document-processing",
+  "tags": [
+    "annotation",
+    "herdr",
+    "herdr-plugin",
+    "multiplexer"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "plannotator",
+    "url": "https://github.com/plannotator"
+  },
+  "source": {
+    "primary": "github",
+    "github": "plannotator/herdr-annotate",
+    "huggingface": null,
+    "homepage": "https://plannotator.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 852,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-25T18:20:46Z",
+    "first_commit_at": "2026-08-09T02:34:40Z",
+    "forks": 29,
+    "watchers": 0,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5868,
+  "rank_in_category": 53,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:09:33.451185Z",
+  "last_refreshed_at": "2026-12-25T20:09:33.451189Z",
+  "consecutive_refresh_failures": 0
+}

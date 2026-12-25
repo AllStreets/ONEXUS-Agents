@@ -1,0 +1,64 @@
+{
+  "slug": "llm-engineering-course",
+  "name": "llm-engineering-course",
+  "tagline": "Step-by-step LLM engineering course: prompting → RAG → agents (LangGraph, MCP) → evals → fine-tuning → deployment. Runnable projects with LangChain, OpenAI, Claude, Gemini & Ollama.",
+  "category": "search-rag",
+  "tags": [
+    "ai-agents",
+    "ai-engineering",
+    "fine-tuning",
+    "langchain",
+    "langgraph",
+    "llama-index",
+    "llamaindex",
+    "llm",
+    "llm-evaluation",
+    "mcp"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "ananthanarayanan431",
+    "url": "https://github.com/ananthanarayanan431"
+  },
+  "source": {
+    "primary": "github",
+    "github": "ananthanarayanan431/llm-engineering-course",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unlicense",
+  "metrics": {
+    "stars": 129,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-21T09:13:40Z",
+    "first_commit_at": "2023-09-17T07:48:01Z",
+    "forks": 34,
+    "watchers": 4,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "llamaindex",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.0,
+  "rank_in_category": 294,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:00:54.899489Z",
+  "last_refreshed_at": "2026-12-25T20:00:54.899492Z",
+  "consecutive_refresh_failures": 0
+}

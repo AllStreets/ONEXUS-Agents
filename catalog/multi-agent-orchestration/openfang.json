@@ -1,0 +1,60 @@
+{
+  "slug": "openfang",
+  "name": "openfang",
+  "tagline": "Open-source Agent Operating System",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-framework",
+    "ai-agents",
+    "llm",
+    "mcp",
+    "open-source",
+    "openclaw",
+    "operating-system",
+    "rust"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "RightNow-AI",
+    "url": "https://github.com/RightNow-AI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "RightNow-AI/openfang",
+    "huggingface": null,
+    "homepage": "https://www.openfang.sh/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 18293,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-22T10:26:34Z",
+    "first_commit_at": "2026-02-24T23:12:38Z",
+    "forks": 2274,
+    "watchers": 130,
+    "open_issues": 140,
+    "archived": true,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.2045,
+  "rank_in_category": 500,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:04:17.450056Z",
+  "last_refreshed_at": "2026-12-25T20:04:17.450060Z",
+  "consecutive_refresh_failures": 0
+}

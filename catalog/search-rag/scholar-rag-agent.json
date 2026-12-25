@@ -1,7 +1,7 @@
 {
   "slug": "scholar-rag-agent",
   "name": "scholar-rag-agent",
-  "tagline": "Local-first RAG for systematic reviews. Screen studies independently, trace extracted data to exact quotes, assess risk of bias and export PRISMA 2020 diagrams. Run offline or route to GPT-6.3 Astra, ",
+  "tagline": "Local-first RAG for systematic reviews. Compare BM25 and hybrid retrieval, screen papers independently, trace extractions to quotes, assess risk of bias and export PRISMA 2020 diagrams.",
   "category": "search-rag",
   "tags": [
     "active-learning",
@@ -30,11 +30,11 @@
   "metrics": {
     "stars": 150,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T02:18:07Z",
-    "first_commit_at": "2024-01-19T22:13:15Z",
+    "last_commit_at": "2026-12-25T08:54:49Z",
+    "first_commit_at": "2026-06-21T05:49:47Z",
     "forks": 18,
     "watchers": 12,
-    "open_issues": 3,
+    "open_issues": 6,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3525,
-  "rank_in_category": 69,
+  "composite_score": 0.3155,
+  "rank_in_category": 91,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:08:36.125011Z",
-  "last_refreshed_at": "2026-12-20T18:32:18.598835Z",
+  "last_refreshed_at": "2026-12-25T20:00:53.680453Z",
   "consecutive_refresh_failures": 0
 }

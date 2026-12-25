@@ -1,7 +1,7 @@
 {
   "slug": "duct",
   "name": "duct",
-  "tagline": "Open-source AI marketing agent: a growth analyst with every login. Reads Google Ads, GA4, Search Console, Stripe & more together, tells you why a number moved, and fixes it when you approve.",
+  "tagline": "See which ad is wasting money, and stop paying for it. A free, open-source AI marketing agent that asks before it acts.",
   "category": "marketing",
   "tags": [
     "agent-harness",
@@ -28,13 +28,13 @@
   },
   "license": "AGPL-3.0",
   "metrics": {
-    "stars": 14,
+    "stars": 15,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-18T19:38:20Z",
-    "first_commit_at": "2026-03-12T17:34:51Z",
-    "forks": 8,
+    "last_commit_at": "2026-12-25T16:50:03Z",
+    "first_commit_at": "2026-03-12T17:42:16Z",
+    "forks": 9,
     "watchers": 0,
-    "open_issues": 61,
+    "open_issues": 81,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.577,
+  "composite_score": 0.5828,
   "rank_in_category": 47,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:45:28.143068Z",
-  "last_refreshed_at": "2026-12-20T19:05:26.468326Z",
+  "last_refreshed_at": "2026-12-25T20:39:13.850467Z",
   "consecutive_refresh_failures": 0
 }

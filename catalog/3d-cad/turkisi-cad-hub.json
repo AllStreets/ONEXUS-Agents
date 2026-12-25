@@ -1,0 +1,61 @@
+{
+  "slug": "turkisi-cad-hub",
+  "name": "turkisi-cad-hub",
+  "tagline": "Türkişi Engineering agentic CAD topluluğu — soru, proje, lig, canlı yayın. 💬 Discussions sekmesinde.",
+  "category": "3d-cad",
+  "tags": [
+    "agentic-cad",
+    "build123d",
+    "cad",
+    "community",
+    "mcp",
+    "siemens-nx",
+    "solidworks",
+    "topluluk",
+    "turkish"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "TurkisiEngineering",
+    "url": "https://github.com/TurkisiEngineering"
+  },
+  "source": {
+    "primary": "github",
+    "github": "TurkisiEngineering/turkisi-cad-hub",
+    "huggingface": null,
+    "homepage": "https://www.youtube.com/channel/UCj06nxan1j_9dfTbJUVrRVQ"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 49,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-24T22:46:53Z",
+    "first_commit_at": "2026-11-22T20:55:48Z",
+    "forks": 0,
+    "watchers": 4,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5488,
+  "rank_in_category": 38,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:53:44.319948Z",
+  "last_refreshed_at": "2026-12-25T20:53:44.319951Z",
+  "consecutive_refresh_failures": 0
+}

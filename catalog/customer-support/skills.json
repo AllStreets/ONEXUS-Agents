@@ -1,29 +1,36 @@
 {
   "slug": "skills",
   "name": "skills",
-  "tagline": "The open agent skills tool - npx skills",
+  "tagline": "Skills for AI coding agents building with Botpress, the AI agent platform for customer support.",
   "category": "customer-support",
-  "tags": [],
+  "tags": [
+    "adk",
+    "agent-skills",
+    "ai-agents",
+    "botpress",
+    "customer-support",
+    "customer-support-ai"
+  ],
   "author": {
     "type": "org",
-    "handle": "vercel-labs",
-    "url": "https://github.com/vercel-labs"
+    "handle": "botpress",
+    "url": "https://github.com/botpress"
   },
   "source": {
     "primary": "github",
-    "github": "vercel-labs/skills",
+    "github": "botpress/skills",
     "huggingface": null,
-    "homepage": "https://skills.sh/"
+    "homepage": "https://botpress.com/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 44278,
+    "stars": 12,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-17T05:11:03Z",
-    "first_commit_at": "2026-01-14T21:31:41Z",
-    "forks": 3999,
-    "watchers": 146,
-    "open_issues": 874,
+    "last_commit_at": "2026-12-01T16:33:49Z",
+    "first_commit_at": "2026-01-21T18:32:13Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 1,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -40,10 +47,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.6972,
-  "rank_in_category": 12,
+  "composite_score": 0.4438,
+  "rank_in_category": 93,
   "discovered_via": "auto",
-  "first_seen_at": "2026-10-20T04:45:43.304209Z",
-  "last_refreshed_at": "2026-12-19T18:05:35.658313Z",
-  "consecutive_refresh_failures": 1
+  "first_seen_at": "2026-12-25T19:41:43.074212Z",
+  "last_refreshed_at": "2026-12-25T19:41:43.074216Z",
+  "consecutive_refresh_failures": 0
 }

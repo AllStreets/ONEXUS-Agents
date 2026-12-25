@@ -1,7 +1,7 @@
 {
   "slug": "sellable",
   "name": "SELLABLE",
-  "tagline": "Test AI shopping agents against signed budgets before checkout. Open-source MCP server with human approvals, Shopify dev and WooCommerce catalog imports, Python and TypeScript clients. Simulated order",
+  "tagline": "Check whether an AI agent can buy from your online store. Also tests shopping agents against signed budgets. Free and open source, no account needed.",
   "category": "e-commerce",
   "tags": [
     "agentic-commerce",
@@ -30,11 +30,11 @@
   "metrics": {
     "stars": 6,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T12:48:35Z",
+    "last_commit_at": "2026-12-25T20:41:29Z",
     "first_commit_at": "2026-08-23T07:18:58Z",
-    "forks": 30,
+    "forks": 37,
     "watchers": 0,
-    "open_issues": 96,
+    "open_issues": 110,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4948,
-  "rank_in_category": 45,
+  "composite_score": 0.498,
+  "rank_in_category": 44,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-19T19:14:48.834997Z",
-  "last_refreshed_at": "2026-12-20T19:08:08.405016Z",
+  "last_refreshed_at": "2026-12-25T20:43:14.084764Z",
   "consecutive_refresh_failures": 0
 }

@@ -1,7 +1,7 @@
 {
   "slug": "mesh-repair-mcp",
   "name": "mesh-repair-mcp",
-  "tagline": "Verify CAD exports and repair 3D meshes with a local MCP server, CLI or Python. Check STL geometry and dimensions, preview fixes on copies, and recheck the exported file. Supports Blender and OBJ work",
+  "tagline": "A verification and repair layer for AI-generated 3D geometry. Check CAD exports against drawing tolerances, repair mesh defects on a copy, and verify the saved file locally via MCP, CLI, or Python.",
   "category": "3d-cad",
   "tags": [
     "3d-modeling",
@@ -28,10 +28,10 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 159,
+    "stars": 204,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T18:44:55Z",
-    "first_commit_at": "2026-11-28T12:42:31Z",
+    "last_commit_at": "2026-12-25T18:55:46Z",
+    "first_commit_at": "2026-11-28T12:56:37Z",
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5753,
-  "rank_in_category": 26,
+  "composite_score": 0.5808,
+  "rank_in_category": 28,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-20T19:28:42.415001Z",
-  "last_refreshed_at": "2026-12-20T19:28:42.415005Z",
+  "last_refreshed_at": "2026-12-25T20:53:41.423125Z",
   "consecutive_refresh_failures": 0
 }

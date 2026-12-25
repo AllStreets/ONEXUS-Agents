@@ -1,19 +1,19 @@
 {
   "slug": "ms-swift",
   "name": "ms-swift",
-  "tagline": "Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.8, DeepSeek-V4, GLM-5.1, InternLM3, Llama4, ...) and 300+ MLLMs (Qwen3-VL, Qwen3-Omni, InternVL3.5, Ovis2.5, GLM5.3, Gemma4, Llava, Phi4",
+  "tagline": "ModelScope's open-source LLM training framework: fine-tune and post-train 1000+ LLMs, multimodal and MoE models with SFT, LoRA, RLHF, GRPO and agentic RL on Megatron, Transformers, vLLM or SGLang — fr",
   "category": "cooking",
   "tags": [
+    "auto-research",
     "deepseek",
     "embedding",
     "glm",
     "grpo",
     "jev",
-    "kimi",
-    "liger",
     "llm",
     "lora",
-    "megatron"
+    "megatron",
+    "moe"
   ],
   "author": {
     "type": "org",
@@ -24,17 +24,17 @@
     "primary": "github",
     "github": "modelscope/ms-swift",
     "huggingface": null,
-    "homepage": "https://swift.readthedocs.io/zh-cn/latest/"
+    "homepage": "https://modelscope.github.io/ms-swift-space/en/"
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 16343,
+    "stars": 16368,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T14:46:21Z",
-    "first_commit_at": "2023-08-01T15:06:40Z",
-    "forks": 1893,
+    "last_commit_at": "2026-12-25T10:13:32Z",
+    "first_commit_at": "2023-08-01T15:06:39Z",
+    "forks": 1902,
     "watchers": 53,
-    "open_issues": 640,
+    "open_issues": 638,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.7397,
+  "composite_score": 0.7394,
   "rank_in_category": 1,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:52:30.969169Z",
-  "last_refreshed_at": "2026-12-20T19:11:17.695078Z",
+  "last_refreshed_at": "2026-12-25T20:45:10.857180Z",
   "consecutive_refresh_failures": 0
 }

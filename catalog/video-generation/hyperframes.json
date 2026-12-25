@@ -1,7 +1,7 @@
 {
   "slug": "hyperframes",
   "name": "hyperframes",
-  "tagline": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+  "tagline": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
   "category": "video-generation",
   "tags": [
     "agent-skills",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 110919,
+    "stars": 113793,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T18:20:35Z",
+    "last_commit_at": "2026-12-25T19:48:55Z",
     "first_commit_at": "2026-03-10T01:57:41Z",
-    "forks": 10365,
-    "watchers": 249,
-    "open_issues": 303,
+    "forks": 10773,
+    "watchers": 253,
+    "open_issues": 351,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5723,
+  "composite_score": 0.5733,
   "rank_in_category": 1,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-11T07:06:52.018716Z",
-  "last_refreshed_at": "2026-12-20T18:21:16.961280Z",
+  "last_refreshed_at": "2026-12-25T19:53:38.674935Z",
   "consecutive_refresh_failures": 0
 }

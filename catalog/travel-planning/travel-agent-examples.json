@@ -1,0 +1,64 @@
+{
+  "slug": "travel-agent-examples",
+  "name": "travel-agent-examples",
+  "tagline": "Runnable examples that connect the OpenAI Agents SDK, LangChain/LangGraph and the Vercel AI SDK to the MAQAMI Travel remote MCP server (hotels and flights, human approval before booking).",
+  "category": "travel-planning",
+  "tags": [
+    "agent-examples",
+    "ai-agents",
+    "ai-sdk",
+    "examples",
+    "flight-search",
+    "flights",
+    "hotel-booking",
+    "hotels",
+    "human-in-the-loop",
+    "langchain"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "negm17111995",
+    "url": "https://github.com/negm17111995"
+  },
+  "source": {
+    "primary": "github",
+    "github": "negm17111995/travel-agent-examples",
+    "huggingface": null,
+    "homepage": "https://github.com/negm17111995/mcp-server"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-06T21:30:49Z",
+    "first_commit_at": "2026-10-06T11:04:05Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "mcp",
+      "openai-agents-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3015,
+  "rank_in_category": 87,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:34:12.820628Z",
+  "last_refreshed_at": "2026-12-25T20:34:12.820632Z",
+  "consecutive_refresh_failures": 0
+}

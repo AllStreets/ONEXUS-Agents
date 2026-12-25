@@ -1,7 +1,7 @@
 {
   "slug": "cre-agent-skills",
   "name": "cre-agent-skills",
-  "tagline": "Commercial real estate AI agent skills for CRE underwriting, due diligence, financing, brokerage, legal and closing workflows - standalone prompts for Claude Code, ChatGPT, Cursor, and other LLMs.",
+  "tagline": "Commercial real estate AI agent skills for CRE underwriting, due diligence, financing, leasing, brokerage, legal and closing workflows. Plain files for Claude Code, Codex, Grok, Gemini, ChatGPT and ot",
   "category": "financial-modeling",
   "tags": [
     "ai-agents",
@@ -24,15 +24,15 @@
     "primary": "github",
     "github": "ahacker-1/cre-agent-skills",
     "huggingface": null,
-    "homepage": "https://www.theaiconsultingnetwork.com/"
+    "homepage": "https://www.theaiconsultingnetwork.com/open-source"
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 163,
+    "stars": 166,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-09T22:09:43Z",
+    "last_commit_at": "2026-12-24T16:37:00Z",
     "first_commit_at": "2026-03-31T02:28:26Z",
-    "forks": 37,
+    "forks": 38,
     "watchers": 4,
     "open_issues": 1,
     "archived": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4712,
-  "rank_in_category": 58,
+  "composite_score": 0.4864,
+  "rank_in_category": 51,
   "discovered_via": "auto",
   "first_seen_at": "2026-05-01T14:25:35.498673Z",
-  "last_refreshed_at": "2026-12-20T17:59:43.725213Z",
+  "last_refreshed_at": "2026-12-25T19:33:20.326753Z",
   "consecutive_refresh_failures": 0
 }

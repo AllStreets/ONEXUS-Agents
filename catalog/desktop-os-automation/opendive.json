@@ -1,40 +1,40 @@
 {
   "slug": "opendive",
   "name": "opendive",
-  "tagline": "Open-source Skydive alternative: a voice and screen desktop agent for Linux, macOS, and Windows. Gemini Live, OpenAI Realtime, OpenRouter, local Whisper. TypeScript + Electron.",
+  "tagline": "Open source alternative to OpenAI Skydive. Control Windows, macOS and Linux apps by voice or text with ChatGPT, Gemini Live or local models. Powered by Cua Driver.",
   "category": "desktop-os-automation",
   "tags": [
+    "ai-agent",
+    "chatgpt",
+    "codex",
     "computer-use",
-    "computer-use-agent",
     "desktop-agent",
     "desktop-automation",
-    "electron",
     "gemini-live",
-    "gnome-wayland",
     "linux",
-    "local-whisper",
-    "open-source"
+    "macos",
+    "mcp-server"
   ],
   "author": {
     "type": "user",
-    "handle": "BOT-HARI-01",
-    "url": "https://github.com/BOT-HARI-01"
+    "handle": "elreco",
+    "url": "https://github.com/elreco"
   },
   "source": {
     "primary": "github",
-    "github": "BOT-HARI-01/opendive",
+    "github": "elreco/opendive",
     "huggingface": null,
-    "homepage": "https://bot-hari-01.github.io/opendive/"
+    "homepage": "https://elreco.github.io/opendive/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 121,
+    "stars": 157,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-19T07:09:50Z",
-    "first_commit_at": "2026-12-15T07:52:02Z",
-    "forks": 25,
+    "last_commit_at": "2026-12-24T18:00:06Z",
+    "first_commit_at": "2026-12-16T11:29:10Z",
+    "forks": 22,
     "watchers": 1,
-    "open_issues": 2,
+    "open_issues": 7,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.3355,
-  "rank_in_category": 140,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4056,
+  "rank_in_category": 70,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-16T22:32:39.546845Z",
-  "last_refreshed_at": "2026-12-20T18:40:59.316040Z",
+  "first_seen_at": "2026-12-25T20:06:25.929549Z",
+  "last_refreshed_at": "2026-12-25T20:06:25.929553Z",
   "consecutive_refresh_failures": 0
 }

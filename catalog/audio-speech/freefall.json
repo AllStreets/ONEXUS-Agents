@@ -1,0 +1,55 @@
+{
+  "slug": "freefall",
+  "name": "freefall",
+  "tagline": "freefall is the open-source OpenAI Skydive alternative: a voice + screen agent that hears you, reads your screen and clicks for you. Local-first Python, MIT.",
+  "category": "audio-speech",
+  "tags": [
+    "agent-studio",
+    "freefall",
+    "python",
+    "screen-agent",
+    "voice-agent"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "hawerjamon",
+    "url": "https://github.com/hawerjamon"
+  },
+  "source": {
+    "primary": "github",
+    "github": "hawerjamon/freefall",
+    "huggingface": null,
+    "homepage": "https://hawerjamon.github.io/freefall/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 443,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-25T19:48:48Z",
+    "first_commit_at": "2026-12-17T03:58:29Z",
+    "forks": 18,
+    "watchers": 4,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.482,
+  "rank_in_category": 63,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T19:55:53.480848Z",
+  "last_refreshed_at": "2026-12-25T19:55:53.480852Z",
+  "consecutive_refresh_failures": 0
+}

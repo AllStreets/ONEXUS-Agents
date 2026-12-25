@@ -1,0 +1,62 @@
+{
+  "slug": "generative-ai",
+  "name": "generative-ai",
+  "tagline": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
+  "category": "search-rag",
+  "tags": [
+    "agents",
+    "gcp",
+    "gemini",
+    "gemini-api",
+    "gemini-platform",
+    "gen-ai",
+    "generative-ai",
+    "google",
+    "google-cloud",
+    "google-gemini"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "GoogleCloudPlatform",
+    "url": "https://github.com/GoogleCloudPlatform"
+  },
+  "source": {
+    "primary": "github",
+    "github": "GoogleCloudPlatform/generative-ai",
+    "huggingface": null,
+    "homepage": "https://docs.cloud.google.com/gemini/platform"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 18173,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-23T13:07:27Z",
+    "first_commit_at": "2023-05-05T12:31:07Z",
+    "forks": 4564,
+    "watchers": 272,
+    "open_issues": 149,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.456,
+  "rank_in_category": 17,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:02:00.591092Z",
+  "last_refreshed_at": "2026-12-25T20:02:00.591096Z",
+  "consecutive_refresh_failures": 0
+}

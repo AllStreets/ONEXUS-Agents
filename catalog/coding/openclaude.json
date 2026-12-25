@@ -1,7 +1,7 @@
 {
   "slug": "openclaude",
   "name": "openclaude",
-  "tagline": "runs anywhere. uses anything",
+  "tagline": "Open terminal for any LLM",
   "category": "coding",
   "tags": [
     "ai",
@@ -23,13 +23,13 @@
   },
   "license": "NOASSERTION",
   "metrics": {
-    "stars": 34850,
+    "stars": 34879,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-19T01:54:00Z",
+    "last_commit_at": "2026-12-24T23:34:12Z",
     "first_commit_at": "2026-03-31T10:34:03Z",
-    "forks": 9135,
-    "watchers": 220,
-    "open_issues": 20,
+    "forks": 9131,
+    "watchers": 221,
+    "open_issues": 59,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,10 +46,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.467,
-  "rank_in_category": 33,
+  "composite_score": 0.4682,
+  "rank_in_category": 30,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-20T04:14:10.550351Z",
-  "last_refreshed_at": "2026-12-20T17:39:25.703119Z",
+  "last_refreshed_at": "2026-12-25T19:14:22.247841Z",
   "consecutive_refresh_failures": 0
 }

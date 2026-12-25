@@ -1,0 +1,60 @@
+{
+  "slug": "pdf-editor-offline",
+  "name": "pdf-editor-offline",
+  "tagline": "Free offline PDF editor for macOS, Windows and Linux. Edit text, redact, sign, fill in forms, search scans (OCR), merge and shrink PDFs with no account and no upload. Native Rust app and command line.",
+  "category": "pdf-forms",
+  "tags": [
+    "cli",
+    "desktop-app",
+    "document-processing",
+    "egui",
+    "linux",
+    "local-first",
+    "macos",
+    "ocr",
+    "offline",
+    "offline-first"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "OthmaneBlial",
+    "url": "https://github.com/OthmaneBlial"
+  },
+  "source": {
+    "primary": "github",
+    "github": "OthmaneBlial/pdf-editor-offline",
+    "huggingface": null,
+    "homepage": "https://othmaneblial.github.io/pdf-editor-offline/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 19,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-23T20:46:40Z",
+    "first_commit_at": "2025-12-19T09:19:21Z",
+    "forks": 6,
+    "watchers": 0,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5205,
+  "rank_in_category": 47,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:50:52.369572Z",
+  "last_refreshed_at": "2026-12-25T20:50:52.369575Z",
+  "consecutive_refresh_failures": 0
+}

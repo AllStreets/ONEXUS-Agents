@@ -1,7 +1,7 @@
 {
   "slug": "prinzbench",
   "name": "prinzbench",
-  "tagline": "prinzbench is a private benchmark that ranks LLMs based on their ability to conduct legal research and analysis and locate obscure publicly available information online.",
+  "tagline": "prinzbench is a private benchmark that ranks LLMs based on their ability to conduct legal research and analysis and locate obscure publicly available information online. For the latest updates, visit ",
   "category": "legal-research",
   "tags": [],
   "author": {
@@ -13,13 +13,13 @@
     "primary": "github",
     "github": "prinz-ai/prinzbench",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://prinzbench.prinzai.com/"
   },
   "license": "Unknown",
   "metrics": {
-    "stars": 131,
+    "stars": 132,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-28T21:05:14Z",
+    "last_commit_at": "2026-12-24T15:57:44Z",
     "first_commit_at": "2026-01-19T19:56:44Z",
     "forks": 3,
     "watchers": 6,
@@ -40,10 +40,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3052,
-  "rank_in_category": 46,
+  "composite_score": 0.3247,
+  "rank_in_category": 38,
   "discovered_via": "auto",
   "first_seen_at": "2026-06-06T09:58:27.538033Z",
-  "last_refreshed_at": "2026-12-20T18:06:39.165557Z",
+  "last_refreshed_at": "2026-12-25T19:39:52.875647Z",
   "consecutive_refresh_failures": 0
 }

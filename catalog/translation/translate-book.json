@@ -1,19 +1,19 @@
 {
   "slug": "translate-book",
   "name": "translate-book",
-  "tagline": "An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language using parallel subagents.",
+  "tagline": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph ",
   "category": "translation",
   "tags": [
     "agent-skills",
     "ai-translation",
+    "bilingual",
     "book-translation",
     "claude-code",
+    "cli",
     "codex",
     "cursor",
-    "ebook",
-    "epub",
-    "llm",
-    "openclaw"
+    "docx",
+    "ebook"
   ],
   "author": {
     "type": "user",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 2613,
+    "stars": 2629,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T07:57:28Z",
-    "first_commit_at": "2026-03-15T12:03:01Z",
-    "forks": 298,
+    "last_commit_at": "2026-12-25T16:35:17Z",
+    "first_commit_at": "2026-03-15T12:04:50Z",
+    "forks": 302,
     "watchers": 6,
-    "open_issues": 3,
+    "open_issues": 4,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -52,9 +52,9 @@
   "runnable": false,
   "adapter_ref": null,
   "composite_score": 0.0,
-  "rank_in_category": 160,
+  "rank_in_category": 167,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:06:14.800434Z",
-  "last_refreshed_at": "2026-12-20T18:28:32.738595Z",
+  "last_refreshed_at": "2026-12-25T19:58:25.592515Z",
   "consecutive_refresh_failures": 0
 }

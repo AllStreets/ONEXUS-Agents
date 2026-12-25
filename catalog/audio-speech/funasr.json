@@ -1,0 +1,62 @@
+{
+  "slug": "funasr",
+  "name": "FunASR",
+  "tagline": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
+  "category": "audio-speech",
+  "tags": [
+    "asr",
+    "audio",
+    "chinese",
+    "emotion-recognition",
+    "funasr",
+    "mcp-server",
+    "multilingual-asr",
+    "openai-compatible-api",
+    "paraformer",
+    "punctuation"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "modelscope",
+    "url": "https://github.com/modelscope"
+  },
+  "source": {
+    "primary": "github",
+    "github": "modelscope/FunASR",
+    "huggingface": null,
+    "homepage": "https://www.funasr.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 21412,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-24T17:01:43Z",
+    "first_commit_at": "2022-11-24T02:28:11Z",
+    "forks": 2198,
+    "watchers": 112,
+    "open_issues": 70,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.7363,
+  "rank_in_category": 1,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T19:58:07.620760Z",
+  "last_refreshed_at": "2026-12-25T19:58:07.620764Z",
+  "consecutive_refresh_failures": 0
+}

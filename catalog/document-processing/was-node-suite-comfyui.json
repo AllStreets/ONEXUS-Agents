@@ -1,19 +1,19 @@
 {
   "slug": "was-node-suite-comfyui",
   "name": "was-node-suite-comfyui",
-  "tagline": "WAS-NS v3 Reborn; Tools for image processing, filters, masking, text, logic, numbers, latents, files, 3D scenes, and animation.",
+  "tagline": "Create images and finish them like a pro, with prompt edits, masking, retouching and film-grade color. Direct AI films, turn photos into Gaussian splat worlds, and build AI agents into modular, repeat",
   "category": "document-processing",
   "tags": [
     "animation",
+    "audio",
+    "color-grading",
     "comfyui",
+    "comfyui-nodes",
     "document-processing",
-    "filter",
+    "gaussian-splatting",
     "hdr-image",
-    "image-manipulation",
-    "image-processing",
-    "layers",
-    "masking",
-    "perlin-noise"
+    "image-editing",
+    "image-generation"
   ],
   "author": {
     "type": "user",
@@ -28,11 +28,11 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 1926,
+    "stars": 1932,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T16:56:28Z",
-    "first_commit_at": "2023-03-24T03:36:17Z",
-    "forks": 313,
+    "last_commit_at": "2026-12-24T20:03:14Z",
+    "first_commit_at": "2023-03-24T03:36:16Z",
+    "forks": 314,
     "watchers": 4,
     "open_issues": 3,
     "archived": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.6677,
-  "rank_in_category": 20,
+  "composite_score": 0.6663,
+  "rank_in_category": 24,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:16:19.623227Z",
-  "last_refreshed_at": "2026-12-20T18:44:43.614968Z",
+  "last_refreshed_at": "2026-12-25T20:08:46.025578Z",
   "consecutive_refresh_failures": 0
 }

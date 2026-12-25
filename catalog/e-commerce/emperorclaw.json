@@ -1,0 +1,62 @@
+{
+  "slug": "emperorclaw",
+  "name": "emperorclaw",
+  "tagline": "Self-hosted control plane for teams of AI agents (Hermes, OpenClaw): tasks, org chart, approvals, per-agent budgets, an MCP server, and an iPhone and Apple Watch app.",
+  "category": "e-commerce",
+  "tags": [
+    "agent-orchestration",
+    "ai-agent-platform",
+    "ai-agents",
+    "deepseek",
+    "hermes-agent",
+    "ios-app",
+    "llm",
+    "mcp",
+    "mcp-server",
+    "mission-control"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "emperorclaw",
+    "url": "https://github.com/emperorclaw"
+  },
+  "source": {
+    "primary": "github",
+    "github": "emperorclaw/emperorclaw",
+    "huggingface": null,
+    "homepage": "https://emperorclaw.com/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 476,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-25T19:24:27Z",
+    "first_commit_at": "2026-02-28T22:40:27Z",
+    "forks": 8,
+    "watchers": 2,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5831,
+  "rank_in_category": 26,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:43:50.241039Z",
+  "last_refreshed_at": "2026-12-25T20:43:50.241042Z",
+  "consecutive_refresh_failures": 0
+}
