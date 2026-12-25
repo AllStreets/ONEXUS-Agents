@@ -1,0 +1,60 @@
+{
+  "slug": "ardupilot-ros2-dds-starter",
+  "name": "ardupilot-ros2-dds-starter",
+  "tagline": "ArduPilot + ROS 2 Humble over native DDS, without MAVROS. Docker setup with SITL, micro-ROS agent, telemetry and drone takeoff in Python. Part of SimToFly.",
+  "category": "robotics",
+  "tags": [
+    "ardupilot",
+    "autonomous-vehicles",
+    "dds",
+    "docker",
+    "drone",
+    "micro-ros",
+    "micro-xrce-dds",
+    "python",
+    "robotics",
+    "ros2"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "sidharthmohannair",
+    "url": "https://github.com/sidharthmohannair"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sidharthmohannair/ardupilot-ros2-dds-starter",
+    "huggingface": null,
+    "homepage": "https://youtu.be/EuRZ5zRtqCY"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 7,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-25T19:27:21Z",
+    "first_commit_at": "2026-01-01T14:42:19Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.453,
+  "rank_in_category": 116,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:49:07.408468Z",
+  "last_refreshed_at": "2026-12-25T20:49:07.408471Z",
+  "consecutive_refresh_failures": 0
+}

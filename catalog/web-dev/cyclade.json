@@ -1,7 +1,7 @@
 {
   "slug": "cyclade",
   "name": "cyclade",
-  "tagline": "Open-source local AI browser engine & MCP server — 28.5M CPU ONNX model (0 cloud screenshots), pixel anti-prompt-injection, Commit Gate & 0-token .webmcp replay",
+  "tagline": "Open-source local AI browser engine & MCP server — 28.4M CPU ONNX model (0 cloud screenshots), pixel anti-prompt-injection, Commit Gate & 0-token .webmcp replay",
   "category": "web-dev",
   "tags": [
     "ai-agents",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 25,
+    "stars": 35,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-15T19:20:38Z",
+    "last_commit_at": "2026-12-24T07:14:06Z",
     "first_commit_at": "2026-12-13T12:12:28Z",
-    "forks": 3,
+    "forks": 6,
     "watchers": 0,
-    "open_issues": 1,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4741,
-  "rank_in_category": 104,
+  "composite_score": 0.4696,
+  "rank_in_category": 112,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-20T17:46:36.523861Z",
-  "last_refreshed_at": "2026-12-20T17:46:36.523864Z",
+  "last_refreshed_at": "2026-12-25T19:21:16.649789Z",
   "consecutive_refresh_failures": 0
 }

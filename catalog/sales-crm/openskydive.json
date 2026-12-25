@@ -1,7 +1,7 @@
 {
   "slug": "openskydive",
   "name": "OpenSkydive",
-  "tagline": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
+  "tagline": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
   "category": "sales-crm",
   "tags": [
     "ai-agents",
@@ -26,13 +26,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 160,
+    "stars": 355,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T18:34:18Z",
-    "first_commit_at": "2026-12-15T12:05:46Z",
-    "forks": 25,
+    "last_commit_at": "2026-12-25T20:35:25Z",
+    "first_commit_at": "2026-12-15T12:05:44Z",
+    "forks": 47,
     "watchers": 1,
-    "open_issues": 9,
+    "open_issues": 59,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.6466,
-  "rank_in_category": 7,
+  "composite_score": 0.6726,
+  "rank_in_category": 9,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T07:58:47.190139Z",
-  "last_refreshed_at": "2026-12-20T19:04:09.350722Z",
+  "last_refreshed_at": "2026-12-25T20:36:46.616490Z",
   "consecutive_refresh_failures": 0
 }

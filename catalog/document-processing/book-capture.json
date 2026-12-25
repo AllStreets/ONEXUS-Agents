@@ -1,0 +1,62 @@
+{
+  "slug": "book-capture",
+  "name": "book-capture",
+  "tagline": "Claude Code plugin for capturing books from Kindle, Apple Books, or PDF — screenshot, OCR via macOS Vision + Claude agents, and structured Obsidian Markdown generation. 4 capture sources, 7 commands, ",
+  "category": "document-processing",
+  "tags": [
+    "ai-agent",
+    "anthropic",
+    "apple-books",
+    "book-capture",
+    "claude-code",
+    "claude-code-plugin",
+    "kindle",
+    "markdown",
+    "obsidian",
+    "ocr"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "masterleopold",
+    "url": "https://github.com/masterleopold"
+  },
+  "source": {
+    "primary": "github",
+    "github": "masterleopold/book-capture",
+    "huggingface": null,
+    "homepage": "https://github.com/masterleopold/book-capture"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 17,
+    "downloads_30d": null,
+    "last_commit_at": "2026-07-26T21:30:02Z",
+    "first_commit_at": "2026-03-28T05:25:01Z",
+    "forks": 9,
+    "watchers": 1,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.0,
+  "rank_in_category": 216,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:10:03.802699Z",
+  "last_refreshed_at": "2026-12-25T20:10:03.802703Z",
+  "consecutive_refresh_failures": 0
+}

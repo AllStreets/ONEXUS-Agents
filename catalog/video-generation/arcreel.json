@@ -1,17 +1,17 @@
 {
   "slug": "arcreel",
   "name": "ArcReel",
-  "tagline": "AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production",
+  "tagline": "Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 | Agent-driven, open-source AI video creation workspace",
   "category": "video-generation",
   "tags": [
     "agentic-workflow",
     "ai-agent",
     "ai-animation",
     "ai-video-generator",
-    "capcut",
-    "claude-agent-sdk",
     "content-creation",
+    "desktop",
     "docker",
+    "electron",
     "ffmpeg",
     "image-to-video"
   ],
@@ -28,13 +28,13 @@
   },
   "license": "AGPL-3.0",
   "metrics": {
-    "stars": 7700,
+    "stars": 7823,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T03:09:03Z",
+    "last_commit_at": "2026-12-25T16:13:44Z",
     "first_commit_at": "2026-02-06T07:05:18Z",
-    "forks": 1502,
+    "forks": 1520,
     "watchers": 29,
-    "open_issues": 82,
+    "open_issues": 50,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.4619,
-  "rank_in_category": 21,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.528,
+  "rank_in_category": 7,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-25T14:29:30.244991Z",
-  "last_refreshed_at": "2026-12-20T18:21:29.220137Z",
+  "last_refreshed_at": "2026-12-25T19:53:49.031791Z",
   "consecutive_refresh_failures": 0
 }

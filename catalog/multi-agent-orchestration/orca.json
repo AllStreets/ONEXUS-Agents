@@ -4,6 +4,7 @@
   "tagline": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
   "category": "multi-agent-orchestration",
   "tags": [
+    "ade",
     "agent-ide",
     "ai-agents",
     "automation",
@@ -12,8 +13,7 @@
     "codex",
     "ghostty",
     "grok-bot",
-    "hermes-agent",
-    "mobile-app"
+    "hermes-agent"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 188648,
+    "stars": 213165,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T22:06:33Z",
+    "last_commit_at": "2026-12-25T19:42:32Z",
     "first_commit_at": "2026-03-17T03:29:24Z",
-    "forks": 12180,
-    "watchers": 215,
-    "open_issues": 13943,
+    "forks": 13860,
+    "watchers": 239,
+    "open_issues": 14160,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4929,
-  "rank_in_category": 49,
+  "composite_score": 0.5045,
+  "rank_in_category": 44,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-16T22:06:57.070257Z",
-  "last_refreshed_at": "2026-12-16T22:06:57.070261Z",
-  "consecutive_refresh_failures": 2
+  "first_seen_at": "2026-12-25T19:42:37.029788Z",
+  "last_refreshed_at": "2026-12-25T19:42:37.029791Z",
+  "consecutive_refresh_failures": 0
 }

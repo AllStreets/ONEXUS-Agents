@@ -5,15 +5,15 @@
   "category": "web-dev",
   "tags": [
     "agent",
+    "agent-framework",
+    "agent-oriented-programming",
     "agentic",
     "agentic-ai",
+    "agentscope",
     "ai",
     "chatbot",
     "golang",
-    "llm",
-    "llm-agent",
-    "muti-agent",
-    "react-agent"
+    "large-language-models"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 93,
+    "stars": 96,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-18T03:52:39Z",
+    "last_commit_at": "2026-12-25T08:52:52Z",
     "first_commit_at": "2026-03-13T07:13:05Z",
     "forks": 30,
     "watchers": 2,
-    "open_issues": 17,
+    "open_issues": 22,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.4711,
-  "rank_in_category": 109,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.548,
+  "rank_in_category": 67,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-20T04:22:26.275712Z",
-  "last_refreshed_at": "2026-12-20T17:46:53.184082Z",
+  "last_refreshed_at": "2026-12-25T19:21:35.760753Z",
   "consecutive_refresh_failures": 0
 }

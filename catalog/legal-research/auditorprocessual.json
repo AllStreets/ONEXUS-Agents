@@ -1,7 +1,7 @@
 {
   "slug": "auditorprocessual",
   "name": "AuditorProcessual",
-  "tagline": "Skill de IA para análise de processos judiciais: lê autos e anexos, organiza fatos e provas, confere fundamentos em fonte oficial e redige peças rastreáveis. Especializada em Direito do Trabalho, com ",
+  "tagline": "AuditorProcessual",
   "category": "legal-research",
   "tags": [
     "agent-skills",
@@ -28,11 +28,11 @@
   },
   "license": "NOASSERTION",
   "metrics": {
-    "stars": 13,
+    "stars": 15,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-10T12:08:30Z",
-    "first_commit_at": "2026-11-10T11:25:29Z",
-    "forks": 5,
+    "last_commit_at": "2026-12-22T14:24:25Z",
+    "first_commit_at": "2026-12-22T13:53:52Z",
+    "forks": 6,
     "watchers": 1,
     "open_issues": 1,
     "archived": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3156,
+  "composite_score": 0.3236,
   "rank_in_category": 39,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-14T19:03:25.243671Z",
-  "last_refreshed_at": "2026-12-20T18:04:28.741304Z",
+  "last_refreshed_at": "2026-12-25T19:37:45.736218Z",
   "consecutive_refresh_failures": 0
 }

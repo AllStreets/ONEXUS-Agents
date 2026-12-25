@@ -1,0 +1,65 @@
+{
+  "slug": "ag2-agents",
+  "name": "ag2-agents",
+  "tagline": "For developers building multi-agent systems, Ag2 Agents is the Windows framework that orchestrates agent conversations and tool calls into runnable workflows.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "adk",
+    "ag2",
+    "ag2-agents",
+    "ag2-agents-advanced-tutorial",
+    "ag2-agents-basics",
+    "ag2-agents-initial-setup",
+    "ag2-agents-installation-guide",
+    "ag2-agents-review",
+    "ag2-agents-tutorial",
+    "ag2-agents-workflow-tips"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Foxsnowstudio",
+    "url": "https://github.com/Foxsnowstudio"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Foxsnowstudio/ag2-agents",
+    "huggingface": null,
+    "homepage": "https://foxsnowstudio.github.io/ag2-agents/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 258,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-24T14:15:07Z",
+    "first_commit_at": "2026-12-22T01:09:23Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "autogen",
+      "crewai",
+      "langchain",
+      "openai-agents-sdk"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3228,
+  "rank_in_category": 337,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:29:32.101092Z",
+  "last_refreshed_at": "2026-12-25T20:29:32.101097Z",
+  "consecutive_refresh_failures": 0
+}

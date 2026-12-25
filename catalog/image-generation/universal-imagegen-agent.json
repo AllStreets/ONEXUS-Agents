@@ -1,19 +1,19 @@
 {
   "slug": "universal-imagegen-agent",
   "name": "universal-imagegen-agent",
-  "tagline": "把 Codex imagegen 的工作流与提示词库带到任意智能体；支持 npm/pnpm 一键安装、配套 skill、独立 API 与 Qwen-Image 兼容网关。",
+  "tagline": "把图像生成、编辑和批处理接入智能体。先预览命令和输出路径，再调用兼容 OpenAI Images API 的服务。Node.js CLI · Python · Agent Skill",
   "category": "image-generation",
   "tags": [
     "ai-agent",
+    "cli",
     "codex",
+    "image-editing",
     "image-generation",
     "nodejs",
     "npm",
     "npm-package",
     "openai-compatible",
-    "pnpm",
-    "prompt-engineering",
-    "qwen-image"
+    "pnpm"
   ],
   "author": {
     "type": "user",
@@ -24,13 +24,13 @@
     "primary": "github",
     "github": "SnowSky1/universal-imagegen-agent",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://snowsky1.github.io/open-source/#imagegen"
   },
   "license": "Apache-2.0",
   "metrics": {
     "stars": 233,
     "downloads_30d": null,
-    "last_commit_at": "2026-10-11T15:07:42Z",
+    "last_commit_at": "2026-12-23T18:28:03Z",
     "first_commit_at": "2026-09-24T13:45:58Z",
     "forks": 12,
     "watchers": 1,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2416,
-  "rank_in_category": 112,
+  "composite_score": 0.2941,
+  "rank_in_category": 80,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-11T20:55:16.557797Z",
-  "last_refreshed_at": "2026-12-20T18:18:24.707679Z",
+  "last_refreshed_at": "2026-12-25T19:50:52.261120Z",
   "consecutive_refresh_failures": 0
 }

@@ -6,14 +6,14 @@
   "tags": [
     "agent",
     "ai",
+    "ai-agents",
+    "ai-customer-support",
     "botpress",
-    "chatbot",
     "chatgpt",
+    "customer-service",
+    "customer-support",
     "gpt",
-    "gpt-4",
-    "langchain",
-    "llm",
-    "nlp"
+    "helpdesk"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 15032,
+    "stars": 15035,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-17T20:54:01Z",
+    "last_commit_at": "2026-12-23T22:13:40Z",
     "first_commit_at": "2023-06-02T18:44:54Z",
-    "forks": 2289,
+    "forks": 2286,
     "watchers": 232,
-    "open_issues": 42,
+    "open_issues": 43,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,17 +46,15 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": [
-      "langchain"
-    ]
+    "frameworks": []
   },
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.7247,
-  "rank_in_category": 7,
+  "composite_score": 0.7032,
+  "rank_in_category": 10,
   "discovered_via": "seed",
   "first_seen_at": "2026-04-30T03:22:05.929230Z",
-  "last_refreshed_at": "2026-12-20T17:37:08.092375Z",
+  "last_refreshed_at": "2026-12-25T19:12:09.741992Z",
   "consecutive_refresh_failures": 0
 }

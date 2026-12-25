@@ -1,0 +1,60 @@
+{
+  "slug": "taomate-refvsr",
+  "name": "TaoMate-RefVSR",
+  "tagline": "Keep the shot you like. Upscale 480p video to 2K in two steps with reference photos for lettering, logos and textures. Video super-resolution with MiniMax H3 Ref2VA, open weights and a ComfyUI workflo",
+  "category": "image-generation",
+  "tags": [
+    "2k",
+    "comfyui",
+    "comfyui-custom-nodes",
+    "comfyui-workflow",
+    "diffusion",
+    "minimax-h3",
+    "reference-guided",
+    "video-restoration",
+    "video-super-resolution",
+    "video-upscaling"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "TaoLiveAIGC",
+    "url": "https://github.com/TaoLiveAIGC"
+  },
+  "source": {
+    "primary": "github",
+    "github": "TaoLiveAIGC/TaoMate-RefVSR",
+    "huggingface": null,
+    "homepage": "https://taoliveaigc.github.io/TaoMate-RefVSR/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 136,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-17T11:41:50Z",
+    "first_commit_at": "2026-12-04T07:40:57Z",
+    "forks": 13,
+    "watchers": 11,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2996,
+  "rank_in_category": 75,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T19:49:52.231282Z",
+  "last_refreshed_at": "2026-12-25T19:49:52.231286Z",
+  "consecutive_refresh_failures": 0
+}

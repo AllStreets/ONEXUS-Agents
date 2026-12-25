@@ -1,19 +1,19 @@
 {
   "slug": "wasap-skill",
   "name": "wasap-skill",
-  "tagline": "OS-level WhatsApp Web agent for Windows: read chats, capture leads by label, and reply as a sales or support agent - no DOM, CDP, or Playwright. Local JSON storage by default, optional Firestore CRM d",
+  "tagline": "WhatsApp automation and AI agent for Windows: read WhatsApp Web chats, capture leads by label, and auto-reply from context as a sales or support agent via OS-level UI Automation (no DOM, CDP, or Playw",
   "category": "customer-support",
   "tags": [
+    "ai-agent",
     "automation",
     "claude-code",
-    "cli",
     "crm",
     "lead-management",
-    "llm-agents",
     "local-llm",
     "opencode",
     "python",
-    "sales-agent"
+    "sales-agent",
+    "sales-automation"
   ],
   "author": {
     "type": "org",
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3891,
-  "rank_in_category": 122,
+  "composite_score": 0.3819,
+  "rank_in_category": 125,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-20T18:07:51.456265Z",
-  "last_refreshed_at": "2026-12-20T18:07:51.456268Z",
+  "last_refreshed_at": "2026-12-25T19:41:01.066219Z",
   "consecutive_refresh_failures": 0
 }

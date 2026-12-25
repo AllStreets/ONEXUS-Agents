@@ -1,7 +1,7 @@
 {
   "slug": "awesome-copilot-studio-agents",
   "name": "awesome-copilot-studio-agents",
-  "tagline": "103 paste-ready declarative agents for Microsoft 365 Copilot. No coding. No Azure. Deploy in minutes.",
+  "tagline": "103 paste-ready declarative agents for Microsoft 365 Copilot, across 17 domains. No coding, no Azure. Test each one in your tenant before rollout.",
   "category": "legal-research",
   "tags": [
     "agents",
@@ -28,12 +28,12 @@
   },
   "license": "CC-BY-SA-4.0",
   "metrics": {
-    "stars": 563,
+    "stars": 570,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-20T13:58:46Z",
+    "last_commit_at": "2026-12-21T12:11:18Z",
     "first_commit_at": "2026-03-24T11:05:53Z",
-    "forks": 50,
-    "watchers": 20,
+    "forks": 52,
+    "watchers": 21,
     "open_issues": 0,
     "archived": false,
     "is_fork": false,
@@ -44,7 +44,7 @@
     "releases_total": null,
     "latest_release_at": null,
     "commits_90d": null,
-    "has_ci": false,
+    "has_ci": null,
     "readme_length": null,
     "frameworks": []
   },
@@ -52,9 +52,9 @@
   "runnable": false,
   "adapter_ref": null,
   "composite_score": 0.0,
-  "rank_in_category": 187,
+  "rank_in_category": 176,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-20T18:15:50.627715Z",
-  "last_refreshed_at": "2026-12-20T20:53:16.856859Z",
-  "consecutive_refresh_failures": 20
+  "last_refreshed_at": "2026-12-25T19:38:16.104976Z",
+  "consecutive_refresh_failures": 0
 }

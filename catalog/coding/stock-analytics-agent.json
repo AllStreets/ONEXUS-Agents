@@ -1,9 +1,20 @@
 {
   "slug": "stock-analytics-agent",
   "name": "stock-analytics-agent",
-  "tagline": "LLM-powered investment analysis agent for A-shares, HK/US stocks, ETFs and funds. One skill pack, two runtimes: a hosted IDE agent (declarative) or a self-hosted LangChain.js CLI agent (imperative).  ",
+  "tagline": "LLM-powered investment analysis agent for A-shares, HK/US stocks, ETFs and funds. One skill pack, two runtimes: a hosted IDE agent (declarative) or a self-hosted LangChain.js CLI agent (imperative). 2",
   "category": "coding",
-  "tags": [],
+  "tags": [
+    "a-shares",
+    "agentic-ai",
+    "ai-agent",
+    "bun",
+    "cli",
+    "etf",
+    "financial-analysis",
+    "fund",
+    "investment-analysis",
+    "langchain"
+  ],
   "author": {
     "type": "user",
     "handle": "belos-street",
@@ -19,7 +30,7 @@
   "metrics": {
     "stars": 58,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-20T05:39:49Z",
+    "last_commit_at": "2026-12-22T06:41:48Z",
     "first_commit_at": "2026-03-06T08:37:08Z",
     "forks": 9,
     "watchers": 1,
@@ -42,10 +53,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2717,
-  "rank_in_category": 464,
+  "composite_score": 0.2958,
+  "rank_in_category": 414,
   "discovered_via": "auto",
   "first_seen_at": "2026-11-19T21:17:17.865928Z",
-  "last_refreshed_at": "2026-12-20T17:43:23.044813Z",
+  "last_refreshed_at": "2026-12-25T19:18:11.713841Z",
   "consecutive_refresh_failures": 0
 }

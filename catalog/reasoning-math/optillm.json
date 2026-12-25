@@ -1,19 +1,19 @@
 {
   "slug": "optillm",
   "name": "optillm",
-  "tagline": "Optimizing inference proxy for LLMs",
+  "tagline": "OpenAI-compatible inference proxy that improves LLM reasoning accuracy with 20+ techniques, no training required",
   "category": "reasoning-math",
   "tags": [
     "agent",
     "agentic-ai",
     "agentic-framework",
-    "agentic-workflow",
     "agents",
     "api-gateway",
     "chain-of-thought",
     "genai",
     "large-language-models",
-    "llm"
+    "llm",
+    "llm-gateway"
   ],
   "author": {
     "type": "org",
@@ -24,17 +24,17 @@
     "primary": "github",
     "github": "algorithmicsuperintelligence/optillm",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://huggingface.co/spaces/algorithmicsuperintelligence/OptiLLM"
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 4367,
+    "stars": 4374,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-05T21:58:13Z",
-    "first_commit_at": "2024-08-22T19:46:07Z",
-    "forks": 402,
-    "watchers": 40,
-    "open_issues": 24,
+    "last_commit_at": "2026-12-25T15:48:26Z",
+    "first_commit_at": "2024-08-22T19:46:08Z",
+    "forks": 404,
+    "watchers": 39,
+    "open_issues": 26,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.422,
-  "rank_in_category": 20,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5009,
+  "rank_in_category": 1,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:33:44.333924Z",
-  "last_refreshed_at": "2026-12-20T18:59:08.584355Z",
+  "last_refreshed_at": "2026-12-25T20:27:28.190623Z",
   "consecutive_refresh_failures": 0
 }

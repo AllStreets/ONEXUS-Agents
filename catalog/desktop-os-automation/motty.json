@@ -1,19 +1,19 @@
 {
   "slug": "motty",
   "name": "motty",
-  "tagline": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+  "tagline": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
   "category": "desktop-os-automation",
   "tags": [
     "ai-assistant",
+    "docker",
     "golang",
+    "homelab",
+    "nas",
     "native",
     "port-forwarding",
     "rdp",
-    "sftp",
-    "ssh",
-    "ssh-client",
-    "terminal",
-    "viva"
+    "self-hosted",
+    "sftp"
   ],
   "author": {
     "type": "user",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 4942,
+    "stars": 5595,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T17:26:19Z",
-    "first_commit_at": "2026-10-26T02:25:24Z",
-    "forks": 459,
+    "last_commit_at": "2026-12-25T16:30:08Z",
+    "first_commit_at": "2026-10-22T09:56:24Z",
+    "forks": 528,
     "watchers": 11,
-    "open_issues": 606,
+    "open_issues": 740,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.425,
-  "rank_in_category": 54,
+  "composite_score": 0.429,
+  "rank_in_category": 55,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-20T18:41:49.200305Z",
-  "last_refreshed_at": "2026-12-20T18:41:49.200309Z",
+  "last_refreshed_at": "2026-12-25T20:06:53.374769Z",
   "consecutive_refresh_failures": 0
 }

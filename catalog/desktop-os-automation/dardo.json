@@ -1,0 +1,62 @@
+{
+  "slug": "dardo",
+  "name": "dardo",
+  "tagline": "Control your Mac by voice. An open-source alternative to OpenAI Skydive that runs on the Claude plan you already have, through your own Claude Code. Also with a ChatGPT plan or a model of your own. Yo",
+  "category": "desktop-os-automation",
+  "tags": [
+    "ai-agent",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "computer-use-agent",
+    "desktop-agent",
+    "desktop-automation",
+    "macos"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "manurueda",
+    "url": "https://github.com/manurueda"
+  },
+  "source": {
+    "primary": "github",
+    "github": "manurueda/dardo",
+    "huggingface": null,
+    "homepage": "https://heydardo.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 172,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-25T20:05:16Z",
+    "first_commit_at": "2026-12-22T10:15:14Z",
+    "forks": 11,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4024,
+  "rank_in_category": 72,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:06:25.310028Z",
+  "last_refreshed_at": "2026-12-25T20:06:25.310032Z",
+  "consecutive_refresh_failures": 0
+}

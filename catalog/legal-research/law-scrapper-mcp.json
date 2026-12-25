@@ -3,7 +3,17 @@
   "name": "law-scrapper-mcp",
   "tagline": "A comprehensive Model Context Protocol (MCP) server for accessing and analyzing Polish legal acts from the Sejm API, enabling AI-powered legal research and document analysis.",
   "category": "legal-research",
-  "tags": [],
+  "tags": [
+    "ai-agents",
+    "eli",
+    "legaltech",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "polish-law",
+    "python",
+    "sejm-api"
+  ],
   "author": {
     "type": "user",
     "handle": "numikel",
@@ -13,17 +23,17 @@
     "primary": "github",
     "github": "numikel/law-scrapper-mcp",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://michalsk.pl/"
   },
   "license": "MIT",
   "metrics": {
     "stars": 25,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-16T20:35:47Z",
+    "last_commit_at": "2026-12-25T17:22:19Z",
     "first_commit_at": "2025-10-17T09:19:45Z",
     "forks": 7,
     "watchers": 1,
-    "open_issues": 6,
+    "open_issues": 5,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -42,10 +52,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3761,
-  "rank_in_category": 15,
+  "composite_score": 0.3802,
+  "rank_in_category": 14,
   "discovered_via": "auto",
   "first_seen_at": "2026-06-06T09:58:33.210909Z",
-  "last_refreshed_at": "2026-12-20T18:06:47.708972Z",
+  "last_refreshed_at": "2026-12-25T19:40:01.508547Z",
   "consecutive_refresh_failures": 0
 }

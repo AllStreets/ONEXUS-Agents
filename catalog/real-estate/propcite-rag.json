@@ -1,0 +1,61 @@
+{
+  "slug": "propcite-rag",
+  "name": "propcite-rag",
+  "tagline": "Cuts manual real estate research time and eliminates unverified AI claims—ingesting industry news URLs to deliver synthesized, source-cited market insights at low token cost. Built for real estate ana",
+  "category": "real-estate",
+  "tags": [
+    "chromadb",
+    "groq",
+    "langchain",
+    "proptech",
+    "python",
+    "rag",
+    "real-estate-ai",
+    "research-assistant",
+    "streamlit"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "the-ai-apprentice",
+    "url": "https://github.com/the-ai-apprentice"
+  },
+  "source": {
+    "primary": "github",
+    "github": "the-ai-apprentice/propcite-rag",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-29T13:53:59Z",
+    "first_commit_at": "2026-11-29T13:53:21Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3781,
+  "rank_in_category": 54,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:44:22.801283Z",
+  "last_refreshed_at": "2026-12-25T20:44:22.801287Z",
+  "consecutive_refresh_failures": 0
+}

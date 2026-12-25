@@ -1,13 +1,19 @@
 {
   "slug": "repo-wiki-agent",
   "name": "repo-wiki-agent",
-  "tagline": "repo-wiki-agent",
+  "tagline": "Local-first repository wiki generator with source citations, incremental updates, and strict verification",
   "category": "knowledge-management",
   "tags": [
     "ai",
     "ai-agents",
     "ai-tools",
-    "qoder"
+    "code-documentation",
+    "developer-tools",
+    "documentation",
+    "llm",
+    "qoder",
+    "vscode",
+    "wiki"
   ],
   "author": {
     "type": "user",
@@ -24,8 +30,8 @@
   "metrics": {
     "stars": 14,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T06:02:18Z",
-    "first_commit_at": "2026-05-01T13:26:21Z",
+    "last_commit_at": "2026-12-23T10:35:25Z",
+    "first_commit_at": "2026-05-03T03:03:54Z",
     "forks": 0,
     "watchers": 0,
     "open_issues": 34,
@@ -45,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4736,
-  "rank_in_category": 171,
+  "composite_score": 0.471,
+  "rank_in_category": 172,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:57:49.753726Z",
-  "last_refreshed_at": "2026-12-20T19:22:01.703582Z",
+  "last_refreshed_at": "2026-12-25T20:50:24.834588Z",
   "consecutive_refresh_failures": 0
 }

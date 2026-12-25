@@ -6,14 +6,14 @@
   "tags": [
     "agent-skills",
     "antigravity",
+    "blender",
+    "canvas",
     "claude-code",
     "claude-code-skills",
+    "claude-plugin",
     "code-agent",
     "codex",
-    "creative-coding",
-    "image-generation",
-    "procedural-generation",
-    "skills"
+    "creative-code"
   ],
   "author": {
     "type": "user",
@@ -24,17 +24,17 @@
     "primary": "github",
     "github": "Correr-Zhou/code2image-master",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://x.com/donghao_zhou/status/2132531977576390748"
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 159,
+    "stars": 278,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T16:42:22Z",
+    "last_commit_at": "2026-12-22T20:57:01Z",
     "first_commit_at": "2026-12-14T03:14:52Z",
-    "forks": 10,
-    "watchers": 0,
-    "open_issues": 0,
+    "forks": 19,
+    "watchers": 1,
+    "open_issues": 1,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2766,
-  "rank_in_category": 454,
+  "composite_score": 0.2992,
+  "rank_in_category": 400,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T06:22:52.763628Z",
-  "last_refreshed_at": "2026-12-20T17:39:08.597072Z",
+  "last_refreshed_at": "2026-12-25T19:14:04.241615Z",
   "consecutive_refresh_failures": 0
 }

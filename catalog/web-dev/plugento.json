@@ -4,10 +4,13 @@
   "tagline": "Paideia",
   "category": "web-dev",
   "tags": [
+    "agent",
+    "agent-skills",
+    "agents",
     "java",
-    "mybatis",
-    "springboot3",
-    "vue"
+    "spring",
+    "spring-boot",
+    "springboot"
   ],
   "author": {
     "type": "user",
@@ -18,15 +21,15 @@
     "primary": "github",
     "github": "xiaou61/Plugento",
     "huggingface": null,
-    "homepage": "http://36.212.5.130:8081/"
+    "homepage": "https://plugento-lzf.dynv6.net:8043/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 762,
+    "stars": 763,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-19T09:08:41Z",
+    "last_commit_at": "2026-12-25T02:57:28Z",
     "first_commit_at": "2026-12-18T07:26:00Z",
-    "forks": 23,
+    "forks": 24,
     "watchers": 3,
     "open_issues": 0,
     "archived": false,
@@ -45,10 +48,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4666,
-  "rank_in_category": 116,
+  "composite_score": 0.468,
+  "rank_in_category": 115,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-19T17:40:18.669741Z",
-  "last_refreshed_at": "2026-12-20T17:48:34.111321Z",
+  "last_refreshed_at": "2026-12-25T19:23:12.481112Z",
   "consecutive_refresh_failures": 0
 }

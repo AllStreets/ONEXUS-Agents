@@ -1,0 +1,64 @@
+{
+  "slug": "autogen",
+  "name": "autogen",
+  "tagline": "Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, customizable workflow graphs, and automated code execution.",
+  "category": "customer-support",
+  "tags": [
+    "a2a",
+    "agents",
+    "autogen",
+    "autogen-alternative",
+    "autogen-complete",
+    "autogen-desktop",
+    "autogen-features",
+    "autogen-portable",
+    "autogen-premium",
+    "autogen-review"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Cli-red",
+    "url": "https://github.com/Cli-red"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Cli-red/autogen",
+    "huggingface": null,
+    "homepage": "https://cli-red.github.io/autogen/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 257,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-24T14:15:24Z",
+    "first_commit_at": "2026-12-22T01:36:16Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "autogen",
+      "crewai",
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5042,
+  "rank_in_category": 69,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T19:42:20.555676Z",
+  "last_refreshed_at": "2026-12-25T19:42:20.555679Z",
+  "consecutive_refresh_failures": 0
+}

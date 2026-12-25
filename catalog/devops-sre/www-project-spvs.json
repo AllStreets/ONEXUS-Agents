@@ -1,0 +1,60 @@
+{
+  "slug": "www-project-spvs",
+  "name": "www-project-spvs",
+  "tagline": "The Secure Pipeline Verification Standard (SPVS) is a comprehensive, security-focused framework designed to assess, enhance, and standardize the security maturity of software delivery pipelines across",
+  "category": "devops-sre",
+  "tags": [
+    "ai-pipeline-security",
+    "ai-security",
+    "application-security",
+    "ci-cd",
+    "cicd-security",
+    "compliance",
+    "devsecops",
+    "owasp",
+    "owasp-spvs",
+    "pipeline-security"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "OWASP",
+    "url": "https://github.com/OWASP"
+  },
+  "source": {
+    "primary": "github",
+    "github": "OWASP/www-project-spvs",
+    "huggingface": null,
+    "homepage": "https://owasp.org/projects/secure-pipeline-verification-standard-spvs"
+  },
+  "license": "CC-BY-SA-4.0",
+  "metrics": {
+    "stars": 89,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-24T15:14:01Z",
+    "first_commit_at": "2024-08-03T21:50:44Z",
+    "forks": 19,
+    "watchers": 9,
+    "open_issues": 17,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4995,
+  "rank_in_category": 71,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:17:20.501131Z",
+  "last_refreshed_at": "2026-12-25T20:17:20.501134Z",
+  "consecutive_refresh_failures": 0
+}

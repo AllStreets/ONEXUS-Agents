@@ -1,7 +1,7 @@
 {
   "slug": "obsidian-ai-cofounder",
   "name": "obsidian-ai-cofounder",
-  "tagline": "Memory layer for an AI cofounder or assistant running on your Obsidian vault: it recalls past decisions and follows [[wikilinks]]. MCP, local SQLite, MIT.",
+  "tagline": "Memory layer for an AI cofounder or assistant running on your Obsidian vault: it recalls past decisions and follows [[wikilinks]]. MCP, local index files, MIT.",
   "category": "knowledge-management",
   "tags": [
     "agent-memory",
@@ -30,8 +30,8 @@
   "metrics": {
     "stars": 0,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-19T17:58:51Z",
-    "first_commit_at": "2026-12-19T17:58:45Z",
+    "last_commit_at": "2026-12-22T23:39:33Z",
+    "first_commit_at": "2026-12-19T17:58:46Z",
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4614,
-  "rank_in_category": 188,
+  "composite_score": 0.459,
+  "rank_in_category": 190,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-19T19:20:54.286795Z",
-  "last_refreshed_at": "2026-12-20T19:20:04.423575Z",
+  "last_refreshed_at": "2026-12-25T20:49:25.308351Z",
   "consecutive_refresh_failures": 0
 }

@@ -1,9 +1,10 @@
 {
   "slug": "skills",
   "name": "skills",
-  "tagline": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
+  "tagline": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agent",
   "category": "marketing",
   "tags": [
+    "agent-plugins",
     "agent-skills",
     "ai-skills",
     "business",
@@ -12,8 +13,7 @@
     "claude-code-plugin",
     "claude-code-skills",
     "claude-plugins",
-    "claude-skills",
-    "code-quality"
+    "claude-skills"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 3633,
+    "stars": 3972,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-19T17:00:48Z",
-    "first_commit_at": "2026-01-29T13:54:15Z",
-    "forks": 358,
-    "watchers": 33,
-    "open_issues": 14,
+    "last_commit_at": "2026-12-25T19:49:36Z",
+    "first_commit_at": "2026-01-29T13:54:01Z",
+    "forks": 388,
+    "watchers": 34,
+    "open_issues": 11,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.6708,
-  "rank_in_category": 21,
+  "composite_score": 0.6754,
+  "rank_in_category": 20,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:44:32.446327Z",
-  "last_refreshed_at": "2026-12-20T19:04:58.419443Z",
+  "last_refreshed_at": "2026-12-25T20:38:17.866493Z",
   "consecutive_refresh_failures": 0
 }

@@ -1,7 +1,7 @@
 {
   "slug": "create-maa-project",
   "name": "create-maa-project",
-  "tagline": "MaaFW 项目脚手架 CLI & MCP Server，交互式创建与增量维护 Pipeline / Agent 项目",
+  "tagline": "MaaFW 应用项目脚手架 CLI：交互式创建与增量维护 Pipeline / Agent 项目，内置 Agent Skill",
   "category": "coding",
   "tags": [
     "agent-skill",
@@ -9,7 +9,6 @@
     "cli",
     "developer-tools",
     "maafw",
-    "mcp-server",
     "scaffold"
   ],
   "author": {
@@ -27,7 +26,7 @@
   "metrics": {
     "stars": 17,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T09:44:24Z",
+    "last_commit_at": "2026-12-22T07:00:51Z",
     "first_commit_at": "2026-06-10T21:25:40Z",
     "forks": 2,
     "watchers": 1,
@@ -43,17 +42,15 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": [
-      "mcp"
-    ]
+    "frameworks": []
   },
   "benchmarks": [],
-  "runnable": true,
-  "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3191,
-  "rank_in_category": 352,
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2513,
+  "rank_in_category": 512,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-20T17:53:39.661545Z",
-  "last_refreshed_at": "2026-12-20T17:53:39.661548Z",
+  "first_seen_at": "2026-12-25T19:27:44.942681Z",
+  "last_refreshed_at": "2026-12-25T19:27:44.942686Z",
   "consecutive_refresh_failures": 0
 }

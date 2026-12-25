@@ -5,14 +5,15 @@
   "category": "sales-crm",
   "tags": [
     "acd",
-    "ai",
+    "aibot",
+    "asr",
     "call-center",
     "contact-center",
     "freeswitch",
     "ivr",
+    "llm",
     "sip",
-    "voip",
-    "webrtc"
+    "tts"
   ],
   "author": {
     "type": "user",
@@ -27,10 +28,10 @@
   },
   "license": "GPL-3.0",
   "metrics": {
-    "stars": 114,
+    "stars": 115,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-19T23:44:04Z",
-    "first_commit_at": "2025-08-19T08:49:02Z",
+    "last_commit_at": "2026-12-24T05:37:38Z",
+    "first_commit_at": "2025-08-19T08:51:23Z",
     "forks": 9,
     "watchers": 0,
     "open_issues": 1,
@@ -50,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5844,
-  "rank_in_category": 19,
+  "composite_score": 0.5829,
+  "rank_in_category": 25,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:43:59.465549Z",
-  "last_refreshed_at": "2026-12-20T19:04:41.402750Z",
+  "last_refreshed_at": "2026-12-25T20:37:46.639981Z",
   "consecutive_refresh_failures": 0
 }

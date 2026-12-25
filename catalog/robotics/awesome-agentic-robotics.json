@@ -1,29 +1,37 @@
 {
   "slug": "awesome-agentic-robotics",
   "name": "awesome-agentic-robotics",
-  "tagline": "A reading list on agentic robotics.",
+  "tagline": "A curated survey of embodied agents:robotic memory, planning, world models, verification, and failure recovery",
   "category": "robotics",
-  "tags": [],
+  "tags": [
+    "agentic-ai",
+    "awesome",
+    "awesome-list",
+    "embodied-ai",
+    "robotics",
+    "vla",
+    "world-models"
+  ],
   "author": {
     "type": "user",
-    "handle": "YanjieZe",
-    "url": "https://github.com/YanjieZe"
+    "handle": "w-xb",
+    "url": "https://github.com/w-xb"
   },
   "source": {
     "primary": "github",
-    "github": "YanjieZe/awesome-agentic-robotics",
+    "github": "w-xb/awesome-agentic-robotics",
     "huggingface": null,
     "homepage": null
   },
-  "license": "Unknown",
+  "license": "CC0-1.0",
   "metrics": {
-    "stars": 102,
+    "stars": 36,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T05:07:29Z",
-    "first_commit_at": "2026-11-14T18:27:12Z",
-    "forks": 3,
-    "watchers": 0,
-    "open_issues": 2,
+    "last_commit_at": "2026-12-17T07:27:24Z",
+    "first_commit_at": "2026-06-19T21:12:51Z",
+    "forks": 8,
+    "watchers": 1,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -41,9 +49,9 @@
   "runnable": false,
   "adapter_ref": null,
   "composite_score": 0.0,
-  "rank_in_category": 238,
+  "rank_in_category": 242,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-12T07:56:26.140122Z",
-  "last_refreshed_at": "2026-12-20T19:19:14.238547Z",
+  "first_seen_at": "2026-12-25T20:49:04.530498Z",
+  "last_refreshed_at": "2026-12-25T20:49:04.530502Z",
   "consecutive_refresh_failures": 0
 }

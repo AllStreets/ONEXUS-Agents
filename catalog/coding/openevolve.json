@@ -1,19 +1,19 @@
 {
   "slug": "openevolve",
   "name": "openevolve",
-  "tagline": "Open-source implementation of AlphaEvolve",
+  "tagline": "Open-source implementation of AlphaEvolve: an evolutionary coding agent that uses LLMs to discover and optimize algorithms for any problem you can score",
   "category": "coding",
   "tags": [
+    "algorithm-discovery",
     "alpha-evolve",
-    "alphacode",
     "alphaevolve",
+    "automl",
+    "code-optimization",
     "coding-agent",
     "deepmind",
-    "deepmind-lab",
-    "discovery",
-    "distributed-evolutionary-algorithms",
     "evolutionary-algorithms",
-    "evolutionary-computation"
+    "evolutionary-computation",
+    "genetic-algorithm"
   ],
   "author": {
     "type": "org",
@@ -24,17 +24,17 @@
     "primary": "github",
     "github": "algorithmicsuperintelligence/openevolve",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://pypi.org/project/openevolve/"
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 8072,
+    "stars": 8121,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T14:54:24Z",
+    "last_commit_at": "2026-12-25T18:52:28Z",
     "first_commit_at": "2025-05-15T11:46:52Z",
-    "forks": 1278,
-    "watchers": 51,
-    "open_issues": 105,
+    "forks": 1288,
+    "watchers": 52,
+    "open_issues": 97,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4121,
-  "rank_in_category": 128,
+  "composite_score": 0.4126,
+  "rank_in_category": 127,
   "discovered_via": "auto",
   "first_seen_at": "2026-04-30T16:11:08.419584Z",
-  "last_refreshed_at": "2026-12-20T17:38:13.120979Z",
+  "last_refreshed_at": "2026-12-25T19:13:12.722091Z",
   "consecutive_refresh_failures": 0
 }

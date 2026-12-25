@@ -1,9 +1,10 @@
 {
   "slug": "deskdive",
   "name": "DeskDive",
-  "tagline": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+  "tagline": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
   "category": "desktop-os-automation",
   "tags": [
+    "claude-code",
     "codex",
     "computer-use",
     "computer-use-agent",
@@ -12,8 +13,7 @@
     "desktop-automation",
     "gemini-live",
     "gui-agent",
-    "linux",
-    "macos"
+    "linux"
   ],
   "author": {
     "type": "user",
@@ -24,17 +24,17 @@
     "primary": "github",
     "github": "lymvista/DeskDive",
     "huggingface": null,
-    "homepage": "https://lymvista.github.io/DeskDive/"
+    "homepage": "https://deskdive.dev/"
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 4400,
+    "stars": 6337,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T16:26:48Z",
-    "first_commit_at": "2026-12-15T09:44:01Z",
-    "forks": 479,
-    "watchers": 18,
-    "open_issues": 75,
+    "last_commit_at": "2026-12-25T19:14:22Z",
+    "first_commit_at": "2026-12-15T09:45:49Z",
+    "forks": 719,
+    "watchers": 26,
+    "open_issues": 46,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4851,
-  "rank_in_category": 16,
+  "composite_score": 0.4946,
+  "rank_in_category": 15,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T07:19:21.307695Z",
-  "last_refreshed_at": "2026-12-20T18:40:35.519350Z",
+  "last_refreshed_at": "2026-12-25T20:06:14.345782Z",
   "consecutive_refresh_failures": 0
 }

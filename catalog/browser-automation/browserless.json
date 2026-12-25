@@ -1,0 +1,60 @@
+{
+  "slug": "browserless",
+  "name": "browserless",
+  "tagline": "Self-hosted headless browsers in Docker for Puppeteer, Playwright and AI agents. Or use our cloud.",
+  "category": "browser-automation",
+  "tags": [
+    "browserless",
+    "chrome",
+    "docker",
+    "firefox",
+    "nodejs",
+    "playwright",
+    "puppeteer",
+    "typescript",
+    "webkit",
+    "websocket"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "browserless",
+    "url": "https://github.com/browserless"
+  },
+  "source": {
+    "primary": "github",
+    "github": "browserless/browserless",
+    "huggingface": null,
+    "homepage": "https://browserless.io/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 14061,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-25T11:19:13Z",
+    "first_commit_at": "2017-11-17T04:35:31Z",
+    "forks": 1068,
+    "watchers": 78,
+    "open_issues": 18,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4891,
+  "rank_in_category": 32,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:04:13.254613Z",
+  "last_refreshed_at": "2026-12-25T20:04:13.254617Z",
+  "consecutive_refresh_failures": 0
+}

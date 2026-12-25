@@ -1,7 +1,7 @@
 {
   "slug": "ffmpeg-skill",
   "name": "ffmpeg-skill",
-  "tagline": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clou",
+  "tagline": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No ",
   "category": "coding",
   "tags": [
     "agent-skills",
@@ -24,17 +24,17 @@
     "primary": "github",
     "github": "kajisho5/ffmpeg-skill",
     "huggingface": null,
-    "homepage": "https://www.npmjs.com/package/ffmpeg-skill"
+    "homepage": "https://kajisho5.github.io/ffmpeg-skill/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 18073,
+    "stars": 18721,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-19T14:31:18Z",
+    "last_commit_at": "2026-12-25T18:27:02Z",
     "first_commit_at": "2026-09-03T14:33:39Z",
-    "forks": 1374,
+    "forks": 1425,
     "watchers": 33,
-    "open_issues": 18,
+    "open_issues": 16,
     "archived": false,
     "is_fork": false,
     "is_template": true,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.3445,
-  "rank_in_category": 292,
+  "composite_score": 0.3461,
+  "rank_in_category": 297,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-28T18:41:17.107319Z",
-  "last_refreshed_at": "2026-12-20T17:38:07.115417Z",
+  "last_refreshed_at": "2026-12-25T19:13:06.954568Z",
   "consecutive_refresh_failures": 0
 }

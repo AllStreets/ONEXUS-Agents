@@ -1,0 +1,60 @@
+{
+  "slug": "wingsuit",
+  "name": "wingsuit",
+  "tagline": "Open-source voice control and AI agent for Mac. Talk to your Mac and it does the work. An alternative to OpenAI Skydive for Claude, OpenAI, OpenRouter or local models.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "accessibility",
+    "ai-agent",
+    "ai-assistant",
+    "claude",
+    "computer-use",
+    "computer-use-agent",
+    "desktop-automation",
+    "local-llm",
+    "mac-automation",
+    "macos"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "loperdev",
+    "url": "https://github.com/loperdev"
+  },
+  "source": {
+    "primary": "github",
+    "github": "loperdev/wingsuit",
+    "huggingface": null,
+    "homepage": "https://www.fyltre.ai/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 577,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-17T22:14:27Z",
+    "first_commit_at": "2026-12-15T18:26:29Z",
+    "forks": 58,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3454,
+  "rank_in_category": 139,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:06:17.383428Z",
+  "last_refreshed_at": "2026-12-25T20:06:17.383432Z",
+  "consecutive_refresh_failures": 0
+}

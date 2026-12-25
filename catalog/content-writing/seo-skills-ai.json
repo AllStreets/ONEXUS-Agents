@@ -1,36 +1,40 @@
 {
   "slug": "seo-skills-ai",
   "name": "seo-skills-ai",
-  "tagline": "SEO Skills AI: Universal AI SEO Agent & Technical Optimization Suite across Claude Code, Antigravity, Cursor, Windsurf, Copilot, ChatGPT, and Cline.",
+  "tagline": "Universal AI SEO Agent Skills (27 skills, 18 sub-agents), Streamable HTTP & stdio MCP 2025-11-25 server, and tool export for Claude Code, OpenAI Codex, Grok/xAI, and Cursor.",
   "category": "content-writing",
   "tags": [
     "agent-skills",
+    "anthropic",
+    "chatgpt",
     "claude-code",
     "codex",
     "cursor",
+    "function-calling",
+    "grok",
     "mcp",
-    "seo"
+    "mcp-server"
   ],
   "author": {
     "type": "user",
-    "handle": "seoskillsai",
-    "url": "https://github.com/seoskillsai"
+    "handle": "onlineopti",
+    "url": "https://github.com/onlineopti"
   },
   "source": {
     "primary": "github",
-    "github": "seoskillsai/seo-skills-ai",
+    "github": "onlineopti/seo-skills-ai",
     "huggingface": null,
     "homepage": "https://seoskillsai.com/"
   },
   "license": "MIT",
   "metrics": {
-    "stars": 25,
+    "stars": 34,
     "downloads_30d": null,
-    "last_commit_at": "2026-11-12T16:44:40Z",
+    "last_commit_at": "2026-12-25T17:57:41Z",
     "first_commit_at": "2026-08-19T16:37:15Z",
     "forks": 4,
     "watchers": 0,
-    "open_issues": 3,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -43,16 +47,17 @@
     "has_ci": null,
     "readme_length": null,
     "frameworks": [
+      "anthropic-sdk",
       "mcp"
     ]
   },
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4353,
-  "rank_in_category": 42,
+  "composite_score": 0.4684,
+  "rank_in_category": 32,
   "discovered_via": "auto",
-  "first_seen_at": "2026-08-25T14:24:41.292685Z",
-  "last_refreshed_at": "2026-12-20T18:16:15.192327Z",
+  "first_seen_at": "2026-12-25T19:48:45.945324Z",
+  "last_refreshed_at": "2026-12-25T19:48:45.945328Z",
   "consecutive_refresh_failures": 0
 }

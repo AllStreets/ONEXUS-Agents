@@ -1,19 +1,19 @@
 {
   "slug": "hermes-tweet",
   "name": "hermes-tweet",
-  "tagline": "Hermes X (Twitter) plugin that gives Hermes Agent monitors, automation & tweet search. Not affiliated with X Corp.",
+  "tagline": "Hermes X (Twitter) plugin for Hermes Agent. Search tweets, monitor accounts and export followers. Not affiliated with X Corp.",
   "category": "social-media",
   "tags": [
-    "agent-skill",
-    "agent-tools",
     "ai-agent",
-    "follower-export",
     "hermes-agent",
     "hermes-agent-plugin",
     "hermes-plugin",
-    "hermes-skill",
+    "hermes-skills",
     "hermes-twitter",
-    "python"
+    "python",
+    "search-tweets",
+    "tweet-search",
+    "twitter"
   ],
   "author": {
     "type": "org",
@@ -30,11 +30,11 @@
   "metrics": {
     "stars": 43,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-14T08:33:45Z",
-    "first_commit_at": "2026-05-05T23:42:53Z",
+    "last_commit_at": "2026-12-24T14:10:13Z",
+    "first_commit_at": "2026-05-05T23:39:08Z",
     "forks": 3,
     "watchers": 0,
-    "open_issues": 0,
+    "open_issues": 7,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4858,
-  "rank_in_category": 54,
+  "composite_score": 0.5169,
+  "rank_in_category": 49,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:47:34.892165Z",
-  "last_refreshed_at": "2026-12-20T19:06:28.840305Z",
+  "last_refreshed_at": "2026-12-25T20:41:13.949940Z",
   "consecutive_refresh_failures": 0
 }

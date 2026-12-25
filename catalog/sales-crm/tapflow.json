@@ -1,0 +1,62 @@
+{
+  "slug": "tapflow",
+  "name": "tapflow",
+  "tagline": "Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing through MCP, and automated regression testing in CI.",
+  "category": "sales-crm",
+  "tags": [
+    "android",
+    "android-emulator",
+    "app-testing",
+    "appetize-alternative",
+    "browserstack-alternative",
+    "developer-tools",
+    "e2e-testing",
+    "flutter",
+    "good-first-issue",
+    "ios"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "jo-duchan",
+    "url": "https://github.com/jo-duchan"
+  },
+  "source": {
+    "primary": "github",
+    "github": "jo-duchan/tapflow",
+    "huggingface": null,
+    "homepage": "https://www.tapflow.dev/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 2665,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-25T19:16:54Z",
+    "first_commit_at": "2026-05-07T15:35:04Z",
+    "forks": 283,
+    "watchers": 11,
+    "open_issues": 61,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.7691,
+  "rank_in_category": 2,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:37:42.598908Z",
+  "last_refreshed_at": "2026-12-25T20:37:42.598911Z",
+  "consecutive_refresh_failures": 0
+}

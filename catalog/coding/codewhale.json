@@ -1,7 +1,7 @@
 {
   "slug": "codewhale",
   "name": "Codewhale",
-  "tagline": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
+  "tagline": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
   "category": "coding",
   "tags": [
     "agent-client-protocol",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 41294,
+    "stars": 41319,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T13:34:32Z",
+    "last_commit_at": "2026-12-25T06:32:30Z",
     "first_commit_at": "2026-01-20T14:57:35Z",
-    "forks": 3599,
+    "forks": 3613,
     "watchers": 157,
-    "open_issues": 103,
+    "open_issues": 131,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -54,9 +54,9 @@
   "runnable": true,
   "adapter_ref": "mcp/stdio",
   "composite_score": 0.4846,
-  "rank_in_category": 17,
+  "rank_in_category": 18,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-20T04:12:39.730750Z",
-  "last_refreshed_at": "2026-12-20T17:38:03.413464Z",
+  "last_refreshed_at": "2026-12-25T19:13:03.427335Z",
   "consecutive_refresh_failures": 0
 }

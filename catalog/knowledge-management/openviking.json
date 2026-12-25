@@ -11,9 +11,9 @@
     "context-database",
     "dsh-plugin",
     "knowledge-base",
+    "magpie-plugin",
     "memory",
-    "memory-management",
-    "self-evolving"
+    "memory-management"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "AGPL-3.0",
   "metrics": {
-    "stars": 43888,
+    "stars": 44099,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T17:09:25Z",
-    "first_commit_at": "2026-01-29T12:29:19Z",
-    "forks": 3733,
+    "last_commit_at": "2026-12-25T17:09:49Z",
+    "first_commit_at": "2026-01-05T07:11:17Z",
+    "forks": 3769,
     "watchers": 118,
-    "open_issues": 1981,
+    "open_issues": 2002,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.7129,
+  "composite_score": 0.7149,
   "rank_in_category": 28,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T22:26:53.079869Z",
-  "last_refreshed_at": "2026-12-20T18:32:59.828713Z",
+  "last_refreshed_at": "2026-12-25T20:01:21.722935Z",
   "consecutive_refresh_failures": 0
 }

@@ -11,9 +11,9 @@
     "ai-agents",
     "ai-assistant",
     "ai-workspace",
+    "claude-cowork-alternative",
     "company-as-code",
-    "company-operating-system",
-    "company-os"
+    "company-operating-system"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "NOASSERTION",
   "metrics": {
-    "stars": 20940,
+    "stars": 20973,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T18:13:50Z",
-    "first_commit_at": "2024-10-05T17:01:01Z",
-    "forks": 3490,
+    "last_commit_at": "2026-12-25T20:08:37Z",
+    "first_commit_at": "2024-10-05T17:01:40Z",
+    "forks": 3486,
     "watchers": 146,
-    "open_issues": 61,
+    "open_issues": 50,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5546,
-  "rank_in_category": 7,
+  "composite_score": 0.5586,
+  "rank_in_category": 8,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:34:22.559395Z",
-  "last_refreshed_at": "2026-12-20T18:59:39.878819Z",
+  "last_refreshed_at": "2026-12-25T20:28:06.907185Z",
   "consecutive_refresh_failures": 0
 }

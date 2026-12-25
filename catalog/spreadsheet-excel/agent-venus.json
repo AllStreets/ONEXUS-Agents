@@ -1,0 +1,60 @@
+{
+  "slug": "agent-venus",
+  "name": "Agent-Venus",
+  "tagline": "Agent-Venus is a family of efficient, intrinsically safe multimodal MoE agents supporting tool use, skill following, terminal coding, file operations, browser use, agentic search, and computer use.",
+  "category": "spreadsheet-excel",
+  "tags": [
+    "agent",
+    "agentic-search",
+    "base-model",
+    "browser-use",
+    "computer-use",
+    "deep-research",
+    "file-operations",
+    "general-agent",
+    "skill-agent",
+    "terminal-coding"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "inclusionAI",
+    "url": "https://github.com/inclusionAI"
+  },
+  "source": {
+    "primary": "github",
+    "github": "inclusionAI/Agent-Venus",
+    "huggingface": null,
+    "homepage": "https://www.inclusion-ai.org/Agent-Venus/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 67,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-25T08:36:04Z",
+    "first_commit_at": "2026-12-22T08:10:09Z",
+    "forks": 3,
+    "watchers": 2,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2916,
+  "rank_in_category": 22,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-25T20:51:44.823233Z",
+  "last_refreshed_at": "2026-12-25T20:51:44.823237Z",
+  "consecutive_refresh_failures": 0
+}

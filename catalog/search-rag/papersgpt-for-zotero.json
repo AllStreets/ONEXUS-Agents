@@ -1,7 +1,7 @@
 {
   "slug": "papersgpt-for-zotero",
   "name": "papersgpt-for-zotero",
-  "tagline": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Minimax M4, 30+ LLMs or fully local. MCP server built in.",
+  "tagline": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Claude Opus/Sonnet 5.6, Minimax M4, 30+ LLMs or fully local. MCP server built",
   "category": "search-rag",
   "tags": [
     "academic-writing",
@@ -28,10 +28,10 @@
   },
   "license": "AGPL-3.0",
   "metrics": {
-    "stars": 2735,
+    "stars": 2737,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-14T15:16:57Z",
-    "first_commit_at": "2024-11-22T04:39:49Z",
+    "last_commit_at": "2026-12-22T05:43:12Z",
+    "first_commit_at": "2024-11-22T03:03:59Z",
     "forks": 98,
     "watchers": 13,
     "open_issues": 77,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4561,
-  "rank_in_category": 16,
+  "composite_score": 0.4586,
+  "rank_in_category": 15,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-20T18:48:51.009921Z",
-  "last_refreshed_at": "2026-12-20T18:48:51.009924Z",
+  "first_seen_at": "2026-12-25T20:11:29.051447Z",
+  "last_refreshed_at": "2026-12-25T20:11:29.051450Z",
   "consecutive_refresh_failures": 0
 }

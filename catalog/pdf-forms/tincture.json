@@ -1,19 +1,19 @@
 {
   "slug": "tincture",
   "name": "tincture",
-  "tagline": "Typographic-quality PDF generation for Elixir. Zero dependencies — no Chrome, no wkhtmltopdf. TeX hyphenation, Knuth-Plass line breaking, TrueType/OpenType embedding with subsetting, forms and AES-256",
+  "tagline": "PDF generation for Elixir with no runtime dependencies: Factur-X / ZUGFeRD electronic invoices, PDF/A and PDF/UA checked with veraPDF in CI, forms, signatures and AES-256 encryption, with TeX hyphenat",
   "category": "pdf-forms",
   "tags": [
     "acroform",
-    "beam",
+    "e-invoicing",
     "elixir",
+    "en16931",
     "erlang",
     "erlguten",
+    "factur-x",
     "font-subsetting",
-    "hex-package",
     "hyphenation",
-    "knuth-plass",
-    "opentype"
+    "knuth-plass"
   ],
   "author": {
     "type": "user",
@@ -28,10 +28,10 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 32,
+    "stars": 33,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-03T17:48:20Z",
-    "first_commit_at": "2026-02-20T19:48:34Z",
+    "last_commit_at": "2026-12-24T10:23:18Z",
+    "first_commit_at": "2026-07-26T06:10:42Z",
     "forks": 1,
     "watchers": 0,
     "open_issues": 0,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4599,
-  "rank_in_category": 74,
+  "composite_score": 0.4727,
+  "rank_in_category": 70,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:58:17.876249Z",
-  "last_refreshed_at": "2026-12-20T19:22:56.849199Z",
+  "last_refreshed_at": "2026-12-25T20:50:50.992745Z",
   "consecutive_refresh_failures": 0
 }
