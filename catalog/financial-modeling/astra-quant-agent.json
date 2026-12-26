@@ -1,7 +1,7 @@
 {
   "slug": "astra-quant-agent",
   "name": "astra-quant-agent",
-  "tagline": "Self-hosted OKX V5 perpetuals AI quant terminal (v1.0.3 GA): V3 multi-playbook, 62 fail-closed risk gates, backtest workbench & Diff rollback.",
+  "tagline": "Self-hosted trading terminal for OKX perpetuals. Follow signals through AI review, risk checks and execution on a live, read-only dashboard.",
   "category": "financial-modeling",
   "tags": [
     "ai-agent",
@@ -30,11 +30,11 @@
   "metrics": {
     "stars": 438,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-25T16:52:43Z",
+    "last_commit_at": "2026-12-26T17:51:13Z",
     "first_commit_at": "2026-08-30T14:38:52Z",
     "forks": 124,
     "watchers": 2,
-    "open_issues": 1,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5073,
-  "rank_in_category": 41,
+  "composite_score": 0.4845,
+  "rank_in_category": 52,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-20T04:37:31.161455Z",
-  "last_refreshed_at": "2026-12-25T19:35:19.516260Z",
+  "last_refreshed_at": "2026-12-26T18:22:47.241908Z",
   "consecutive_refresh_failures": 0
 }

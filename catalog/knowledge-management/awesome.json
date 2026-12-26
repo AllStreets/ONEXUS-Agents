@@ -1,31 +1,35 @@
 {
   "slug": "awesome",
-  "name": "Awesome",
-  "tagline": "My Awesome from the starred repos 😋",
+  "name": "awesome",
+  "tagline": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
   "category": "knowledge-management",
   "tags": [
-    "awesome"
+    "awesome",
+    "awesome-list",
+    "lists",
+    "resources",
+    "unicorns"
   ],
   "author": {
     "type": "user",
-    "handle": "skyfe79",
-    "url": "https://github.com/skyfe79"
+    "handle": "sindresorhus",
+    "url": "https://github.com/sindresorhus"
   },
   "source": {
     "primary": "github",
-    "github": "skyfe79/Awesome",
+    "github": "sindresorhus/awesome",
     "huggingface": null,
     "homepage": null
   },
-  "license": "MIT",
+  "license": "CC0-1.0",
   "metrics": {
-    "stars": 11,
+    "stars": 558915,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-21T01:56:45Z",
-    "first_commit_at": "2021-08-27T18:04:04Z",
-    "forks": 3,
-    "watchers": 1,
-    "open_issues": 0,
+    "last_commit_at": "2026-09-02T02:10:47Z",
+    "first_commit_at": "2014-07-11T13:42:24Z",
+    "forks": 39316,
+    "watchers": 8605,
+    "open_issues": 102,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -40,12 +44,12 @@
     "frameworks": []
   },
   "benchmarks": [],
-  "runnable": true,
-  "adapter_ref": "mcp/stdio",
+  "runnable": false,
+  "adapter_ref": null,
   "composite_score": 0.0,
-  "rank_in_category": 355,
+  "rank_in_category": 320,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-12T07:57:47.552675Z",
-  "last_refreshed_at": "2026-12-25T20:50:22.583850Z",
+  "first_seen_at": "2026-12-26T18:01:55.317782Z",
+  "last_refreshed_at": "2026-12-26T18:01:55.317786Z",
   "consecutive_refresh_failures": 0
 }

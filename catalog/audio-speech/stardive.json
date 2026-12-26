@@ -1,35 +1,40 @@
 {
   "slug": "stardive",
-  "name": "stardive",
-  "tagline": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+  "name": "StarDive",
+  "tagline": "用中文语音控制 Mac 和 Windows。StarDive 基于字节跳动 Seed 和阿里通义千问，优化了中文语音识别、屏幕理解与桌面操作。你可以让它指出按钮、预演步骤，也可以授权它帮你点击和输入。源自 Freefall，对标 OpenAI Skydive。Mandarin voice control for macOS and Windows. 源码公开，新增部分限非商用。",
   "category": "audio-speech",
   "tags": [
     "ai-agent",
-    "ios",
-    "iphone",
-    "swift",
-    "voice-agent"
+    "bytedance",
+    "chinese",
+    "computer-use",
+    "desktop-agent",
+    "doubao",
+    "doubao-seed",
+    "freefall",
+    "gui-agent",
+    "macos"
   ],
   "author": {
-    "type": "user",
-    "handle": "DanielOu1208",
-    "url": "https://github.com/DanielOu1208"
+    "type": "org",
+    "handle": "starixs",
+    "url": "https://github.com/starixs"
   },
   "source": {
     "primary": "github",
-    "github": "DanielOu1208/stardive",
+    "github": "starixs/StarDive",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://starixs.github.io/StarDive/"
   },
-  "license": "Apache-2.0",
+  "license": "NOASSERTION",
   "metrics": {
-    "stars": 858,
+    "stars": 921,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-18T23:19:34Z",
-    "first_commit_at": "2026-12-16T10:20:02Z",
-    "forks": 144,
-    "watchers": 5,
-    "open_issues": 3,
+    "last_commit_at": "2026-12-26T18:43:27Z",
+    "first_commit_at": "2026-12-16T02:20:42Z",
+    "forks": 130,
+    "watchers": 6,
+    "open_issues": 42,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5057,
-  "rank_in_category": 53,
+  "composite_score": 0.5162,
+  "rank_in_category": 49,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-19T18:21:13.867250Z",
-  "last_refreshed_at": "2026-12-25T19:55:51.297380Z",
+  "first_seen_at": "2026-12-26T18:46:09.988440Z",
+  "last_refreshed_at": "2026-12-26T18:46:09.988444Z",
   "consecutive_refresh_failures": 0
 }

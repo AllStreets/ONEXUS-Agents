@@ -1,0 +1,62 @@
+{
+  "slug": "droidpod",
+  "name": "droidpod",
+  "tagline": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "accessibility",
+    "ai-agent",
+    "ai-agents",
+    "android",
+    "android-automation",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "oauth2",
+    "remote-mcp"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "HyunSeob",
+    "url": "https://github.com/HyunSeob"
+  },
+  "source": {
+    "primary": "github",
+    "github": "HyunSeob/droidpod",
+    "huggingface": null,
+    "homepage": "https://hyunseob.github.io/droidpod/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 1027,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-26T13:59:19Z",
+    "first_commit_at": "2026-12-10T07:51:02Z",
+    "forks": 150,
+    "watchers": 4,
+    "open_issues": 14,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4488,
+  "rank_in_category": 44,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-26T19:02:59.116135Z",
+  "last_refreshed_at": "2026-12-26T19:02:59.116139Z",
+  "consecutive_refresh_failures": 0
+}

@@ -4,6 +4,7 @@
   "tagline": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
   "category": "education-tutoring",
   "tags": [
+    "agent-swarm",
     "agents",
     "ai",
     "ai-agents",
@@ -12,8 +13,7 @@
     "course",
     "deep-learning",
     "dsh",
-    "from-scratch",
-    "generative-ai"
+    "from-scratch"
   ],
   "author": {
     "type": "user",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 83736,
+    "stars": 84309,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-19T14:07:05Z",
+    "last_commit_at": "2026-12-26T14:36:32Z",
     "first_commit_at": "2026-03-18T15:19:10Z",
-    "forks": 15131,
-    "watchers": 483,
-    "open_issues": 84,
+    "forks": 15251,
+    "watchers": 485,
+    "open_issues": 92,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -47,17 +47,16 @@
     "has_ci": null,
     "readme_length": null,
     "frameworks": [
-      "mcp",
-      "transformers"
+      "mcp"
     ]
   },
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.709,
-  "rank_in_category": 2,
+  "composite_score": 0.7183,
+  "rank_in_category": 1,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-20T17:41:25.218417Z",
-  "last_refreshed_at": "2026-12-20T17:41:25.218421Z",
-  "consecutive_refresh_failures": 1
+  "first_seen_at": "2026-12-25T19:16:18.004909Z",
+  "last_refreshed_at": "2026-12-26T18:00:40.808491Z",
+  "consecutive_refresh_failures": 0
 }

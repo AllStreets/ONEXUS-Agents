@@ -1,0 +1,60 @@
+{
+  "slug": "pi-roam-bio",
+  "name": "pi-roam-bio",
+  "tagline": "Provider-agnostic bioinformatics agent substrate: manifests + SQL over DuckDB are the program",
+  "category": "bioinformatics",
+  "tags": [
+    "ai-agents",
+    "apache-arrow",
+    "bioinformatics",
+    "duckdb",
+    "duckhts",
+    "ducknng",
+    "genomics",
+    "knowledge-graph",
+    "llm",
+    "ontology"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "sounkou-bioinfo",
+    "url": "https://github.com/sounkou-bioinfo"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sounkou-bioinfo/pi-roam-bio",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 7,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-26T15:44:47Z",
+    "first_commit_at": "2026-06-27T16:20:24Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3761,
+  "rank_in_category": 28,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-26T19:19:45.196047Z",
+  "last_refreshed_at": "2026-12-26T19:19:45.196050Z",
+  "consecutive_refresh_failures": 0
+}

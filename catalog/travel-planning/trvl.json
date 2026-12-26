@@ -1,7 +1,7 @@
 {
   "slug": "trvl",
   "name": "trvl",
-  "tagline": "Travel MCP server + CLI for AI assistants — flights, hotels, trains, cars, ferries, price alerts. No API keys, single Go binary. 1 smart MCP tool + 66 aliases (98.9% smaller tools/list). Works with Cl",
+  "tagline": "Travel MCP server + CLI for AI assistants: flights, hotels, trains, buses, ferries, cars, price alerts. No personal API key for the default search, single Go binary. 1 smart MCP tool + 66 older tool n",
   "category": "travel-planning",
   "tags": [
     "ai-agent",
@@ -30,7 +30,7 @@
   "metrics": {
     "stars": 104,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-25T19:25:19Z",
+    "last_commit_at": "2026-12-26T19:26:09Z",
     "first_commit_at": "2026-04-02T10:18:49Z",
     "forks": 12,
     "watchers": 0,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5761,
-  "rank_in_category": 10,
+  "composite_score": 0.5762,
+  "rank_in_category": 11,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:40:05.100935Z",
-  "last_refreshed_at": "2026-12-25T20:33:52.389937Z",
+  "last_refreshed_at": "2026-12-26T19:33:37.191130Z",
   "consecutive_refresh_failures": 0
 }

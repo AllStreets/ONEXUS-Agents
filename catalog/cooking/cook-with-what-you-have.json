@@ -1,7 +1,7 @@
 {
   "slug": "cook-with-what-you-have",
   "name": "cook-with-what-you-have",
-  "tagline": "AI recipe generator that turns available ingredients into recipes with steps, timers, and nutrition details.",
+  "tagline": "Turn ingredients you already have into AI-generated recipes with step-by-step instructions, cooking timers, and nutrition estimates.",
   "category": "cooking",
   "tags": [
     "ai-cooking",
@@ -22,13 +22,13 @@
     "primary": "github",
     "github": "theadhithyankr/cook-with-what-you-have",
     "huggingface": null,
-    "homepage": "https://cookwithwhatyouhave-dhf3llguf-adhithyans-projects-81268a7f.vercel.app/"
+    "homepage": null
   },
   "license": "Unknown",
   "metrics": {
     "stars": 0,
     "downloads_30d": null,
-    "last_commit_at": "2026-06-27T08:11:06Z",
+    "last_commit_at": "2026-12-26T17:35:32Z",
     "first_commit_at": "2025-04-11T09:47:08Z",
     "forks": 0,
     "watchers": 1,
@@ -49,10 +49,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.2821,
-  "rank_in_category": 68,
+  "composite_score": 0.4326,
+  "rank_in_category": 43,
   "discovered_via": "auto",
   "first_seen_at": "2026-06-02T17:53:38.914122Z",
-  "last_refreshed_at": "2026-12-25T20:45:05.822327Z",
+  "last_refreshed_at": "2026-12-26T19:41:46.381537Z",
   "consecutive_refresh_failures": 0
 }
