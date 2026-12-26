@@ -1,0 +1,49 @@
+{
+  "slug": "echo",
+  "name": "echo",
+  "tagline": "Talk to your Windows PC and it does the work. Voice agent with its own local vision model, Echo Vision 1.",
+  "category": "audio-speech",
+  "tags": [],
+  "author": {
+    "type": "user",
+    "handle": "deegolol",
+    "url": "https://github.com/deegolol"
+  },
+  "source": {
+    "primary": "github",
+    "github": "deegolol/echo",
+    "huggingface": null,
+    "homepage": "https://huggingface.co/deegoo/echo-vision-1"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 170,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-23T15:30:10Z",
+    "first_commit_at": "2026-12-20T21:36:17Z",
+    "forks": 17,
+    "watchers": 1,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4586,
+  "rank_in_category": 73,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-26T18:48:40.372524Z",
+  "last_refreshed_at": "2026-12-26T18:48:40.372527Z",
+  "consecutive_refresh_failures": 0
+}

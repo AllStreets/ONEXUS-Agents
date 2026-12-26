@@ -1,0 +1,49 @@
+{
+  "slug": "auto-ontology",
+  "name": "auto-ontology",
+  "tagline": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM ",
+  "category": "desktop-os-automation",
+  "tags": [],
+  "author": {
+    "type": "org",
+    "handle": "NVIDIA",
+    "url": "https://github.com/NVIDIA"
+  },
+  "source": {
+    "primary": "github",
+    "github": "NVIDIA/auto-ontology",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 21009,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-26T00:38:05Z",
+    "first_commit_at": "2026-04-06T07:28:02Z",
+    "forks": 2023,
+    "watchers": 76,
+    "open_issues": 535,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4714,
+  "rank_in_category": 26,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-26T19:00:30.199855Z",
+  "last_refreshed_at": "2026-12-26T19:00:30.199859Z",
+  "consecutive_refresh_failures": 0
+}

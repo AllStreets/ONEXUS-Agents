@@ -1,7 +1,7 @@
 {
   "slug": "sre-agent-skills",
   "name": "sre-agent-skills",
-  "tagline": "14 production-ready SRE, DevOps & Platform Engineering Agent Skills (SKILL.md) for Google Chrome Skills, Antigravity, Gemini CLI, Claude Code, and Cursor — with validator CI, examples, and secret-safe",
+  "tagline": "16 production-ready SRE, DevOps & Platform Engineering Agent Skills (SKILL.md) for Google Chrome Skills, Antigravity, Gemini CLI, Claude Code, and Cursor — with pre-LLM secret scrubbing, validator CI,",
   "category": "devops-sre",
   "tags": [
     "agent-skills",
@@ -28,11 +28,11 @@
   "metrics": {
     "stars": 19,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-24T13:16:45Z",
+    "last_commit_at": "2026-12-26T16:50:41Z",
     "first_commit_at": "2026-12-24T13:08:24Z",
     "forks": 7,
     "watchers": 0,
-    "open_issues": 1,
+    "open_issues": 0,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -49,10 +49,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4106,
-  "rank_in_category": 136,
+  "composite_score": 0.3895,
+  "rank_in_category": 150,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-25T20:16:54.856032Z",
-  "last_refreshed_at": "2026-12-25T20:16:54.856035Z",
+  "last_refreshed_at": "2026-12-26T19:14:48.635223Z",
   "consecutive_refresh_failures": 0
 }

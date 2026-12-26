@@ -1,0 +1,59 @@
+{
+  "slug": "leadpulse-x402",
+  "name": "leadpulse-x402",
+  "tagline": "leadpulse-x402",
+  "category": "sales-crm",
+  "tags": [
+    "b2b-enrichment",
+    "base-usdc",
+    "clearbit-alternative",
+    "mcp",
+    "sales-agent",
+    "tech-stack",
+    "x402"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "gewenbo01-debug",
+    "url": "https://github.com/gewenbo01-debug"
+  },
+  "source": {
+    "primary": "github",
+    "github": "gewenbo01-debug/leadpulse-x402",
+    "huggingface": null,
+    "homepage": "https://leadpulse.psyverse.fun/"
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-18T23:07:07Z",
+    "first_commit_at": "2026-12-09T21:59:17Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4754,
+  "rank_in_category": 64,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-26T19:35:53.837670Z",
+  "last_refreshed_at": "2026-12-26T19:35:53.837673Z",
+  "consecutive_refresh_failures": 0
+}

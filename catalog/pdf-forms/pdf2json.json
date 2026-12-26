@@ -1,0 +1,60 @@
+{
+  "slug": "pdf2json",
+  "name": "pdf2json",
+  "tagline": "PDF to JSON parser in node.js: extract text, form fields and layout from PDF files. Zero dependencies, TypeScript types, CLI included.",
+  "category": "pdf-forms",
+  "tags": [
+    "acroform",
+    "cli",
+    "form-fields",
+    "json",
+    "node",
+    "nodejs",
+    "pdf",
+    "pdf-converter",
+    "pdf-extraction",
+    "pdf-form"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "modesty",
+    "url": "https://github.com/modesty"
+  },
+  "source": {
+    "primary": "github",
+    "github": "modesty/pdf2json",
+    "huggingface": null,
+    "homepage": "https://www.npmjs.com/package/pdf2json"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 2217,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-26T01:07:57Z",
+    "first_commit_at": "2012-11-09T18:21:24Z",
+    "forks": 397,
+    "watchers": 48,
+    "open_issues": 80,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.7122,
+  "rank_in_category": 6,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-26T19:48:18.204355Z",
+  "last_refreshed_at": "2026-12-26T19:48:18.204358Z",
+  "consecutive_refresh_failures": 0
+}

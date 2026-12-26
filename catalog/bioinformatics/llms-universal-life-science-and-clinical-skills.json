@@ -1,9 +1,18 @@
 {
   "slug": "llms-universal-life-science-and-clinical-skills",
   "name": "LLMs-Universal-Life-Science-and-Clinical-Skills-",
-  "tagline": "LLMs-Universal-Life-Science-and-Clinical-Skills-",
+  "tagline": "More than 1,000 SKILL.md files that give AI agents instructions for genomics, single-cell, drug discovery and clinical research tasks, with the BioKernel runtime",
   "category": "bioinformatics",
-  "tags": [],
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "bioinformatics",
+    "drug-discovery",
+    "genomics",
+    "life-sciences",
+    "mcp",
+    "single-cell"
+  ],
   "author": {
     "type": "user",
     "handle": "mdbabumiamssm",
@@ -13,13 +22,13 @@
     "primary": "github",
     "github": "mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://biomedsai.com/"
   },
   "license": "MIT",
   "metrics": {
     "stars": 36,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-25T03:58:17Z",
+    "last_commit_at": "2026-12-26T02:11:42Z",
     "first_commit_at": "2025-12-28T03:46:20Z",
     "forks": 8,
     "watchers": 0,
@@ -35,15 +44,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.4436,
-  "rank_in_category": 23,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5166,
+  "rank_in_category": 21,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:27:44.194738Z",
-  "last_refreshed_at": "2026-12-25T20:21:34.595369Z",
+  "last_refreshed_at": "2026-12-26T19:20:00.125925Z",
   "consecutive_refresh_failures": 0
 }

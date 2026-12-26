@@ -1,0 +1,62 @@
+{
+  "slug": "phone-cli",
+  "name": "phone-cli",
+  "tagline": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "adb",
+    "ai-agent",
+    "android",
+    "android-automation",
+    "blood",
+    "claude-code",
+    "cli",
+    "codex",
+    "computer-use",
+    "cursor"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "lusor-ai",
+    "url": "https://github.com/lusor-ai"
+  },
+  "source": {
+    "primary": "github",
+    "github": "lusor-ai/phone-cli",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 20,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-26T18:56:28Z",
+    "first_commit_at": "2026-12-25T19:42:28Z",
+    "forks": 3,
+    "watchers": 1,
+    "open_issues": 3,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3609,
+  "rank_in_category": 122,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-26T19:06:12.119223Z",
+  "last_refreshed_at": "2026-12-26T19:06:12.119226Z",
+  "consecutive_refresh_failures": 0
+}
