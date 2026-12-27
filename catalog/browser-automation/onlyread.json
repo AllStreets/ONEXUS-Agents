@@ -1,7 +1,7 @@
 {
   "slug": "onlyread",
   "name": "onlyread",
-  "tagline": "Make AI browser agents read-only: a Chrome extension that refuses writes (send, post, edit, delete) before they leave the browser.",
+  "tagline": "Make AI browser agents read-only: an open-source Chrome extension that refuses writes (send, post, edit, delete) before they leave the browser.",
   "category": "browser-automation",
   "tags": [
     "agent-security",
@@ -11,9 +11,9 @@
     "ai-security",
     "browser-agents",
     "browser-automation",
+    "browser-extension",
     "chatgpt",
-    "chrome-extension",
-    "claude"
+    "chrome-extension"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "AGPL-3.0",
   "metrics": {
-    "stars": 109,
+    "stars": 111,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-26T18:46:12Z",
-    "first_commit_at": "2026-11-05T11:31:49Z",
-    "forks": 49,
+    "last_commit_at": "2026-12-27T19:19:57Z",
+    "first_commit_at": "2026-11-05T11:32:23Z",
+    "forks": 50,
     "watchers": 2,
-    "open_issues": 40,
+    "open_issues": 39,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3561,
+  "composite_score": 0.3565,
   "rank_in_category": 129,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:11:37.412116Z",
-  "last_refreshed_at": "2026-12-26T18:55:49.733045Z",
+  "last_refreshed_at": "2026-12-27T19:20:03.746252Z",
   "consecutive_refresh_failures": 0
 }

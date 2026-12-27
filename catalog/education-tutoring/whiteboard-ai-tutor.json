@@ -1,7 +1,7 @@
 {
   "slug": "whiteboard-ai-tutor",
   "name": "whiteboard-ai-tutor",
-  "tagline": "Open-source whiteboard AI tutor: it draws while it explains and the student can interrupt, like the on-screen drawings in OpenAI's Skydive, as an open protocol for teaching. Claude, Gemini & DeepSeek ",
+  "tagline": "Open-source AI tutor that teaches math and science step by step on an interactive whiteboard. Try the demo without an API key. Explore a 288-run LLM benchmark of Claude, Gemini and DeepSeek, plus a se",
   "category": "education-tutoring",
   "tags": [
     "ai-teacher",
@@ -28,9 +28,9 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 663,
+    "stars": 667,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-18T06:19:54Z",
+    "last_commit_at": "2026-12-27T13:29:01Z",
     "first_commit_at": "2026-11-11T11:25:39Z",
     "forks": 38,
     "watchers": 12,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4811,
-  "rank_in_category": 41,
+  "composite_score": 0.4936,
+  "rank_in_category": 40,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T07:44:24.322617Z",
-  "last_refreshed_at": "2026-12-26T19:24:17.046376Z",
+  "last_refreshed_at": "2026-12-27T19:48:35.463723Z",
   "consecutive_refresh_failures": 0
 }

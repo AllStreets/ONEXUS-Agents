@@ -1,0 +1,55 @@
+{
+  "slug": "hermes-agent-control-room",
+  "name": "hermes-agent-control-room",
+  "tagline": "Control Room-first template for managing Hermes agents from one VPS agent to specialist teams and orchestrated workflows",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-control-room",
+    "ai-agents",
+    "hermes-agent",
+    "multi-agent",
+    "vps"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "shannhk",
+    "url": "https://github.com/shannhk"
+  },
+  "source": {
+    "primary": "github",
+    "github": "shannhk/hermes-agent-control-room",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 747,
+    "downloads_30d": null,
+    "last_commit_at": "2026-05-16T19:30:12Z",
+    "first_commit_at": "2026-05-15T14:27:11Z",
+    "forks": 106,
+    "watchers": 0,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2757,
+  "rank_in_category": 412,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-27T19:29:20.607876Z",
+  "last_refreshed_at": "2026-12-27T19:29:20.607880Z",
+  "consecutive_refresh_failures": 0
+}

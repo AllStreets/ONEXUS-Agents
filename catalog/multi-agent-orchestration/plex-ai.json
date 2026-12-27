@@ -1,0 +1,60 @@
+{
+  "slug": "plex-ai",
+  "name": "plex-ai",
+  "tagline": "Multi-agent orchestration for OpenAI Codex, Claude Code and Google Antigravity. Configure specialist roles, switch model profiles and verify work with PNet or BMad.",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-harness",
+    "agent-orchestration",
+    "agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "antigravity",
+    "bmad",
+    "claude-code",
+    "claude-skills",
+    "codex"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "pnetcloud",
+    "url": "https://github.com/pnetcloud"
+  },
+  "source": {
+    "primary": "github",
+    "github": "pnetcloud/plex-ai",
+    "huggingface": null,
+    "homepage": "https://pnet.cloud/projects/plex-ai"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 187,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-27T16:36:48Z",
+    "first_commit_at": "2026-10-17T13:08:01Z",
+    "forks": 3,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3156,
+  "rank_in_category": 351,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-27T19:52:16.920621Z",
+  "last_refreshed_at": "2026-12-27T19:52:16.920625Z",
+  "consecutive_refresh_failures": 0
+}
