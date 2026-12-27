@@ -1,7 +1,7 @@
 {
   "slug": "stardive",
   "name": "StarDive",
-  "tagline": "用中文语音控制 Mac 和 Windows。StarDive 基于字节跳动 Seed 和阿里通义千问，优化了中文语音识别、屏幕理解与桌面操作。你可以让它指出按钮、预演步骤，也可以授权它帮你点击和输入。源自 Freefall，对标 OpenAI Skydive。Mandarin voice control for macOS and Windows. 源码公开，新增部分限非商用。",
+  "tagline": "Native voice & screen AI agent for macOS & Windows: background AX actions, Agent Island, BYOK, Ollama & MCP. 原生语音桌面 AI Agent，人机交互新范式。",
   "category": "audio-speech",
   "tags": [
     "ai-agent",
@@ -11,8 +11,8 @@
     "desktop-agent",
     "doubao",
     "doubao-seed",
-    "freefall",
     "gui-agent",
+    "local-llm",
     "macos"
   ],
   "author": {
@@ -28,13 +28,13 @@
   },
   "license": "NOASSERTION",
   "metrics": {
-    "stars": 921,
+    "stars": 1031,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-26T18:43:27Z",
+    "last_commit_at": "2026-12-27T19:00:24Z",
     "first_commit_at": "2026-12-16T02:20:42Z",
-    "forks": 130,
-    "watchers": 6,
-    "open_issues": 42,
+    "forks": 146,
+    "watchers": 9,
+    "open_issues": 89,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.5162,
-  "rank_in_category": 49,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5925,
+  "rank_in_category": 22,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-26T18:46:09.988440Z",
-  "last_refreshed_at": "2026-12-26T18:46:09.988444Z",
+  "last_refreshed_at": "2026-12-27T19:10:53.278742Z",
   "consecutive_refresh_failures": 0
 }

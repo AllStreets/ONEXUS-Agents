@@ -1,0 +1,60 @@
+{
+  "slug": "qwendive",
+  "name": "QwenDive",
+  "tagline": "Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
+  "category": "desktop-os-automation",
+  "tags": [
+    "computer-use-agent",
+    "desktop-agent",
+    "desktop-copilot",
+    "full-duplex",
+    "multimodal",
+    "qwen",
+    "sensevoice",
+    "speech-to-speech",
+    "vllm",
+    "voice-assistant"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "SSS-Sunshine",
+    "url": "https://github.com/SSS-Sunshine"
+  },
+  "source": {
+    "primary": "github",
+    "github": "SSS-Sunshine/QwenDive",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 269,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-27T15:54:51Z",
+    "first_commit_at": "2026-12-26T10:33:42Z",
+    "forks": 44,
+    "watchers": 2,
+    "open_issues": 4,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.354,
+  "rank_in_category": 134,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-27T19:23:39.644989Z",
+  "last_refreshed_at": "2026-12-27T19:23:39.644993Z",
+  "consecutive_refresh_failures": 0
+}

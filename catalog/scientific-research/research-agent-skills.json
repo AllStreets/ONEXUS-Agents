@@ -1,7 +1,7 @@
 {
   "slug": "research-agent-skills",
   "name": "research-agent-skills",
-  "tagline": "Turn any AI agent into a research co-scientist: 280+ open-source agent skills for literature reviews, hypotheses, experimental design, data analysis, paper writing, citation verification and peer revi",
+  "tagline": "Turn your AI agents into academic researchers and co-scientists with 250 skills solving the biggest problems in agent assisted research",
   "category": "scientific-research",
   "tags": [
     "academic-research",
@@ -24,17 +24,17 @@
     "primary": "github",
     "github": "KalarisLabs/research-agent-skills",
     "huggingface": null,
-    "homepage": "https://docs.kalarislabs.com/research-agent-skills"
+    "homepage": "https://skills.kalarislabs.com/"
   },
-  "license": "NOASSERTION",
+  "license": "MIT",
   "metrics": {
-    "stars": 301,
+    "stars": 340,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-20T14:02:20Z",
-    "first_commit_at": "2026-07-07T11:55:58Z",
-    "forks": 40,
+    "last_commit_at": "2026-12-27T18:15:14Z",
+    "first_commit_at": "2026-07-07T11:55:59Z",
+    "forks": 59,
     "watchers": 2,
-    "open_issues": 8,
+    "open_issues": 48,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5456,
-  "rank_in_category": 94,
+  "composite_score": 0.562,
+  "rank_in_category": 87,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:28:26.480502Z",
-  "last_refreshed_at": "2026-12-20T18:56:28.652121Z",
-  "consecutive_refresh_failures": 2
+  "last_refreshed_at": "2026-12-27T19:44:57.541674Z",
+  "consecutive_refresh_failures": 0
 }

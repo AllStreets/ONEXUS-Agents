@@ -1,0 +1,59 @@
+{
+  "slug": "unhwp",
+  "name": "unhwp",
+  "tagline": "HWP and HWPX extraction library for Rust that outputs Markdown, text, or JSON, with .NET and Python bindings",
+  "category": "document-processing",
+  "tags": [
+    "document-conversion",
+    "document-extraction",
+    "ffi",
+    "hwp",
+    "hwpx",
+    "iyulab",
+    "korean",
+    "markdown",
+    "rust"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "iyulab",
+    "url": "https://github.com/iyulab"
+  },
+  "source": {
+    "primary": "github",
+    "github": "iyulab/unhwp",
+    "huggingface": null,
+    "homepage": "https://iyulab.github.io/unhwp/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 18,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-26T03:31:42Z",
+    "first_commit_at": "2025-12-18T23:26:07Z",
+    "forks": 5,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4852,
+  "rank_in_category": 80,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-27T19:27:30.113540Z",
+  "last_refreshed_at": "2026-12-27T19:27:30.113544Z",
+  "consecutive_refresh_failures": 0
+}

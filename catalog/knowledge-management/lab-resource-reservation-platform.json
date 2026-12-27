@@ -1,0 +1,57 @@
+{
+  "slug": "lab-resource-reservation-platform",
+  "name": "lab-resource-reservation-platform",
+  "tagline": "Backend reservation and knowledge Agent platform with Spring Boot, FastAPI, RAG, Redis and RocketMQ",
+  "category": "knowledge-management",
+  "tags": [
+    "fastapi",
+    "java",
+    "llm-agent",
+    "rag",
+    "redis",
+    "rocketmq",
+    "spring-boot"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Fragmentaim",
+    "url": "https://github.com/Fragmentaim"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Fragmentaim/lab-resource-reservation-platform",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 7,
+    "downloads_30d": null,
+    "last_commit_at": "2026-10-07T14:34:05Z",
+    "first_commit_at": "2026-06-08T12:27:19Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3444,
+  "rank_in_category": 264,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-27T20:12:24.437235Z",
+  "last_refreshed_at": "2026-12-27T20:12:24.437239Z",
+  "consecutive_refresh_failures": 0
+}
