@@ -9,11 +9,11 @@
     "chinese",
     "emotion-recognition",
     "funasr",
+    "markitdown-plugin",
     "mcp-server",
     "multilingual-asr",
     "openai-compatible-api",
-    "paraformer",
-    "punctuation"
+    "paraformer"
   ],
   "author": {
     "type": "org",
@@ -28,11 +28,11 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 21483,
+    "stars": 21522,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-27T19:12:45Z",
+    "last_commit_at": "2026-12-30T20:37:38Z",
     "first_commit_at": "2022-11-24T02:28:11Z",
-    "forks": 2214,
+    "forks": 2235,
     "watchers": 112,
     "open_issues": 43,
     "archived": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.738,
+  "composite_score": 0.7378,
   "rank_in_category": 1,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-25T19:58:07.620760Z",
-  "last_refreshed_at": "2026-12-27T19:13:31.216047Z",
+  "last_refreshed_at": "2026-12-30T20:57:30.986193Z",
   "consecutive_refresh_failures": 0
 }

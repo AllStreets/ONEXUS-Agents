@@ -1,0 +1,62 @@
+{
+  "slug": "skydive-sdk",
+  "name": "skydive-sdk",
+  "tagline": "Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, screen and voice capture, and any vision model. No ChatGPT login.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "ai-agents",
+    "ai-tools",
+    "audio-capture",
+    "chatgpt",
+    "computer-use",
+    "computer-use-agent",
+    "desktop-automation",
+    "gui-automation",
+    "llm",
+    "mcp"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "vibheksoni",
+    "url": "https://github.com/vibheksoni"
+  },
+  "source": {
+    "primary": "github",
+    "github": "vibheksoni/skydive-sdk",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 53,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-30T02:36:30Z",
+    "first_commit_at": "2026-12-29T23:48:47Z",
+    "forks": 8,
+    "watchers": 2,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3667,
+  "rank_in_category": 122,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T20:57:03.128473Z",
+  "last_refreshed_at": "2026-12-30T20:57:03.128474Z",
+  "consecutive_refresh_failures": 0
+}

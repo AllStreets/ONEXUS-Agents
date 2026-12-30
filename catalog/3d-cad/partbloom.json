@@ -1,7 +1,7 @@
 {
   "slug": "partbloom",
   "name": "PartBloom",
-  "tagline": "PartBloom",
+  "tagline": "PartBloom generates complete, textured 3D parts from a single image through agentic construction and part-preserving generative refinement.",
   "category": "3d-cad",
   "tags": [],
   "author": {
@@ -13,13 +13,13 @@
     "primary": "github",
     "github": "brain-labbb/PartBloom",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://brain-labbb.github.io/partbloom-page/"
   },
   "license": "MIT",
   "metrics": {
     "stars": 55,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-03T15:58:44Z",
+    "last_commit_at": "2026-12-29T10:00:56Z",
     "first_commit_at": "2026-10-22T03:35:26Z",
     "forks": 1,
     "watchers": 2,
@@ -40,10 +40,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.448,
-  "rank_in_category": 67,
+  "composite_score": 0.4798,
+  "rank_in_category": 61,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T08:01:44.232191Z",
-  "last_refreshed_at": "2026-12-27T20:17:21.325096Z",
+  "last_refreshed_at": "2026-12-30T22:00:22.685794Z",
   "consecutive_refresh_failures": 0
 }

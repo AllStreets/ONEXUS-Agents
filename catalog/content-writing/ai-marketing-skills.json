@@ -3,7 +3,18 @@
   "name": "ai-marketing-skills",
   "tagline": "The marketing fundamentals that make AI actually make you money, written in my own voice, as a ready-to-install Claude skill or drop-in files for your vault.",
   "category": "content-writing",
-  "tags": [],
+  "tags": [
+    "agent-skills",
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "copywriting",
+    "digital-marketing",
+    "direct-response"
+  ],
   "author": {
     "type": "user",
     "handle": "jaredrhod",
@@ -13,11 +24,11 @@
     "primary": "github",
     "github": "jaredrhod/ai-marketing-skills",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://jaredrhod.com/"
   },
   "license": "CC-BY-SA-4.0",
   "metrics": {
-    "stars": 320,
+    "stars": 323,
     "downloads_30d": null,
     "last_commit_at": "2026-08-31T01:56:54Z",
     "first_commit_at": "2026-06-22T02:14:22Z",
@@ -35,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "anthropic-sdk"
+    ]
   },
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.3699,
-  "rank_in_category": 74,
+  "composite_score": 0.3914,
+  "rank_in_category": 63,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-26T18:10:47.532632Z",
-  "last_refreshed_at": "2026-12-26T18:10:47.532635Z",
-  "consecutive_refresh_failures": 1
+  "first_seen_at": "2026-12-30T20:18:48.923610Z",
+  "last_refreshed_at": "2026-12-30T20:18:48.923615Z",
+  "consecutive_refresh_failures": 0
 }

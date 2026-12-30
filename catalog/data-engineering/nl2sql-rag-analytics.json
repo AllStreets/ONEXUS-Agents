@@ -1,0 +1,57 @@
+{
+  "slug": "nl2sql-rag-analytics",
+  "name": "nl2sql-rag-analytics",
+  "tagline": "End-to-end NL2SQL + RAG Analytics Assistant powered by DuckDB, TF-IDF Schema/KPI Grounding, SQL Safety Guardrails, and Streamlit.",
+  "category": "data-engineering",
+  "tags": [
+    "ai-data-engineering",
+    "duckdb",
+    "generative-ai",
+    "nl2sql",
+    "python",
+    "rag",
+    "streamlit"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "yogendra-karri",
+    "url": "https://github.com/yogendra-karri"
+  },
+  "source": {
+    "primary": "github",
+    "github": "yogendra-karri/nl2sql-rag-analytics",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-28T20:34:09Z",
+    "first_commit_at": "2026-12-28T20:10:43Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.387,
+  "rank_in_category": 70,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T20:21:07.713946Z",
+  "last_refreshed_at": "2026-12-30T20:21:07.713947Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,10 +1,9 @@
 {
   "slug": "ardia",
   "name": "ardia",
-  "tagline": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+  "tagline": "Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
   "category": "browser-automation",
   "tags": [
-    "arc-alternative",
     "browser",
     "browser-automation",
     "chromium",
@@ -13,7 +12,8 @@
     "linux",
     "macos",
     "open-source",
-    "sidebar"
+    "sidebar",
+    "ublock-origin"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "GPL-3.0",
   "metrics": {
-    "stars": 6189,
+    "stars": 6370,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-27T19:19:21Z",
-    "first_commit_at": "2026-06-19T19:56:08Z",
-    "forks": 773,
-    "watchers": 7,
-    "open_issues": 3750,
+    "last_commit_at": "2026-12-30T21:04:54Z",
+    "first_commit_at": "2026-09-25T04:30:21Z",
+    "forks": 819,
+    "watchers": 6,
+    "open_issues": 3771,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4329,
-  "rank_in_category": 75,
+  "composite_score": 0.4272,
+  "rank_in_category": 81,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-27T19:19:44.840828Z",
-  "last_refreshed_at": "2026-12-27T19:19:44.840832Z",
+  "last_refreshed_at": "2026-12-30T21:05:23.643835Z",
   "consecutive_refresh_failures": 0
 }

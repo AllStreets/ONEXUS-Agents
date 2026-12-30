@@ -1,7 +1,7 @@
 {
   "slug": "deskdive",
   "name": "DeskDive",
-  "tagline": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
+  "tagline": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
   "category": "desktop-os-automation",
   "tags": [
     "claude-code",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 6659,
+    "stars": 7271,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-27T19:00:11Z",
+    "last_commit_at": "2026-12-29T13:16:48Z",
     "first_commit_at": "2026-12-15T09:44:01Z",
-    "forks": 758,
-    "watchers": 26,
-    "open_issues": 61,
+    "forks": 820,
+    "watchers": 31,
+    "open_issues": 36,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.4957,
-  "rank_in_category": 13,
+  "composite_score": 0.4965,
+  "rank_in_category": 14,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-16T07:19:21.307695Z",
-  "last_refreshed_at": "2026-12-27T19:23:28.024329Z",
+  "last_refreshed_at": "2026-12-30T21:10:01.452141Z",
   "consecutive_refresh_failures": 0
 }

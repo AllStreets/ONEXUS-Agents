@@ -4,13 +4,16 @@
   "tagline": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
   "category": "content-writing",
   "tags": [
+    "agent-skills",
+    "ai-detection",
     "ai-writing",
+    "antigravity",
+    "chatgpt",
     "claude",
     "claude-code",
-    "llm",
-    "prompt-engineering",
-    "skill",
-    "writing"
+    "claude-code-plugin",
+    "claude-skills",
+    "cline"
   ],
   "author": {
     "type": "user",
@@ -25,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 7073,
+    "stars": 7119,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-27T18:32:36Z",
+    "last_commit_at": "2026-12-30T19:57:13Z",
     "first_commit_at": "2026-03-06T07:51:38Z",
-    "forks": 607,
-    "watchers": 23,
-    "open_issues": 15,
+    "forks": 615,
+    "watchers": 24,
+    "open_issues": 21,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -48,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.5779,
-  "rank_in_category": 11,
+  "composite_score": 0.5783,
+  "rank_in_category": 9,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-20T04:50:22.879132Z",
-  "last_refreshed_at": "2026-12-27T19:00:11.920197Z",
+  "last_refreshed_at": "2026-12-30T20:44:03.316323Z",
   "consecutive_refresh_failures": 0
 }

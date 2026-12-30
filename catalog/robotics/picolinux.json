@@ -1,0 +1,59 @@
+{
+  "slug": "picolinux",
+  "name": "picolinux",
+  "tagline": "Linux 6.12 running natively on a stock Raspberry Pi Pico 2 W: 520 KB of RAM, no PSRAM, no SD card",
+  "category": "robotics",
+  "tags": [
+    "cortex-m33",
+    "embedded-linux",
+    "linux",
+    "microcontroller",
+    "nommu",
+    "operating-system",
+    "pico2",
+    "raspberry-pi-pico",
+    "rp2350"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "andrei-staicu",
+    "url": "https://github.com/andrei-staicu"
+  },
+  "source": {
+    "primary": "github",
+    "github": "andrei-staicu/picolinux",
+    "huggingface": null,
+    "homepage": "https://andrei-staicu.github.io/picolinux/"
+  },
+  "license": "GPL-2.0",
+  "metrics": {
+    "stars": 61,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-30T17:30:10Z",
+    "first_commit_at": "2026-12-25T23:36:52Z",
+    "forks": 6,
+    "watchers": 1,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4894,
+  "rank_in_category": 93,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T21:55:16.622789Z",
+  "last_refreshed_at": "2026-12-30T21:55:16.622790Z",
+  "consecutive_refresh_failures": 0
+}

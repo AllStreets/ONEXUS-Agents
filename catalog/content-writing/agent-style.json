@@ -1,10 +1,13 @@
 {
   "slug": "agent-style",
   "name": "agent-style",
-  "tagline": "21 writing rules for AI coding and writing agents. Drop-in for Claude Code, Codex, Copilot, Cursor, and Aider, so their output reads like a tech pro.",
+  "tagline": "A writing guide for AI coding agents. Apply 21 rules for clearer technical prose in Claude Code, Codex, Copilot, Cursor, and Aider.",
   "category": "content-writing",
   "tags": [
     "ai-agents",
+    "ai-writing",
+    "claude-code",
+    "codex",
     "llm",
     "prompt-engineering",
     "style-guide",
@@ -20,11 +23,11 @@
     "primary": "github",
     "github": "yzhao062/agent-style",
     "huggingface": null,
-    "homepage": null
+    "homepage": "https://viterbi-web.usc.edu/~yzhao010/agent-style.html"
   },
   "license": "Unknown",
   "metrics": {
-    "stars": 770,
+    "stars": 771,
     "downloads_30d": null,
     "last_commit_at": "2026-11-14T04:56:20Z",
     "first_commit_at": "2026-04-19T08:12:05Z",
@@ -47,10 +50,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4435,
-  "rank_in_category": 40,
+  "composite_score": 0.4404,
+  "rank_in_category": 45,
   "discovered_via": "auto",
   "first_seen_at": "2026-08-25T14:22:01.254490Z",
-  "last_refreshed_at": "2026-12-26T18:34:42.432774Z",
-  "consecutive_refresh_failures": 1
+  "last_refreshed_at": "2026-12-30T20:44:30.718439Z",
+  "consecutive_refresh_failures": 0
 }

@@ -1,0 +1,63 @@
+{
+  "slug": "bungee",
+  "name": "bungee",
+  "tagline": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "accessibility",
+    "ai-agent",
+    "ai-agents",
+    "anthropic",
+    "automation",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "desktop-agent",
+    "desktop-automation"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "sherwinvishesh",
+    "url": "https://github.com/sherwinvishesh"
+  },
+  "source": {
+    "primary": "github",
+    "github": "sherwinvishesh/bungee",
+    "huggingface": null,
+    "homepage": "https://sherwinvishesh.github.io/bungee/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 856,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-28T00:52:59Z",
+    "first_commit_at": "2026-12-14T23:36:05Z",
+    "forks": 114,
+    "watchers": 2,
+    "open_issues": 1,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4414,
+  "rank_in_category": 54,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T21:10:22.426721Z",
+  "last_refreshed_at": "2026-12-30T21:10:22.426722Z",
+  "consecutive_refresh_failures": 0
+}

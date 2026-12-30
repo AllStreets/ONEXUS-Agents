@@ -27,13 +27,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 11111,
+    "stars": 11833,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-26T15:47:51Z",
+    "last_commit_at": "2026-12-30T19:57:21Z",
     "first_commit_at": "2026-02-27T12:48:29Z",
-    "forks": 1225,
-    "watchers": 49,
-    "open_issues": 189,
+    "forks": 1298,
+    "watchers": 51,
+    "open_issues": 198,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -48,12 +48,12 @@
     "frameworks": []
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.6109,
-  "rank_in_category": 34,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.6642,
+  "rank_in_category": 14,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-26T19:00:34.399432Z",
-  "last_refreshed_at": "2026-12-26T19:00:34.399436Z",
-  "consecutive_refresh_failures": 1
+  "first_seen_at": "2026-12-27T19:24:39.042843Z",
+  "last_refreshed_at": "2026-12-30T21:11:12.983330Z",
+  "consecutive_refresh_failures": 0
 }

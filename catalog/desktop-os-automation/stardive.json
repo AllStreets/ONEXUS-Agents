@@ -1,0 +1,62 @@
+{
+  "slug": "stardive",
+  "name": "StarDive",
+  "tagline": "Open-source OpenAI Skydive & Freefall alternative for macOS & Windows.",
+  "category": "desktop-os-automation",
+  "tags": [
+    "computer-use",
+    "desktop-agent",
+    "doubao",
+    "freefall",
+    "freefall-alternative",
+    "macos",
+    "mcp",
+    "ollama",
+    "openai-skydive",
+    "qwen"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "starixs",
+    "url": "https://github.com/starixs"
+  },
+  "source": {
+    "primary": "github",
+    "github": "starixs/StarDive",
+    "huggingface": null,
+    "homepage": "https://stardive.ai/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 1521,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-30T19:40:07Z",
+    "first_commit_at": "2026-12-15T00:03:34Z",
+    "forks": 193,
+    "watchers": 26,
+    "open_issues": 277,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.464,
+  "rank_in_category": 32,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T21:10:20.369630Z",
+  "last_refreshed_at": "2026-12-30T21:10:20.369633Z",
+  "consecutive_refresh_failures": 0
+}

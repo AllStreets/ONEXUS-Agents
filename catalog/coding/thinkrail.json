@@ -17,24 +17,24 @@
   ],
   "author": {
     "type": "org",
-    "handle": "JetBrains",
-    "url": "https://github.com/JetBrains"
+    "handle": "thinkrail",
+    "url": "https://github.com/thinkrail"
   },
   "source": {
     "primary": "github",
-    "github": "JetBrains/thinkrail",
+    "github": "thinkrail/thinkrail",
     "huggingface": null,
     "homepage": "https://thinkrail.ai/"
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 8642,
+    "stars": 8662,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-26T18:38:07Z",
+    "last_commit_at": "2026-12-29T20:33:35Z",
     "first_commit_at": "2026-06-22T17:45:35Z",
-    "forks": 571,
+    "forks": 573,
     "watchers": 23,
-    "open_issues": 330,
+    "open_issues": 344,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -49,12 +49,12 @@
     "frameworks": []
   },
   "benchmarks": [],
-  "runnable": true,
-  "adapter_ref": "mcp/stdio",
-  "composite_score": 0.43,
-  "rank_in_category": 95,
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3802,
+  "rank_in_category": 209,
   "discovered_via": "auto",
-  "first_seen_at": "2026-10-27T18:37:17.731254Z",
-  "last_refreshed_at": "2026-12-27T18:24:21.521505Z",
+  "first_seen_at": "2026-12-30T20:06:58.613487Z",
+  "last_refreshed_at": "2026-12-30T20:06:58.613491Z",
   "consecutive_refresh_failures": 0
 }

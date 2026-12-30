@@ -1,0 +1,63 @@
+{
+  "slug": "mirabase",
+  "name": "mirabase",
+  "tagline": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. O",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "agent-context",
+    "agent-memory",
+    "agentic-rag",
+    "ai-agents",
+    "ai-memory",
+    "claude-code",
+    "codex",
+    "context-database",
+    "context-engineering",
+    "knowledge-base"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "mirabase",
+    "url": "https://github.com/mirabase"
+  },
+  "source": {
+    "primary": "github",
+    "github": "mirabase/mirabase",
+    "huggingface": null,
+    "homepage": "https://mirabase.io/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 2139,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-30T20:23:24Z",
+    "first_commit_at": "2026-12-08T07:48:25Z",
+    "forks": 152,
+    "watchers": 2,
+    "open_issues": 240,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4476,
+  "rank_in_category": 126,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T21:40:40.000142Z",
+  "last_refreshed_at": "2026-12-30T21:40:40.000144Z",
+  "consecutive_refresh_failures": 0
+}

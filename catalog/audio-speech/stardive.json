@@ -1,40 +1,35 @@
 {
   "slug": "stardive",
-  "name": "StarDive",
-  "tagline": "Native voice & screen AI agent for macOS & Windows: background AX actions, Agent Island, BYOK, Ollama & MCP. 原生语音桌面 AI Agent，人机交互新范式。",
+  "name": "stardive",
+  "tagline": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
   "category": "audio-speech",
   "tags": [
     "ai-agent",
-    "bytedance",
-    "chinese",
-    "computer-use",
-    "desktop-agent",
-    "doubao",
-    "doubao-seed",
-    "gui-agent",
-    "local-llm",
-    "macos"
+    "ios",
+    "iphone",
+    "swift",
+    "voice-agent"
   ],
   "author": {
-    "type": "org",
-    "handle": "starixs",
-    "url": "https://github.com/starixs"
+    "type": "user",
+    "handle": "DanielOu1208",
+    "url": "https://github.com/DanielOu1208"
   },
   "source": {
     "primary": "github",
-    "github": "starixs/StarDive",
+    "github": "DanielOu1208/stardive",
     "huggingface": null,
-    "homepage": "https://starixs.github.io/StarDive/"
+    "homepage": null
   },
-  "license": "NOASSERTION",
+  "license": "Apache-2.0",
   "metrics": {
-    "stars": 1031,
+    "stars": 979,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-27T19:00:24Z",
-    "first_commit_at": "2026-12-16T02:20:42Z",
-    "forks": 146,
-    "watchers": 9,
-    "open_issues": 89,
+    "last_commit_at": "2026-12-18T23:19:34Z",
+    "first_commit_at": "2026-12-16T10:20:02Z",
+    "forks": 157,
+    "watchers": 6,
+    "open_issues": 5,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,17 +41,15 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": [
-      "mcp"
-    ]
+    "frameworks": []
   },
   "benchmarks": [],
-  "runnable": true,
-  "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5925,
-  "rank_in_category": 22,
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5018,
+  "rank_in_category": 58,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-26T18:46:09.988440Z",
-  "last_refreshed_at": "2026-12-27T19:10:53.278742Z",
+  "first_seen_at": "2026-12-30T20:54:50.140828Z",
+  "last_refreshed_at": "2026-12-30T20:54:50.140829Z",
   "consecutive_refresh_failures": 0
 }

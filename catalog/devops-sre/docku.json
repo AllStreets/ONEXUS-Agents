@@ -1,0 +1,62 @@
+{
+  "slug": "docku",
+  "name": "docku",
+  "tagline": "Autonomous AI agent that analyzes your codebase, generates Docker configurations, and iteratively debugs containerization failures.",
+  "category": "devops-sre",
+  "tags": [
+    "agent",
+    "agentic-workflow",
+    "devops",
+    "devops-agent",
+    "devops-automation",
+    "devops-tools",
+    "docker",
+    "docker-agent",
+    "docker-compose",
+    "docker-container"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "incodi404",
+    "url": "https://github.com/incodi404"
+  },
+  "source": {
+    "primary": "github",
+    "github": "incodi404/docku",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "Unknown",
+  "metrics": {
+    "stars": 0,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-30T12:31:33Z",
+    "first_commit_at": "2026-12-09T20:20:06Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "langchain"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3388,
+  "rank_in_category": 186,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T21:24:07.175118Z",
+  "last_refreshed_at": "2026-12-30T21:24:07.175120Z",
+  "consecutive_refresh_failures": 0
+}

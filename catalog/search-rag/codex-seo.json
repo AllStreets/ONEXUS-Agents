@@ -1,0 +1,57 @@
+{
+  "slug": "codex-seo",
+  "name": "codex-seo",
+  "tagline": "Free, open-source SEO audits inside OpenAI Codex CLI. Port of claude-seo: 26 skills, 19 specialist roles, technical SEO / schema / GEO / local / ecommerce.",
+  "category": "search-rag",
+  "tags": [
+    "agent-skills",
+    "claude-seo-port",
+    "codex",
+    "codex-cli",
+    "openai",
+    "seo",
+    "seo-audit"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "zhtyyx",
+    "url": "https://github.com/zhtyyx"
+  },
+  "source": {
+    "primary": "github",
+    "github": "zhtyyx/codex-seo",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 165,
+    "downloads_30d": null,
+    "last_commit_at": "2026-11-09T06:41:50Z",
+    "first_commit_at": "2026-02-07T09:09:17Z",
+    "forks": 38,
+    "watchers": 0,
+    "open_issues": 5,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2926,
+  "rank_in_category": 128,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T20:47:29.320714Z",
+  "last_refreshed_at": "2026-12-30T20:47:29.320718Z",
+  "consecutive_refresh_failures": 0
+}

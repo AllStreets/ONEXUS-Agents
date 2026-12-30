@@ -1,0 +1,60 @@
+{
+  "slug": "llamampere",
+  "name": "llamAmpere",
+  "tagline": "llama.cpp fork for 2-3x improved performance on Ampere generation cards vs stock: 3090 example (temp=1): 120TPS on mistral 5 nano at 100k depth: 370TPS (7k prefill) on qwen4 35a3b; 130+ tok/s at 100k ",
+  "category": "coding",
+  "tags": [
+    "ampere",
+    "consumer-gpu",
+    "cuda",
+    "ggml",
+    "gguf",
+    "kv-cache-quantization",
+    "llama-cpp",
+    "llm",
+    "llm-inference",
+    "local-llm"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "JakeATX",
+    "url": "https://github.com/JakeATX"
+  },
+  "source": {
+    "primary": "github",
+    "github": "JakeATX/llamAmpere",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 717,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-30T17:56:27Z",
+    "first_commit_at": "2023-03-10T18:56:40Z",
+    "forks": 90,
+    "watchers": 7,
+    "open_issues": 21,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.3712,
+  "rank_in_category": 241,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T20:31:46.533832Z",
+  "last_refreshed_at": "2026-12-30T20:31:46.533835Z",
+  "consecutive_refresh_failures": 0
+}

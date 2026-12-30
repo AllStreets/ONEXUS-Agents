@@ -1,0 +1,62 @@
+{
+  "slug": "leadpilot",
+  "name": "leadpilot",
+  "tagline": "LeadPilot CRM — AI-native sales CRM with WhatsApp (WAHA), verified bookings, guardrails, MCP server, and multi-tenant Postgres RLS.",
+  "category": "sales-crm",
+  "tags": [
+    "ai-agents",
+    "crm",
+    "leadpilot",
+    "mcp",
+    "multi-tenant",
+    "nextjs",
+    "postgres-rls",
+    "sales",
+    "sales-crm",
+    "self-hosted"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "PradeepSomannavar",
+    "url": "https://github.com/PradeepSomannavar"
+  },
+  "source": {
+    "primary": "github",
+    "github": "PradeepSomannavar/leadpilot",
+    "huggingface": null,
+    "homepage": "https://leadpilot-crm-eight.vercel.app/"
+  },
+  "license": "NOASSERTION",
+  "metrics": {
+    "stars": 1,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-29T03:04:45Z",
+    "first_commit_at": "2026-11-17T20:43:36Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 6,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4862,
+  "rank_in_category": 57,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T21:45:10.929163Z",
+  "last_refreshed_at": "2026-12-30T21:45:10.929165Z",
+  "consecutive_refresh_failures": 0
+}

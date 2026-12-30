@@ -1,18 +1,18 @@
 {
   "slug": "youtube-automation-agent",
   "name": "youtube-automation-agent",
-  "tagline": "🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval,",
+  "tagline": "Self-hosted YouTube automation and AI video generator. Turn a topic, article or GitHub repo into narrated videos and Shorts with captions, thumbnails and YouTube SEO. Review scenes, schedule uploads a",
   "category": "video-generation",
   "tags": [
     "ai-agents",
-    "automation",
+    "ai-video-generator",
     "content-automation",
     "content-creation",
-    "content-strategy",
-    "google-gemini",
-    "javascript",
+    "faceless-youtube",
+    "ffmpeg",
+    "mcp-server",
     "nodejs",
-    "openai",
+    "ollama",
     "self-hosted"
   ],
   "author": {
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 5732,
+    "stars": 5925,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-11T20:43:59Z",
+    "last_commit_at": "2026-12-21T19:21:40Z",
     "first_commit_at": "2025-08-14T19:29:52Z",
-    "forks": 1819,
-    "watchers": 86,
-    "open_issues": 32,
+    "forks": 1880,
+    "watchers": 89,
+    "open_issues": 35,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5077,
-  "rank_in_category": 9,
+  "composite_score": 0.5298,
+  "rank_in_category": 7,
   "discovered_via": "auto",
   "first_seen_at": "2026-10-26T19:20:44.901619Z",
-  "last_refreshed_at": "2026-12-20T18:21:31.825536Z",
-  "consecutive_refresh_failures": 3
+  "last_refreshed_at": "2026-12-30T20:52:37.301951Z",
+  "consecutive_refresh_failures": 0
 }

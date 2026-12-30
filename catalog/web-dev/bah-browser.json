@@ -4,16 +4,16 @@
   "tagline": "Open-source AI browser agent — type plain-language commands and Bah operates the web for you. Works with cloud AI (DeepSeek, Mistral, NVIDIA) or local Ollama models.",
   "category": "web-dev",
   "tags": [
+    "ai",
     "ai-agent",
+    "ai-browser",
     "browser-automation",
     "comet",
     "deepseek",
     "electron",
     "llm",
     "ollama",
-    "react",
-    "typescript",
-    "web-agent"
+    "react"
   ],
   "author": {
     "type": "user",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 113,
+    "stars": 114,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-26T23:17:19Z",
+    "last_commit_at": "2026-12-30T10:44:20Z",
     "first_commit_at": "2026-06-19T00:35:26Z",
-    "forks": 19,
+    "forks": 20,
     "watchers": 0,
-    "open_issues": 40,
+    "open_issues": 41,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.466,
-  "rank_in_category": 115,
+  "composite_score": 0.4674,
+  "rank_in_category": 114,
   "discovered_via": "auto",
   "first_seen_at": "2026-06-25T15:51:42.554368Z",
-  "last_refreshed_at": "2026-12-27T18:31:26.328189Z",
+  "last_refreshed_at": "2026-12-30T20:14:22.876419Z",
   "consecutive_refresh_failures": 0
 }

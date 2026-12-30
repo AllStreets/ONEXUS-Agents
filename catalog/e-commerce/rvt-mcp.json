@@ -1,0 +1,62 @@
+{
+  "slug": "rvt-mcp",
+  "name": "rvt-mcp",
+  "tagline": "Local .NET MCP gateway for Autodesk Revit 2022-2027 - query, edit BIM elements, views, schedules, families, and C# scripting.",
+  "category": "e-commerce",
+  "tags": [
+    "aec",
+    "ai",
+    "autodesk",
+    "bim",
+    "bim-automation",
+    "claude",
+    "claude-code",
+    "csharp",
+    "dotnet",
+    "mcp"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "bimwright",
+    "url": "https://github.com/bimwright"
+  },
+  "source": {
+    "primary": "github",
+    "github": "bimwright/rvt-mcp",
+    "huggingface": null,
+    "homepage": "https://bimwright.dev/rvt-mcp"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 252,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-30T18:34:52Z",
+    "first_commit_at": "2026-04-17T08:15:50Z",
+    "forks": 69,
+    "watchers": 6,
+    "open_issues": 14,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5915,
+  "rank_in_category": 21,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T21:49:22.048580Z",
+  "last_refreshed_at": "2026-12-30T21:49:22.048582Z",
+  "consecutive_refresh_failures": 0
+}

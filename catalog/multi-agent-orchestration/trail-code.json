@@ -1,0 +1,63 @@
+{
+  "slug": "trail-code",
+  "name": "Trail-Code",
+  "tagline": "Run 10x more Claude Code/Codex sessions without losing track. Answer them all from one place. Share a live session with a teammate when you need help. Team memory saves past decisions, so agents don't",
+  "category": "multi-agent-orchestration",
+  "tags": [
+    "ai-agents",
+    "anthropic",
+    "claude-code",
+    "cli",
+    "codex",
+    "coding-agents",
+    "context-engineering",
+    "developer-tools",
+    "human-in-the-loop",
+    "llm"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "trailhq",
+    "url": "https://github.com/trailhq"
+  },
+  "source": {
+    "primary": "github",
+    "github": "trailhq/Trail-Code",
+    "huggingface": null,
+    "homepage": "https://trailhq.com/trail-code"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 11902,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-30T20:04:11Z",
+    "first_commit_at": "2026-07-03T12:05:37Z",
+    "forks": 1084,
+    "watchers": 34,
+    "open_issues": 303,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "anthropic-sdk",
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5013,
+  "rank_in_category": 46,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-10-20T04:16:40.959218Z",
+  "last_refreshed_at": "2026-12-30T20:08:51.005539Z",
+  "consecutive_refresh_failures": 0
+}
