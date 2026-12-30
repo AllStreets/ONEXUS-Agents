@@ -1,40 +1,29 @@
 {
   "slug": "public-apis",
-  "name": "public-apis",
-  "tagline": "A collective list of free APIs",
+  "name": "Public-APIs",
+  "tagline": "📚 A public list of APIs from round the web.",
   "category": "search-rag",
-  "tags": [
-    "api",
-    "apis",
-    "dataset",
-    "development",
-    "free",
-    "list",
-    "lists",
-    "open-source",
-    "public",
-    "public-api"
-  ],
+  "tags": [],
   "author": {
-    "type": "org",
-    "handle": "public-apis",
-    "url": "https://github.com/public-apis"
+    "type": "user",
+    "handle": "n0shake",
+    "url": "https://github.com/n0shake"
   },
   "source": {
     "primary": "github",
-    "github": "public-apis/public-apis",
+    "github": "n0shake/Public-APIs",
     "huggingface": null,
-    "homepage": "https://apilayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo"
+    "homepage": null
   },
-  "license": "MIT",
+  "license": "Unknown",
   "metrics": {
-    "stars": 505648,
+    "stars": 24222,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-19T20:31:26Z",
-    "first_commit_at": "2016-03-20T23:49:43Z",
-    "forks": 57528,
-    "watchers": 4770,
-    "open_issues": 3762,
+    "last_commit_at": "2026-05-03T19:24:28Z",
+    "first_commit_at": "2016-01-13T18:53:25Z",
+    "forks": 2188,
+    "watchers": 344,
+    "open_issues": 300,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +40,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4897,
-  "rank_in_category": 5,
+  "composite_score": 0.3551,
+  "rank_in_category": 80,
   "discovered_via": "auto",
-  "first_seen_at": "2026-10-20T04:47:24.223784Z",
-  "last_refreshed_at": "2026-12-20T18:11:15.727920Z",
-  "consecutive_refresh_failures": 3
+  "first_seen_at": "2026-10-24T16:54:52.825485Z",
+  "last_refreshed_at": "2026-12-30T20:36:47.191168Z",
+  "consecutive_refresh_failures": 0
 }

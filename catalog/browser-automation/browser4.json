@@ -8,12 +8,12 @@
     "agentic-browser",
     "ai-browser",
     "browser-agent",
+    "browser-automation",
     "browser-infra",
     "browser-use-agent",
     "chrome-browser",
     "chrome-devtools-protocol",
-    "chrome-extension",
-    "chrome-headless"
+    "chrome-extension"
   ],
   "author": {
     "type": "user",
@@ -28,13 +28,13 @@
   },
   "license": "Apache-2.0",
   "metrics": {
-    "stars": 1216,
+    "stars": 1217,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-27T16:37:16Z",
-    "first_commit_at": "2018-03-12T12:00:26Z",
-    "forks": 160,
+    "last_commit_at": "2026-12-30T09:46:07Z",
+    "first_commit_at": "2018-03-12T12:02:29Z",
+    "forks": 162,
     "watchers": 19,
-    "open_issues": 86,
+    "open_issues": 70,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -46,15 +46,17 @@
     "commits_90d": null,
     "has_ci": null,
     "readme_length": null,
-    "frameworks": []
+    "frameworks": [
+      "mcp"
+    ]
   },
   "benchmarks": [],
-  "runnable": false,
-  "adapter_ref": null,
-  "composite_score": 0.4471,
-  "rank_in_category": 60,
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.5118,
+  "rank_in_category": 20,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:10:55.710924Z",
-  "last_refreshed_at": "2026-12-27T19:19:20.387616Z",
+  "last_refreshed_at": "2026-12-30T21:04:30.849108Z",
   "consecutive_refresh_failures": 0
 }

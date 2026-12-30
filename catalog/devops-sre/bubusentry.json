@@ -1,0 +1,62 @@
+{
+  "slug": "bubusentry",
+  "name": "bubusentry",
+  "tagline": "AI-native, self-hostable alert governance, controlled SRE Agent & On-Call incident response platform with bi-directional MCP and multi-IM War Rooms.",
+  "category": "devops-sre",
+  "tags": [
+    "aiops",
+    "alerting",
+    "django",
+    "incident-management",
+    "incident-response",
+    "mcp",
+    "observability",
+    "oncall",
+    "prometheus",
+    "self-hosted"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "bubusentry",
+    "url": "https://github.com/bubusentry"
+  },
+  "source": {
+    "primary": "github",
+    "github": "bubusentry/bubusentry",
+    "huggingface": null,
+    "homepage": "https://bubusentry.com/"
+  },
+  "license": "Apache-2.0",
+  "metrics": {
+    "stars": 54,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-30T10:44:05Z",
+    "first_commit_at": "2026-12-29T05:30:50Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.4612,
+  "rank_in_category": 105,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T21:24:53.582938Z",
+  "last_refreshed_at": "2026-12-30T21:24:53.582940Z",
+  "consecutive_refresh_failures": 0
+}

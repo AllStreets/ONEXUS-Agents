@@ -1,7 +1,7 @@
 {
   "slug": "extractpdf4j",
   "name": "ExtractPDF4J",
-  "tagline": "Java PDF table extraction & OCR library. Extract structured tables from text-based and scanned PDFs using stream, lattice (OpenCV-style grid detection), and hybrid parsing.",
+  "tagline": "Java PDF extraction and document intelligence library | OCR, table extraction, handwriting recognition, scanned PDFs, layout analysis, semantic extraction, CSV, JSON and Excel.",
   "category": "document-processing",
   "tags": [
     "cli",
@@ -30,11 +30,11 @@
   "metrics": {
     "stars": 490,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-26T08:55:36Z",
+    "last_commit_at": "2026-12-30T11:04:00Z",
     "first_commit_at": "2025-08-14T04:36:09Z",
     "forks": 36,
     "watchers": 5,
-    "open_issues": 56,
+    "open_issues": 57,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -51,10 +51,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.6011,
-  "rank_in_category": 44,
+  "composite_score": 0.6029,
+  "rank_in_category": 43,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:16:22.336838Z",
-  "last_refreshed_at": "2026-12-27T19:27:55.740162Z",
+  "last_refreshed_at": "2026-12-30T21:14:30.401023Z",
   "consecutive_refresh_failures": 0
 }

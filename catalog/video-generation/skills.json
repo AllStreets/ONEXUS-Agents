@@ -1,19 +1,19 @@
 {
   "slug": "skills",
   "name": "skills",
-  "tagline": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus e",
+  "tagline": "Skills that teach AI agents to make production-ready images, video, audio, and 3D through the Scenario MCP: pick the right model, price before spending, keep characters and brands consistent. Plus exp",
   "category": "video-generation",
   "tags": [
-    "3d-models",
     "agent-skills",
     "ai-agents",
-    "ai-art",
     "blender",
     "claude-code",
     "claude-skills",
     "codex",
     "game-assets",
-    "game-development"
+    "game-development",
+    "generative-ai",
+    "godot"
   ],
   "author": {
     "type": "org",
@@ -28,13 +28,13 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 6143,
+    "stars": 6225,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-27T18:59:07Z",
+    "last_commit_at": "2026-12-30T17:47:01Z",
     "first_commit_at": "2026-08-12T10:08:50Z",
-    "forks": 562,
-    "watchers": 20,
-    "open_issues": 46,
+    "forks": 569,
+    "watchers": 21,
+    "open_issues": 38,
     "archived": false,
     "is_fork": false,
     "is_template": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.5055,
-  "rank_in_category": 11,
+  "composite_score": 0.5059,
+  "rank_in_category": 12,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-25T19:53:51.543563Z",
-  "last_refreshed_at": "2026-12-27T19:08:38.810702Z",
+  "last_refreshed_at": "2026-12-30T20:52:36.656053Z",
   "consecutive_refresh_failures": 0
 }

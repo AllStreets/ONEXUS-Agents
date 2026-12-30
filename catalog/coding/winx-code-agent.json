@@ -1,7 +1,7 @@
 {
   "slug": "winx-code-agent",
   "name": "winx-code-agent",
-  "tagline": "🦀 A high-performance code agent written in Rust, combining the best features of WCGW for maximum efficiency and semantic capabilities. ",
+  "tagline": "🦀 MCP runtime in Rust that gives remote AI agents a real development environment: persistent shells, guarded file edits and compact output.",
   "category": "coding",
   "tags": [
     "autonomous",
@@ -30,7 +30,7 @@
   "metrics": {
     "stars": 42,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-26T19:33:53Z",
+    "last_commit_at": "2026-12-29T16:36:40Z",
     "first_commit_at": "2025-04-27T16:57:52Z",
     "forks": 8,
     "watchers": 0,
@@ -54,9 +54,9 @@
   "runnable": true,
   "adapter_ref": "mcp/stdio",
   "composite_score": 0.3805,
-  "rank_in_category": 212,
+  "rank_in_category": 206,
   "discovered_via": "auto",
   "first_seen_at": "2026-04-30T03:23:52.073810Z",
-  "last_refreshed_at": "2026-12-27T18:23:28.064366Z",
+  "last_refreshed_at": "2026-12-30T20:05:56.856882Z",
   "consecutive_refresh_failures": 0
 }

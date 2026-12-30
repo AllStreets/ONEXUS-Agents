@@ -1,0 +1,60 @@
+{
+  "slug": "speakoflow",
+  "name": "SpeakoFlow",
+  "tagline": "A voice agent for Windows, macOS and Linux. It reads your screen when you ask, takes meeting notes, talks with you and writes in any app. Free, and works offline.",
+  "category": "audio-speech",
+  "tags": [
+    "ai-assistant",
+    "cross-platform",
+    "dictation",
+    "local-first",
+    "offline-speech-recognition",
+    "privacy-focused",
+    "rust",
+    "speech-to-text",
+    "superwhisper-alternative",
+    "tauri"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "AbhishekBarali",
+    "url": "https://github.com/AbhishekBarali"
+  },
+  "source": {
+    "primary": "github",
+    "github": "AbhishekBarali/SpeakoFlow",
+    "huggingface": null,
+    "homepage": "https://www.speakoflow.com/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 436,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-29T04:11:26Z",
+    "first_commit_at": "2026-06-17T14:48:08Z",
+    "forks": 53,
+    "watchers": 2,
+    "open_issues": 21,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5029,
+  "rank_in_category": 57,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T20:57:15.561962Z",
+  "last_refreshed_at": "2026-12-30T20:57:15.561966Z",
+  "consecutive_refresh_failures": 0
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "transcriber",
+  "name": "transcriber",
+  "tagline": "Private meeting notes for Mac. Records both sides of a call with no meeting bot, transcribes on-device with Whisper, and labels who said what. Open source.",
+  "category": "email-scheduling",
+  "tags": [
+    "apple-silicon",
+    "electron",
+    "granola-alternative",
+    "local-first",
+    "macos",
+    "meeting-notes",
+    "offline",
+    "on-device-ai",
+    "privacy",
+    "speaker-diarization"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "Gatecrashah",
+    "url": "https://github.com/Gatecrashah"
+  },
+  "source": {
+    "primary": "github",
+    "github": "Gatecrashah/transcriber",
+    "huggingface": null,
+    "homepage": null
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 9,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-29T17:41:20Z",
+    "first_commit_at": "2025-06-09T12:24:02Z",
+    "forks": 1,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.4651,
+  "rank_in_category": 59,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T21:23:35.739930Z",
+  "last_refreshed_at": "2026-12-30T21:23:35.739931Z",
+  "consecutive_refresh_failures": 0
+}

@@ -17,7 +17,7 @@
   },
   "license": "Unknown",
   "metrics": {
-    "stars": 6095,
+    "stars": 6090,
     "downloads_30d": null,
     "last_commit_at": "2026-01-06T19:05:18Z",
     "first_commit_at": "2026-01-06T18:50:54Z",
@@ -38,12 +38,12 @@
     "frameworks": []
   },
   "benchmarks": [],
-  "runnable": true,
-  "adapter_ref": "mcp/stdio",
-  "composite_score": 0.2671,
-  "rank_in_category": 482,
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.267,
+  "rank_in_category": 489,
   "discovered_via": "auto",
-  "first_seen_at": "2026-12-27T18:57:35.951821Z",
-  "last_refreshed_at": "2026-12-27T21:23:00.338041Z",
+  "first_seen_at": "2026-12-30T20:41:23.816426Z",
+  "last_refreshed_at": "2026-12-30T20:41:23.816431Z",
   "consecutive_refresh_failures": 0
 }

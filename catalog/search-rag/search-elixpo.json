@@ -1,0 +1,62 @@
+{
+  "slug": "search-elixpo",
+  "name": "search.elixpo",
+  "tagline": "OreoLook — an open-source, OpenAI-compatible agentic web search and deep-research engine with streaming, MCP tools, Redis memory, Qdrant retrieval, and PDF exports.",
+  "category": "search-rag",
+  "tags": [
+    "agentic-search",
+    "ai-search-engine",
+    "deep-research",
+    "llm",
+    "mcp-server",
+    "model-context-protocol",
+    "openai-compatible",
+    "oreolook",
+    "pdf-generation",
+    "pollinations-ai"
+  ],
+  "author": {
+    "type": "org",
+    "handle": "pollinations",
+    "url": "https://github.com/pollinations"
+  },
+  "source": {
+    "primary": "github",
+    "github": "pollinations/search.elixpo",
+    "huggingface": null,
+    "homepage": "https://search.elixpo.com/"
+  },
+  "license": "CC0-1.0",
+  "metrics": {
+    "stars": 25,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-21T18:06:43Z",
+    "first_commit_at": "2025-06-05T06:53:18Z",
+    "forks": 6,
+    "watchers": 1,
+    "open_issues": 8,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": [
+      "mcp"
+    ]
+  },
+  "benchmarks": [],
+  "runnable": true,
+  "adapter_ref": "mcp/stdio",
+  "composite_score": 0.3704,
+  "rank_in_category": 71,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T21:09:54.281330Z",
+  "last_refreshed_at": "2026-12-30T21:09:54.281334Z",
+  "consecutive_refresh_failures": 0
+}

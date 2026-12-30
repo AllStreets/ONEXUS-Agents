@@ -1,7 +1,7 @@
 {
   "slug": "discovery-of-optimal-reward-function",
   "name": "Discovery-of-Optimal-Reward-function",
-  "tagline": "Official implementation of the paper \"Discovery of the Reward Function for Embodied RL Agents\".",
+  "tagline": "Reference implementation of the paper \"Discovery of the Reward Function for Embodied RL Agents\". Some implementation details may differ from the original experimental code. For reference only. No long",
   "category": "game-playing",
   "tags": [],
   "author": {
@@ -40,10 +40,10 @@
   "benchmarks": [],
   "runnable": false,
   "adapter_ref": null,
-  "composite_score": 0.4024,
-  "rank_in_category": 104,
+  "composite_score": 0.4025,
+  "rank_in_category": 102,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:54:40.086552Z",
-  "last_refreshed_at": "2026-12-27T20:09:30.290550Z",
+  "last_refreshed_at": "2026-12-30T21:53:01.184363Z",
   "consecutive_refresh_failures": 0
 }

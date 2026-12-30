@@ -1,0 +1,53 @@
+{
+  "slug": "anymeal",
+  "name": "anymeal",
+  "tagline": "AnyMeal is a free and open source recipe management software developed using SQLite3, Qt6, flex, libiconv, NSIS, and Googletest. It can manage a cookbook with more than 250,000 MealMaster recipes, the",
+  "category": "cooking",
+  "tags": [
+    "cooking",
+    "cooking-recipes",
+    "recipe"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "wedesoft",
+    "url": "https://github.com/wedesoft"
+  },
+  "source": {
+    "primary": "github",
+    "github": "wedesoft/anymeal",
+    "huggingface": null,
+    "homepage": "https://wedesoft.github.io/anymeal"
+  },
+  "license": "GPL-3.0",
+  "metrics": {
+    "stars": 71,
+    "downloads_30d": null,
+    "last_commit_at": "2026-12-21T22:54:50Z",
+    "first_commit_at": "2020-05-07T20:58:37Z",
+    "forks": 8,
+    "watchers": 3,
+    "open_issues": 2,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.5531,
+  "rank_in_category": 24,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T21:50:23.917270Z",
+  "last_refreshed_at": "2026-12-30T21:50:23.917272Z",
+  "consecutive_refresh_failures": 0
+}

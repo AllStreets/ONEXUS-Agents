@@ -1,0 +1,58 @@
+{
+  "slug": "meeting-scribe",
+  "name": "meeting-scribe",
+  "tagline": "Local, key-free, MIT meeting-notes agent for Google Meet & Zoom — live transcription, diarization, AI summaries, action items, ask-your-meeting chat. An open Otter alternative.",
+  "category": "knowledge-management",
+  "tags": [
+    "diarization",
+    "fastapi",
+    "local-first",
+    "meeting-notes",
+    "otter-alternative",
+    "transcription",
+    "whisper",
+    "zoom"
+  ],
+  "author": {
+    "type": "user",
+    "handle": "elmoghany",
+    "url": "https://github.com/elmoghany"
+  },
+  "source": {
+    "primary": "github",
+    "github": "elmoghany/meeting-scribe",
+    "huggingface": null,
+    "homepage": "https://elmoghany.github.io/meeting-scribe/"
+  },
+  "license": "MIT",
+  "metrics": {
+    "stars": 6,
+    "downloads_30d": null,
+    "last_commit_at": "2026-06-01T05:30:34Z",
+    "first_commit_at": "2026-05-26T11:37:21Z",
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "archived": false,
+    "is_fork": false,
+    "is_template": false,
+    "library_name": null,
+    "pipeline_tag": null,
+    "contributors_count": null,
+    "releases_total": null,
+    "latest_release_at": null,
+    "commits_90d": null,
+    "has_ci": null,
+    "readme_length": null,
+    "frameworks": []
+  },
+  "benchmarks": [],
+  "runnable": false,
+  "adapter_ref": null,
+  "composite_score": 0.2747,
+  "rank_in_category": 310,
+  "discovered_via": "auto",
+  "first_seen_at": "2026-12-30T21:55:58.917489Z",
+  "last_refreshed_at": "2026-12-30T21:55:58.917490Z",
+  "consecutive_refresh_failures": 0
+}

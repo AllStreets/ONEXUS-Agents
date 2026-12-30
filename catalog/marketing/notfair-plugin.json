@@ -1,10 +1,11 @@
 {
   "slug": "notfair-plugin",
   "name": "notfair-plugin",
-  "tagline": "Open-source SEO, GEO, and marketing skills for AI agents.",
+  "tagline": "Open-source marketing skills for Claude, Codex and other AI agents. Manage Google Ads, Microsoft Ads, Meta Ads and more with NotFair MCP. Includes SEO, GEO and analytics.",
   "category": "marketing",
   "tags": [
     "agents",
+    "bing-ads",
     "claude-code-plugin",
     "claude-skills",
     "gemini-cli-extension",
@@ -12,8 +13,7 @@
     "googleads",
     "googleadsmcp",
     "mcp",
-    "metaads",
-    "seo"
+    "metaads"
   ],
   "author": {
     "type": "org",
@@ -28,11 +28,11 @@
   },
   "license": "MIT",
   "metrics": {
-    "stars": 4455,
+    "stars": 4463,
     "downloads_30d": null,
-    "last_commit_at": "2026-12-24T17:48:59Z",
+    "last_commit_at": "2026-12-29T08:00:33Z",
     "first_commit_at": "2026-03-27T06:39:58Z",
-    "forks": 555,
+    "forks": 558,
     "watchers": 18,
     "open_issues": 6,
     "archived": false,
@@ -53,10 +53,10 @@
   "benchmarks": [],
   "runnable": true,
   "adapter_ref": "mcp/stdio",
-  "composite_score": 0.7461,
-  "rank_in_category": 7,
+  "composite_score": 0.7487,
+  "rank_in_category": 6,
   "discovered_via": "auto",
   "first_seen_at": "2026-12-12T07:45:43.853075Z",
-  "last_refreshed_at": "2026-12-27T20:02:57.845817Z",
+  "last_refreshed_at": "2026-12-30T21:46:49.032900Z",
   "consecutive_refresh_failures": 0
 }
